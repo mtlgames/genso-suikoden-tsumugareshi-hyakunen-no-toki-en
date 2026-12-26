@@ -1,0 +1,6 @@
+# boot -> notice, KONAMI logo -> hold Start to skip the opening movie (a 6-frame tap is ignored) -> title -> Start -> title menu
+1500 -
+30 start
+500 -
+6 start
+300 -
