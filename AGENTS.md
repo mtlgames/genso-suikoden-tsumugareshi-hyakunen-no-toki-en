@@ -9,7 +9,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Emulator: `python -X utf8 tools/skill.py emu.py IMAGE --out work/qa/NAME --route-str "1500 -;30 start;500 -" --sheet` (never pipe it: the exit code is the result)
 - Warp:     written in phase 2 (`tools/debug/`); never ask the user to play to a scene
 - Release:  `python -X utf8 tools/release.py` (phase 9; patch + verify; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes). Never copy skill scripts into `tools/`: the skill updates and phase 0's check fails on a stale copy
 - Fresh clone: `git config core.hooksPath tools/hooks`
 
 ## Paths
