@@ -102,7 +102,7 @@
 64,112,48,16	音楽家	Bard	white
 64,128,48,16	防御力	Defense	white
 112,0,80,16	すばやさ	Speed	white
-112,16,80,16	鍛冶上限	Smithing Limit	white
+112,16,68,16	鍛冶上限	Smithing Limit	white	min=0.6
 112,48,80,16	BGM音量	BGM Volume	white
 112,64,80,16	SE音量	SFX Volume	white
 112,80,80,16	戦闘時ボイス	Battle Voices	white

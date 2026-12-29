@@ -2,7 +2,7 @@
 
     python -X utf8 tools/build.py [--identity] [--smoke]
 
-The default build currently has no edits. --identity always bypasses edits and
+The default build is the English one (tools/english.py). --identity bypasses the edits and
 checks both the archive and the entire image against the original.
 """
 import argparse
@@ -104,7 +104,12 @@ def main():
     ap.add_argument("--identity", action="store_true", help="rebuild without edits and compare every byte")
     ap.add_argument("--smoke", action="store_true", help="cold boot the result in PPSSPP")
     args = ap.parse_args()
-    build(identity=args.identity)
+    if args.identity:
+        build(identity=True)
+    else:
+        import english  # imports this module
+        archive_changes, eboot = english.changes()
+        build(changes=archive_changes, eboot=eboot)
     if args.smoke:
         return subprocess.run([sys.executable, "-X", "utf8", "tools/smoke.py"], cwd=ROOT).returncode
     return 0

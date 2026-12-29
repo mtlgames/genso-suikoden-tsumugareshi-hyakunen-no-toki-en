@@ -102,8 +102,53 @@ def scenes(banks, edits):
                 yield sid, replace_scene(original, strings)
 
 
+PHDR = struct.Struct("<8I")  # type, offset, vaddr, paddr, filesz, memsz, flags, align
+PT_LOAD, PSP_REL = 1, 0x700000A0
+R_MIPS_32 = 2
+
+
+def add_segment(elf, data, moved):
+    """Append `data` as a third loaded segment and point the words in `moved` at it.
+
+    moved: {file offset of a pointer word: offset in data}. A PSP relocation entry is (vaddr, type | base << 8 |
+    target << 16); base and target are program header indexes. The new segment takes index 2 and the relocation
+    header moves to 3 (its entries are also found through the section table, which is untouched).
+    """
+    result = bytearray(elf)
+    phoff, = struct.unpack_from("<I", elf, 28)
+    phnum, = struct.unpack_from("<H", elf, 44)
+    heads = [PHDR.unpack_from(elf, phoff + 32 * i) for i in range(phnum)]
+    if ([h[0] for h in heads] != [PT_LOAD, PT_LOAD, PSP_REL] or heads[0][2]
+            or phoff + 32 * 4 > heads[0][1]):
+        raise ValueError("unexpected program headers")
+    (_, first, _, _, size, _, _, _), (_, _, vaddr, _, _, memsz, _, _), rel = heads
+    found = {}
+    for pos in range(rel[1], rel[1] + rel[4], 8):
+        where, info = struct.unpack_from("<II", elf, pos)
+        if info & 0xFFFF == R_MIPS_32 and where + first in moved:  # base segment 0
+            if info >> 16 or where >= size or where + first in found:
+                raise ValueError(f"unexpected relocation at {where + first:#x}")
+            found[where + first] = pos
+    if found.keys() != moved.keys():
+        raise ValueError(f"no relocation for pointers {[hex(p) for p in moved.keys() - found.keys()][:5]}")
+    for ptr, offset in moved.items():
+        struct.pack_into("<I", result, ptr, offset)
+        struct.pack_into("<I", result, found[ptr] + 4, R_MIPS_32 | 2 << 16)
+    result += bytes(-len(result) % 64)
+    start = len(result)
+    result += data
+    base = (vaddr + memsz + 63) & ~63
+    PHDR.pack_into(result, phoff + 64, PT_LOAD, start, base, 0, len(data), len(data), 4, 64)
+    PHDR.pack_into(result, phoff + 96, *rel)
+    struct.pack_into("<H", result, 44, 4)
+    return bytes(result)
+
+
 def executable(elf, banks, edits):
-    """Pool only edited slots. Pack longest first into contiguous spans between protected rows."""
+    """Pool only edited slots. Pack longest first into contiguous spans between protected rows.
+
+    What does not fit the pools goes into an added segment (add_segment).
+    """
     result = bytearray(elf)
     spans = []
     targets = []
@@ -123,18 +168,29 @@ def executable(elf, banks, edits):
             targets.append(row)
     for start, stop in spans:
         result[start:stop] = bytes(stop-start)
+    extra, moved = bytearray(), {}
     for row in sorted(targets, key=lambda r: -len(edits[r["id"]])):
         raw = edits[row["id"]] + b"\0"
         for span in spans:
             pos = span[0]
             if span[1] - pos >= len(raw):
+                result[pos:pos+len(raw)] = raw
+                span[0] += len(raw)
+                for ptr in row["ptr"]:
+                    struct.pack_into("<I", result, ptr, pos - 0xC0)
                 break
         else:
-            raise ValueError(f"ELF text pools exhausted at {row['id']}")
-        result[pos:pos+len(raw)] = raw
-        span[0] += len(raw)
-        for ptr in row["ptr"]:
-            struct.pack_into("<I", result, ptr, pos - 0xC0)
+            for ptr in row["ptr"]:
+                moved[ptr] = len(extra)
+            extra += raw
+    built = add_segment(result, extra, moved) if extra else bytes(result)
+    check_pointers(built, banks, edits, moved)
+    return built
+
+
+def check_pointers(elf, banks, edits, moved):
+    """Every extracted pointer of the built executable reaches its row's string."""
+    new = struct.unpack_from("<I", elf, struct.unpack_from("<I", elf, 28)[0] + 64 + 4)[0] if moved else 0
     for name, rows in banks.items():
         if not name.startswith("eboot_"):
             continue
@@ -143,10 +199,10 @@ def executable(elf, banks, edits):
             if raw is None:
                 raw = extract.codec().encode(row["jp"])
             for ptr in row["ptr"]:
-                pos = struct.unpack_from("<I", result, ptr)[0] + 0xC0
-                if result[pos:pos+len(raw)+1] != raw + b"\0":
+                value, = struct.unpack_from("<I", elf, ptr)
+                pos = value + (new if ptr in moved else 0xC0)
+                if elf[pos:pos+len(raw)+1] != raw + b"\0":
                     raise ValueError(f"bad relocation {row['id']} at {ptr:#x}")
-    return bytes(result)
 
 
 def signed(elf):
