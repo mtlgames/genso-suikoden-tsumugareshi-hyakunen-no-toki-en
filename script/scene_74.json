@@ -1,0 +1,795 @@
+[
+ {
+  "id": "s74_0000",
+  "offset": 5084,
+  "ptr": [
+   4836
+  ],
+  "jp": "やっぱり・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0001",
+  "offset": 5100,
+  "ptr": [
+   4840
+  ],
+  "jp": "この館は崩れ落ちたはずなのに・・・\n無傷でここにある。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0002",
+  "offset": 5153,
+  "ptr": [
+   4844
+  ],
+  "jp": "あとから湧き上がった、\nもうひとつの記憶のとおりに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0003",
+  "offset": 5208,
+  "ptr": [
+   4848
+  ],
+  "jp": "中は・・・どうなっているんだ？\nアーロン様は・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0004",
+  "offset": 5259,
+  "ptr": [
+   4852
+  ],
+  "jp": "レギウス？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0005",
+  "offset": 5269,
+  "ptr": [
+   4856
+  ],
+  "jp": "・・・@PLYER@PLYER。\n気づいていますか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0006",
+  "offset": 5308,
+  "ptr": [
+   4860
+  ],
+  "jp": "気づいてるかって・・・何に？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0007",
+  "offset": 5336,
+  "ptr": [
+   4864
+  ],
+  "jp": "マルティリオンです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0008",
+  "offset": 5356,
+  "ptr": [
+   4868
+  ],
+  "jp": "マルティリオン・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0009",
+  "offset": 5378,
+  "ptr": [
+   4872
+  ],
+  "jp": "あっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0010",
+  "offset": 5384,
+  "ptr": [
+   4876
+  ],
+  "jp": "どうした？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0011",
+  "offset": 5394,
+  "ptr": [
+   4880
+  ],
+  "jp": "記憶が二重になってるのは\n叡智の館のことだけだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0012",
+  "offset": 5445,
+  "ptr": [
+   4884
+  ],
+  "jp": "マルティリオンの惨劇は起きなかった、\nっていう記憶は・・・ない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0013",
+  "offset": 5508,
+  "ptr": [
+   4888
+  ],
+  "jp": "そうです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0014",
+  "offset": 5518,
+  "ptr": [
+   4892
+  ],
+  "jp": "過去が変わっても、やはり\nマルティリオンは焼き払われているのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0015",
+  "offset": 5583,
+  "ptr": [
+   4896
+  ],
+  "jp": "バカな・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0016",
+  "offset": 5597,
+  "ptr": [
+   4900
+  ],
+  "jp": "ここから逃げ出したテラスファルマを処分するため\nマルティリオンを犠牲にしたのだと\nロシェルは言っていたぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0017",
+  "offset": 5701,
+  "ptr": [
+   4904
+  ],
+  "jp": "ここでテラスファルマを飼っていたという過去が\nなかったことになったのなら・・・\nマルティリオンが襲われることもない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0018",
+  "offset": 5815,
+  "ptr": [
+   4908
+  ],
+  "jp": "なのになぜ焼き払う必要がある!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0019",
+  "offset": 5845,
+  "ptr": [
+   4912
+  ],
+  "jp": "・・・考えたくはないが・・・\n朱キ斧を結成させるため・・・か！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0020",
+  "offset": 5906,
+  "ptr": [
+   4916
+  ],
+  "jp": "なにっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0021",
+  "offset": 5914,
+  "ptr": [
+   4920
+  ],
+  "jp": "私も同じ考えです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0022",
+  "offset": 5932,
+  "ptr": [
+   4924
+  ],
+  "jp": "最初はロシェルが言ったとおり\n事故だったのでしょう。\nしかし、歴史は変わった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0023",
+  "offset": 6008,
+  "ptr": [
+   4928
+  ],
+  "jp": "森羅宮は朱キ斧という敵を必要としています。\nそして、マルティリオンの惨劇が起きなければ\n朱キ斧は生まれない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0024",
+  "offset": 6114,
+  "ptr": [
+   4932
+  ],
+  "jp": "だから、あいつらは起こしたんだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0025",
+  "offset": 6150,
+  "ptr": [
+   4936
+  ],
+  "jp": "起きないはずの惨劇を・・・\n事故じゃなく、自分たちの手で！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0026",
+  "offset": 6207,
+  "ptr": [
+   4940
+  ],
+  "jp": "なん・・・だと!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0027",
+  "offset": 6223,
+  "ptr": [
+   4944
+  ],
+  "jp": "そう考えるほかあるまい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0028",
+  "offset": 6247,
+  "ptr": [
+   4948
+  ],
+  "jp": "まったく・・・我が国のことながら\nヘドが出そうなやり口だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0029",
+  "offset": 6304,
+  "ptr": [
+   4952
+  ],
+  "jp": "おのれ・・・おのれっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0030",
+  "offset": 6326,
+  "ptr": [
+   4956
+  ],
+  "jp": "今までも最悪の毒樹と思っていたが！\nこれほどの猛毒だったとはな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0031",
+  "offset": 6389,
+  "ptr": [
+   4960
+  ],
+  "jp": "@PLYER@PLYER！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0032",
+  "offset": 6403,
+  "ptr": [
+   4964
+  ],
+  "jp": "もはやアイオニアを！\nいや、森羅宮を叩くしかない！\n貴様も異論はないだろう!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0033",
+  "offset": 6477,
+  "ptr": [
+   4968
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0034",
+  "offset": 6491,
+  "ptr": [
+   4972
+  ],
+  "jp": "◆ああ、もちろんだ！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0035",
+  "offset": 6511,
+  "ptr": [
+   4976
+  ],
+  "jp": "◆いや、ちょっと待て。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0036",
+  "offset": 6533,
+  "ptr": [
+   4980
+  ],
+  "jp": "落ち着け、ふたりとも。\nよく考えろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0037",
+  "offset": 6568,
+  "ptr": [
+   4984
+  ],
+  "jp": "ルガトたちが何をやったか知っているのは\nここにいる我々だけなのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0038",
+  "offset": 6635,
+  "ptr": [
+   4988
+  ],
+  "jp": "しかも、それを証明することができない。\n証拠ははじめからないか、\nなかったことにされてしまったのですから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0039",
+  "offset": 6739,
+  "ptr": [
+   4992
+  ],
+  "jp": "このまま行動を起こしたところで\n誰からも理解されず、協力も得られないでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0040",
+  "offset": 6816,
+  "ptr": [
+   4996
+  ],
+  "jp": "それがどうした!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0041",
+  "offset": 6832,
+  "ptr": [
+   5000
+  ],
+  "jp": "俺たち朱キ斧は誰に理解されずとも\n倒すべき敵を倒すために戦って来た！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0042",
+  "offset": 6899,
+  "ptr": [
+   5004
+  ],
+  "jp": "貴様！　臆したか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0043",
+  "offset": 6917,
+  "ptr": [
+   5008
+  ],
+  "jp": "そうじゃない。\nよく考えてくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0044",
+  "offset": 6948,
+  "ptr": [
+   5012
+  ],
+  "jp": "それはテラスファルマがあったからだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0045",
+  "offset": 6988,
+  "ptr": [
+   5016
+  ],
+  "jp": "う・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0046",
+  "offset": 6996,
+  "ptr": [
+   5020
+  ],
+  "jp": "@MYGROUP@MYGROUPだけで\nタクシスに攻め込むのは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0047",
+  "offset": 7047,
+  "ptr": [
+   5024
+  ],
+  "jp": "無謀、と言わざるを得ません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0048",
+  "offset": 7075,
+  "ptr": [
+   5028
+  ],
+  "jp": "私も・・・今の状況では第２枝団の兵どもに\n黙ってついて来いとは言えんしな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0049",
+  "offset": 7152,
+  "ptr": [
+   5032
+  ],
+  "jp": "やはり一度アクリテスに戻ろう。\n落ち着いて考えねば名案も浮かぶまい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0050",
+  "offset": 7219,
+  "ptr": [
+   5036
+  ],
+  "jp": "そう・・・ですね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0051",
+  "offset": 7241,
+  "ptr": [
+   5040
+  ],
+  "jp": "start event!!\nダミー570!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0052",
+  "offset": 7266,
+  "ptr": [
+   5044
+  ],
+  "jp": "start event!!\nダミー571!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0053",
+  "offset": 7291,
+  "ptr": [
+   5048
+  ],
+  "jp": "start event!!\nダミー572!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0054",
+  "offset": 7316,
+  "ptr": [
+   5052
+  ],
+  "jp": "start event!!\nダミー573!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0055",
+  "offset": 7341,
+  "ptr": [
+   5056
+  ],
+  "jp": "start event!!\nダミー574!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0056",
+  "offset": 7366,
+  "ptr": [
+   5060
+  ],
+  "jp": "start event!!\nダミー575!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0057",
+  "offset": 7391,
+  "ptr": [
+   5064
+  ],
+  "jp": "start event!!\nダミー576!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0058",
+  "offset": 7416,
+  "ptr": [
+   5068
+  ],
+  "jp": "start event!!\nダミー577!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0059",
+  "offset": 7441,
+  "ptr": [
+   5072
+  ],
+  "jp": "start event!!\nダミー578!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74_0060",
+  "offset": 7466,
+  "ptr": [
+   5076
+  ],
+  "jp": "start event!!\nダミー579!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

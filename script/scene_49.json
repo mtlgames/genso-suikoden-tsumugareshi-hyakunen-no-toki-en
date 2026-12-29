@@ -1,0 +1,4032 @@
+[
+ {
+  "id": "s49_0000",
+  "offset": 25216,
+  "ptr": [
+   23972
+  ],
+  "jp": "この@22リオルタ平原@20を西に抜けると\nプレゲート山です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0001",
+  "offset": 25271,
+  "ptr": [
+   23976
+  ],
+  "jp": "そこに・・・\nアーロン様が・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0002",
+  "offset": 25302,
+  "ptr": [
+   23980
+  ],
+  "jp": "アイオニアの施設って・・・何なんでしょうね。\nあの人、そんなところに何をしに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0003",
+  "offset": 25383,
+  "ptr": [
+   23984
+  ],
+  "jp": "先ほども説明したとおり、\n施設の実在すら定かではありません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0004",
+  "offset": 25442,
+  "ptr": [
+   23988
+  ],
+  "jp": "行って確かめるしかないよ。\n何もかも。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0005",
+  "offset": 25479,
+  "ptr": [
+   23992
+  ],
+  "jp": "@PLYER@PLYER！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0006",
+  "offset": 25493,
+  "ptr": [
+   23996
+  ],
+  "jp": "えっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0007",
+  "offset": 25499,
+  "ptr": [
+   24000
+  ],
+  "jp": "あっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0008",
+  "offset": 25505,
+  "ptr": [
+   24004
+  ],
+  "jp": "なんだ!?　こいつらは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0009",
+  "offset": 25527,
+  "ptr": [
+   24008
+  ],
+  "jp": "気配が・・・読めない!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0010",
+  "offset": 25549,
+  "ptr": [
+   24012
+  ],
+  "jp": "まさか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0011",
+  "offset": 25561,
+  "ptr": [
+   24016
+  ],
+  "jp": "注意して下さい！\n来ます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0012",
+  "offset": 25586,
+  "ptr": [
+   24020
+  ],
+  "jp": "はあ、はあ、はあ・・・\nつ、強かったですね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0013",
+  "offset": 25633,
+  "ptr": [
+   24024
+  ],
+  "jp": "アイオニア軍でも・・・\n朱キ斧でもない・・・何者だ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0014",
+  "offset": 25684,
+  "ptr": [
+   24028
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0015",
+  "offset": 25702,
+  "ptr": [
+   24032
+  ],
+  "jp": "レギウス・・・知ってるのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0016",
+  "offset": 25730,
+  "ptr": [
+   24036
+  ],
+  "jp": "・・・はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0017",
+  "offset": 25742,
+  "ptr": [
+   24040
+  ],
+  "jp": "彼等には・・・正式な名はありません。\nただ、非公式に@23地蟲@20と呼ばれています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0018",
+  "offset": 25821,
+  "ptr": [
+   24044
+  ],
+  "jp": "地蟲・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0019",
+  "offset": 25833,
+  "ptr": [
+   24048
+  ],
+  "jp": "岩の根、つまりアイオニアの官僚組織の\n裏側に属する特務工作機関です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0020",
+  "offset": 25900,
+  "ptr": [
+   24052
+  ],
+  "jp": "アイオニアの、だと!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0021",
+  "offset": 25920,
+  "ptr": [
+   24056
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0022",
+  "offset": 25926,
+  "ptr": [
+   24060
+  ],
+  "jp": "取るに足らない小さな虫けらたちが\n動物の死骸や落ち葉を食らって分解し\n樹木の根が吸収できる養分に変えるように・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0023",
+  "offset": 26038,
+  "ptr": [
+   24064
+  ],
+  "jp": "裏方の汚れ仕事を一手に引き受け\n岩の根の活動を人知れず支えているのが\n地蟲です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0024",
+  "offset": 26116,
+  "ptr": [
+   24068
+  ],
+  "jp": "そして・・・20年前、\n私が所属していた組織でもあります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0025",
+  "offset": 26171,
+  "ptr": [
+   24072
+  ],
+  "jp": "えっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0026",
+  "offset": 26177,
+  "ptr": [
+   24076
+  ],
+  "jp": "レギウス・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0027",
+  "offset": 26191,
+  "ptr": [
+   24080
+  ],
+  "jp": "貴様ぁ!!\n岩の根の手先かっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0028",
+  "offset": 26218,
+  "ptr": [
+   24084
+  ],
+  "jp": "落ち着けザヴィド！\n20年前って言ったじゃないか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0029",
+  "offset": 26265,
+  "ptr": [
+   24088
+  ],
+  "jp": "なぜ信じられる!?\n今も奴等とつながっているかもしれん!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0030",
+  "offset": 26318,
+  "ptr": [
+   24092
+  ],
+  "jp": "もしそうなら\nこんなところで白状しないよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0031",
+  "offset": 26359,
+  "ptr": [
+   24096
+  ],
+  "jp": "むっ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0032",
+  "offset": 26369,
+  "ptr": [
+   24100
+  ],
+  "jp": "それに、ずっと仲間としてやって来たんだ。\nぼくはレギウスを信じてる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0033",
+  "offset": 26436,
+  "ptr": [
+   24104
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0034",
+  "offset": 26454,
+  "ptr": [
+   24108
+  ],
+  "jp": "・・・勝手にしろ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0035",
+  "offset": 26472,
+  "ptr": [
+   24112
+  ],
+  "jp": "@PLYER@PLYER。\nありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0036",
+  "offset": 26509,
+  "ptr": [
+   24116
+  ],
+  "jp": "お礼を言われるようなことじゃないよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0037",
+  "offset": 26545,
+  "ptr": [
+   24120
+  ],
+  "jp": "でも・・・そんな奴等が\nどうしてぼくたちの邪魔をするんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0038",
+  "offset": 26602,
+  "ptr": [
+   24124
+  ],
+  "jp": "アイオニアの秘密施設が実在していて、\nそこを守っていると考えるのが妥当かと。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0039",
+  "offset": 26677,
+  "ptr": [
+   24128
+  ],
+  "jp": "だったら、アーロンの行き先は\n本当にそこ・・・かもしれないですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0040",
+  "offset": 26742,
+  "ptr": [
+   24132
+  ],
+  "jp": "アーロン様・・・\nなぜそんなことを・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0041",
+  "offset": 26783,
+  "ptr": [
+   24136
+  ],
+  "jp": "とにかく、先を急ごう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0042",
+  "offset": 26805,
+  "ptr": [
+   24140
+  ],
+  "jp": "おい。\n南から何か来るぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0043",
+  "offset": 26830,
+  "ptr": [
+   24144
+  ],
+  "jp": "あれは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0044",
+  "offset": 26842,
+  "ptr": [
+   24148
+  ],
+  "jp": "ジャグワンさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0045",
+  "offset": 26858,
+  "ptr": [
+   24152
+  ],
+  "jp": "なんだ、てめえらか！\nこんなとこで何してやがる？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0046",
+  "offset": 26905,
+  "ptr": [
+   24156
+  ],
+  "jp": "朱キ斧の残党を追ってるんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0047",
+  "offset": 26935,
+  "ptr": [
+   24160
+  ],
+  "jp": "なに？　そっちもか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0048",
+  "offset": 26955,
+  "ptr": [
+   24164
+  ],
+  "jp": "俺らもよ、\n朱キ斧の親玉が北に行ったらしいって\nわかったもんでな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0049",
+  "offset": 27019,
+  "ptr": [
+   24168
+  ],
+  "jp": "今度こそ俺らの縄張りから\n追い出してやろうと思って出張って来たんだが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0050",
+  "offset": 27092,
+  "ptr": [
+   24172
+  ],
+  "jp": "あん？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0051",
+  "offset": 27098,
+  "ptr": [
+   24176
+  ],
+  "jp": "・・・なんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0052",
+  "offset": 27112,
+  "ptr": [
+   24180
+  ],
+  "jp": "いや、てめえのツラ、\nどっかで見たような気がするんだが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0053",
+  "offset": 27171,
+  "ptr": [
+   24184
+  ],
+  "jp": "あ、あの、それは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0054",
+  "offset": 27193,
+  "ptr": [
+   24188
+  ],
+  "jp": "っ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0055",
+  "offset": 27197,
+  "ptr": [
+   24192
+  ],
+  "jp": "@PLYER@PLYER。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0056",
+  "offset": 27211,
+  "ptr": [
+   24196
+  ],
+  "jp": "わかってる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0057",
+  "offset": 27223,
+  "ptr": [
+   24200
+  ],
+  "jp": "囲まれているな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0058",
+  "offset": 27243,
+  "ptr": [
+   24204
+  ],
+  "jp": "地蟲・・・でしょうか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0059",
+  "offset": 27265,
+  "ptr": [
+   24208
+  ],
+  "jp": "どこのどいつか知らねえが\n邪魔しようってんだな？　おもしれえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0060",
+  "offset": 27326,
+  "ptr": [
+   24212
+  ],
+  "jp": "やい、てめえら！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0061",
+  "offset": 27342,
+  "ptr": [
+   24216
+  ],
+  "jp": "俺はこの人間どもと一緒に行く！\nここはてめえらで抑えて見せろ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0062",
+  "offset": 27403,
+  "ptr": [
+   24220
+  ],
+  "jp": "へいっ!!\nジャグワンの大将っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0063",
+  "offset": 27432,
+  "ptr": [
+   24224
+  ],
+  "jp": "ジャグワンさん!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0064",
+  "offset": 27448,
+  "ptr": [
+   24228
+  ],
+  "jp": "ボヤボヤすんな！\n囲みを破るぜっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0065",
+  "offset": 27481,
+  "ptr": [
+   24232
+  ],
+  "jp": "ぬおっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0066",
+  "offset": 27489,
+  "ptr": [
+   24236
+  ],
+  "jp": "危ないっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0067",
+  "offset": 27499,
+  "ptr": [
+   24240
+  ],
+  "jp": "へっ！\nやるじゃねえか、てめえら！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0068",
+  "offset": 27532,
+  "ptr": [
+   24244
+  ],
+  "jp": "ジャグワンさん！\nお仲間はいいんですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0069",
+  "offset": 27571,
+  "ptr": [
+   24248
+  ],
+  "jp": "心配いらねえ！\nあいつら頑丈だからな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0070",
+  "offset": 27608,
+  "ptr": [
+   24252
+  ],
+  "jp": "ここは任せときゃ\nきっちり食い止めてくれるぜ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0071",
+  "offset": 27653,
+  "ptr": [
+   24256
+  ],
+  "jp": "それより、急ぎやがれ！\nてめえらもこの先に用があるんだろうが!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0072",
+  "offset": 27714,
+  "ptr": [
+   24260
+  ],
+  "jp": "は、はいっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0073",
+  "offset": 27726,
+  "ptr": [
+   24264
+  ],
+  "jp": "『ジャグワン』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0074",
+  "offset": 27756,
+  "ptr": [
+   24268
+  ],
+  "jp": "戻ってどうすんだ！\n先へ行くんだろうがよ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0075",
+  "offset": 27797,
+  "ptr": [
+   24272
+  ],
+  "jp": "時代樹の苗木を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0076",
+  "offset": 27821,
+  "ptr": [
+   24276
+  ],
+  "jp": "のう、@21シルディス@20ちゃんや。\nもう少し近くに寄ってもええじゃろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0077",
+  "offset": 27890,
+  "ptr": [
+   24280
+  ],
+  "jp": "それはかまいませんけど、\nお命の保証はできませんよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0078",
+  "offset": 27941,
+  "ptr": [
+   24284
+  ],
+  "jp": "・・・ほ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0079",
+  "offset": 27951,
+  "ptr": [
+   24288
+  ],
+  "jp": "わたし、近くで邪気を感じると\n体が勝手に剣を抜いてしまうこともありますから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0080",
+  "offset": 28026,
+  "ptr": [
+   24292
+  ],
+  "jp": "ならば問題なかろう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0081",
+  "offset": 28046,
+  "ptr": [
+   24296
+  ],
+  "jp": "この@21ノルバノス@20、\n邪気など一片たりとも持ち合わせておらん！\n清廉潔白の権化のごとき聖人じゃからのう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0082",
+  "offset": 28150,
+  "ptr": [
+   24300
+  ],
+  "jp": "まあ、ご冗談を。\n今も邪気があふれ出ているじゃありませんか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0083",
+  "offset": 28209,
+  "ptr": [
+   24304
+  ],
+  "jp": "なにやら桃色に渦巻く邪気が。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0084",
+  "offset": 28237,
+  "ptr": [
+   24308
+  ],
+  "jp": "ほ、ほっほっほ！\nな、な、何のことじゃろうのう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0085",
+  "offset": 28284,
+  "ptr": [
+   24312
+  ],
+  "jp": "ええいっ！　せっかく稀代の美少女剣士と\nふたりきりじゃと言うのに！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0086",
+  "offset": 28349,
+  "ptr": [
+   24316
+  ],
+  "jp": "そばに寄ることもできんとはっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0087",
+  "offset": 28379,
+  "ptr": [
+   24320
+  ],
+  "jp": "聞こえてますよ、ノルバノス様。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0088",
+  "offset": 28409,
+  "ptr": [
+   24324
+  ],
+  "jp": "お客様がいらっしゃるんですから\n煩悩をそのまま声に出すのは控えて下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0089",
+  "offset": 28480,
+  "ptr": [
+   24328
+  ],
+  "jp": "お客様じゃと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0090",
+  "offset": 28494,
+  "ptr": [
+   24332
+  ],
+  "jp": "ようこそ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0091",
+  "offset": 28504,
+  "ptr": [
+   24336
+  ],
+  "jp": "気づいてたんですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0092",
+  "offset": 28524,
+  "ptr": [
+   24340
+  ],
+  "jp": "ええ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0093",
+  "offset": 28530,
+  "ptr": [
+   24344
+  ],
+  "jp": "マクシモス様からうかがった方たちだって\nすぐにわかったわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0094",
+  "offset": 28587,
+  "ptr": [
+   24348
+  ],
+  "jp": "おお！\nではおぬしらが未来からの来訪者か！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0095",
+  "offset": 28628,
+  "ptr": [
+   24352
+  ],
+  "jp": "この目でそのような驚異を\n目にすることができようとは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0096",
+  "offset": 28681,
+  "ptr": [
+   24356
+  ],
+  "jp": "しかも見目麗しい娘も同伴しておるとは\n良きかな良きかな！\nうひひひひひひ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0097",
+  "offset": 28753,
+  "ptr": [
+   24360
+  ],
+  "jp": "じゃが、男ばかりか・・・\nつまらんのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0098",
+  "offset": 28792,
+  "ptr": [
+   24364
+  ],
+  "jp": "・・・は？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0099",
+  "offset": 28802,
+  "ptr": [
+   24368
+  ],
+  "jp": "む？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0100",
+  "offset": 28806,
+  "ptr": [
+   24372
+  ],
+  "jp": "むむむ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0101",
+  "offset": 28814,
+  "ptr": [
+   24376
+  ],
+  "jp": "おぬし、シルディスちゃんに似ておらんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0102",
+  "offset": 28854,
+  "ptr": [
+   24380
+  ],
+  "jp": "そうですね。\nわたしも少し感じていました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0103",
+  "offset": 28895,
+  "ptr": [
+   24384
+  ],
+  "jp": "ぼくも、シルディスさんは\n母さんに似てる気がします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0104",
+  "offset": 28946,
+  "ptr": [
+   24388
+  ],
+  "jp": "もしかしたらあなた、\nわたしの子孫かもしれないわね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0105",
+  "offset": 28997,
+  "ptr": [
+   24392
+  ],
+  "jp": "そうか！\nわしとシルディスちゃんの子孫か！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0106",
+  "offset": 29038,
+  "ptr": [
+   24396
+  ],
+  "jp": "ノルバノス様、お客様に失礼ですよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0107",
+  "offset": 29072,
+  "ptr": [
+   24400
+  ],
+  "jp": "・・・どういう意味じゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0108",
+  "offset": 29096,
+  "ptr": [
+   24404
+  ],
+  "jp": "ごめんなさいね、せっかく来てくれたのに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0109",
+  "offset": 29136,
+  "ptr": [
+   24408
+  ],
+  "jp": "ごらんのとおり、ノルバノス様は\n頭の中に桃色の邪気が詰まっているような人だけど\nこれでもアイオニア屈指の魔術学者なの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0110",
+  "offset": 29252,
+  "ptr": [
+   24412
+  ],
+  "jp": "じゃあ、アストリッドさんが言ってた\n叡智の館の関係者って・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0111",
+  "offset": 29313,
+  "ptr": [
+   24416
+  ],
+  "jp": "わしのことじゃが。\n何か文句があるかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0112",
+  "offset": 29352,
+  "ptr": [
+   24420
+  ],
+  "jp": "・・・いえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0113",
+  "offset": 29364,
+  "ptr": [
+   24424
+  ],
+  "jp": "それで？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0114",
+  "offset": 29372,
+  "ptr": [
+   24428
+  ],
+  "jp": "わざわざ200年後から訪ねて来て、\n叡智の館の何を知りたいんじゃ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0115",
+  "offset": 29434,
+  "ptr": [
+   24432
+  ],
+  "jp": "この時代には・・・叡智の館で\nテラスファルマを飼っていますか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0116",
+  "offset": 29495,
+  "ptr": [
+   24436
+  ],
+  "jp": "なっ・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0117",
+  "offset": 29507,
+  "ptr": [
+   24440
+  ],
+  "jp": "何ですって!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0118",
+  "offset": 29519,
+  "ptr": [
+   24444
+  ],
+  "jp": "お、おぬし！\nどこでそれを!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0119",
+  "offset": 29546,
+  "ptr": [
+   24448
+  ],
+  "jp": "ノルバノス様!?\n本当なんですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0120",
+  "offset": 29577,
+  "ptr": [
+   24452
+  ],
+  "jp": "うっ・・・し、しまった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0121",
+  "offset": 29601,
+  "ptr": [
+   24456
+  ],
+  "jp": "やっぱり・・・飼ってるんですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0122",
+  "offset": 29633,
+  "ptr": [
+   24460
+  ],
+  "jp": "むう・・・し、仕方ないのう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0123",
+  "offset": 29665,
+  "ptr": [
+   24464
+  ],
+  "jp": "飼っておる・・・というわけではない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0124",
+  "offset": 29701,
+  "ptr": [
+   24468
+  ],
+  "jp": "弱点を探るための研究材料として\n捕獲した個体を封印しておるだけじゃ。\n100年後に備えるためにな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0125",
+  "offset": 29794,
+  "ptr": [
+   24472
+  ],
+  "jp": "でも、あんな恐ろしいバケモノを・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0126",
+  "offset": 29830,
+  "ptr": [
+   24476
+  ],
+  "jp": "じゃからこそ、人が近づかんような施設で\nやっておるんじゃよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0127",
+  "offset": 29889,
+  "ptr": [
+   24480
+  ],
+  "jp": "もっとも、近いうちにヨソへ移すとかいう話が\n出ておるようじゃがな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0128",
+  "offset": 29954,
+  "ptr": [
+   24484
+  ],
+  "jp": "どこへです？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0129",
+  "offset": 29966,
+  "ptr": [
+   24488
+  ],
+  "jp": "そこまではわしも知らん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0130",
+  "offset": 29990,
+  "ptr": [
+   24492
+  ],
+  "jp": "それじゃあ・・・あのウワサも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0131",
+  "offset": 30024,
+  "ptr": [
+   24496
+  ],
+  "jp": "ウワサ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0132",
+  "offset": 30032,
+  "ptr": [
+   24500
+  ],
+  "jp": "この近くの洞窟で奇妙な怪物を見たって\n報告があったの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0133",
+  "offset": 30085,
+  "ptr": [
+   24504
+  ],
+  "jp": "それで念のため、わたしがノルバノス様の\n護衛についているんだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0134",
+  "offset": 30154,
+  "ptr": [
+   24508
+  ],
+  "jp": "な、何を考えておる!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0135",
+  "offset": 30174,
+  "ptr": [
+   24512
+  ],
+  "jp": "テラスファルマの封印は万全じゃ！\n叡智の館から逃げ出すことなどあり得ん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0136",
+  "offset": 30245,
+  "ptr": [
+   24516
+  ],
+  "jp": "それに、もし仮にそうじゃったら\n今ごろ恐ろしいことになっておるはずじゃろうが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0137",
+  "offset": 30322,
+  "ptr": [
+   24520
+  ],
+  "jp": "確かに・・・そうですね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0138",
+  "offset": 30350,
+  "ptr": [
+   24524
+  ],
+  "jp": "でも、テラスファルマに関わることなら\n放っておくわけにはいかないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0139",
+  "offset": 30417,
+  "ptr": [
+   24528
+  ],
+  "jp": "ノルバノス様はここで待っていて下さい。\nわたしが行って確認して来ます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0140",
+  "offset": 30486,
+  "ptr": [
+   24532
+  ],
+  "jp": "な、何じゃと!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0141",
+  "offset": 30500,
+  "ptr": [
+   24536
+  ],
+  "jp": "あなた、一緒に来てくれる？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0142",
+  "offset": 30526,
+  "ptr": [
+   24540
+  ],
+  "jp": "え？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0143",
+  "offset": 30530,
+  "ptr": [
+   24544
+  ],
+  "jp": "テラスファルマがいるかもしれない洞窟へ\nひとりで行くほどうぬぼれてはいないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0144",
+  "offset": 30607,
+  "ptr": [
+   24548
+  ],
+  "jp": "それに、マクシモス様から\nあなたに剣技を伝えてあげてほしいって\n頼まれているの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0145",
+  "offset": 30685,
+  "ptr": [
+   24552
+  ],
+  "jp": "やっぱり・・・マクシモスさんが認めた剣士って\nシルディスさんのことなんですね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0146",
+  "offset": 30762,
+  "ptr": [
+   24556
+  ],
+  "jp": "さあ、どうかしら。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0147",
+  "offset": 30780,
+  "ptr": [
+   24560
+  ],
+  "jp": "・・・わかりました。\n行きます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0148",
+  "offset": 30811,
+  "ptr": [
+   24564
+  ],
+  "jp": "わ、わしも行くぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0149",
+  "offset": 30829,
+  "ptr": [
+   24568
+  ],
+  "jp": "危ないですよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0150",
+  "offset": 30843,
+  "ptr": [
+   24572
+  ],
+  "jp": "いや、どう考えてもここで待っておるより\nシルディスちゃんのそばの方が安全じゃろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0151",
+  "offset": 30924,
+  "ptr": [
+   24576
+  ],
+  "jp": "決してシルディスちゃんが戦う姿を\n後ろから舐めるように見ていたいなどという\n理由ではないぞうひひひひひ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0152",
+  "offset": 31026,
+  "ptr": [
+   24580
+  ],
+  "jp": "邪気を感じると体が勝手に剣を抜くって\n言いましたよね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0153",
+  "offset": 31079,
+  "ptr": [
+   24584
+  ],
+  "jp": "だから大丈夫じゃ！\nわしは清廉潔白の権化じゃからのう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0154",
+  "offset": 31132,
+  "ptr": [
+   24588
+  ],
+  "jp": "・・・気が抜けるなあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0155",
+  "offset": 31158,
+  "ptr": [
+   24592
+  ],
+  "jp": "あら、戻って来てくれたのね。\nこの間の続き、いいかしら？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0156",
+  "offset": 31213,
+  "ptr": [
+   24596
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0157",
+  "offset": 31227,
+  "ptr": [
+   24600
+  ],
+  "jp": "◆はい、行きましょう。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0158",
+  "offset": 31249,
+  "ptr": [
+   24604
+  ],
+  "jp": "◆まだ都合が悪いので。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0159",
+  "offset": 31271,
+  "ptr": [
+   24608
+  ],
+  "jp": "そう・・・\n残念だけど、この次にしましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0160",
+  "offset": 31314,
+  "ptr": [
+   24612
+  ],
+  "jp": "そう、ありがとう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0161",
+  "offset": 31332,
+  "ptr": [
+   24616
+  ],
+  "jp": "ではわしもお供するかの！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0162",
+  "offset": 31356,
+  "ptr": [
+   24620
+  ],
+  "jp": "どうしたの？\nもう少し洞窟を調べたいんだけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0163",
+  "offset": 31401,
+  "ptr": [
+   24624
+  ],
+  "jp": "◆何でもありません。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0164",
+  "offset": 31421,
+  "ptr": [
+   24628
+  ],
+  "jp": "◆ちょっと戻らないと…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0165",
+  "offset": 31443,
+  "ptr": [
+   24632
+  ],
+  "jp": "そう？\nなら、続けましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0166",
+  "offset": 31470,
+  "ptr": [
+   24636
+  ],
+  "jp": "そうなの？\nそれなら仕方ないわね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0167",
+  "offset": 31503,
+  "ptr": [
+   24640
+  ],
+  "jp": "できたらまた戻って来て。\n修行の方も終わっていないし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0168",
+  "offset": 31556,
+  "ptr": [
+   24644
+  ],
+  "jp": "その時は見目麗しい娘をたくさん\n連れて来てほしいものじゃのうひひひひひ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0169",
+  "offset": 31627,
+  "ptr": [
+   24648
+  ],
+  "jp": "・・・あ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0170",
+  "offset": 31641,
+  "ptr": [
+   24652
+  ],
+  "jp": "ツオムジンさん！\nその人が弓矢職人の方ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0171",
+  "offset": 31686,
+  "ptr": [
+   24656
+  ],
+  "jp": "うふ・・・@21メフィティス@20・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0172",
+  "offset": 31720,
+  "ptr": [
+   24660
+  ],
+  "jp": "メフィティスさんって言うんですね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0173",
+  "offset": 31754,
+  "ptr": [
+   24664
+  ],
+  "jp": "はじめまして。\n@MYGROUP@MYGROUPの@PLYER@PLYERです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0174",
+  "offset": 31805,
+  "ptr": [
+   24668
+  ],
+  "jp": "・・・う・・・・・・あ、あ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0175",
+  "offset": 31837,
+  "ptr": [
+   24672
+  ],
+  "jp": "メフィティスさん？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0176",
+  "offset": 31855,
+  "ptr": [
+   24676
+  ],
+  "jp": "しゃべれない・・・\n毒で、ノド・・・やられて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0177",
+  "offset": 31904,
+  "ptr": [
+   24680
+  ],
+  "jp": "そ、そうなんですか・・・\nすみません・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0178",
+  "offset": 31945,
+  "ptr": [
+   24684
+  ],
+  "jp": "うふ・・・それは、別にいい・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0179",
+  "offset": 31977,
+  "ptr": [
+   24688
+  ],
+  "jp": "毒の、原料・・・\n温泉・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0180",
+  "offset": 32004,
+  "ptr": [
+   24692
+  ],
+  "jp": "採って、来る・・・\nメフィティス・・・毒矢、教える・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0181",
+  "offset": 32059,
+  "ptr": [
+   24696
+  ],
+  "jp": "えっと・・・\n温泉が毒の原料で？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0182",
+  "offset": 32090,
+  "ptr": [
+   24700
+  ],
+  "jp": "それを採って来たら\nメフィティスさんが毒矢の技術を\n教えてくれる、ってことですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0183",
+  "offset": 32170,
+  "ptr": [
+   24704
+  ],
+  "jp": "うふ、うふ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0184",
+  "offset": 32182,
+  "ptr": [
+   24708
+  ],
+  "jp": "・・・う・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0185",
+  "offset": 32196,
+  "ptr": [
+   24712
+  ],
+  "jp": "そうか・・・宿星だったら、\nしゃべれなくても教えてもらえるんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0186",
+  "offset": 32259,
+  "ptr": [
+   24716
+  ],
+  "jp": "わかりました。\n採って来ます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0187",
+  "offset": 32288,
+  "ptr": [
+   24720
+  ],
+  "jp": "温泉・・・毒、いっぱい・・・\nうふ・・・気を、つける・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0188",
+  "offset": 32345,
+  "ptr": [
+   24724
+  ],
+  "jp": "あ、はい。\n心配してくれてありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0189",
+  "offset": 32392,
+  "ptr": [
+   24728
+  ],
+  "jp": "・・・う・・・・・・あ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0190",
+  "offset": 32420,
+  "ptr": [
+   24732
+  ],
+  "jp": "メフィティスさん！　ツオムジンさん！\nこれでいいですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0191",
+  "offset": 32475,
+  "ptr": [
+   24736
+  ],
+  "jp": "あ、う・・・う・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0192",
+  "offset": 32495,
+  "ptr": [
+   24740
+  ],
+  "jp": "うふふ・・・\n合って、いる・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0193",
+  "offset": 32526,
+  "ptr": [
+   24744
+  ],
+  "jp": "良かった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0194",
+  "offset": 32536,
+  "ptr": [
+   24748
+  ],
+  "jp": "でも・・・どうしてこんな\n危ない材料を使ってまで毒矢を？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0195",
+  "offset": 32591,
+  "ptr": [
+   24752
+  ],
+  "jp": "・・・お、お・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0196",
+  "offset": 32609,
+  "ptr": [
+   24756
+  ],
+  "jp": "昔から、毒矢・・・作らされてた・・・\n・・・地蟲で・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0197",
+  "offset": 32664,
+  "ptr": [
+   24760
+  ],
+  "jp": "この、毒矢・・・テラスファルマにも、効く。\nだから・・・誰かが、作る。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0198",
+  "offset": 32733,
+  "ptr": [
+   24764
+  ],
+  "jp": "それが、たまたま・・・彼女。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0199",
+  "offset": 32761,
+  "ptr": [
+   24768
+  ],
+  "jp": "そんな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0200",
+  "offset": 32773,
+  "ptr": [
+   24772
+  ],
+  "jp": "う、う・・・あ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0201",
+  "offset": 32793,
+  "ptr": [
+   24776
+  ],
+  "jp": "うふ、うふ・・・気にすること、ない。\n・・・約束。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0202",
+  "offset": 32842,
+  "ptr": [
+   24780
+  ],
+  "jp": "弓矢職人・・・連れて、来る。\n毒矢・・・教える。\nうふ、うふふ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0203",
+  "offset": 32908,
+  "ptr": [
+   24784
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0204",
+  "offset": 32926,
+  "ptr": [
+   24788
+  ],
+  "jp": "分かりました、少し待っててください。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0205",
+  "offset": 32962,
+  "ptr": [
+   24792
+  ],
+  "jp": "誰を連れてこようかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0206",
+  "offset": 32984,
+  "ptr": [
+   24796
+  ],
+  "jp": "◆オゥヤー",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0207",
+  "offset": 32994,
+  "ptr": [
+   24800
+  ],
+  "jp": "◆エフィル",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0208",
+  "offset": 33004,
+  "ptr": [
+   24804
+  ],
+  "jp": "あ、あの・・・メフィティスさん。\nぼくに、毒矢・・・教えてくれる？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0209",
+  "offset": 33069,
+  "ptr": [
+   24808
+  ],
+  "jp": "う・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0210",
+  "offset": 33077,
+  "ptr": [
+   24812
+  ],
+  "jp": "・・・あ・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0211",
+  "offset": 33093,
+  "ptr": [
+   24816
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0212",
+  "offset": 33111,
+  "ptr": [
+   24820
+  ],
+  "jp": "こ、これ・・・毒矢だけど・・・\n安全な作り方になってる・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0213",
+  "offset": 33170,
+  "ptr": [
+   24824
+  ],
+  "jp": "メフィティスさんが研究して・・・\nこの作り方、見つけたの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0214",
+  "offset": 33227,
+  "ptr": [
+   24828
+  ],
+  "jp": "だから・・・声も出なくなるくらい\n毒にやられちゃったの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0215",
+  "offset": 33282,
+  "ptr": [
+   24832
+  ],
+  "jp": "・・・ふ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0216",
+  "offset": 33296,
+  "ptr": [
+   24836
+  ],
+  "jp": "あ、ありがとう・・・\nこの矢、大事に作るよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0217",
+  "offset": 33343,
+  "ptr": [
+   24840
+  ],
+  "jp": "『メフィティス』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0218",
+  "offset": 33375,
+  "ptr": [
+   24844
+  ],
+  "jp": "メフィティスさん。\nあなたの毒矢、わたしに伝えてくれる？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0219",
+  "offset": 33430,
+  "ptr": [
+   24848
+  ],
+  "jp": "正直言って毒矢なんて趣味じゃないけど\nテラスファルマに効くなら\n選り好みなんてしていられないものね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0220",
+  "offset": 33528,
+  "ptr": [
+   24852
+  ],
+  "jp": "・・・え・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0221",
+  "offset": 33544,
+  "ptr": [
+   24856
+  ],
+  "jp": "何よこれ・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0222",
+  "offset": 33560,
+  "ptr": [
+   24860
+  ],
+  "jp": "工程が・・・ものすごく工夫されてる・・・\n作ってる途中で・・・\n職人が毒にやられないように・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0223",
+  "offset": 33656,
+  "ptr": [
+   24864
+  ],
+  "jp": "それだけじゃない・・・\n矢自体も・・・弓で射て命中しない限り\n毒が出ない構造になってる・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0224",
+  "offset": 33746,
+  "ptr": [
+   24868
+  ],
+  "jp": "いったい、どれだけ研究すれば・・・\nこんな完成度になるの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0225",
+  "offset": 33803,
+  "ptr": [
+   24872
+  ],
+  "jp": "趣味じゃないなんて言って、ごめんなさい。\nこの矢は・・・\nあなたの誇りと魂そのものなのね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0226",
+  "offset": 33891,
+  "ptr": [
+   24876
+  ],
+  "jp": "この技術を身につけられたこと、\nわたしも誇りに思うわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0227",
+  "offset": 33944,
+  "ptr": [
+   24880
+  ],
+  "jp": "ありがとう、メフィティスさん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0228",
+  "offset": 33974,
+  "ptr": [
+   24884
+  ],
+  "jp": "うふ、うふふ・・・\n毒水、探す・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0229",
+  "offset": 34009,
+  "ptr": [
+   24888
+  ],
+  "jp": "うふ、うふふ・・・\n弓矢職人・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0230",
+  "offset": 34044,
+  "ptr": [
+   24892
+  ],
+  "jp": "うっ・・・ひどい臭いだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0231",
+  "offset": 34072,
+  "ptr": [
+   24896
+  ],
+  "jp": "息をするだけで毒気にやられそうだな。\nメフィティスさんがしゃべれなくなったのは\nこのせいか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0232",
+  "offset": 34166,
+  "ptr": [
+   24900
+  ],
+  "jp": "プレゲート山から湧いてる温泉かな。\nたぶん、これが毒の原料なんだろう・・・\n早くビンに詰めて帰ろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0233",
+  "offset": 34264,
+  "ptr": [
+   24904
+  ],
+  "jp": "温泉の毒水を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0234",
+  "offset": 34286,
+  "ptr": [
+   24908
+  ],
+  "jp": "これでよし！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0235",
+  "offset": 34298,
+  "ptr": [
+   24912
+  ],
+  "jp": "くっ・・・早く出ないと\nぼくたちまで毒気で倒れそうだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0236",
+  "offset": 34355,
+  "ptr": [
+   24916
+  ],
+  "jp": "なんとかシルディスちゃんのそばに寄りたいのじゃが\nさすが稀代の美少女剣士！　スキがないわい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0237",
+  "offset": 34446,
+  "ptr": [
+   24920
+  ],
+  "jp": "む？\nわしの魔石生成術を知りたいのじゃな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0238",
+  "offset": 34487,
+  "ptr": [
+   24924
+  ],
+  "jp": "ならば見目麗しい娘を連れて来るのじゃ！\nむろん、ひとりでも多い方が良いぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0239",
+  "offset": 34560,
+  "ptr": [
+   24928
+  ],
+  "jp": "なんじゃ？　見目麗しい娘をひとりでも多く\n連れて来いと言うたはずじゃが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0240",
+  "offset": 34631,
+  "ptr": [
+   24932
+  ],
+  "jp": "これではやる気が出んのう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0241",
+  "offset": 34661,
+  "ptr": [
+   24936
+  ],
+  "jp": "お、お、おおーーーっっ!!!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0242",
+  "offset": 34687,
+  "ptr": [
+   24940
+  ],
+  "jp": "む、む、娘が！\n見目麗しい娘がこれほどっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0243",
+  "offset": 34728,
+  "ptr": [
+   24944
+  ],
+  "jp": "この娘らがみなおぬしの仲間じゃと!?\nええい、このうらやましい小僧めがっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0244",
+  "offset": 34799,
+  "ptr": [
+   24948
+  ],
+  "jp": "は、はあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0245",
+  "offset": 34813,
+  "ptr": [
+   24952
+  ],
+  "jp": "なんなの？　いったい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0246",
+  "offset": 34835,
+  "ptr": [
+   24956
+  ],
+  "jp": "なるほど、桃色の邪気の塊ですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0247",
+  "offset": 34867,
+  "ptr": [
+   24960
+  ],
+  "jp": "なあ、突き刺していいか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0248",
+  "offset": 34891,
+  "ptr": [
+   24964
+  ],
+  "jp": "槍が腐るよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0249",
+  "offset": 34903,
+  "ptr": [
+   24968
+  ],
+  "jp": "まあまあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0250",
+  "offset": 34917,
+  "ptr": [
+   24972
+  ],
+  "jp": "それで、どの娘が魔石職人なんじゃな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0251",
+  "offset": 34953,
+  "ptr": [
+   24976
+  ],
+  "jp": "私よ。\n魔石職人じゃなくて魔石研究家だけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0252",
+  "offset": 34996,
+  "ptr": [
+   24980
+  ],
+  "jp": "ほほう！\nこれはまたみなぎる知性が魅惑的な娘さんじゃな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0253",
+  "offset": 35051,
+  "ptr": [
+   24984
+  ],
+  "jp": "名前を聞かせてもらえんかのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0254",
+  "offset": 35081,
+  "ptr": [
+   24988
+  ],
+  "jp": "フォルネ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0255",
+  "offset": 35091,
+  "ptr": [
+   24992
+  ],
+  "jp": "そうかそうか、フォルネちゃんか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0256",
+  "offset": 35123,
+  "ptr": [
+   24996
+  ],
+  "jp": "ではわしの魔石生成術を\n手取り足取り教えてあげようかのう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0257",
+  "offset": 35180,
+  "ptr": [
+   25000
+  ],
+  "jp": "いいえ、その必要はないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0258",
+  "offset": 35206,
+  "ptr": [
+   25004
+  ],
+  "jp": "ほらね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0259",
+  "offset": 35214,
+  "ptr": [
+   25008
+  ],
+  "jp": "こ、これは・・・\nシルディスちゃんの時と同じ・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0260",
+  "offset": 35265,
+  "ptr": [
+   25012
+  ],
+  "jp": "な、なぜじゃ!?\nあの時はもっと時間がかかったではないか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0261",
+  "offset": 35320,
+  "ptr": [
+   25016
+  ],
+  "jp": "わしもフォルネちゃんと\n親密な時を過ごせると思うておったのに！\nこれではあんまりじゃあ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0262",
+  "offset": 35406,
+  "ptr": [
+   25020
+  ],
+  "jp": "不思議なことを言うのね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0263",
+  "offset": 35430,
+  "ptr": [
+   25024
+  ],
+  "jp": "最小限の負担と時間で結果が得られたのに\n何を嘆く必要があるのかしら？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0264",
+  "offset": 35497,
+  "ptr": [
+   25028
+  ],
+  "jp": "うう・・・良いのじゃ・・・\nもう良いのじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0265",
+  "offset": 35540,
+  "ptr": [
+   25032
+  ],
+  "jp": "わしの中のものが\nフォルネちゃんの中に入ったと思えば・・・\nうひひひひひひ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0266",
+  "offset": 35614,
+  "ptr": [
+   25036
+  ],
+  "jp": "なあ、やっぱり突き刺していいか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0267",
+  "offset": 35646,
+  "ptr": [
+   25040
+  ],
+  "jp": "弓なら近づかないですむわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0268",
+  "offset": 35672,
+  "ptr": [
+   25044
+  ],
+  "jp": "いや、火ぃつけて燃やそう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0269",
+  "offset": 35698,
+  "ptr": [
+   25048
+  ],
+  "jp": "脂ぎってますから、よく燃えそうですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0270",
+  "offset": 35736,
+  "ptr": [
+   25052
+  ],
+  "jp": "『ノルバノス』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0271",
+  "offset": 35766,
+  "ptr": [
+   25056
+  ],
+  "jp": "『シルディス』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0272",
+  "offset": 35796,
+  "ptr": [
+   25060
+  ],
+  "jp": "まあ・・・これがそうなのね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0273",
+  "offset": 35824,
+  "ptr": [
+   25064
+  ],
+  "jp": "はい・・・\n宿星どうしで起きる力の継承、だそうです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0274",
+  "offset": 35875,
+  "ptr": [
+   25068
+  ],
+  "jp": "おお・・・！\nこれも興味深い現象じゃな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0275",
+  "offset": 35914,
+  "ptr": [
+   25072
+  ],
+  "jp": "ノルバノス様も体験できるかもしれませんよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0276",
+  "offset": 35956,
+  "ptr": [
+   25076
+  ],
+  "jp": "おおっ、そうか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0277",
+  "offset": 35972,
+  "ptr": [
+   25080
+  ],
+  "jp": "わしは魔術学者であると同時に魔石職人でもある。\n未来から魔石職人を連れて来てくれれば\n同じことが起きるやもしれんということじゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0278",
+  "offset": 36100,
+  "ptr": [
+   25084
+  ],
+  "jp": "よし、この件が片づいたら\nぜひ連れて来てほしいものじゃ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0279",
+  "offset": 36155,
+  "ptr": [
+   25088
+  ],
+  "jp": "できれば見目麗しい娘の魔石職人をの！\nうひひひひひひひ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0280",
+  "offset": 36210,
+  "ptr": [
+   25092
+  ],
+  "jp": "はあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0281",
+  "offset": 36220,
+  "ptr": [
+   25096
+  ],
+  "jp": "えっと・・・とにかくシルディスさん、\nありがとうございました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0282",
+  "offset": 36281,
+  "ptr": [
+   25100
+  ],
+  "jp": "この技があれば、\nどんな怪物が出ても戦えそうですよ！\n怪物探し、続けましょう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0283",
+  "offset": 36357,
+  "ptr": [
+   25104
+  ],
+  "jp": "いえ・・・このくらいでいいんじゃないかしら。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0284",
+  "offset": 36401,
+  "ptr": [
+   25108
+  ],
+  "jp": "これだけ探しても出て来ないんだもの。\nたぶんテラスファルマはいないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0285",
+  "offset": 36470,
+  "ptr": [
+   25112
+  ],
+  "jp": "奇妙な怪物っていうのは\nきっと他の動物を見間違えたのね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0286",
+  "offset": 36525,
+  "ptr": [
+   25116
+  ],
+  "jp": "じゃからわしが最初にそう言うたじゃろうが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0287",
+  "offset": 36567,
+  "ptr": [
+   25120
+  ],
+  "jp": "叡智の館にテラスファルマがいるなんて言われたら\n確認しないわけにいかないじゃないですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0288",
+  "offset": 36654,
+  "ptr": [
+   25124
+  ],
+  "jp": "それは・・・まあ、そうじゃが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0289",
+  "offset": 36688,
+  "ptr": [
+   25128
+  ],
+  "jp": "お疲れ様、@PLYER@PLYER。\nどうもありがとう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0290",
+  "offset": 36731,
+  "ptr": [
+   25132
+  ],
+  "jp": "いいんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0291",
+  "offset": 36745,
+  "ptr": [
+   25136
+  ],
+  "jp": "ええ、もう充分よ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0292",
+  "offset": 36763,
+  "ptr": [
+   25140
+  ],
+  "jp": "それに、あなたたちにはあなたたちの\n戦いがあるのだもの。\nいつまでもつき合わせるわけにはいかないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0293",
+  "offset": 36861,
+  "ptr": [
+   25144
+  ],
+  "jp": "がんばってね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0294",
+  "offset": 36875,
+  "ptr": [
+   25148
+  ],
+  "jp": "・・・はい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0295",
+  "offset": 36887,
+  "ptr": [
+   25152
+  ],
+  "jp": "もし洞窟にいるのがテラスファルマだったら\nわたしたちが近づいたとたん襲って来るはずよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0296",
+  "offset": 36972,
+  "ptr": [
+   25156
+  ],
+  "jp": "あれだけ歩き回っても出て来なかったんだから\nテラスファルマはいないと思っていいわ。\n心配しないで。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0297",
+  "offset": 37068,
+  "ptr": [
+   25160
+  ],
+  "jp": "それから、ノルバノス様は口ではいろいろ言うけれど\n女性が本当にイヤがることはしない方なの。\nだからそっちも心配いらないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0298",
+  "offset": 37188,
+  "ptr": [
+   25164
+  ],
+  "jp": "いやそれにしても羨ましい限りじゃ！\nあのような見目麗しい娘たちに囲まれておるとは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0299",
+  "offset": 37269,
+  "ptr": [
+   25168
+  ],
+  "jp": "どうじゃ、わしと替わらんかの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0300",
+  "offset": 37299,
+  "ptr": [
+   25172
+  ],
+  "jp": "start event!!\nダミー340!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0301",
+  "offset": 37324,
+  "ptr": [
+   25176
+  ],
+  "jp": "start event!!\nダミー341!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0302",
+  "offset": 37349,
+  "ptr": [
+   25180
+  ],
+  "jp": "start event!!\nダミー342!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0303",
+  "offset": 37374,
+  "ptr": [
+   25184
+  ],
+  "jp": "start event!!\nダミー343!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0304",
+  "offset": 37399,
+  "ptr": [
+   25188
+  ],
+  "jp": "start event!!\nダミー344!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0305",
+  "offset": 37424,
+  "ptr": [
+   25192
+  ],
+  "jp": "start event!!\nダミー345!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0306",
+  "offset": 37449,
+  "ptr": [
+   25196
+  ],
+  "jp": "start event!!\nダミー346!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0307",
+  "offset": 37474,
+  "ptr": [
+   25200
+  ],
+  "jp": "start event!!\nダミー347!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0308",
+  "offset": 37499,
+  "ptr": [
+   25204
+  ],
+  "jp": "start event!!\nダミー348!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49_0309",
+  "offset": 37524,
+  "ptr": [
+   25208
+  ],
+  "jp": "start event!!\nダミー349!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

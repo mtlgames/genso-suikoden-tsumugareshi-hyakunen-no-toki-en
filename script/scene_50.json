@@ -1,0 +1,1354 @@
+[
+ {
+  "id": "s50_0000",
+  "offset": 9588,
+  "ptr": [
+   9168
+  ],
+  "jp": "くそ、あっちいな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0001",
+  "offset": 9606,
+  "ptr": [
+   9172
+  ],
+  "jp": "プレゲート山は活火山ですから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0002",
+  "offset": 9636,
+  "ptr": [
+   9176
+  ],
+  "jp": "秘密施設のことがウワサの域に留まっているのも\nそれが原因です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0003",
+  "offset": 9697,
+  "ptr": [
+   9180
+  ],
+  "jp": "危なくて誰も近づかないんですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0004",
+  "offset": 9729,
+  "ptr": [
+   9184
+  ],
+  "jp": "おい、ここを見ろ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0005",
+  "offset": 9747,
+  "ptr": [
+   9188
+  ],
+  "jp": "こいつはハデにぶっ壊されてんな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0006",
+  "offset": 9779,
+  "ptr": [
+   9192
+  ],
+  "jp": "地蟲の陣地・・・ですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0007",
+  "offset": 9803,
+  "ptr": [
+   9196
+  ],
+  "jp": "でも・・・人の力じゃ\nこんなふうには壊せませんよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0008",
+  "offset": 9852,
+  "ptr": [
+   9200
+  ],
+  "jp": "テラスファルマか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0009",
+  "offset": 9870,
+  "ptr": [
+   9204
+  ],
+  "jp": "アーロン様だ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0010",
+  "offset": 9888,
+  "ptr": [
+   9208
+  ],
+  "jp": "アーロン様も地蟲と戦いながら\nこの先へ進んだのだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0011",
+  "offset": 9937,
+  "ptr": [
+   9212
+  ],
+  "jp": "いったい・・・何があるんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0012",
+  "offset": 9965,
+  "ptr": [
+   9216
+  ],
+  "jp": "これもあくまでウワサですが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0013",
+  "offset": 9997,
+  "ptr": [
+   9220
+  ],
+  "jp": "プレゲート山にある秘密施設は\n@22叡智の館@20という名だそうです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0014",
+  "offset": 10060,
+  "ptr": [
+   9224
+  ],
+  "jp": "叡智の館・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0015",
+  "offset": 10076,
+  "ptr": [
+   9228
+  ],
+  "jp": "あ、あれは・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0016",
+  "offset": 10094,
+  "ptr": [
+   9232
+  ],
+  "jp": "今のは・・・ロシェルさん？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0017",
+  "offset": 10120,
+  "ptr": [
+   9236
+  ],
+  "jp": "どういうことだ!?\nなぜロシェルが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0018",
+  "offset": 10157,
+  "ptr": [
+   9240
+  ],
+  "jp": "それに・・・地蟲の奴等、\nロシェルを通したぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0019",
+  "offset": 10202,
+  "ptr": [
+   9244
+  ],
+  "jp": "@PLYER@PLYER。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0020",
+  "offset": 10216,
+  "ptr": [
+   9248
+  ],
+  "jp": "以前、ギジェリガーが目撃したのは\n彼女ではないでしょうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0021",
+  "offset": 10273,
+  "ptr": [
+   9252
+  ],
+  "jp": "ああ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0022",
+  "offset": 10279,
+  "ptr": [
+   9256
+  ],
+  "jp": "岩の根の関係者とこっそり会ってた\n朱キ斧の幹部、か！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0023",
+  "offset": 10330,
+  "ptr": [
+   9260
+  ],
+  "jp": "遠目でしたし、服が違うので判別し難いですが\n同一人物でないとも言い切れません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0024",
+  "offset": 10407,
+  "ptr": [
+   9264
+  ],
+  "jp": "貴様ら！\nデタラメを言うな!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0025",
+  "offset": 10434,
+  "ptr": [
+   9268
+  ],
+  "jp": "なんだと!?\nデタラメを言うな!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0026",
+  "offset": 10463,
+  "ptr": [
+   9272
+  ],
+  "jp": "我等の同志がアイオニアの手先と密会など！\nそんなことはあり得んっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0027",
+  "offset": 10528,
+  "ptr": [
+   9276
+  ],
+  "jp": "そんなことは・・・そんなことはっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0028",
+  "offset": 10562,
+  "ptr": [
+   9280
+  ],
+  "jp": "ザヴィド・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0029",
+  "offset": 10576,
+  "ptr": [
+   9284
+  ],
+  "jp": "・・・事実、なのか・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0030",
+  "offset": 10602,
+  "ptr": [
+   9288
+  ],
+  "jp": "このギジェリガーが現場を見ています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0031",
+  "offset": 10638,
+  "ptr": [
+   9292
+  ],
+  "jp": "現場を見た者がいます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0032",
+  "offset": 10660,
+  "ptr": [
+   9296
+  ],
+  "jp": "ロシェル・・・\n貴様はいったい・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0033",
+  "offset": 10697,
+  "ptr": [
+   9300
+  ],
+  "jp": "アーロンは地蟲と戦いながら\n陣地を突破して進んだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0034",
+  "offset": 10746,
+  "ptr": [
+   9304
+  ],
+  "jp": "その後を追うロシェルは\nぜんぜん邪魔されずに素通りした。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0035",
+  "offset": 10801,
+  "ptr": [
+   9308
+  ],
+  "jp": "・・・どういうことなんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0036",
+  "offset": 10827,
+  "ptr": [
+   9312
+  ],
+  "jp": "・・・今のは・・・なんだ？\nあそこで・・・何があったのだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0037",
+  "offset": 10884,
+  "ptr": [
+   9316
+  ],
+  "jp": "それが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0038",
+  "offset": 10896,
+  "ptr": [
+   9320
+  ],
+  "jp": "・・・ま、まさか・・・そんなことが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0039",
+  "offset": 10936,
+  "ptr": [
+   9324
+  ],
+  "jp": "貴様ら、本当に知らなかったのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0040",
+  "offset": 10968,
+  "ptr": [
+   9328
+  ],
+  "jp": "本当だ・・・\nそんな話は全く聞かされていない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0041",
+  "offset": 11013,
+  "ptr": [
+   9332
+  ],
+  "jp": "私とて・・・未だ信じがたい思いでいる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0042",
+  "offset": 11051,
+  "ptr": [
+   9336
+  ],
+  "jp": "無理もありません・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0043",
+  "offset": 11073,
+  "ptr": [
+   9340
+  ],
+  "jp": "・・・いや、疑っているわけではない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0044",
+  "offset": 11109,
+  "ptr": [
+   9344
+  ],
+  "jp": "地蟲どもは、我々がここに近づくのを阻もうとした。\nその話が真実でないのなら、\nそんなことをする必要はないはずだからな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0045",
+  "offset": 11225,
+  "ptr": [
+   9348
+  ],
+  "jp": "それに、岩の根と朱キ斧が接触しているという情報は\n我々の方でもつかんでいた。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0046",
+  "offset": 11300,
+  "ptr": [
+   9352
+  ],
+  "jp": "岩の根に朱キ斧が入り込んでいるのかと\n疑っていたが・・・\n朱キ斧そのものが岩の根の謀略だったとはな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0047",
+  "offset": 11398,
+  "ptr": [
+   9356
+  ],
+  "jp": "そのせいで・・・どんなにたくさんの人が\n巻き込まれて、傷ついて、命を落としたか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0048",
+  "offset": 11481,
+  "ptr": [
+   9360
+  ],
+  "jp": "ぼくたちが騙されてたことなんて\nどうだっていい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0049",
+  "offset": 11528,
+  "ptr": [
+   9364
+  ],
+  "jp": "それでみんなが幸せになれるのなら・・・\n少なくとも、みんなを幸せにするための\nウソなら・・・受け入れられる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0050",
+  "offset": 11634,
+  "ptr": [
+   9368
+  ],
+  "jp": "でも、こんなのは違う！\n人に殺し合いをさせるためのウソなんて・・・\nぼくは許せない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0051",
+  "offset": 11716,
+  "ptr": [
+   9372
+  ],
+  "jp": "母さんもそう思ったから・・・\n３年前、マルティリオンに行ったんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0052",
+  "offset": 11781,
+  "ptr": [
+   9376
+  ],
+  "jp": "@PLYER@PLYER・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0053",
+  "offset": 11799,
+  "ptr": [
+   9380
+  ],
+  "jp": "私も同感だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0054",
+  "offset": 11811,
+  "ptr": [
+   9384
+  ],
+  "jp": "これでは・・・アイオニアのためと信じて戦い\n散って行った兵たちが浮かばれん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0055",
+  "offset": 11886,
+  "ptr": [
+   9388
+  ],
+  "jp": "俺たちとて同じ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0056",
+  "offset": 11902,
+  "ptr": [
+   9392
+  ],
+  "jp": "あんなバケモノを使うのが\nどれほど道に外れたことであるかなど\n俺たちにもわかっていた！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0057",
+  "offset": 11986,
+  "ptr": [
+   9396
+  ],
+  "jp": "それでも・・・アイオニアを斬り倒すためならば\nおぞましい禁忌をもあえて破ろうと！\n忌まわしい汚名をも甘んじて受けようと！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0058",
+  "offset": 12104,
+  "ptr": [
+   9400
+  ],
+  "jp": "そう皆で誓い合い・・・\n右手に朱をまとったのだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0059",
+  "offset": 12151,
+  "ptr": [
+   9404
+  ],
+  "jp": "なのに・・・その全てが\n森羅宮の企てだったなどと・・・っ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0060",
+  "offset": 12208,
+  "ptr": [
+   9408
+  ],
+  "jp": "おのれ・・・おのれっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0061",
+  "offset": 12230,
+  "ptr": [
+   9412
+  ],
+  "jp": "父は・・・\n自ら道を外れたんだと思います。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0062",
+  "offset": 12271,
+  "ptr": [
+   9416
+  ],
+  "jp": "でも・・・外れた先に別の道を・・・\n地獄より悪いところに通じる道を\n引いた者がいる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0063",
+  "offset": 12353,
+  "ptr": [
+   9420
+  ],
+  "jp": "自分で歩けばいいのに\n父に歩かせた者がいる・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0064",
+  "offset": 12400,
+  "ptr": [
+   9424
+  ],
+  "jp": "そんな者たちが知らん顔をしているのは・・・\nわたしも許せません！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0065",
+  "offset": 12463,
+  "ptr": [
+   9428
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0066",
+  "offset": 12481,
+  "ptr": [
+   9432
+  ],
+  "jp": "俺はまあ・・・面倒くせえことは\nよくわからねえし考えたくもねえがよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0067",
+  "offset": 12548,
+  "ptr": [
+   9436
+  ],
+  "jp": "あの胸クソ悪いバケモノを使ってた黒幕は\nアイオニアのお偉い奴等だって話だろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0068",
+  "offset": 12623,
+  "ptr": [
+   9440
+  ],
+  "jp": "だったら、アイオニアは俺らの敵だぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0069",
+  "offset": 12659,
+  "ptr": [
+   9444
+  ],
+  "jp": "いや、スケイルホードも人間も\nフェザートライブも関係ねえ。\nここで生きてる俺ら全部の敵じゃねえのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0070",
+  "offset": 12757,
+  "ptr": [
+   9448
+  ],
+  "jp": "・・・そうだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0071",
+  "offset": 12771,
+  "ptr": [
+   9452
+  ],
+  "jp": "アイオニアの全部じゃないけど・・・\n少なくとも、これを仕組んだ奴等は\nぼくたちみんなの敵だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0072",
+  "offset": 12861,
+  "ptr": [
+   9456
+  ],
+  "jp": "@MYGROUP@MYGROUPが戦うべきなのは\nもう朱キ斧じゃない！\nそいつらなんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0073",
+  "offset": 12931,
+  "ptr": [
+   9460
+  ],
+  "jp": "・・・はい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0074",
+  "offset": 12943,
+  "ptr": [
+   9464
+  ],
+  "jp": "ようし！\nよっくわかった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0075",
+  "offset": 12968,
+  "ptr": [
+   9468
+  ],
+  "jp": "そういうことならこの俺も\nてめえらに力ぁ貸そうじゃねえか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0076",
+  "offset": 13025,
+  "ptr": [
+   9472
+  ],
+  "jp": "ジャグワンさん・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0077",
+  "offset": 13047,
+  "ptr": [
+   9476
+  ],
+  "jp": "俺もだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0078",
+  "offset": 13055,
+  "ptr": [
+   9480
+  ],
+  "jp": "朱キ斧はもはやない・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0079",
+  "offset": 13079,
+  "ptr": [
+   9484
+  ],
+  "jp": "森羅宮と戦い続けるためなら！\nアーロン様のご遺志を果たすためなら！\n俺は貴様の軍門にだろうと喜んで降る!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0080",
+  "offset": 13181,
+  "ptr": [
+   9488
+  ],
+  "jp": "・・・わかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0081",
+  "offset": 13197,
+  "ptr": [
+   9492
+  ],
+  "jp": "ふたりとも、ありがとう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0082",
+  "offset": 13221,
+  "ptr": [
+   9496
+  ],
+  "jp": "@PLYER@PLYER、私はこれから手を尽くし\nことの真相を確かめようと思う。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0083",
+  "offset": 13288,
+  "ptr": [
+   9500
+  ],
+  "jp": "森羅宮の誰が、どこまで噛んでいるのか。\nそれが分からねば戦いようがあるまい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0084",
+  "offset": 13363,
+  "ptr": [
+   9504
+  ],
+  "jp": "そうですね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0085",
+  "offset": 13379,
+  "ptr": [
+   9508
+  ],
+  "jp": "待って下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0086",
+  "offset": 13393,
+  "ptr": [
+   9512
+  ],
+  "jp": "その件は確かに重要です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0087",
+  "offset": 13417,
+  "ptr": [
+   9516
+  ],
+  "jp": "ただ、今すぐ動くのは危ない。\nしばらくは我々全員、\n時代樹のある場所で待機するべきです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0088",
+  "offset": 13503,
+  "ptr": [
+   9520
+  ],
+  "jp": "時代樹・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0089",
+  "offset": 13517,
+  "ptr": [
+   9524
+  ],
+  "jp": "@MYHOMENM@MYHOMENMまで戻っていては\n間に合わないかもしれません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0090",
+  "offset": 13580,
+  "ptr": [
+   9528
+  ],
+  "jp": "巨獣の骨にあるスケイルホードの宿営地が\nいいでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0091",
+  "offset": 13633,
+  "ptr": [
+   9532
+  ],
+  "jp": "クイネリア将軍。\nあなたにも同行していただきたい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0092",
+  "offset": 13682,
+  "ptr": [
+   9536
+  ],
+  "jp": "なに・・・？\nどういうことだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0093",
+  "offset": 13711,
+  "ptr": [
+   9540
+  ],
+  "jp": "詳細は着いてから説明します。\n今は一刻も早く時代樹の近くへ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0094",
+  "offset": 13770,
+  "ptr": [
+   9544
+  ],
+  "jp": "start event!!\nダミー350!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0095",
+  "offset": 13795,
+  "ptr": [
+   9548
+  ],
+  "jp": "start event!!\nダミー351!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0096",
+  "offset": 13820,
+  "ptr": [
+   9552
+  ],
+  "jp": "start event!!\nダミー352!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0097",
+  "offset": 13845,
+  "ptr": [
+   9556
+  ],
+  "jp": "start event!!\nダミー353!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0098",
+  "offset": 13870,
+  "ptr": [
+   9560
+  ],
+  "jp": "start event!!\nダミー354!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0099",
+  "offset": 13895,
+  "ptr": [
+   9564
+  ],
+  "jp": "start event!!\nダミー355!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0100",
+  "offset": 13920,
+  "ptr": [
+   9568
+  ],
+  "jp": "start event!!\nダミー356!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0101",
+  "offset": 13945,
+  "ptr": [
+   9572
+  ],
+  "jp": "start event!!\nダミー357!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0102",
+  "offset": 13970,
+  "ptr": [
+   9576
+  ],
+  "jp": "start event!!\nダミー358!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50_0103",
+  "offset": 13995,
+  "ptr": [
+   9580
+  ],
+  "jp": "start event!!\nダミー359!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

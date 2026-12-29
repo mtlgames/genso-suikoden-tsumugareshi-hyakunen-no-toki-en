@@ -1,0 +1,1796 @@
+[
+ {
+  "id": "s61_0000",
+  "offset": 17632,
+  "ptr": [
+   17076
+  ],
+  "jp": "兵どもの準備はよいな!?\n接岸と同時に上陸を開始させい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0001",
+  "offset": 17685,
+  "ptr": [
+   17080
+  ],
+  "jp": "はっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0002",
+  "offset": 17691,
+  "ptr": [
+   17084
+  ],
+  "jp": "将軍閣下！\n後方より何かが接近して来ます!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0003",
+  "offset": 17732,
+  "ptr": [
+   17088
+  ],
+  "jp": "後ろだと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0004",
+  "offset": 17742,
+  "ptr": [
+   17092
+  ],
+  "jp": "バカな！\n水の上を何が来ると言うのだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0005",
+  "offset": 17779,
+  "ptr": [
+   17096
+  ],
+  "jp": "そ、それが！\n自分は見たこともないモノでして・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0006",
+  "offset": 17828,
+  "ptr": [
+   17100
+  ],
+  "jp": "なに？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0007",
+  "offset": 17834,
+  "ptr": [
+   17104
+  ],
+  "jp": "・・・で、乗り込んだのはいいが\nこれからどうすんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0008",
+  "offset": 17885,
+  "ptr": [
+   17108
+  ],
+  "jp": "まさかこの人数で\n乗ってる兵隊全部ブチのめすのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0009",
+  "offset": 17934,
+  "ptr": [
+   17112
+  ],
+  "jp": "この浮城も船と同じように\n過去の技術で動いていると考えられます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0010",
+  "offset": 17997,
+  "ptr": [
+   17116
+  ],
+  "jp": "それを壊せばいいんだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0011",
+  "offset": 18021,
+  "ptr": [
+   17120
+  ],
+  "jp": "そういうことです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0012",
+  "offset": 18039,
+  "ptr": [
+   17124
+  ],
+  "jp": "よし、行こう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0013",
+  "offset": 18053,
+  "ptr": [
+   17128
+  ],
+  "jp": "『ヤンセン』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0014",
+  "offset": 18081,
+  "ptr": [
+   17132
+  ],
+  "jp": "あ・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0015",
+  "offset": 18091,
+  "ptr": [
+   17136
+  ],
+  "jp": "叡智の館にも\nおんなじようなのがあったな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0016",
+  "offset": 18132,
+  "ptr": [
+   17140
+  ],
+  "jp": "ロシェルは確か、テラスファルマを増やす設備に\n魔力を供給する機関とか言ってた。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0017",
+  "offset": 18209,
+  "ptr": [
+   17144
+  ],
+  "jp": "では、浮城の動力源もこれだと考えて\n間違いなさそうですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0018",
+  "offset": 18266,
+  "ptr": [
+   17148
+  ],
+  "jp": "つまり、こいつをぶっ壊しゃいいってことか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0019",
+  "offset": 18308,
+  "ptr": [
+   17152
+  ],
+  "jp": "浮城は止まった・・・かな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0020",
+  "offset": 18334,
+  "ptr": [
+   17156
+  ],
+  "jp": "はっきりとは言えませんが\n動いている気配はしなくなりました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0021",
+  "offset": 18393,
+  "ptr": [
+   17160
+  ],
+  "jp": "じゃあ、戻ろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0022",
+  "offset": 18409,
+  "ptr": [
+   17164
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0023",
+  "offset": 18415,
+  "ptr": [
+   17168
+  ],
+  "jp": "あっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0024",
+  "offset": 18421,
+  "ptr": [
+   17172
+  ],
+  "jp": "やはり@MYGROUP@MYGROUPか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0025",
+  "offset": 18447,
+  "ptr": [
+   17176
+  ],
+  "jp": "烏合の衆かと侮っておれば\nここまでやりおるとはなっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0026",
+  "offset": 18498,
+  "ptr": [
+   17180
+  ],
+  "jp": "ダムディン!!\nてめえかっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0027",
+  "offset": 18523,
+  "ptr": [
+   17184
+  ],
+  "jp": "ジャグワン・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0028",
+  "offset": 18539,
+  "ptr": [
+   17188
+  ],
+  "jp": "そうか、貴様も@MYGROUP@MYGROUPに\n加担しておったか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0029",
+  "offset": 18590,
+  "ptr": [
+   17192
+  ],
+  "jp": "愚かなことを。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0030",
+  "offset": 18604,
+  "ptr": [
+   17196
+  ],
+  "jp": "けっ！\nてめえに言われる筋合いはねえぜ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0031",
+  "offset": 18643,
+  "ptr": [
+   17200
+  ],
+  "jp": "将軍なんぞとおだて上げられてても\n要は森羅宮の使い走りじゃねえか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0032",
+  "offset": 18708,
+  "ptr": [
+   17204
+  ],
+  "jp": "ダムディン将軍を知ってるんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0033",
+  "offset": 18742,
+  "ptr": [
+   17208
+  ],
+  "jp": "まあ、ちょいと因縁があってな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0034",
+  "offset": 18772,
+  "ptr": [
+   17212
+  ],
+  "jp": "ダムディン！\nてめえは全部知ってんのか!?\n知ってて森羅宮の忠犬気取ってんのか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0035",
+  "offset": 18848,
+  "ptr": [
+   17216
+  ],
+  "jp": "朱キ斧とかいう外道どもも！\n連中が使っているバケモノも！\n森羅宮が仕込んでやがったってことをよ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0036",
+  "offset": 18942,
+  "ptr": [
+   17220
+  ],
+  "jp": "な、なにぃっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0037",
+  "offset": 18956,
+  "ptr": [
+   17224
+  ],
+  "jp": "ふざけるな貴様ら！\nデタラメにもほどがあるっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0038",
+  "offset": 19001,
+  "ptr": [
+   17228
+  ],
+  "jp": "森羅宮は我等がアイオニアの象徴！\nそれを侮辱するとは許さんぞ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0039",
+  "offset": 19062,
+  "ptr": [
+   17232
+  ],
+  "jp": "うろたえるな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0040",
+  "offset": 19076,
+  "ptr": [
+   17236
+  ],
+  "jp": "賊の妄言ごときに腹を立てて何とする！\n雑音と思うておればよい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0041",
+  "offset": 19137,
+  "ptr": [
+   17240
+  ],
+  "jp": "は、はっ！\nも、申しわけありません！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0042",
+  "offset": 19172,
+  "ptr": [
+   17244
+  ],
+  "jp": "いきなり妄言扱いとはね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0043",
+  "offset": 19196,
+  "ptr": [
+   17248
+  ],
+  "jp": "ダムディン将軍、あなたは知らないのか？\nそれとも知らないフリをしてるのかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0044",
+  "offset": 19271,
+  "ptr": [
+   17252
+  ],
+  "jp": "賊の妄言など聞かぬと言った！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0045",
+  "offset": 19299,
+  "ptr": [
+   17256
+  ],
+  "jp": "聖皇国に仇なす禍根、ここで断つ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0046",
+  "offset": 19331,
+  "ptr": [
+   17260
+  ],
+  "jp": "へっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0047",
+  "offset": 19337,
+  "ptr": [
+   17264
+  ],
+  "jp": "やっぱ俺とてめえが顔を合わせりゃ\nこうしかならねえよな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0048",
+  "offset": 19392,
+  "ptr": [
+   17268
+  ],
+  "jp": "もし知らないのならあなたは敵じゃない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0049",
+  "offset": 19430,
+  "ptr": [
+   17272
+  ],
+  "jp": "だけど、ぼくたちだって\nここで倒れるわけにはいかないんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0050",
+  "offset": 19487,
+  "ptr": [
+   17276
+  ],
+  "jp": "むう・・・予想以上にやる！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0051",
+  "offset": 19513,
+  "ptr": [
+   17280
+  ],
+  "jp": "てめえもな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0052",
+  "offset": 19525,
+  "ptr": [
+   17284
+  ],
+  "jp": "@PLYER@PLYER。\n長引いては不利です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0053",
+  "offset": 19560,
+  "ptr": [
+   17288
+  ],
+  "jp": "わかってる！\nけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0054",
+  "offset": 19583,
+  "ptr": [
+   17292
+  ],
+  "jp": "うおっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0055",
+  "offset": 19591,
+  "ptr": [
+   17296
+  ],
+  "jp": "な、なにごとっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0056",
+  "offset": 19607,
+  "ptr": [
+   17300
+  ],
+  "jp": "しょ、将軍閣下！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0057",
+  "offset": 19623,
+  "ptr": [
+   17304
+  ],
+  "jp": "第３機関が停止したため\n平衡が崩れ、傾斜が始まっております！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0058",
+  "offset": 19682,
+  "ptr": [
+   17308
+  ],
+  "jp": "このままでは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0059",
+  "offset": 19700,
+  "ptr": [
+   17312
+  ],
+  "jp": "沈みはせぬ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0060",
+  "offset": 19712,
+  "ptr": [
+   17316
+  ],
+  "jp": "第１、第２で立て直し西岸に後退せよ！\n我も直ちに戻る！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0061",
+  "offset": 19765,
+  "ptr": [
+   17320
+  ],
+  "jp": "@MYGROUP@MYGROUPよ！　ジャグワンよ！\n不本意なれど決着は預ける！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0062",
+  "offset": 19828,
+  "ptr": [
+   17324
+  ],
+  "jp": "あ、てめえ！\n待ちやがれっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0063",
+  "offset": 19855,
+  "ptr": [
+   17328
+  ],
+  "jp": "ダメです、ジャグワンさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0064",
+  "offset": 19881,
+  "ptr": [
+   17332
+  ],
+  "jp": "我々も今のうちに脱出を。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0065",
+  "offset": 19905,
+  "ptr": [
+   17336
+  ],
+  "jp": "くそ、しょうがねえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0066",
+  "offset": 19925,
+  "ptr": [
+   17340
+  ],
+  "jp": "なんとか乗り込めましたね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0067",
+  "offset": 19951,
+  "ptr": [
+   17344
+  ],
+  "jp": "こないだぶっ壊した妙なヤツとおんなじのを\nあとふたつ壊しゃいいんだな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0068",
+  "offset": 20020,
+  "ptr": [
+   17348
+  ],
+  "jp": "たぶん。\nそれで浮城は沈むはずです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0069",
+  "offset": 20055,
+  "ptr": [
+   17352
+  ],
+  "jp": "俺としちゃあダムディンの野郎を\nブチのめしてえんだが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0070",
+  "offset": 20112,
+  "ptr": [
+   17356
+  ],
+  "jp": "ま、仕事には順番があらあな。\nそっちからすまそうぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0071",
+  "offset": 20163,
+  "ptr": [
+   17360
+  ],
+  "jp": "はい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0072",
+  "offset": 20169,
+  "ptr": [
+   17364
+  ],
+  "jp": "あった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0073",
+  "offset": 20177,
+  "ptr": [
+   17368
+  ],
+  "jp": "よぉし！\nとっととぶっ壊すぜ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0074",
+  "offset": 20206,
+  "ptr": [
+   17372
+  ],
+  "jp": "これでひとつ、と。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0075",
+  "offset": 20224,
+  "ptr": [
+   17376
+  ],
+  "jp": "あとひとつです。\n急ぎましょう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0076",
+  "offset": 20255,
+  "ptr": [
+   17380
+  ],
+  "jp": "おうよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0077",
+  "offset": 20263,
+  "ptr": [
+   17384
+  ],
+  "jp": "ダムディン将軍!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0078",
+  "offset": 20279,
+  "ptr": [
+   17388
+  ],
+  "jp": "やはりな。\nここを狙うであろうことは先刻承知よ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0079",
+  "offset": 20326,
+  "ptr": [
+   17392
+  ],
+  "jp": "へっ、こっちも捜す手間が省けたぜ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0080",
+  "offset": 20360,
+  "ptr": [
+   17396
+  ],
+  "jp": "これ以上の狼藉、もはや看過できぬ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0081",
+  "offset": 20394,
+  "ptr": [
+   17400
+  ],
+  "jp": "我等が世界に無用の波乱をもたらす悪鬼ども！\nこの場にて成敗してくれよう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0082",
+  "offset": 20465,
+  "ptr": [
+   17404
+  ],
+  "jp": "我等が世界だぁ？\n笑わせんじゃねえよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0083",
+  "offset": 20502,
+  "ptr": [
+   17408
+  ],
+  "jp": "やい、ダムディン！\nてめえ、森羅宮が何やってやがるか全部知ってて\nまだそこに立ってんのか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0084",
+  "offset": 20590,
+  "ptr": [
+   17412
+  ],
+  "jp": "てめえが親兄弟も嫁もガキも放り出して\nアイオニアについたのは！\nこんなしょうもねえ箱庭を守るためだったのかよ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0085",
+  "offset": 20698,
+  "ptr": [
+   17416
+  ],
+  "jp": "吠えるなジャグワン。\nひとつ、つまらぬことを教えてやろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0086",
+  "offset": 20755,
+  "ptr": [
+   17420
+  ],
+  "jp": "貴様は我等スケイルホードがなぜテラスファルマを\n過剰に嫌悪するか、考えたことはあるか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0087",
+  "offset": 20840,
+  "ptr": [
+   17424
+  ],
+  "jp": "ああ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0088",
+  "offset": 20846,
+  "ptr": [
+   17428
+  ],
+  "jp": "それはな、我等がテラスファルマと戦うため\n造り出された種族であるがゆえのことよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0089",
+  "offset": 20925,
+  "ptr": [
+   17432
+  ],
+  "jp": "なっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0090",
+  "offset": 20931,
+  "ptr": [
+   17436
+  ],
+  "jp": "なんだとお!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0091",
+  "offset": 20943,
+  "ptr": [
+   17440
+  ],
+  "jp": "かつて人は今よりも遙かに強力な魔術の力を\n持っておった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0092",
+  "offset": 20998,
+  "ptr": [
+   17444
+  ],
+  "jp": "その魔術師どもが我等を造ったのだ。\nテラスファルマに対抗する兵器としてな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0093",
+  "offset": 21071,
+  "ptr": [
+   17448
+  ],
+  "jp": "う・・・あ・・・・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0094",
+  "offset": 21095,
+  "ptr": [
+   17452
+  ],
+  "jp": "そんな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0095",
+  "offset": 21107,
+  "ptr": [
+   17456
+  ],
+  "jp": "わかるか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0096",
+  "offset": 21117,
+  "ptr": [
+   17460
+  ],
+  "jp": "テラスファルマが存在せぬならば\n我等スケイルホードが存在する理由もないのだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0097",
+  "offset": 21192,
+  "ptr": [
+   17464
+  ],
+  "jp": "だから・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0098",
+  "offset": 21206,
+  "ptr": [
+   17468
+  ],
+  "jp": "だから森羅宮に協力してるのか!?\nテラスファルマをバラまいてるのか!?\nスケイルホードの存在理由のために!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0099",
+  "offset": 21306,
+  "ptr": [
+   17472
+  ],
+  "jp": "まさか。\nそのようなことは些事にすぎん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0100",
+  "offset": 21345,
+  "ptr": [
+   17476
+  ],
+  "jp": "我が聖皇陛下に従うのは\n陛下のお考えこそ正道と信ずるがゆえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0101",
+  "offset": 21404,
+  "ptr": [
+   17480
+  ],
+  "jp": "人はこの結界のうちに留まり\nアイオニアの秩序のもとで生きるべしと\n信ずるがゆえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0102",
+  "offset": 21482,
+  "ptr": [
+   17484
+  ],
+  "jp": "てめえ・・・っ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0103",
+  "offset": 21498,
+  "ptr": [
+   17488
+  ],
+  "jp": "どうしてだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0104",
+  "offset": 21510,
+  "ptr": [
+   17492
+  ],
+  "jp": "こんな狭いところに閉じ込められて！\nウソを教え込まれて殺し合いまでさせられるのが\nどうして正しいなんて言えるんだっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0105",
+  "offset": 21624,
+  "ptr": [
+   17496
+  ],
+  "jp": "貴様らに語ったとて詮なきこと。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0106",
+  "offset": 21654,
+  "ptr": [
+   17500
+  ],
+  "jp": "ダムディン！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0107",
+  "offset": 21666,
+  "ptr": [
+   17504
+  ],
+  "jp": "貴様ら宿星は波乱をもたらし！　秩序を破壊し！\nやがては破滅への道を開く！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0108",
+  "offset": 21737,
+  "ptr": [
+   17508
+  ],
+  "jp": "ゆえに！　滅すべしっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0109",
+  "offset": 21759,
+  "ptr": [
+   17512
+  ],
+  "jp": "・・・そ、その力だ・・・\nその、力が・・・波乱、を・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0110",
+  "offset": 21814,
+  "ptr": [
+   17516
+  ],
+  "jp": "せ、聖皇・・・へい、か・・・\n申し、わ、け・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0111",
+  "offset": 21861,
+  "ptr": [
+   17520
+  ],
+  "jp": "ダムディン将軍・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0112",
+  "offset": 21881,
+  "ptr": [
+   17524
+  ],
+  "jp": "てめえほどの野郎が、なんてぇ死に様だ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0113",
+  "offset": 21923,
+  "ptr": [
+   17528
+  ],
+  "jp": "俺はよ・・・てめえを認めてたから\n妹を嫁にやったんだぜ・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0114",
+  "offset": 21984,
+  "ptr": [
+   17532
+  ],
+  "jp": "何が秩序だ・・・何が波乱だよ・・・\n何もかもブチ壊したのはてめえの方じゃねえか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0115",
+  "offset": 22067,
+  "ptr": [
+   17536
+  ],
+  "jp": "ジャグワンさん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0116",
+  "offset": 22087,
+  "ptr": [
+   17540
+  ],
+  "jp": "おい、あっちの部屋に\nなんかあるぜ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0117",
+  "offset": 22122,
+  "ptr": [
+   17544
+  ],
+  "jp": "なにやってんだ！\n急いで戻るんだろ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0118",
+  "offset": 22157,
+  "ptr": [
+   17548
+  ],
+  "jp": "なんだこれ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0119",
+  "offset": 22169,
+  "ptr": [
+   17552
+  ],
+  "jp": "術の力で通れなくなっていますね。\nそれに奥に何かのスイッチがある。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0120",
+  "offset": 22234,
+  "ptr": [
+   17556
+  ],
+  "jp": "浮城の小さな力で発生してそうなので\n何かすれば、術が消えそうですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0121",
+  "offset": 22301,
+  "ptr": [
+   17560
+  ],
+  "jp": "・・・よくわかるな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0122",
+  "offset": 22321,
+  "ptr": [
+   17564
+  ],
+  "jp": "いえ、はっきりとはわかりませんが、\nなんとなくです・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0123",
+  "offset": 22376,
+  "ptr": [
+   17568
+  ],
+  "jp": "・・・そういうもんなのか。\n俺にはわかんねぇけどな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0124",
+  "offset": 22427,
+  "ptr": [
+   17572
+  ],
+  "jp": "術の気配が無くなった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0125",
+  "offset": 22449,
+  "ptr": [
+   17576
+  ],
+  "jp": "術の気配が元に戻った・・・\n急がないといけないのかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0126",
+  "offset": 22502,
+  "ptr": [
+   17580
+  ],
+  "jp": "鉄格子が開いた!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0127",
+  "offset": 22518,
+  "ptr": [
+   17584
+  ],
+  "jp": "あのスイッチを押さないと！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0128",
+  "offset": 22544,
+  "ptr": [
+   17588
+  ],
+  "jp": "start event!!\nダミー450!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0129",
+  "offset": 22569,
+  "ptr": [
+   17592
+  ],
+  "jp": "start event!!\nダミー451!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0130",
+  "offset": 22594,
+  "ptr": [
+   17596
+  ],
+  "jp": "start event!!\nダミー452!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0131",
+  "offset": 22619,
+  "ptr": [
+   17600
+  ],
+  "jp": "start event!!\nダミー453!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0132",
+  "offset": 22644,
+  "ptr": [
+   17604
+  ],
+  "jp": "start event!!\nダミー454!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0133",
+  "offset": 22669,
+  "ptr": [
+   17608
+  ],
+  "jp": "start event!!\nダミー455!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0134",
+  "offset": 22694,
+  "ptr": [
+   17612
+  ],
+  "jp": "start event!!\nダミー456!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0135",
+  "offset": 22719,
+  "ptr": [
+   17616
+  ],
+  "jp": "start event!!\nダミー457!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0136",
+  "offset": 22744,
+  "ptr": [
+   17620
+  ],
+  "jp": "start event!!\nダミー458!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s61_0137",
+  "offset": 22769,
+  "ptr": [
+   17624
+  ],
+  "jp": "start event!!\nダミー459!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

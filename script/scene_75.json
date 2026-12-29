@@ -1,0 +1,1588 @@
+[
+ {
+  "id": "s75_0000",
+  "offset": 11204,
+  "ptr": [
+   10712
+  ],
+  "jp": "戻って来た・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0001",
+  "offset": 11220,
+  "ptr": [
+   10716
+  ],
+  "jp": "・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0002",
+  "offset": 11226,
+  "ptr": [
+   10720
+  ],
+  "jp": "あれ!?\n砦の壁が！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0003",
+  "offset": 11243,
+  "ptr": [
+   10724
+  ],
+  "jp": "キレイなままだ・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0004",
+  "offset": 11265,
+  "ptr": [
+   10728
+  ],
+  "jp": "どういうこと？\nあたしたち、まだ100年前にいるのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0005",
+  "offset": 11315,
+  "ptr": [
+   10732
+  ],
+  "jp": "そんなことはないよ。\nここは君たちの時代で合ってる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0006",
+  "offset": 11366,
+  "ptr": [
+   10736
+  ],
+  "jp": "じゃあ、どうして・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0007",
+  "offset": 11388,
+  "ptr": [
+   10740
+  ],
+  "jp": "きっと、トルワドさんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0008",
+  "offset": 11412,
+  "ptr": [
+   10744
+  ],
+  "jp": "えっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0009",
+  "offset": 11418,
+  "ptr": [
+   10748
+  ],
+  "jp": "砦が荒れ果ててしまわないように\n何か手を打ってくれたんだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0010",
+  "offset": 11477,
+  "ptr": [
+   10752
+  ],
+  "jp": "だろうね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0011",
+  "offset": 11487,
+  "ptr": [
+   10756
+  ],
+  "jp": "100年後に必ず怪物が現れるから、その時も\n湖の砦が使えるように手入れを続けよう、って\nあの人がテルベの里で言ったんじゃないかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0012",
+  "offset": 11612,
+  "ptr": [
+   10760
+  ],
+  "jp": "あたしたちのために、か・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0013",
+  "offset": 11640,
+  "ptr": [
+   10764
+  ],
+  "jp": "頭が上がらないなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0014",
+  "offset": 11660,
+  "ptr": [
+   10768
+  ],
+  "jp": "ああ、あんたたち！\nどこ行ってたんだい!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0015",
+  "offset": 11699,
+  "ptr": [
+   10772
+  ],
+  "jp": "ルルサさん!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0016",
+  "offset": 11711,
+  "ptr": [
+   10776
+  ],
+  "jp": "なんでここに!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0017",
+  "offset": 11725,
+  "ptr": [
+   10780
+  ],
+  "jp": "なんでって言い草があるかね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0018",
+  "offset": 11753,
+  "ptr": [
+   10784
+  ],
+  "jp": "あたしゃこの砦の厨房をあずかってんだから\nここにいるに決まってるじゃないか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0019",
+  "offset": 11828,
+  "ptr": [
+   10788
+  ],
+  "jp": "えっ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0020",
+  "offset": 11838,
+  "ptr": [
+   10792
+  ],
+  "jp": "そういうことになってるんだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0021",
+  "offset": 11870,
+  "ptr": [
+   10796
+  ],
+  "jp": "うん？　そっちの子は誰だい？\n見ない顔だねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0022",
+  "offset": 11915,
+  "ptr": [
+   10800
+  ],
+  "jp": "勝手にお邪魔してすみません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0023",
+  "offset": 11943,
+  "ptr": [
+   10804
+  ],
+  "jp": "ボク、旅をしてたんですけど\nいきなり現れた怪物に追われて・・・\nやっとの思いでここに逃げ込んだんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0024",
+  "offset": 12043,
+  "ptr": [
+   10808
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0025",
+  "offset": 12061,
+  "ptr": [
+   10812
+  ],
+  "jp": "そうだったのかい。\nかわいそうにねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0026",
+  "offset": 12102,
+  "ptr": [
+   10816
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0027",
+  "offset": 12120,
+  "ptr": [
+   10820
+  ],
+  "jp": "まあでも、無事にここへたどり着けて良かったね。\nあのバケモノ、ここには入って来ないみたいだから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0028",
+  "offset": 12215,
+  "ptr": [
+   10824
+  ],
+  "jp": "あんたたちも、ここから出るんじゃないよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0029",
+  "offset": 12255,
+  "ptr": [
+   10828
+  ],
+  "jp": "表にウジャウジャいる気色の悪い奴等、\n100年目の怪物だろ？\n恐ろしいったらありゃしない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0030",
+  "offset": 12340,
+  "ptr": [
+   10832
+  ],
+  "jp": "そうか・・・\nその状況は変わってないんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0031",
+  "offset": 12381,
+  "ptr": [
+   10836
+  ],
+  "jp": "おばちゃん！\nジーノは!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0032",
+  "offset": 12404,
+  "ptr": [
+   10840
+  ],
+  "jp": "はあ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0033",
+  "offset": 12410,
+  "ptr": [
+   10844
+  ],
+  "jp": "あんたが里へ知らせに行かせたんじゃないのかい？\nさっきそう言ってたじゃないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0034",
+  "offset": 12487,
+  "ptr": [
+   10848
+  ],
+  "jp": "う、うん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0035",
+  "offset": 12501,
+  "ptr": [
+   10852
+  ],
+  "jp": "ああ、もしかして魔石がいるのかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0036",
+  "offset": 12535,
+  "ptr": [
+   10856
+  ],
+  "jp": "だったらジーノの工房にいくつか\n作り置きが転がってるんじゃないかねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0037",
+  "offset": 12604,
+  "ptr": [
+   10860
+  ],
+  "jp": "ジーノの工房？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0038",
+  "offset": 12618,
+  "ptr": [
+   10864
+  ],
+  "jp": "ああもう、しっかりしとくれよ！\nあんたの弟だろ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0039",
+  "offset": 12665,
+  "ptr": [
+   10868
+  ],
+  "jp": "ほら、そこにあるじゃないか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0040",
+  "offset": 12693,
+  "ptr": [
+   10872
+  ],
+  "jp": "・・・って、まさかあんたたち、あの怪物どもを\n退治しようなんて考えてるんじゃないだろうね!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0041",
+  "offset": 12782,
+  "ptr": [
+   10876
+  ],
+  "jp": "ダメだよ、やめときな！\n相手は100年目の怪物だよ!?\nいくらあんたたちが強くたって無茶ってもんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0042",
+  "offset": 12875,
+  "ptr": [
+   10880
+  ],
+  "jp": "きっとそのうち、里から助けが来るさ。\nそれまでじっとしてるんだよ？\nいいね!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0043",
+  "offset": 12949,
+  "ptr": [
+   10884
+  ],
+  "jp": "ルルサさんがいて、ジーノの工房があるのか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0044",
+  "offset": 12991,
+  "ptr": [
+   10888
+  ],
+  "jp": "やっぱりここはテルベの里の出城ってことに\nなってるみたいだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0045",
+  "offset": 13052,
+  "ptr": [
+   10892
+  ],
+  "jp": "魔石があるのはありがたいな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0046",
+  "offset": 13080,
+  "ptr": [
+   10896
+  ],
+  "jp": "これからヤツらと戦うんだから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0047",
+  "offset": 13110,
+  "ptr": [
+   10900
+  ],
+  "jp": "ルルサさんには悪いけど、\n今回ばかりは言うこと聞けないな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0048",
+  "offset": 13167,
+  "ptr": [
+   10904
+  ],
+  "jp": "ああ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0049",
+  "offset": 13173,
+  "ptr": [
+   10908
+  ],
+  "jp": "それじゃ、行こうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0050",
+  "offset": 13193,
+  "ptr": [
+   10912
+  ],
+  "jp": "行ってらっしゃ～い！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0051",
+  "offset": 13213,
+  "ptr": [
+   10916
+  ],
+  "jp": "おまえは来ないのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0052",
+  "offset": 13233,
+  "ptr": [
+   10920
+  ],
+  "jp": "ボクは怪物に追われて逃げ込んで来た\nか弱い少年だよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0053",
+  "offset": 13284,
+  "ptr": [
+   10924
+  ],
+  "jp": "ああ、そう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0054",
+  "offset": 13296,
+  "ptr": [
+   10928
+  ],
+  "jp": "こいつはほっとこう。\nそれより、今は・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0055",
+  "offset": 13337,
+  "ptr": [
+   10932
+  ],
+  "jp": "わかってる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0056",
+  "offset": 13349,
+  "ptr": [
+   10936
+  ],
+  "jp": "あいつらを突破して、里へ帰る！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0057",
+  "offset": 13379,
+  "ptr": [
+   10940
+  ],
+  "jp": "こら！　あんたたち!!\nじっとしてなって言っただろ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0058",
+  "offset": 13428,
+  "ptr": [
+   10944
+  ],
+  "jp": "ごめん、ルルサさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0059",
+  "offset": 13448,
+  "ptr": [
+   10948
+  ],
+  "jp": "話は後で！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0060",
+  "offset": 13458,
+  "ptr": [
+   10952
+  ],
+  "jp": "あ、ちょっと！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0061",
+  "offset": 13472,
+  "ptr": [
+   10956
+  ],
+  "jp": "まったく・・・\nなんだってんだい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0062",
+  "offset": 13505,
+  "ptr": [
+   10960
+  ],
+  "jp": "怪物が・・・いなくなってる？\nあの子たちが退治したってのかい!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0063",
+  "offset": 13566,
+  "ptr": [
+   10964
+  ],
+  "jp": "え～～～っと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0064",
+  "offset": 13584,
+  "ptr": [
+   10968
+  ],
+  "jp": "なにしてるんだ!?\n100年前に行くんじゃないのか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0065",
+  "offset": 13630,
+  "ptr": [
+   10972
+  ],
+  "jp": "ちょっと待ってよ。\n準備するモノがあるんだからさあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0066",
+  "offset": 13681,
+  "ptr": [
+   10976
+  ],
+  "jp": "あ、あったあった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0067",
+  "offset": 13699,
+  "ptr": [
+   10980
+  ],
+  "jp": "それは？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0068",
+  "offset": 13707,
+  "ptr": [
+   10984
+  ],
+  "jp": "@23時代樹の苗木@20だよ。\nこれを地面に植えると100年で育つ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0069",
+  "offset": 13765,
+  "ptr": [
+   10988
+  ],
+  "jp": "100年前に戻ってそいつを里の前に植えれば、\nそこに時代樹があったことになる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0070",
+  "offset": 13839,
+  "ptr": [
+   10992
+  ],
+  "jp": "怪物は里を襲わなかったことになって、\nジーノもみんなも死ななかったことに・・・\nなるんだな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0071",
+  "offset": 13929,
+  "ptr": [
+   10996
+  ],
+  "jp": "そういうこと。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0072",
+  "offset": 13943,
+  "ptr": [
+   11000
+  ],
+  "jp": "はい、キミが持ってて。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0073",
+  "offset": 13965,
+  "ptr": [
+   11004
+  ],
+  "jp": "あ、うん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0074",
+  "offset": 13979,
+  "ptr": [
+   11008
+  ],
+  "jp": "時代樹の苗木を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0075",
+  "offset": 14003,
+  "ptr": [
+   11012
+  ],
+  "jp": "１本の時代樹から苗木はひとつしか取れないんだ。\n折ったりなくしたりしないでね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0076",
+  "offset": 14080,
+  "ptr": [
+   11016
+  ],
+  "jp": "わかった。\n気をつけるよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0077",
+  "offset": 14105,
+  "ptr": [
+   11020
+  ],
+  "jp": "さて、それじゃ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0078",
+  "offset": 14125,
+  "ptr": [
+   11024
+  ],
+  "jp": "100年前だ！\n急ごう!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0079",
+  "offset": 14145,
+  "ptr": [
+   11028
+  ],
+  "jp": "・・・はいはい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0080",
+  "offset": 14161,
+  "ptr": [
+   11032
+  ],
+  "jp": "ずいぶん静かになったな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0081",
+  "offset": 14185,
+  "ptr": [
+   11036
+  ],
+  "jp": "頭領。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0082",
+  "offset": 14191,
+  "ptr": [
+   11040
+  ],
+  "jp": "そうだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0083",
+  "offset": 14201,
+  "ptr": [
+   11044
+  ],
+  "jp": "故郷に戻った人も多いし、\nもう外に出発しちゃった人もいるよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0084",
+  "offset": 14260,
+  "ptr": [
+   11048
+  ],
+  "jp": "おまえたちも行くんだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0085",
+  "offset": 14286,
+  "ptr": [
+   11052
+  ],
+  "jp": "うん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0086",
+  "offset": 14292,
+  "ptr": [
+   11056
+  ],
+  "jp": "行かなかったら何のために戦ったか\nわからなくなる、っていうのもあるけど\nやっぱり行ってみたいんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0087",
+  "offset": 14388,
+  "ptr": [
+   11060
+  ],
+  "jp": "せっかく扉が開いたんだから\n広い世界を見てみたい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0088",
+  "offset": 14437,
+  "ptr": [
+   11064
+  ],
+  "jp": "・・・そうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0089",
+  "offset": 14451,
+  "ptr": [
+   11068
+  ],
+  "jp": "頭領こそ、やっぱり行かないの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0090",
+  "offset": 14481,
+  "ptr": [
+   11072
+  ],
+  "jp": "ああ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0091",
+  "offset": 14487,
+  "ptr": [
+   11076
+  ],
+  "jp": "里には年寄りも多い。\n長旅も、新たな土地の開拓も酷だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0092",
+  "offset": 14540,
+  "ptr": [
+   11080
+  ],
+  "jp": "私は彼等とテルベの里を守るとするさ。\nおまえたちに何か困ったことがあった時、\nいつでも帰って来られるようにな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0093",
+  "offset": 14648,
+  "ptr": [
+   11084
+  ],
+  "jp": "ダメだよ頭領、そんなこと言っちゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0094",
+  "offset": 14682,
+  "ptr": [
+   11088
+  ],
+  "jp": "新しい土地に行ったら\nつらいことがあってもがんばろうって\n決心してるとこなのに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0095",
+  "offset": 14760,
+  "ptr": [
+   11092
+  ],
+  "jp": "それはすまんな！\nははははは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0096",
+  "offset": 14789,
+  "ptr": [
+   11096
+  ],
+  "jp": "お待たせ～～～♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0097",
+  "offset": 14805,
+  "ptr": [
+   11100
+  ],
+  "jp": "いやー、ワーリィ@PLYER@PLYER！\n姉貴の支度が遅くってさー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0098",
+  "offset": 14862,
+  "ptr": [
+   11104
+  ],
+  "jp": "おまえは何も考えてないから\n早かっただけだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0099",
+  "offset": 14907,
+  "ptr": [
+   11108
+  ],
+  "jp": "頭領・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0100",
+  "offset": 14917,
+  "ptr": [
+   11112
+  ],
+  "jp": "長らくお世話になりました・・・\n行って来ます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0101",
+  "offset": 14962,
+  "ptr": [
+   11116
+  ],
+  "jp": "こら、よさんか。\n今生の別れでもあるまいに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0102",
+  "offset": 15005,
+  "ptr": [
+   11120
+  ],
+  "jp": "でも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0103",
+  "offset": 15015,
+  "ptr": [
+   11124
+  ],
+  "jp": "さっきの話ではないがな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0104",
+  "offset": 15039,
+  "ptr": [
+   11128
+  ],
+  "jp": "結界がなくなったからと言って\n出て行くだけの一方通行というわけでもなかろう。\n戻って来るのも自由なはずだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0105",
+  "offset": 15143,
+  "ptr": [
+   11132
+  ],
+  "jp": "たまには顔を見せに帰って来い。\nでないと長生きする張り合いがなくなる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0106",
+  "offset": 15212,
+  "ptr": [
+   11136
+  ],
+  "jp": "・・・はい、頭領！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0107",
+  "offset": 15230,
+  "ptr": [
+   11140
+  ],
+  "jp": "姉貴が一番に言いそうだよなー。\nダルい疲れた帰る、って。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0108",
+  "offset": 15285,
+  "ptr": [
+   11144
+  ],
+  "jp": "うるさい黙れバカ弟。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0109",
+  "offset": 15305,
+  "ptr": [
+   11148
+  ],
+  "jp": "まあまあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0110",
+  "offset": 15319,
+  "ptr": [
+   11152
+  ],
+  "jp": "それじゃ頭領。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0111",
+  "offset": 15333,
+  "ptr": [
+   11156
+  ],
+  "jp": "行って来るよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0112",
+  "offset": 15347,
+  "ptr": [
+   11160
+  ],
+  "jp": "start event!!\nダミー580!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0113",
+  "offset": 15372,
+  "ptr": [
+   11164
+  ],
+  "jp": "start event!!\nダミー581!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0114",
+  "offset": 15397,
+  "ptr": [
+   11168
+  ],
+  "jp": "start event!!\nダミー582!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0115",
+  "offset": 15422,
+  "ptr": [
+   11172
+  ],
+  "jp": "start event!!\nダミー583!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0116",
+  "offset": 15447,
+  "ptr": [
+   11176
+  ],
+  "jp": "start event!!\nダミー584!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0117",
+  "offset": 15472,
+  "ptr": [
+   11180
+  ],
+  "jp": "start event!!\nダミー585!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0118",
+  "offset": 15497,
+  "ptr": [
+   11184
+  ],
+  "jp": "start event!!\nダミー586!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0119",
+  "offset": 15522,
+  "ptr": [
+   11188
+  ],
+  "jp": "start event!!\nダミー587!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0120",
+  "offset": 15547,
+  "ptr": [
+   11192
+  ],
+  "jp": "start event!!\nダミー588!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s75_0121",
+  "offset": 15572,
+  "ptr": [
+   11196
+  ],
+  "jp": "start event!!\nダミー589!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

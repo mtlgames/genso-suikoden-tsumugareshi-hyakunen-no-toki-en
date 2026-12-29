@@ -1,0 +1,1666 @@
+[
+ {
+  "id": "s14_0000",
+  "offset": 24148,
+  "ptr": [
+   23632
+  ],
+  "jp": "里に戻るんだろ？\n里は@21旗@20の立ってるところだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0001",
+  "offset": 24199,
+  "ptr": [
+   23636
+  ],
+  "jp": "ここから移動する事はできません",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0002",
+  "offset": 24229,
+  "ptr": [
+   23640
+  ],
+  "jp": "現在ここに移動する事はできません",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0003",
+  "offset": 24261,
+  "ptr": [
+   23644
+  ],
+  "jp": "里を見に行くんじゃないのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0004",
+  "offset": 24289,
+  "ptr": [
+   23648
+  ],
+  "jp": "やっと出て来たか。\nそれじゃ、行くぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0005",
+  "offset": 24326,
+  "ptr": [
+   23652
+  ],
+  "jp": "用事はすんだかねっ!?\nではオロスク山の洞窟へ行くとしようっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0006",
+  "offset": 24385,
+  "ptr": [
+   23656
+  ],
+  "jp": "ああ、ここまででいいよ。\nあとは自分で行けるから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0007",
+  "offset": 24434,
+  "ptr": [
+   23660
+  ],
+  "jp": "ホントに？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0008",
+  "offset": 24444,
+  "ptr": [
+   23664
+  ],
+  "jp": "ああ、うん。\nそれより、村のこと、頼む。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0009",
+  "offset": 24483,
+  "ptr": [
+   23668
+  ],
+  "jp": "はい。\nできるだけのことはやってみます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0010",
+  "offset": 24522,
+  "ptr": [
+   23672
+  ],
+  "jp": "うん、ありがとう。\nそれじゃ、俺は行くよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0011",
+  "offset": 24563,
+  "ptr": [
+   23676
+  ],
+  "jp": "覇気のない人に見えましたけど\nちゃんといろいろ考えてるんですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0012",
+  "offset": 24626,
+  "ptr": [
+   23680
+  ],
+  "jp": "村のことやメアメイさんのことも。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0013",
+  "offset": 24658,
+  "ptr": [
+   23684
+  ],
+  "jp": "気持ちを表に出すのが\n苦手なだけじゃないのかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0014",
+  "offset": 24705,
+  "ptr": [
+   23688
+  ],
+  "jp": "さて、こっちも行くか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0015",
+  "offset": 24727,
+  "ptr": [
+   23692
+  ],
+  "jp": "うん。\nオロスク山の洞窟、だね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0016",
+  "offset": 24758,
+  "ptr": [
+   23696
+  ],
+  "jp": "さて、また誰かに\n時代樹を植えてもらわなきゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0017",
+  "offset": 24803,
+  "ptr": [
+   23700
+  ],
+  "jp": "いいのかな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0018",
+  "offset": 24819,
+  "ptr": [
+   23704
+  ],
+  "jp": "仕方ないだろ。\nあそこで言い合っても説得できそうになかったし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0019",
+  "offset": 24880,
+  "ptr": [
+   23708
+  ],
+  "jp": "そう言やおまえら、なんであの小娘に\n自分のこと言わなかったんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0020",
+  "offset": 24943,
+  "ptr": [
+   23712
+  ],
+  "jp": "ぼくは親をアイオニアに殺されたし、\nイリアはマルティリオンの生き残りだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0021",
+  "offset": 25014,
+  "ptr": [
+   23716
+  ],
+  "jp": "それでも朱キ斧と戦ってるんだから\n君も協力するべきだ・・・って？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0022",
+  "offset": 25077,
+  "ptr": [
+   23720
+  ],
+  "jp": "それは卑怯だよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0023",
+  "offset": 25093,
+  "ptr": [
+   23724
+  ],
+  "jp": "同感です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0024",
+  "offset": 25103,
+  "ptr": [
+   23728
+  ],
+  "jp": "わたしが彼女の立場だったら\n心の底から軽蔑しちゃいますね@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0025",
+  "offset": 25161,
+  "ptr": [
+   23732
+  ],
+  "jp": "なるほどな。\nおまえららしいぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0026",
+  "offset": 25192,
+  "ptr": [
+   23736
+  ],
+  "jp": "さすが、ハガル先生のもとで\n修行を積んだだけのことはあるっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0027",
+  "offset": 25251,
+  "ptr": [
+   23740
+  ],
+  "jp": "えらいえらいー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0028",
+  "offset": 25267,
+  "ptr": [
+   23744
+  ],
+  "jp": "そんなたいそうなことじゃないよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0029",
+  "offset": 25299,
+  "ptr": [
+   23748
+  ],
+  "jp": "で、どうする？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0030",
+  "offset": 25313,
+  "ptr": [
+   23752
+  ],
+  "jp": "そうだね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0031",
+  "offset": 25327,
+  "ptr": [
+   23756
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0032",
+  "offset": 25341,
+  "ptr": [
+   23760
+  ],
+  "jp": "◆ミュラの考えで行こう。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0033",
+  "offset": 25365,
+  "ptr": [
+   23764
+  ],
+  "jp": "◆他に手はないかな。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0034",
+  "offset": 25385,
+  "ptr": [
+   23768
+  ],
+  "jp": "よし、決まりだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0035",
+  "offset": 25401,
+  "ptr": [
+   23772
+  ],
+  "jp": "まあ、ヒオニ山をスミからスミまで\n捜し尽くしたってわけじゃねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0036",
+  "offset": 25464,
+  "ptr": [
+   23776
+  ],
+  "jp": "あんな小娘のネタなんぞなくても\n普通に捜し続けてりゃ朱キ斧の手がかりくらい\n見つかるかもしれねえぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0037",
+  "offset": 25562,
+  "ptr": [
+   23780
+  ],
+  "jp": "けど、闇雲に山じゅう捜し回ってたら\n時間がかかりすぎるだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0038",
+  "offset": 25621,
+  "ptr": [
+   23784
+  ],
+  "jp": "それに、リュセリさんに恩を売っておくのは\n悪くないと思いますよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0039",
+  "offset": 25684,
+  "ptr": [
+   23788
+  ],
+  "jp": "彼女、なかなかの腕前みたいですから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0040",
+  "offset": 25720,
+  "ptr": [
+   23792
+  ],
+  "jp": "・・・そいつは俺も同感だが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0041",
+  "offset": 25748,
+  "ptr": [
+   23796
+  ],
+  "jp": "やっぱり、\n時代樹の手で行くしかないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0042",
+  "offset": 25787,
+  "ptr": [
+   23800
+  ],
+  "jp": "では、誰に時代樹を頼むかねっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0043",
+  "offset": 25817,
+  "ptr": [
+   23804
+  ],
+  "jp": "近いところならば\nバダムハタン殿かヨフール殿かと思うが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0044",
+  "offset": 25872,
+  "ptr": [
+   23808
+  ],
+  "jp": "ウロコの人がいいなー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0045",
+  "offset": 25894,
+  "ptr": [
+   23812
+  ],
+  "jp": "ですよねえ@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0046",
+  "offset": 25907,
+  "ptr": [
+   23816
+  ],
+  "jp": "どっちにしてもワイバーンの巣だね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0047",
+  "offset": 25941,
+  "ptr": [
+   23820
+  ],
+  "jp": "あ、でも苗木がないな。\n取ってから行かないとムダ足になる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0048",
+  "offset": 25998,
+  "ptr": [
+   23824
+  ],
+  "jp": "ふーーーっ、ここまで来りゃもう安心ってもんです！\nありがとうございました！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0049",
+  "offset": 26071,
+  "ptr": [
+   23828
+  ],
+  "jp": "いえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0050",
+  "offset": 26077,
+  "ptr": [
+   23832
+  ],
+  "jp": "そんじゃ、あっしはこれで。\n兄さんがたの砦に行ってますんで。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0051",
+  "offset": 26136,
+  "ptr": [
+   23836
+  ],
+  "jp": "・・・は？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0052",
+  "offset": 26146,
+  "ptr": [
+   23840
+  ],
+  "jp": "あ、もちろん居候しようってんじゃねえですよ？\nちゃんと働かしてもらいますんで。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0053",
+  "offset": 26223,
+  "ptr": [
+   23844
+  ],
+  "jp": "でも、うちには・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0054",
+  "offset": 26243,
+  "ptr": [
+   23848
+  ],
+  "jp": "呪術師がいねえから呪石職人もいらねえと！\nいま、そう言おうとしましたね!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0055",
+  "offset": 26314,
+  "ptr": [
+   23852
+  ],
+  "jp": "いえ、そういうわけじゃ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0056",
+  "offset": 26342,
+  "ptr": [
+   23856
+  ],
+  "jp": "ひ、ひでえ・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0057",
+  "offset": 26360,
+  "ptr": [
+   23860
+  ],
+  "jp": "やっと構えた工房を\nあんなバケモノ鳥に追い出されて、\n他に行くとこもねえってのに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0058",
+  "offset": 26444,
+  "ptr": [
+   23864
+  ],
+  "jp": "このままじゃあっしは\nひとり寂しく野垂れ死ぬしか・・・\nよよよよよよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0059",
+  "offset": 26516,
+  "ptr": [
+   23868
+  ],
+  "jp": "わかりましたわかりました。\nうちに来て下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0060",
+  "offset": 26561,
+  "ptr": [
+   23872
+  ],
+  "jp": "えーーーっ、いいんですか!?\nすいませんねえ、無理強いしたみたいで！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0061",
+  "offset": 26626,
+  "ptr": [
+   23876
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0062",
+  "offset": 26644,
+  "ptr": [
+   23880
+  ],
+  "jp": "そんじゃ、お先に失礼します！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0063",
+  "offset": 26672,
+  "ptr": [
+   23884
+  ],
+  "jp": "『ウッツェ』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0064",
+  "offset": 26700,
+  "ptr": [
+   23888
+  ],
+  "jp": "これより飛行テラスファルマを攻撃します。\n本当に準備はいいですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0065",
+  "offset": 26765,
+  "ptr": [
+   23892
+  ],
+  "jp": "◆いや、まだ。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0066",
+  "offset": 26779,
+  "ptr": [
+   23896
+  ],
+  "jp": "◆大丈夫。行こう！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0067",
+  "offset": 26797,
+  "ptr": [
+   23900
+  ],
+  "jp": "わかりました。\nもう少し準備が必要ですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0068",
+  "offset": 26838,
+  "ptr": [
+   23904
+  ],
+  "jp": "わかりました。\nでは、行きましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0069",
+  "offset": 26873,
+  "ptr": [
+   23908
+  ],
+  "jp": "おお、来たのう！\n救い主さま！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0070",
+  "offset": 26902,
+  "ptr": [
+   23912
+  ],
+  "jp": "モーディさん!?\n村の人たちはどうしたんです!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0071",
+  "offset": 26945,
+  "ptr": [
+   23916
+  ],
+  "jp": "心配せんでもちゃんと避難させたわい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0072",
+  "offset": 26981,
+  "ptr": [
+   23920
+  ],
+  "jp": "それより、さっき村を\nバケモノどもが通って行ったじゃろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0073",
+  "offset": 27036,
+  "ptr": [
+   23924
+  ],
+  "jp": "あんたの言うたとおりに\n村のもんを逃がしておかんかったら\nえらいことになっとった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0074",
+  "offset": 27116,
+  "ptr": [
+   23928
+  ],
+  "jp": "あんたはやっぱり村の救い主さまじゃ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0075",
+  "offset": 27152,
+  "ptr": [
+   23932
+  ],
+  "jp": "いえ、そんな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0076",
+  "offset": 27170,
+  "ptr": [
+   23936
+  ],
+  "jp": "それでな、こうも世話になりっぱなしでは\nこっちも申しわけないんでな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0077",
+  "offset": 27237,
+  "ptr": [
+   23940
+  ],
+  "jp": "今度はわしがあんたらの手伝いを\nしようと思うて戻って来たんじゃ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0078",
+  "offset": 27300,
+  "ptr": [
+   23944
+  ],
+  "jp": "え!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0079",
+  "offset": 27304,
+  "ptr": [
+   23948
+  ],
+  "jp": "なんじゃ!?\n年寄りは足手まといじゃとでも言うんかっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0080",
+  "offset": 27355,
+  "ptr": [
+   23952
+  ],
+  "jp": "確かに腕っぷしが強い方ではないが、\nわしは薬使いじゃ！\n薬の扱いなら若いもんに負けやせんぞっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0081",
+  "offset": 27447,
+  "ptr": [
+   23956
+  ],
+  "jp": "わ、わかりました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0082",
+  "offset": 27465,
+  "ptr": [
+   23960
+  ],
+  "jp": "よろしくお願いします、モーディさん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0083",
+  "offset": 27501,
+  "ptr": [
+   23964
+  ],
+  "jp": "誰がモーじいさんじゃっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0084",
+  "offset": 27525,
+  "ptr": [
+   23968
+  ],
+  "jp": "・・・言ってませんから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0085",
+  "offset": 27549,
+  "ptr": [
+   23972
+  ],
+  "jp": "わしも言うてみただけじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0086",
+  "offset": 27575,
+  "ptr": [
+   23976
+  ],
+  "jp": "よろしく頼むぞ！\n救い主さまよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0087",
+  "offset": 27606,
+  "ptr": [
+   23980
+  ],
+  "jp": "『モーディ』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0088",
+  "offset": 27634,
+  "ptr": [
+   23984
+  ],
+  "jp": "@PLYER@PLYER。\n今後の方針を確認したいのですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0089",
+  "offset": 27681,
+  "ptr": [
+   23988
+  ],
+  "jp": "もちろん、朱キ斧を追うよ。\n@MYGROUP@MYGROUPの目的は他にないだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0090",
+  "offset": 27748,
+  "ptr": [
+   23992
+  ],
+  "jp": "了解です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0091",
+  "offset": 27758,
+  "ptr": [
+   23996
+  ],
+  "jp": "朱キ斧の主力は第３枝団を殲滅した後、\nその戦力を半減させながらも\n南のアイオニア領@22アピロ砂漠@20へ侵攻しました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0092",
+  "offset": 27870,
+  "ptr": [
+   24000
+  ],
+  "jp": "我々も@22アピロ丘陵@20へ向かいましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0093",
+  "offset": 27910,
+  "ptr": [
+   24004
+  ],
+  "jp": "そこに行ったら\nザヴィドさんが捕まっちゃいますよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0094",
+  "offset": 27959,
+  "ptr": [
+   24008
+  ],
+  "jp": "早く@MYHOMENM@MYHOMENMに戻らないと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0095",
+  "offset": 27999,
+  "ptr": [
+   24012
+  ],
+  "jp": "@PLYER@PLYER。\nひとつ問題があります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0096",
+  "offset": 28036,
+  "ptr": [
+   24016
+  ],
+  "jp": "またか！\n貴様はいつもそれだな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0097",
+  "offset": 28067,
+  "ptr": [
+   24020
+  ],
+  "jp": "問題って？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0098",
+  "offset": 28077,
+  "ptr": [
+   24024
+  ],
+  "jp": "トルギアの城・・・\nいえ、浮城です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0099",
+  "offset": 28112,
+  "ptr": [
+   24028
+  ],
+  "jp": "ああ！\nシュラートの橋を壊した・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0100",
+  "offset": 28147,
+  "ptr": [
+   24032
+  ],
+  "jp": "あの動く城か！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0101",
+  "offset": 28161,
+  "ptr": [
+   24036
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0102",
+  "offset": 28167,
+  "ptr": [
+   24040
+  ],
+  "jp": "第１枝団が@MYHOMENM@MYHOMENMを攻めに来るとしたら\nあの浮城を使うはずです。\n今の我々の力ではあれに対抗できません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0103",
+  "offset": 28279,
+  "ptr": [
+   24044
+  ],
+  "jp": "せめて船でもないと・・・か。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0104",
+  "offset": 28307,
+  "ptr": [
+   24048
+  ],
+  "jp": "ザヴィド、朱キ斧が使ってた船は？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0105",
+  "offset": 28339,
+  "ptr": [
+   24052
+  ],
+  "jp": "川を渡れるだけの小舟だ。\n浮城に張り合えるようなモノではない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0106",
+  "offset": 28400,
+  "ptr": [
+   24056
+  ],
+  "jp": "そうか・・・\nでも、他に船なんて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0107",
+  "offset": 28437,
+  "ptr": [
+   24060
+  ],
+  "jp": "200年前なら、まだ船が残っていたのでは。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0108",
+  "offset": 28476,
+  "ptr": [
+   24064
+  ],
+  "jp": "200年前だと!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0109",
+  "offset": 28489,
+  "ptr": [
+   24068
+  ],
+  "jp": "確かに・・・あるかもしれない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0110",
+  "offset": 28519,
+  "ptr": [
+   24072
+  ],
+  "jp": "待て、200年前に船があったとして\nそれをどうしようと言うのだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0111",
+  "offset": 28579,
+  "ptr": [
+   24076
+  ],
+  "jp": "過去のモノを現在に持って来ることは\nできないのではないのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0112",
+  "offset": 28638,
+  "ptr": [
+   24080
+  ],
+  "jp": "その船が200年後にも\n残るようにすればいい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0113",
+  "offset": 28680,
+  "ptr": [
+   24084
+  ],
+  "jp": "なに!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0114",
+  "offset": 28686,
+  "ptr": [
+   24088
+  ],
+  "jp": "同じ船である必要はありません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0115",
+  "offset": 28716,
+  "ptr": [
+   24092
+  ],
+  "jp": "当時の船大工を説得して、\n弟子の代、孫弟子の代、その次の代と\n船を造り続けるよう頼んでもいい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0116",
+  "offset": 28808,
+  "ptr": [
+   24096
+  ],
+  "jp": "要はこの時代に使える船が存在するよう\n歴史を変えればいいのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0117",
+  "offset": 28871,
+  "ptr": [
+   24100
+  ],
+  "jp": "・・・そううまく行くのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0118",
+  "offset": 28897,
+  "ptr": [
+   24104
+  ],
+  "jp": "わからないけど、\n何もしないよりはいいよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0119",
+  "offset": 28938,
+  "ptr": [
+   24108
+  ],
+  "jp": "確か200年前のゼフテロス砦には\nアストリッド殿下らの他に職人たちもいました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0120",
+  "offset": 29012,
+  "ptr": [
+   24112
+  ],
+  "jp": "彼等にも聞いてみましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0121",
+  "offset": 29038,
+  "ptr": [
+   24116
+  ],
+  "jp": "わかった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0122",
+  "offset": 29048,
+  "ptr": [
+   24120
+  ],
+  "jp": "使うかどうかわからないけど、\n時代樹の苗木は持って行った方がいいな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0123",
+  "offset": 29115,
+  "ptr": [
+   24124
+  ],
+  "jp": "手持ちがないから\nどこかで取って来ないと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0124",
+  "offset": 29160,
+  "ptr": [
+   24128
+  ],
+  "jp": "また光葉騎士団に捕まります。\nそこは避けましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0125",
+  "offset": 29209,
+  "ptr": [
+   24132
+  ],
+  "jp": "ここには近づかない方がよさそうだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0126",
+  "offset": 29247,
+  "ptr": [
+   24136
+  ],
+  "jp": "start event!!\nダミー8!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s14_0127",
+  "offset": 29270,
+  "ptr": [
+   24140
+  ],
+  "jp": "start event!!\nダミー9!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

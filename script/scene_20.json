@@ -1,0 +1,2160 @@
+[
+ {
+  "id": "s20_0000",
+  "offset": 13264,
+  "ptr": [
+   12596
+  ],
+  "jp": "うわ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0001",
+  "offset": 13274,
+  "ptr": [
+   12600
+  ],
+  "jp": "木の上に家がある・・・\nいや、木が家になってる？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0002",
+  "offset": 13321,
+  "ptr": [
+   12604
+  ],
+  "jp": "これがフェザートライブの町なんだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0003",
+  "offset": 13357,
+  "ptr": [
+   12608
+  ],
+  "jp": "う、うん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0004",
+  "offset": 13367,
+  "ptr": [
+   12612
+  ],
+  "jp": "ひぃっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0005",
+  "offset": 13375,
+  "ptr": [
+   12616
+  ],
+  "jp": "これは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0006",
+  "offset": 13383,
+  "ptr": [
+   12620
+  ],
+  "jp": "例のテラスファルマの声ですね。\nこの真上を飛んでいるようです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0007",
+  "offset": 13444,
+  "ptr": [
+   12624
+  ],
+  "jp": "アイオニア軍が倒してくれれば\n幸いと考えていましたが\nやはり無理でしたか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0008",
+  "offset": 13516,
+  "ptr": [
+   12628
+  ],
+  "jp": "ま、またあのバケモノの声だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0009",
+  "offset": 13544,
+  "ptr": [
+   12632
+  ],
+  "jp": "こ、こわいよーーーっ！\n助けてーーーっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0010",
+  "offset": 13583,
+  "ptr": [
+   12636
+  ],
+  "jp": "み、みんな！\n落ち着きなさい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0011",
+  "offset": 13612,
+  "ptr": [
+   12640
+  ],
+  "jp": "あの怪物は大きすぎて森の中には\n入って来ないと何度も言っただろう！\nここにいれば安全だから！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0012",
+  "offset": 13702,
+  "ptr": [
+   12644
+  ],
+  "jp": "だって声がするんだものーーーっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0013",
+  "offset": 13734,
+  "ptr": [
+   12648
+  ],
+  "jp": "ええい、声だけで恐れおののくとは軟弱な！\n恥ずかしいとは思わんのかっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0014",
+  "offset": 13803,
+  "ptr": [
+   12652
+  ],
+  "jp": "だって怖いんだものーーーっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0015",
+  "offset": 13831,
+  "ptr": [
+   12656
+  ],
+  "jp": "あんな声ずっと聞かされてたら\n頭がおかしくなっちゃうよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0016",
+  "offset": 13886,
+  "ptr": [
+   12660
+  ],
+  "jp": "はあ・・・困ったなあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0017",
+  "offset": 13912,
+  "ptr": [
+   12664
+  ],
+  "jp": "アイオニアの兵隊は暴れるわ\n怪物は飛び回るわ・・・\nどうしたものか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0018",
+  "offset": 13982,
+  "ptr": [
+   12668
+  ],
+  "jp": "どうしたもこうしたもあるか！\n戦って倒すほかあるまい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0019",
+  "offset": 14035,
+  "ptr": [
+   12672
+  ],
+  "jp": "それができればとっくにやっているよ・・・\nはあ・・・困ったなあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0020",
+  "offset": 14102,
+  "ptr": [
+   12676
+  ],
+  "jp": "やはりお困りのようですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0021",
+  "offset": 14128,
+  "ptr": [
+   12680
+  ],
+  "jp": "い、今のが族長と弟さんだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0022",
+  "offset": 14156,
+  "ptr": [
+   12684
+  ],
+  "jp": "そうか・・・\n会わせてもらえるかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0023",
+  "offset": 14191,
+  "ptr": [
+   12688
+  ],
+  "jp": "う、うん。\nついて来て。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0024",
+  "offset": 14214,
+  "ptr": [
+   12692
+  ],
+  "jp": "あ、あれ？\n族長に会うんじゃないの・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0025",
+  "offset": 14255,
+  "ptr": [
+   12696
+  ],
+  "jp": "あ、いきなりみんなで行くと驚かせちゃうから、\n先にぼくが話をして来るね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0026",
+  "offset": 14326,
+  "ptr": [
+   12700
+  ],
+  "jp": "うん。\n頼むよ、オゥヤー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0027",
+  "offset": 14351,
+  "ptr": [
+   12704
+  ],
+  "jp": "一族の者がお世話になったそうで、\nありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0028",
+  "offset": 14406,
+  "ptr": [
+   12708
+  ],
+  "jp": "申し遅れましたが\n私は@21グワイニー@20と申します。\n一族を束ねる役目を負っております。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0029",
+  "offset": 14490,
+  "ptr": [
+   12712
+  ],
+  "jp": "こちらは私の弟で・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0030",
+  "offset": 14512,
+  "ptr": [
+   12716
+  ],
+  "jp": "呪術師の@21ブートゥルーガ@20である！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0031",
+  "offset": 14548,
+  "ptr": [
+   12720
+  ],
+  "jp": "呪術師？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0032",
+  "offset": 14556,
+  "ptr": [
+   12724
+  ],
+  "jp": "フェザートライブにはまだ呪術師がいるんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0033",
+  "offset": 14598,
+  "ptr": [
+   12728
+  ],
+  "jp": "100年ほど前、あるフェザートライブが\n人間の呪術師から学んだと聞いています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0034",
+  "offset": 14672,
+  "ptr": [
+   12732
+  ],
+  "jp": "以後、人間は呪術を廃れさせてしまったが\nフェザートライブは代々受け継いで来た、と。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0035",
+  "offset": 14753,
+  "ptr": [
+   12736
+  ],
+  "jp": "おお、よくご存知だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0036",
+  "offset": 14773,
+  "ptr": [
+   12740
+  ],
+  "jp": "ホントにね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0037",
+  "offset": 14785,
+  "ptr": [
+   12744
+  ],
+  "jp": "ところで、私どもに何か御用がおありと\nオゥヤーから聞いておりますが・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0038",
+  "offset": 14858,
+  "ptr": [
+   12748
+  ],
+  "jp": "はい。\n空を飛んでいる怪物のことなのですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0039",
+  "offset": 14901,
+  "ptr": [
+   12752
+  ],
+  "jp": "フェザートライブの皆さんも\nあれには難儀しているようですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0040",
+  "offset": 14960,
+  "ptr": [
+   12756
+  ],
+  "jp": "はあ・・・まったくその通りです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0041",
+  "offset": 14992,
+  "ptr": [
+   12760
+  ],
+  "jp": "ここには来ないから気にするなと言い聞かせても\nみなすっかり怯えてしまって・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0042",
+  "offset": 15069,
+  "ptr": [
+   12764
+  ],
+  "jp": "グワイニーさん。\nぼくたちはあれを倒すつもりです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0043",
+  "offset": 15118,
+  "ptr": [
+   12768
+  ],
+  "jp": "力を貸してもらえませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0044",
+  "offset": 15144,
+  "ptr": [
+   12772
+  ],
+  "jp": "な、なんですと!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0045",
+  "offset": 15160,
+  "ptr": [
+   12776
+  ],
+  "jp": "おお、それは良い！\n俺もそうしたいと考えておったのだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0046",
+  "offset": 15213,
+  "ptr": [
+   12780
+  ],
+  "jp": "あ、いや、しかし・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0047",
+  "offset": 15235,
+  "ptr": [
+   12784
+  ],
+  "jp": "兄者！　何を迷うことがあるっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0048",
+  "offset": 15265,
+  "ptr": [
+   12788
+  ],
+  "jp": "この方々は野獣の如きアイオニア兵をも\nたやすく退けた強者！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0049",
+  "offset": 15322,
+  "ptr": [
+   12792
+  ],
+  "jp": "それほどの戦士がかの怪物めを討ち果たそうと\n申し出てくれておるのだ！\n願ったりかなったりではないか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0050",
+  "offset": 15420,
+  "ptr": [
+   12796
+  ],
+  "jp": "無理を言うな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0051",
+  "offset": 15438,
+  "ptr": [
+   12800
+  ],
+  "jp": "フェザートライブが戦いに向いていないことは\nおまえだってよく知っているだろうに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0052",
+  "offset": 15521,
+  "ptr": [
+   12804
+  ],
+  "jp": "ええい、我が兄ながら何と腑抜けたことを！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0053",
+  "offset": 15561,
+  "ptr": [
+   12808
+  ],
+  "jp": "兄者が決断せぬと言うなら、\n俺ひとりでもこの方々と行くぞっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0054",
+  "offset": 15620,
+  "ptr": [
+   12812
+  ],
+  "jp": "おまえはまたそういう短慮を・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0055",
+  "offset": 15652,
+  "ptr": [
+   12816
+  ],
+  "jp": "だいたい、おまえが使う呪石は全部\n私が作ってるじゃないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0056",
+  "offset": 15709,
+  "ptr": [
+   12820
+  ],
+  "jp": "おまえひとりで行っても\n呪石がなくて何もできないだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0057",
+  "offset": 15764,
+  "ptr": [
+   12824
+  ],
+  "jp": "ああ、それならばご心配なく。\n@MYGROUP@MYGROUPにも呪石職人はおります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0058",
+  "offset": 15833,
+  "ptr": [
+   12828
+  ],
+  "jp": "まことか!?\nそれはありがたい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0059",
+  "offset": 15862,
+  "ptr": [
+   12832
+  ],
+  "jp": "あ、いや、ま、待て待て・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0060",
+  "offset": 15890,
+  "ptr": [
+   12836
+  ],
+  "jp": "ぼ、ぼくも手伝うよっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0061",
+  "offset": 15912,
+  "ptr": [
+   12840
+  ],
+  "jp": "オゥヤー!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0062",
+  "offset": 15922,
+  "ptr": [
+   12844
+  ],
+  "jp": "ぼくは矢を作ることしかできないけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0063",
+  "offset": 15962,
+  "ptr": [
+   12848
+  ],
+  "jp": "あ、アイオニアの兵隊から\n助けてもらったお礼がしたいんだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0064",
+  "offset": 16023,
+  "ptr": [
+   12852
+  ],
+  "jp": "おお、よくぞ言った！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0065",
+  "offset": 16043,
+  "ptr": [
+   12856
+  ],
+  "jp": "ああ・・・オゥヤーまで・・・\nまったく、困ったなあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0066",
+  "offset": 16098,
+  "ptr": [
+   12860
+  ],
+  "jp": "グワイニーさん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0067",
+  "offset": 16114,
+  "ptr": [
+   12864
+  ],
+  "jp": "す、少し、考えさせてもらえませんか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0068",
+  "offset": 16154,
+  "ptr": [
+   12868
+  ],
+  "jp": "このふたりはともかく、\n他の者たちにあの怪物と戦えと\n私の口から命じるのは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0069",
+  "offset": 16232,
+  "ptr": [
+   12872
+  ],
+  "jp": "ああ、もう良い！\n兄者が考えるのを待っておっては年が明けるわ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0070",
+  "offset": 16293,
+  "ptr": [
+   12876
+  ],
+  "jp": "我等だけでやろうではないか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0071",
+  "offset": 16321,
+  "ptr": [
+   12880
+  ],
+  "jp": "え・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0072",
+  "offset": 16331,
+  "ptr": [
+   12884
+  ],
+  "jp": "俺とオゥヤーが勝手に\n@MYGROUP@MYGROUPに協力するのだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0073",
+  "offset": 16384,
+  "ptr": [
+   12888
+  ],
+  "jp": "兄者！\nそれなら文句はあるまい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0074",
+  "offset": 16415,
+  "ptr": [
+   12892
+  ],
+  "jp": "う、うむ・・・ま、まあ・・・\nどうせ止めても聞かないだろうし・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0075",
+  "offset": 16480,
+  "ptr": [
+   12896
+  ],
+  "jp": "よし、決まりだ！\n@MYGROUP@MYGROUPの方々、よろしく頼む！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0076",
+  "offset": 16535,
+  "ptr": [
+   12900
+  ],
+  "jp": "よ、よろしく・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0077",
+  "offset": 16553,
+  "ptr": [
+   12904
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0078",
+  "offset": 16571,
+  "ptr": [
+   12908
+  ],
+  "jp": "◆こちらこそよろしく！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0079",
+  "offset": 16593,
+  "ptr": [
+   12912
+  ],
+  "jp": "◆本当にいいのかな…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0080",
+  "offset": 16613,
+  "ptr": [
+   12916
+  ],
+  "jp": "いいのだ！\n兄者の優柔不断はいつものことよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0081",
+  "offset": 16656,
+  "ptr": [
+   12920
+  ],
+  "jp": "それも一族の安全を思えばこその慎重さ。\nゆえに俺は兄者を族長として尊敬している。\nだが、即断即決を要する時もある！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0082",
+  "offset": 16768,
+  "ptr": [
+   12924
+  ],
+  "jp": "ぼ、ぼくも族長のこと好きだから\n困らせたくないけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0083",
+  "offset": 16823,
+  "ptr": [
+   12928
+  ],
+  "jp": "この人たちと・・・\n一族のみんなの役に立ちたいんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0084",
+  "offset": 16874,
+  "ptr": [
+   12932
+  ],
+  "jp": "おまえたち・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0085",
+  "offset": 16890,
+  "ptr": [
+   12936
+  ],
+  "jp": "それでは、ブートゥルーガさんと\nオゥヤーさんをお借りします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0086",
+  "offset": 16949,
+  "ptr": [
+   12940
+  ],
+  "jp": "あ、ああ・・・はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0087",
+  "offset": 16969,
+  "ptr": [
+   12944
+  ],
+  "jp": "一族あげてご協力できず申しわけないが\nふたりのこと、よろしくお願いします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0088",
+  "offset": 17042,
+  "ptr": [
+   12948
+  ],
+  "jp": "はい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0089",
+  "offset": 17048,
+  "ptr": [
+   12952
+  ],
+  "jp": "『オゥヤー』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0090",
+  "offset": 17076,
+  "ptr": [
+   12956
+  ],
+  "jp": "『ブートゥルーガ』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0091",
+  "offset": 17110,
+  "ptr": [
+   12960
+  ],
+  "jp": "では@PLYER@PLYER、準備を進めましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0092",
+  "offset": 17148,
+  "ptr": [
+   12964
+  ],
+  "jp": "蛇蝎の呪石を２０個手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0093",
+  "offset": 17176,
+  "ptr": [
+   12968
+  ],
+  "jp": "今、例のテラスファルマは\n西の@22トルマリー@20の上空を飛んでいます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0094",
+  "offset": 17243,
+  "ptr": [
+   12972
+  ],
+  "jp": "第３枝団はさらに西まで進出、\n朱キ斧の本隊が潜んでいるのも\nおそらくその近辺でしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0095",
+  "offset": 17327,
+  "ptr": [
+   12976
+  ],
+  "jp": "あのテラスファルマを倒さない限り、\n我々は朱キ斧に近づくことさえできません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0096",
+  "offset": 17402,
+  "ptr": [
+   12980
+  ],
+  "jp": "準備が調いしだい、\nトルマリーに出撃しましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0097",
+  "offset": 17449,
+  "ptr": [
+   12984
+  ],
+  "jp": "おや、人間さん！\nあんたたちがあの怪物、退治してくれるんだって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0098",
+  "offset": 17512,
+  "ptr": [
+   12988
+  ],
+  "jp": "すまないねえ・・・俺ら、腰抜けばっかりでさあ。\nホントは自分らで何とかしなきゃって思うんだけど\nあの声聞いただけで足がすくんじゃってねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0099",
+  "offset": 17652,
+  "ptr": [
+   12992
+  ],
+  "jp": "100年前は、俺らの中にも人間さんと一緒に\n100年目の怪物と戦った戦士が\nいたって話なんだけどさ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0100",
+  "offset": 17744,
+  "ptr": [
+   12996
+  ],
+  "jp": "スゴイ狩人で、スゴイ技を持ってたらしいんだけど\nどういう技だったのか\nぜんぜん伝わってないんだよなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0101",
+  "offset": 17844,
+  "ptr": [
+   13000
+  ],
+  "jp": "その技がありゃ、怪物に立ち向かおうってヤツが\nブートゥルーガさんとオゥヤー以外にも\nいたかもしんないのに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0102",
+  "offset": 17952,
+  "ptr": [
+   13004
+  ],
+  "jp": "・・・って、ないものねだりしたって\nしょうがないよな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0103",
+  "offset": 18005,
+  "ptr": [
+   13008
+  ],
+  "jp": "一緒に戦えない代わりに\nウチの品物、安くしとくからさ！\n何でも買ってっておくれよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0104",
+  "offset": 18085,
+  "ptr": [
+   13012
+  ],
+  "jp": "やあ、人間さんたち！\nあの空飛ぶ怪物、退治してくれてありがとう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0105",
+  "offset": 18148,
+  "ptr": [
+   13016
+  ],
+  "jp": "すまないねえ・・・俺ら、腰抜けばっかりでさあ。\nホントは自分らで何とかしなきゃって思ったんだけど\nあの声聞いただけで足がすくんじゃってねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0106",
+  "offset": 18290,
+  "ptr": [
+   13020
+  ],
+  "jp": "・・・って、今さらないものねだりしたって\nしょうがないよな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0107",
+  "offset": 18349,
+  "ptr": [
+   13024
+  ],
+  "jp": "お礼にウチの品物、安くしとくからさ！\n何でも買ってっておくれよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0108",
+  "offset": 18412,
+  "ptr": [
+   13028
+  ],
+  "jp": "やあ、人間さんたち！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0109",
+  "offset": 18432,
+  "ptr": [
+   13032
+  ],
+  "jp": "グワイニーさんもそっちで一緒に\n戦うことになったんだって？\nウチの族長、よろしく頼むよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0110",
+  "offset": 18518,
+  "ptr": [
+   13036
+  ],
+  "jp": "でも、なんか今さらで悪いねえ・・・\nもっと早く手伝わなきゃいけなかったんだけど\n俺らどうしても、そういうの苦手だからさあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0111",
+  "offset": 18638,
+  "ptr": [
+   13040
+  ],
+  "jp": "100年前は、俺らの中にも人間さんと一緒に\n100年目の怪物と戦った戦士がいたって話でね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0112",
+  "offset": 18721,
+  "ptr": [
+   13044
+  ],
+  "jp": "その技がありゃ、もちっと勇気を出すヤツが\nいたかもしんないのに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0113",
+  "offset": 18788,
+  "ptr": [
+   13048
+  ],
+  "jp": "・・・って、ご先祖様のせいにしたって\nしょうがないよな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0114",
+  "offset": 18843,
+  "ptr": [
+   13052
+  ],
+  "jp": "お近づきの印に安くしとくからさ！\n何でも買ってっておくれよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0115",
+  "offset": 18902,
+  "ptr": [
+   13056
+  ],
+  "jp": "おや人間さんたち、よく来るね！\n俺らのこと、気に入ってくれたのかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0116",
+  "offset": 18969,
+  "ptr": [
+   13060
+  ],
+  "jp": "そう言えば昔、シダスの森に\n人間の指輪職人が住んでたって話があったな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0117",
+  "offset": 19038,
+  "ptr": [
+   13064
+  ],
+  "jp": "フェザートライブに混じって\n死ぬまで森で暮らしてたらしいよ。\nその人も俺らのことが気に入ってたのかねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0118",
+  "offset": 19140,
+  "ptr": [
+   13068
+  ],
+  "jp": "あんたたちも、今は忙しそうだけど\n落ち着いたらここで暮らすってのはどうだい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0119",
+  "offset": 19215,
+  "ptr": [
+   13072
+  ],
+  "jp": "そんで、ウチのお得意様になってくれりゃ\n大歓迎だよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0120",
+  "offset": 19266,
+  "ptr": [
+   13076
+  ],
+  "jp": "やあ、人間さんたち！\nいらっしゃい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0121",
+  "offset": 19301,
+  "ptr": [
+   13080
+  ],
+  "jp": "ありがとう！\nまた寄ってくれよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0122",
+  "offset": 19332,
+  "ptr": [
+   13084
+  ],
+  "jp": "ありがとう！\nまた寄ってくれよな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0123",
+  "offset": 19365,
+  "ptr": [
+   13088
+  ],
+  "jp": "これで俺ら、\nビクビクしないで商売できるってもんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0124",
+  "offset": 19416,
+  "ptr": [
+   13092
+  ],
+  "jp": "い、いらっしゃいませ・・・\n何かご用でしょうか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0125",
+  "offset": 19463,
+  "ptr": [
+   13096
+  ],
+  "jp": "あ、ありがとうございました・・・\nまたお越しください。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0126",
+  "offset": 19516,
+  "ptr": [
+   13100
+  ],
+  "jp": "い、いらっしゃいませ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0127",
+  "offset": 19542,
+  "ptr": [
+   13104
+  ],
+  "jp": "人間さんたち、よく平気ですね・・・\nあたしなんか、いつあの声がするかと思うと\n怖くて怖くて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0128",
+  "offset": 19636,
+  "ptr": [
+   13108
+  ],
+  "jp": "あ、人間さん人間さん！\n知ってますか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0129",
+  "offset": 19673,
+  "ptr": [
+   13112
+  ],
+  "jp": "あたしらフェザートライブに\n呪術や呪石作りが伝わってるのは\n100年前に人間さんに習ったからだって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0130",
+  "offset": 19768,
+  "ptr": [
+   13116
+  ],
+  "jp": "その教えてくれた人がですね、\n100年目の怪物との戦いが終わった後は\n西のトルマリーに住んでたらしいんですよね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0131",
+  "offset": 19875,
+  "ptr": [
+   13120
+  ],
+  "jp": "いえ、呪術と呪石作りの\nどっちを教えてくれた人なのかは\nわかんないんですけどね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0132",
+  "offset": 19953,
+  "ptr": [
+   13124
+  ],
+  "jp": "呪術師さんか呪石職人さんでしょうに\nなんで畑なんかに住んでたんですかねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0133",
+  "offset": 20026,
+  "ptr": [
+   13128
+  ],
+  "jp": "あ、あらやだ、すっかりおしゃべりしちゃって。\nすいませんねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0134",
+  "offset": 20087,
+  "ptr": [
+   13132
+  ],
+  "jp": "ウチの品物、\n人間さんの町にはないモノばっかりですから\nゆっくり見てって下さいな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0135",
+  "offset": 20167,
+  "ptr": [
+   13136
+  ],
+  "jp": "テッテッテラスファルマはこわいけど\nし、商売はするよー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0136",
+  "offset": 20222,
+  "ptr": [
+   13140
+  ],
+  "jp": "わーい、怪物退治の英雄さんだー♪\n何か買ってってー@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0137",
+  "offset": 20274,
+  "ptr": [
+   13144
+  ],
+  "jp": "ありがとー@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0138",
+  "offset": 20287,
+  "ptr": [
+   13148
+  ],
+  "jp": "ダメダメダメダメ\n扉を開けないでー!!!\n怪物が入ってきちゃうじゃないの！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0139",
+  "offset": 20356,
+  "ptr": [
+   13152
+  ],
+  "jp": "あっ怪物を倒した英雄さんだね！\nあなたたちってほんとに強いんだねー@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0140",
+  "offset": 20424,
+  "ptr": [
+   13156
+  ],
+  "jp": "ぶるぶるぶるぶるぶるぶる\nがたがたがたがたがたがたがた・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0141",
+  "offset": 20483,
+  "ptr": [
+   13160
+  ],
+  "jp": "怪物退治の英雄さん、\nグーグレウォンへようこそ@HT\nゆっくりしていってね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0142",
+  "offset": 20554,
+  "ptr": [
+   13164
+  ],
+  "jp": "ブートゥルーガとメアメイとオゥヤーのこと、\nよろしくお願いいたします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0143",
+  "offset": 20623,
+  "ptr": [
+   13168
+  ],
+  "jp": "本当にあの怪物を退治して下さったのですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0144",
+  "offset": 20665,
+  "ptr": [
+   13172
+  ],
+  "jp": "おお！　何とお礼を申し上げて良いか！\nありがとうございます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0145",
+  "offset": 20724,
+  "ptr": [
+   13176
+  ],
+  "jp": "弟はお役に立っているでしょうか？\nご迷惑になっていなければいいのですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0146",
+  "offset": 20795,
+  "ptr": [
+   13180
+  ],
+  "jp": "朱キ斧はアイオニア軍を蹴散らした後、\n南へ向かったそうですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0147",
+  "offset": 20856,
+  "ptr": [
+   13184
+  ],
+  "jp": "こちらに来なくて良かった、と思ってしまう私は\nやはり臆病者なのでしょうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0148",
+  "offset": 20933,
+  "ptr": [
+   13188
+  ],
+  "jp": "宿星・・・ですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0149",
+  "offset": 20951,
+  "ptr": [
+   13192
+  ],
+  "jp": "ブートゥルーガやメアメイやオゥヤーも\nそうなのでしょうか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0150",
+  "offset": 21008,
+  "ptr": [
+   13196
+  ],
+  "jp": "弟たちはちゃんとやっているでしょうか？\nお邪魔になっていなければいいのですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0151",
+  "offset": 21085,
+  "ptr": [
+   13200
+  ],
+  "jp": "朱キ斧を討ち破ったそうですね！\nおめでとうございます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0152",
+  "offset": 21138,
+  "ptr": [
+   13204
+  ],
+  "jp": "あ、あの、族長なら出かけてますよ。\nひ、東に行くとか言ってたみたいですけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0153",
+  "offset": 21213,
+  "ptr": [
+   13208
+  ],
+  "jp": "ぞ、族長、そちらに合流したんですね。\nよ、よろしくお願いします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0154",
+  "offset": 21276,
+  "ptr": [
+   13212
+  ],
+  "jp": "み、南の湿原に怪物が・・・？\nだ、大丈夫なんでしょうか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0155",
+  "offset": 21331,
+  "ptr": [
+   13216
+  ],
+  "jp": "し、湿原の怪物は退治して下さったんですか。\nあ、ありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0156",
+  "offset": 21400,
+  "ptr": [
+   13220
+  ],
+  "jp": "start event!!\nダミー60!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0157",
+  "offset": 21424,
+  "ptr": [
+   13224
+  ],
+  "jp": "start event!!\nダミー61!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0158",
+  "offset": 21448,
+  "ptr": [
+   13228
+  ],
+  "jp": "start event!!\nダミー62!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0159",
+  "offset": 21472,
+  "ptr": [
+   13232
+  ],
+  "jp": "start event!!\nダミー63!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0160",
+  "offset": 21496,
+  "ptr": [
+   13236
+  ],
+  "jp": "start event!!\nダミー64!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0161",
+  "offset": 21520,
+  "ptr": [
+   13240
+  ],
+  "jp": "start event!!\nダミー65!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0162",
+  "offset": 21544,
+  "ptr": [
+   13244
+  ],
+  "jp": "start event!!\nダミー66!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0163",
+  "offset": 21568,
+  "ptr": [
+   13248
+  ],
+  "jp": "start event!!\nダミー67!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0164",
+  "offset": 21592,
+  "ptr": [
+   13252
+  ],
+  "jp": "start event!!\nダミー68!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s20_0165",
+  "offset": 21616,
+  "ptr": [
+   13256
+  ],
+  "jp": "start event!!\nダミー69!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,509 @@
+[
+ {
+  "id": "s69_0000",
+  "offset": 5492,
+  "ptr": [
+   5332
+  ],
+  "jp": "これは・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0001",
+  "offset": 5506,
+  "ptr": [
+   5336
+  ],
+  "jp": "おい！　しっかりしろ!!\nアーロン様はどうしたっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0002",
+  "offset": 5553,
+  "ptr": [
+   5340
+  ],
+  "jp": "・・・ダメか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0003",
+  "offset": 5571,
+  "ptr": [
+   5344
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0004",
+  "offset": 5589,
+  "ptr": [
+   5348
+  ],
+  "jp": "・・・こっちもです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0005",
+  "offset": 5609,
+  "ptr": [
+   5352
+  ],
+  "jp": "ハデにやりあったみてえだな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0006",
+  "offset": 5641,
+  "ptr": [
+   5356
+  ],
+  "jp": "これが叡智の館・・・\n実在したのですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0007",
+  "offset": 5680,
+  "ptr": [
+   5360
+  ],
+  "jp": "ここに、何が・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0008",
+  "offset": 5700,
+  "ptr": [
+   5364
+  ],
+  "jp": "なんだか胸クソ悪い気配が\nビンビンしやがるぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0009",
+  "offset": 5745,
+  "ptr": [
+   5368
+  ],
+  "jp": "気配？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0010",
+  "offset": 5751,
+  "ptr": [
+   5372
+  ],
+  "jp": "おうよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0011",
+  "offset": 5759,
+  "ptr": [
+   5376
+  ],
+  "jp": "俺らスケイルホードはな、どういうわけか\nあのテラスファルマとかいうのが近くにいると\n気が立って気が立ってしょうがねえんだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0012",
+  "offset": 5881,
+  "ptr": [
+   5380
+  ],
+  "jp": "アーロン様がテラスファルマを率いて\nこの中に入ったからだろう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0013",
+  "offset": 5942,
+  "ptr": [
+   5384
+  ],
+  "jp": "俺は行くぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0014",
+  "offset": 5954,
+  "ptr": [
+   5388
+  ],
+  "jp": "わたしもです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0015",
+  "offset": 5968,
+  "ptr": [
+   5392
+  ],
+  "jp": "ああ・・・行こう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0016",
+  "offset": 5986,
+  "ptr": [
+   5396
+  ],
+  "jp": "@PLYER@PLYER!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0017",
+  "offset": 6000,
+  "ptr": [
+   5400
+  ],
+  "jp": "クイネリアさん!?\nどうしてここに!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0018",
+  "offset": 6033,
+  "ptr": [
+   5404
+  ],
+  "jp": "リオルタ平原でスケイルホードの一団が\n何者かと戦っているという報告があってな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0019",
+  "offset": 6110,
+  "ptr": [
+   5408
+  ],
+  "jp": "駆けつけてみれば、何者かと言うのは地蟲の連中で\nしかもスケイルホードたちは@MYGROUP@MYGROUPを\n先行させるために戦っていたのだと言う。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0020",
+  "offset": 6240,
+  "ptr": [
+   5412
+  ],
+  "jp": "それで追って来たのだが・・・\n我々まで地蟲どもに攻撃された。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0021",
+  "offset": 6299,
+  "ptr": [
+   5416
+  ],
+  "jp": "いったい、何が起こっているのだ？\nそれに、この建物はいったい何だ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0022",
+  "offset": 6364,
+  "ptr": [
+   5420
+  ],
+  "jp": "そうか・・・\nクイネリアさんは知らなかったんですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0023",
+  "offset": 6415,
+  "ptr": [
+   5424
+  ],
+  "jp": "知らなかったとは、何を・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0024",
+  "offset": 6443,
+  "ptr": [
+   5428
+  ],
+  "jp": "な、何ごとだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0025",
+  "offset": 6457,
+  "ptr": [
+   5432
+  ],
+  "jp": "@PLYER@PLYER！\nここにいては危険です！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0026",
+  "offset": 6494,
+  "ptr": [
+   5436
+  ],
+  "jp": "クイネリアさん、話はあとで！\n今すぐここを離れましょう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0027",
+  "offset": 6549,
+  "ptr": [
+   5440
+  ],
+  "jp": "な、なに・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0028",
+  "offset": 6565,
+  "ptr": [
+   5444
+  ],
+  "jp": "・・・いや、ここはそうするべきか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0029",
+  "offset": 6599,
+  "ptr": [
+   5448
+  ],
+  "jp": "start event!!\nダミー520!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0030",
+  "offset": 6624,
+  "ptr": [
+   5452
+  ],
+  "jp": "start event!!\nダミー521!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0031",
+  "offset": 6649,
+  "ptr": [
+   5456
+  ],
+  "jp": "start event!!\nダミー522!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0032",
+  "offset": 6674,
+  "ptr": [
+   5460
+  ],
+  "jp": "start event!!\nダミー523!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0033",
+  "offset": 6699,
+  "ptr": [
+   5464
+  ],
+  "jp": "start event!!\nダミー524!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0034",
+  "offset": 6724,
+  "ptr": [
+   5468
+  ],
+  "jp": "start event!!\nダミー525!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0035",
+  "offset": 6749,
+  "ptr": [
+   5472
+  ],
+  "jp": "start event!!\nダミー526!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0036",
+  "offset": 6774,
+  "ptr": [
+   5476
+  ],
+  "jp": "start event!!\nダミー527!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0037",
+  "offset": 6799,
+  "ptr": [
+   5480
+  ],
+  "jp": "start event!!\nダミー528!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s69_0038",
+  "offset": 6824,
+  "ptr": [
+   5484
+  ],
+  "jp": "start event!!\nダミー529!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

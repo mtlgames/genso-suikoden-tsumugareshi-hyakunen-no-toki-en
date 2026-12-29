@@ -1,0 +1,1523 @@
+[
+ {
+  "id": "s57_0000",
+  "offset": 16472,
+  "ptr": [
+   16000
+  ],
+  "jp": "こんなに大きな穴が開いてるのに\n今まで誰も気がつかなかったのかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0001",
+  "offset": 16537,
+  "ptr": [
+   16004
+  ],
+  "jp": "先ほどまで、岩で巧妙に偽装されていたようです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0002",
+  "offset": 16583,
+  "ptr": [
+   16008
+  ],
+  "jp": "ここに遺跡があるとは\nアイオニアでも知られていないのに\n朱キ斧はどうやって見つけたのか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0003",
+  "offset": 16669,
+  "ptr": [
+   16012
+  ],
+  "jp": "それも、中を調べればわかるかもしれない。\n行こう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0004",
+  "offset": 16718,
+  "ptr": [
+   16016
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0005",
+  "offset": 16724,
+  "ptr": [
+   16020
+  ],
+  "jp": "これは・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0006",
+  "offset": 16738,
+  "ptr": [
+   16024
+  ],
+  "jp": "ええい、アイオニアのネズミが\n入り込みおったかと思えば！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0007",
+  "offset": 16793,
+  "ptr": [
+   16028
+  ],
+  "jp": "またしても貴様か！\n小僧っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0008",
+  "offset": 16820,
+  "ptr": [
+   16032
+  ],
+  "jp": "ゾシオム！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0009",
+  "offset": 16830,
+  "ptr": [
+   16036
+  ],
+  "jp": "まさか・・・ここでテラスファルマを\n増殖させていたのですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0010",
+  "offset": 16889,
+  "ptr": [
+   16040
+  ],
+  "jp": "ちいっ！\n小賢しい知恵の回るヤツがおるようじゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0011",
+  "offset": 16938,
+  "ptr": [
+   16044
+  ],
+  "jp": "じゃが、よくぞ見抜いた！\nいかにもそのとおり！\nこれぞ20年に及ぶ研究の成果よ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0012",
+  "offset": 17014,
+  "ptr": [
+   16048
+  ],
+  "jp": "20年!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0013",
+  "offset": 17020,
+  "ptr": [
+   16052
+  ],
+  "jp": "ま、まさか・・・\nマルティリオンの惨劇と関係が・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0014",
+  "offset": 17073,
+  "ptr": [
+   16056
+  ],
+  "jp": "く、くくく・・・そうじゃ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0015",
+  "offset": 17099,
+  "ptr": [
+   16060
+  ],
+  "jp": "教えてやろう！\nマルティリオンの惨劇の真実をな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0016",
+  "offset": 17146,
+  "ptr": [
+   16064
+  ],
+  "jp": "20年前のあの日、マルティリオンは\nテラスファルマに襲われたのじゃ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0017",
+  "offset": 17211,
+  "ptr": [
+   16068
+  ],
+  "jp": "な・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0018",
+  "offset": 17221,
+  "ptr": [
+   16072
+  ],
+  "jp": "ウソだ！\nテラスファルマは100年おきにしか・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0019",
+  "offset": 17269,
+  "ptr": [
+   16076
+  ],
+  "jp": "わしらもそう思っておったわ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0020",
+  "offset": 17297,
+  "ptr": [
+   16080
+  ],
+  "jp": "じゃが、現に怪物は現れ！\n人を食らい、家を食らい！\n町を地獄に変えよった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0021",
+  "offset": 17369,
+  "ptr": [
+   16084
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0022",
+  "offset": 17387,
+  "ptr": [
+   16088
+  ],
+  "jp": "すぐにアイオニア軍が駆けつけて来たが・・・\n奴等、何をしたと思う？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0023",
+  "offset": 17452,
+  "ptr": [
+   16092
+  ],
+  "jp": "城壁の門を全て閉ざし、\n誰も逃げられぬようにした上で、\n町に火を放ったのじゃ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0024",
+  "offset": 17528,
+  "ptr": [
+   16096
+  ],
+  "jp": "っ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0025",
+  "offset": 17532,
+  "ptr": [
+   16100
+  ],
+  "jp": "奴等は！　アイオニアは!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0026",
+  "offset": 17556,
+  "ptr": [
+   16104
+  ],
+  "jp": "テラスファルマを葬り去るために\nマルティリオンの民を全て見殺しに！\nいや、イケニエにしおったのじゃよ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0027",
+  "offset": 17656,
+  "ptr": [
+   16108
+  ],
+  "jp": "そ・・・んな・・・\nそんな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0028",
+  "offset": 17687,
+  "ptr": [
+   16112
+  ],
+  "jp": "それでも、何人かは命からがら\n燃え盛るマルティリオンから脱出した。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0029",
+  "offset": 17752,
+  "ptr": [
+   16116
+  ],
+  "jp": "中には、焼け残ったテラスファルマの一部を\n持ち出した者がおってな。\nそれがわしらの研究の始まりになったわけじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0030",
+  "offset": 17862,
+  "ptr": [
+   16120
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0031",
+  "offset": 17880,
+  "ptr": [
+   16124
+  ],
+  "jp": "マルティリオンの惨劇と・・・\n関係があるのですね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0032",
+  "offset": 17929,
+  "ptr": [
+   16128
+  ],
+  "jp": "な・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0033",
+  "offset": 17939,
+  "ptr": [
+   16132
+  ],
+  "jp": "ウソだ！\nテラスファルマは100年おきにしか・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0034",
+  "offset": 17987,
+  "ptr": [
+   16136
+  ],
+  "jp": "っ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0035",
+  "offset": 17991,
+  "ptr": [
+   16140
+  ],
+  "jp": "そ・・・んな・・・\nそんな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0036",
+  "offset": 18022,
+  "ptr": [
+   16144
+  ],
+  "jp": "どうじゃ!?　若造ども！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0037",
+  "offset": 18044,
+  "ptr": [
+   16148
+  ],
+  "jp": "わしらがテラスファルマを使うて\nアイオニアを叩きつぶそうとする理由、\n少しは納得いったじゃろうが!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0038",
+  "offset": 18140,
+  "ptr": [
+   16152
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0039",
+  "offset": 18154,
+  "ptr": [
+   16156
+  ],
+  "jp": "◆…気持ちはわかる…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0040",
+  "offset": 18174,
+  "ptr": [
+   16160
+  ],
+  "jp": "◆納得できるものか！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0041",
+  "offset": 18194,
+  "ptr": [
+   16164
+  ],
+  "jp": "ぼくも・・・母さんをアイオニアに\n殺されたから・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0042",
+  "offset": 18245,
+  "ptr": [
+   16168
+  ],
+  "jp": "でも・・・それでも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0043",
+  "offset": 18269,
+  "ptr": [
+   16172
+  ],
+  "jp": "ぼくはおまえたちの復讐を認めない!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0044",
+  "offset": 18303,
+  "ptr": [
+   16176
+  ],
+  "jp": "ぬうっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0045",
+  "offset": 18311,
+  "ptr": [
+   16180
+  ],
+  "jp": "おまえたちはアイオニアに復讐するために\nシュラートやオロスク村の人を犠牲にした!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0046",
+  "offset": 18390,
+  "ptr": [
+   16184
+  ],
+  "jp": "テラスファルマを倒すために\nマルティリオンを犠牲にしたアイオニアと\nどこが違うんだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0047",
+  "offset": 18472,
+  "ptr": [
+   16188
+  ],
+  "jp": "やかましいわ小僧っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0048",
+  "offset": 18492,
+  "ptr": [
+   16192
+  ],
+  "jp": "ではどうせよと言うのじゃ!?\nわしらの中にたぎる怒りを！　憎しみを!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0049",
+  "offset": 18557,
+  "ptr": [
+   16196
+  ],
+  "jp": "忘れろと言うか!?\n泣き寝入りせよと言うのかっ!!!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0050",
+  "offset": 18604,
+  "ptr": [
+   16200
+  ],
+  "jp": "違う！　そうじゃない!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0051",
+  "offset": 18626,
+  "ptr": [
+   16204
+  ],
+  "jp": "いいや違わん!!\n貴様が言うておるのはそういうことじゃ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0052",
+  "offset": 18679,
+  "ptr": [
+   16208
+  ],
+  "jp": "むんっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0053",
+  "offset": 18687,
+  "ptr": [
+   16212
+  ],
+  "jp": "待ちなさい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0054",
+  "offset": 18699,
+  "ptr": [
+   16216
+  ],
+  "jp": "そこでテラスファルマを自由にすれば\nあなたも食われる！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0055",
+  "offset": 18752,
+  "ptr": [
+   16220
+  ],
+  "jp": "食われる？　わしが？\nひゃははははは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0056",
+  "offset": 18789,
+  "ptr": [
+   16224
+  ],
+  "jp": "あ、危ないっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0057",
+  "offset": 18803,
+  "ptr": [
+   16228
+  ],
+  "jp": "はあああっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0058",
+  "offset": 18815,
+  "ptr": [
+   16232
+  ],
+  "jp": "なにっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0059",
+  "offset": 18823,
+  "ptr": [
+   16236
+  ],
+  "jp": "テラスファルマを止めた!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0060",
+  "offset": 18847,
+  "ptr": [
+   16240
+  ],
+  "jp": "言うたであろうが！\nわしらはこやつらを20年も研究して来たと！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0061",
+  "offset": 18906,
+  "ptr": [
+   16244
+  ],
+  "jp": "行けい！\nあの若造どもを食らい尽くせっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0062",
+  "offset": 18945,
+  "ptr": [
+   16248
+  ],
+  "jp": "・・・く・・・ひひ、ひ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0063",
+  "offset": 18973,
+  "ptr": [
+   16252
+  ],
+  "jp": "わ、わしが死ねば・・・テラスファルマは、\nもう増えん、と・・・思うておるな・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0064",
+  "offset": 19054,
+  "ptr": [
+   16256
+  ],
+  "jp": "あ、甘い・・・甘いわ・・・\nアーロン、さまは・・・か、必ずや・・・\nアイオニア、を・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0065",
+  "offset": 19142,
+  "ptr": [
+   16260
+  ],
+  "jp": "どういう意味だ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0066",
+  "offset": 19158,
+  "ptr": [
+   16264
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0067",
+  "offset": 19176,
+  "ptr": [
+   16268
+  ],
+  "jp": "ゾシオム!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0068",
+  "offset": 19186,
+  "ptr": [
+   16272
+  ],
+  "jp": "・・・息絶えたようです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0069",
+  "offset": 19210,
+  "ptr": [
+   16276
+  ],
+  "jp": "そう・・・か・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0070",
+  "offset": 19228,
+  "ptr": [
+   16280
+  ],
+  "jp": "でも・・・マルティリオンで・・・\nそんなことがあったなんて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0071",
+  "offset": 19291,
+  "ptr": [
+   16284
+  ],
+  "jp": "お父様は・・・なにも・・・\n教えてくれなかったのに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0072",
+  "offset": 19346,
+  "ptr": [
+   16288
+  ],
+  "jp": "100年の区切りとは無関係に現れ、\n時代樹にも反応しないテラスファルマ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0073",
+  "offset": 19418,
+  "ptr": [
+   16292
+  ],
+  "jp": "これはテラスファルマの個体差なのか、\nそれとも種類が違うということなのか・・・\nわからないことが増えてしまいましたね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0074",
+  "offset": 19534,
+  "ptr": [
+   16296
+  ],
+  "jp": "・・・いったん戻ろう。\n朱キ斧の主力と第３枝団の戦いも気になる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0075",
+  "offset": 19597,
+  "ptr": [
+   16300
+  ],
+  "jp": "イリア・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0076",
+  "offset": 19609,
+  "ptr": [
+   16304
+  ],
+  "jp": "大丈夫・・・大丈夫です。\n行きましょう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0077",
+  "offset": 19652,
+  "ptr": [
+   16308
+  ],
+  "jp": "古の時、炎は我を守る壁となす\nされど、氷塊には無力と化す",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0078",
+  "offset": 19707,
+  "ptr": [
+   16312
+  ],
+  "jp": "何か必要なのかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0079",
+  "offset": 19725,
+  "ptr": [
+   16316
+  ],
+  "jp": "スイッチ「炎」を押した!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0080",
+  "offset": 19749,
+  "ptr": [
+   16320
+  ],
+  "jp": "鉄格子と扉が開いた!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0081",
+  "offset": 19769,
+  "ptr": [
+   16324
+  ],
+  "jp": "あれ？\n術の気配が無くなった・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0082",
+  "offset": 19802,
+  "ptr": [
+   16328
+  ],
+  "jp": "畏怖与えし氷も劫火には\n虚飾にすぎない",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0083",
+  "offset": 19839,
+  "ptr": [
+   16332
+  ],
+  "jp": "スイッチ「氷」を押した!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0084",
+  "offset": 19863,
+  "ptr": [
+   16336
+  ],
+  "jp": "明かりがついた！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0085",
+  "offset": 19879,
+  "ptr": [
+   16340
+  ],
+  "jp": "何も起きなかった",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0086",
+  "offset": 19895,
+  "ptr": [
+   16344
+  ],
+  "jp": "ここから強い術の力を感じる。\nこの扉の先に・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0087",
+  "offset": 19942,
+  "ptr": [
+   16348
+  ],
+  "jp": "でも、この扉\n簡単には開きそうにないな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0088",
+  "offset": 19981,
+  "ptr": [
+   16352
+  ],
+  "jp": "「炎」と「氷」の壁を越え\nその証を示した時、道開く",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0089",
+  "offset": 20030,
+  "ptr": [
+   16356
+  ],
+  "jp": "何かすれば開くのかな・・・\n色々見てみよう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0090",
+  "offset": 20073,
+  "ptr": [
+   16360
+  ],
+  "jp": "この石板・・・何か刻んである。\n呪術師の文字かな・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0091",
+  "offset": 20128,
+  "ptr": [
+   16364
+  ],
+  "jp": "どれ、拝見しよう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0092",
+  "offset": 20146,
+  "ptr": [
+   16368
+  ],
+  "jp": "むう・・・確かに呪術紋様だが・・・\nこの術式は見たことがないぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0093",
+  "offset": 20209,
+  "ptr": [
+   16372
+  ],
+  "jp": "最後の印は呪術師@21カウリヤ@20と読めるが・・・\nいったい何の術なのだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0094",
+  "offset": 20282,
+  "ptr": [
+   16376
+  ],
+  "jp": "むおっ!!!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0095",
+  "offset": 20292,
+  "ptr": [
+   16380
+  ],
+  "jp": "また・・・あの光だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0096",
+  "offset": 20312,
+  "ptr": [
+   16384
+  ],
+  "jp": "お、おおっ!?\nわかる！　わかるぞっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0097",
+  "offset": 20347,
+  "ptr": [
+   16388
+  ],
+  "jp": "このような呪術があろうとは！\nそして、それが一瞬にして我が物となろうとは！\nいや全く不可解！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0098",
+  "offset": 20437,
+  "ptr": [
+   16392
+  ],
+  "jp": "・・・が、使える術が増えて\n困ることはないな！\nありがたくちょうだいするとしよう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0099",
+  "offset": 20517,
+  "ptr": [
+   16396
+  ],
+  "jp": "『カウリヤ』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0100",
+  "offset": 20545,
+  "ptr": [
+   16400
+  ],
+  "jp": "見せてみろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0101",
+  "offset": 20557,
+  "ptr": [
+   16404
+  ],
+  "jp": "・・・確かに呪術紋様だが・・・\n見たことのない術式だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0102",
+  "offset": 20610,
+  "ptr": [
+   16408
+  ],
+  "jp": "最後の印は呪術師@21カウリヤ@20と読める。\nユガ人の名前だな・・・\nいったい何の術だ・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0103",
+  "offset": 20698,
+  "ptr": [
+   16412
+  ],
+  "jp": "なにっ!!!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0104",
+  "offset": 20708,
+  "ptr": [
+   16416
+  ],
+  "jp": "むう・・・全く未知の術式だったというのに\n今の一瞬で完全に習得できている！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0105",
+  "offset": 20781,
+  "ptr": [
+   16420
+  ],
+  "jp": "これも・・・宿星の力というわけか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0106",
+  "offset": 20815,
+  "ptr": [
+   16424
+  ],
+  "jp": "僕たちじゃ分からないな・・・\n今度呪術師を連れて来てみよう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0107",
+  "offset": 20874,
+  "ptr": [
+   16428
+  ],
+  "jp": "start event!!\nダミー410!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0108",
+  "offset": 20899,
+  "ptr": [
+   16432
+  ],
+  "jp": "start event!!\nダミー411!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0109",
+  "offset": 20924,
+  "ptr": [
+   16436
+  ],
+  "jp": "start event!!\nダミー412!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0110",
+  "offset": 20949,
+  "ptr": [
+   16440
+  ],
+  "jp": "start event!!\nダミー413!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0111",
+  "offset": 20974,
+  "ptr": [
+   16444
+  ],
+  "jp": "start event!!\nダミー414!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0112",
+  "offset": 20999,
+  "ptr": [
+   16448
+  ],
+  "jp": "start event!!\nダミー415!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0113",
+  "offset": 21024,
+  "ptr": [
+   16452
+  ],
+  "jp": "start event!!\nダミー416!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0114",
+  "offset": 21049,
+  "ptr": [
+   16456
+  ],
+  "jp": "start event!!\nダミー417!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0115",
+  "offset": 21074,
+  "ptr": [
+   16460
+  ],
+  "jp": "start event!!\nダミー418!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s57_0116",
+  "offset": 21099,
+  "ptr": [
+   16464
+  ],
+  "jp": "start event!!\nダミー419!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

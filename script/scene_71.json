@@ -1,0 +1,431 @@
+[
+ {
+  "id": "s71_0000",
+  "offset": 3908,
+  "ptr": [
+   3772
+  ],
+  "jp": "これが・・・船・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0001",
+  "offset": 3930,
+  "ptr": [
+   3776
+  ],
+  "jp": "どうやって動いてんだ？\n風・・・じゃねえよな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0002",
+  "offset": 3975,
+  "ptr": [
+   3780
+  ],
+  "jp": "300年以上前の失われた技術だよ！\n私も詳しくは知らんがね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0003",
+  "offset": 4031,
+  "ptr": [
+   3784
+  ],
+  "jp": "知らんがねって、てめえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0004",
+  "offset": 4059,
+  "ptr": [
+   3788
+  ],
+  "jp": "ああ・・・私は今、海の上にいる！\n愛してやまぬ海の上に！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0005",
+  "offset": 4114,
+  "ptr": [
+   3792
+  ],
+  "jp": "なんたる感動！　なんたる至福っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0006",
+  "offset": 4146,
+  "ptr": [
+   3796
+  ],
+  "jp": "・・・聞いちゃいねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0007",
+  "offset": 4168,
+  "ptr": [
+   3800
+  ],
+  "jp": "船を北へ。\nシュラートを目指して下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0008",
+  "offset": 4207,
+  "ptr": [
+   3804
+  ],
+  "jp": "第１枝団が@MYHOMENM@MYHOMENMを攻めるとしたら\nまずトルギアの浮城でシュラートを\n制圧するはずです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0009",
+  "offset": 4303,
+  "ptr": [
+   3808
+  ],
+  "jp": "うむ、わかった!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0010",
+  "offset": 4319,
+  "ptr": [
+   3812
+  ],
+  "jp": "・・・って、トルギアの浮城!?\nどういうことだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0011",
+  "offset": 4364,
+  "ptr": [
+   3816
+  ],
+  "jp": "君たちは朱キ斧と戦っているのでは\nなかったのかね!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0012",
+  "offset": 4413,
+  "ptr": [
+   3820
+  ],
+  "jp": "詳しく話すと長くなりますけど・・・\n朱キ斧の黒幕は森羅宮だったんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0013",
+  "offset": 4482,
+  "ptr": [
+   3824
+  ],
+  "jp": "なにっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0014",
+  "offset": 4490,
+  "ptr": [
+   3828
+  ],
+  "jp": "彼等は、真実を知った我々を葬り去ろうと\n鋼の枝を差し向けて来ました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0015",
+  "offset": 4557,
+  "ptr": [
+   3832
+  ],
+  "jp": "我々はトルギアの浮城に対抗するためにも\n船が必要だったのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0016",
+  "offset": 4618,
+  "ptr": [
+   3836
+  ],
+  "jp": "な、なんと・・・!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0017",
+  "offset": 4636,
+  "ptr": [
+   3840
+  ],
+  "jp": "わかった！\nそういうことなら、急ごうではないか!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0018",
+  "offset": 4683,
+  "ptr": [
+   3844
+  ],
+  "jp": "信じてくれるんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0019",
+  "offset": 4705,
+  "ptr": [
+   3848
+  ],
+  "jp": "当然だとも！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0020",
+  "offset": 4717,
+  "ptr": [
+   3852
+  ],
+  "jp": "歴史から船を消し去ろうとした森羅宮と\n船を残してくれた君たち！\nどちらを信じるかなど、愚問だよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0021",
+  "offset": 4811,
+  "ptr": [
+   3856
+  ],
+  "jp": "そうですか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0022",
+  "offset": 4827,
+  "ptr": [
+   3860
+  ],
+  "jp": "しっかりつかまっていたまえ！\n飛ばすぞっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0023",
+  "offset": 4868,
+  "ptr": [
+   3864
+  ],
+  "jp": "start event!!\nダミー540!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0024",
+  "offset": 4893,
+  "ptr": [
+   3868
+  ],
+  "jp": "start event!!\nダミー541!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0025",
+  "offset": 4918,
+  "ptr": [
+   3872
+  ],
+  "jp": "start event!!\nダミー542!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0026",
+  "offset": 4943,
+  "ptr": [
+   3876
+  ],
+  "jp": "start event!!\nダミー543!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0027",
+  "offset": 4968,
+  "ptr": [
+   3880
+  ],
+  "jp": "start event!!\nダミー544!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0028",
+  "offset": 4993,
+  "ptr": [
+   3884
+  ],
+  "jp": "start event!!\nダミー545!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0029",
+  "offset": 5018,
+  "ptr": [
+   3888
+  ],
+  "jp": "start event!!\nダミー546!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0030",
+  "offset": 5043,
+  "ptr": [
+   3892
+  ],
+  "jp": "start event!!\nダミー547!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0031",
+  "offset": 5068,
+  "ptr": [
+   3896
+  ],
+  "jp": "start event!!\nダミー548!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s71_0032",
+  "offset": 5093,
+  "ptr": [
+   3900
+  ],
+  "jp": "start event!!\nダミー549!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

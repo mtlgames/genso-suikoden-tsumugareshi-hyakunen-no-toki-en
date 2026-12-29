@@ -1,0 +1,6307 @@
+[
+ {
+  "id": "s36_0000",
+  "offset": 39556,
+  "ptr": [
+   37612
+  ],
+  "jp": "あっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0001",
+  "offset": 39562,
+  "ptr": [
+   37616
+  ],
+  "jp": "小屋・・・かな。\nここがウッツェさんの言ってた\n本の隠し場所・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0002",
+  "offset": 39628,
+  "ptr": [
+   37620
+  ],
+  "jp": "おかしい・・・\n同じところを何回も通ってる気がする・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0003",
+  "offset": 39683,
+  "ptr": [
+   37624
+  ],
+  "jp": "ワイバーンの巣と同じ・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0004",
+  "offset": 39711,
+  "ptr": [
+   37628
+  ],
+  "jp": "すごい・・・\nこれが全部、ご禁制の書物・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0005",
+  "offset": 39756,
+  "ptr": [
+   37632
+  ],
+  "jp": "その通りです。\nが、期待はずれでしたね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0006",
+  "offset": 39795,
+  "ptr": [
+   37636
+  ],
+  "jp": "誰だ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0007",
+  "offset": 39801,
+  "ptr": [
+   37640
+  ],
+  "jp": "驚かせてしまったのなら申しわけありません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0008",
+  "offset": 39843,
+  "ptr": [
+   37644
+  ],
+  "jp": "ようこそおいで下さいました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0009",
+  "offset": 39871,
+  "ptr": [
+   37648
+  ],
+  "jp": "あ、あなたは・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0010",
+  "offset": 39891,
+  "ptr": [
+   37652
+  ],
+  "jp": "私は@21レギウス@20と申します。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0011",
+  "offset": 39921,
+  "ptr": [
+   37656
+  ],
+  "jp": "ごらんのように古書を漁り\n学者のマネゴトをしている者です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0012",
+  "offset": 39978,
+  "ptr": [
+   37660
+  ],
+  "jp": "それだけじゃないでしょう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0013",
+  "offset": 40004,
+  "ptr": [
+   37664
+  ],
+  "jp": "と、言いますと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0014",
+  "offset": 40020,
+  "ptr": [
+   37668
+  ],
+  "jp": "あなたは別に気配を殺していたわけじゃない。\nただ本を読んでいただけです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0015",
+  "offset": 40091,
+  "ptr": [
+   37672
+  ],
+  "jp": "なのに、ぼくは声をかけられるまで\nあなたがいることに気がつかなかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0016",
+  "offset": 40160,
+  "ptr": [
+   37676
+  ],
+  "jp": "何か武術をやっていて、\nそれも相当なウデだと思いますけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0017",
+  "offset": 40217,
+  "ptr": [
+   37680
+  ],
+  "jp": "なるほど、やはり実際に会ってみなければ\nわからないことも多い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0018",
+  "offset": 40278,
+  "ptr": [
+   37684
+  ],
+  "jp": "ウッツェにつなぎを頼んだ甲斐が\nあったというものです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0019",
+  "offset": 40331,
+  "ptr": [
+   37688
+  ],
+  "jp": "ウッツェさんに？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0020",
+  "offset": 40347,
+  "ptr": [
+   37692
+  ],
+  "jp": "ええ、あなたがたにこの隠し書庫の存在を\n伝えるようにと頼みました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0021",
+  "offset": 40412,
+  "ptr": [
+   37696
+  ],
+  "jp": "ヒオニ村の禁書は実在するのだと伝えるだけでいい、\n連れて来る必要も、\nそこへ行くように示唆する必要もない、と。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0022",
+  "offset": 40520,
+  "ptr": [
+   37700
+  ],
+  "jp": "確かに・・・ウッツェさんは\nそんなことは言わなかったけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0023",
+  "offset": 40581,
+  "ptr": [
+   37704
+  ],
+  "jp": "あなたがたが興味を示さなければ\nそれまでのことだと考えていました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0024",
+  "offset": 40646,
+  "ptr": [
+   37708
+  ],
+  "jp": "しかし、あなたがたは来た。\nアイオニアに禁じられた書物が眠るこの場所に。\nこれで、私の取るべき行動は決まった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0025",
+  "offset": 40754,
+  "ptr": [
+   37712
+  ],
+  "jp": "取引をしませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0026",
+  "offset": 40772,
+  "ptr": [
+   37716
+  ],
+  "jp": "私はあなたがたに、自分の知識と能力の全てを\n提供する用意があります。\n代わりに、私は世界の真理を得たいのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0027",
+  "offset": 40880,
+  "ptr": [
+   37720
+  ],
+  "jp": "せ、世界の真理・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0028",
+  "offset": 40902,
+  "ptr": [
+   37724
+  ],
+  "jp": "この世界にはおかしなことが多すぎる。\nそう思ったことはありませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0029",
+  "offset": 40969,
+  "ptr": [
+   37728
+  ],
+  "jp": "アイオニアが300年前に建国されたとして、\nそれ以前の歴史が空白なのはなぜか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0030",
+  "offset": 41043,
+  "ptr": [
+   37732
+  ],
+  "jp": "アイオニアは何のために古い書物を\n駆り集め続けているのか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0031",
+  "offset": 41100,
+  "ptr": [
+   37736
+  ],
+  "jp": "そして何より・・・\nテラスファルマの正体は。目的は。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0032",
+  "offset": 41151,
+  "ptr": [
+   37740
+  ],
+  "jp": "・・・それは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0033",
+  "offset": 41169,
+  "ptr": [
+   37744
+  ],
+  "jp": "私は、これらの謎を解き明かしたいと望み\nさまざまな試みを続けて来ました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0034",
+  "offset": 41240,
+  "ptr": [
+   37748
+  ],
+  "jp": "未だ成果らしい成果の上がらぬ\n虚しい試みですが、諦めることはできない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0035",
+  "offset": 41309,
+  "ptr": [
+   37752
+  ],
+  "jp": "朱キ斧の登場により、\n私はさらにその意を強くしたのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0036",
+  "offset": 41364,
+  "ptr": [
+   37756
+  ],
+  "jp": "朱キ斧・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0037",
+  "offset": 41376,
+  "ptr": [
+   37760
+  ],
+  "jp": "そう、彼等は明らかに\n私が求める知識の一端を手にしている。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0038",
+  "offset": 41433,
+  "ptr": [
+   37764
+  ],
+  "jp": "例えば、船です。\n約200年前に書かれたこの本によれば、\n当時は川や海の上を進む船という乗り物があった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0039",
+  "offset": 41532,
+  "ptr": [
+   37768
+  ],
+  "jp": "しかし、今やただの１隻たりとも存在せず\nそればかりか、大多数の人間は\n船というもの自体を全く知りません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0040",
+  "offset": 41634,
+  "ptr": [
+   37772
+  ],
+  "jp": "その船を、朱キ斧は使っている。\nだから第３枝団は彼等を見失ったのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0041",
+  "offset": 41703,
+  "ptr": [
+   37776
+  ],
+  "jp": "そうか・・・朱キ斧は、エパト橋が\n渡れるようになってもフネを使ったんだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0042",
+  "offset": 41778,
+  "ptr": [
+   37780
+  ],
+  "jp": "エパト橋が渡れるようになった、とは？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0043",
+  "offset": 41814,
+  "ptr": [
+   37784
+  ],
+  "jp": "少なくともここ数年、あの橋が渡れない状態に\nなったことはないはずですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0044",
+  "offset": 41885,
+  "ptr": [
+   37788
+  ],
+  "jp": "あ、いえ・・・ぼくのカン違いです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0045",
+  "offset": 41919,
+  "ptr": [
+   37792
+  ],
+  "jp": "・・・・・・・・・\nまあ、いいでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0046",
+  "offset": 41958,
+  "ptr": [
+   37796
+  ],
+  "jp": "他にも朱キ斧は、我々の知らない技術を持っている。\nテラスファルマを封じる箱はその最たる物でしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0047",
+  "offset": 42055,
+  "ptr": [
+   37800
+  ],
+  "jp": "ですから私は一時、その知識を得るために\n朱キ斧に参加することすら考えました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0048",
+  "offset": 42130,
+  "ptr": [
+   37804
+  ],
+  "jp": "！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0049",
+  "offset": 42132,
+  "ptr": [
+   37808
+  ],
+  "jp": "しかし彼等は、せっかくの知識や技術を\nアイオニアへの復讐のためだけに使っています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0050",
+  "offset": 42213,
+  "ptr": [
+   37812
+  ],
+  "jp": "そんな連中に加担することは私の信条に反する。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0051",
+  "offset": 42257,
+  "ptr": [
+   37816
+  ],
+  "jp": "ほっ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0052",
+  "offset": 42267,
+  "ptr": [
+   37820
+  ],
+  "jp": "かと言って、アイオニアに身を寄せても\n私の求める知識は手に入りません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0053",
+  "offset": 42336,
+  "ptr": [
+   37824
+  ],
+  "jp": "私はかつてアイオニアの岩の根、つまり\n宰相ルガト・ルガム配下の官僚組織にいたことが\nありますから、よく知っています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0054",
+  "offset": 42450,
+  "ptr": [
+   37828
+  ],
+  "jp": "あの国はごく一握りの幹部が全ての情報を独占し\n末端は何も知らされないまま働かされるだけです。\nそんなところに行っても意味がない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0055",
+  "offset": 42576,
+  "ptr": [
+   37832
+  ],
+  "jp": "では、どうするか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0056",
+  "offset": 42594,
+  "ptr": [
+   37836
+  ],
+  "jp": "そう迷っていた時に、\nあなたがたのことを知りました。\nそして、賭けてみようと考えたのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0057",
+  "offset": 42682,
+  "ptr": [
+   37840
+  ],
+  "jp": "ぼくたちに・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0058",
+  "offset": 42700,
+  "ptr": [
+   37844
+  ],
+  "jp": "朱キ斧に勝利するためには、あなたがたも\n彼等以上の知識を得る必要があるでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0059",
+  "offset": 42779,
+  "ptr": [
+   37848
+  ],
+  "jp": "それは世界の謎の一端を解き明かすことであり、\nまさに私の望みでもある。\nゆえに私はあなたがたに協力したい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0060",
+  "offset": 42883,
+  "ptr": [
+   37852
+  ],
+  "jp": "先ほどあなたが看破した戦闘能力、\nアイオニアの岩の根で得た経験と人脈、\nこれまでの研究で得た知識。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0061",
+  "offset": 42979,
+  "ptr": [
+   37856
+  ],
+  "jp": "その全てを提供するとお約束しましょう。\nそして、あなたがたは勝利を、\n私は真理を手にする。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0062",
+  "offset": 43067,
+  "ptr": [
+   37860
+  ],
+  "jp": "いかがです？\n考えてみてはいただけませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0063",
+  "offset": 43110,
+  "ptr": [
+   37864
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0064",
+  "offset": 43124,
+  "ptr": [
+   37868
+  ],
+  "jp": "◆信用できません。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0065",
+  "offset": 43142,
+  "ptr": [
+   37872
+  ],
+  "jp": "◆その話、乗りましょう。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0066",
+  "offset": 43166,
+  "ptr": [
+   37876
+  ],
+  "jp": "我ながら性急すぎましたか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0067",
+  "offset": 43192,
+  "ptr": [
+   37880
+  ],
+  "jp": "あなたがたは私のことを何も知らないのに\nいきなり信用しろと言うのは無理があると\n認めましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0068",
+  "offset": 43284,
+  "ptr": [
+   37884
+  ],
+  "jp": "ただ・・・無礼を承知で言わせていただければ\n今のあなたがたは策を弄して陥れるまでもない、\nほんの小さな勢力にすぎないのですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0069",
+  "offset": 43408,
+  "ptr": [
+   37888
+  ],
+  "jp": "それは・・・わかっています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0070",
+  "offset": 43436,
+  "ptr": [
+   37892
+  ],
+  "jp": "ですから、私の提案が罠である可能性は\n考えなくても良いはずです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0071",
+  "offset": 43499,
+  "ptr": [
+   37896
+  ],
+  "jp": "しかし、私が口先だけの役立たずである可能性は\nないとは言えない。\nこの場で直ちに反証することはできません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0072",
+  "offset": 43603,
+  "ptr": [
+   37900
+  ],
+  "jp": "これについては、今後の私の言動を見て\n判断していただくしかないでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0073",
+  "offset": 43674,
+  "ptr": [
+   37904
+  ],
+  "jp": "・・・わかりました。\nそこまで言うなら・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0074",
+  "offset": 43717,
+  "ptr": [
+   37908
+  ],
+  "jp": "ぼくも、考えてはいたんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0075",
+  "offset": 43745,
+  "ptr": [
+   37912
+  ],
+  "jp": "このまま闇雲に走り続けても\nアイオニアと朱キ斧の間で\n埋もれるだけなんじゃないか、って。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0076",
+  "offset": 43831,
+  "ptr": [
+   37916
+  ],
+  "jp": "レギウスさん。\nあなたは・・・この状況を変えるきっかけに\nなってくれるかもしれない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0077",
+  "offset": 43913,
+  "ptr": [
+   37920
+  ],
+  "jp": "交渉成立ですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0078",
+  "offset": 43929,
+  "ptr": [
+   37924
+  ],
+  "jp": "では、最初のお願いです。\n私のことは呼び捨てにして下さい。\n敬語も必要ありません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0079",
+  "offset": 44009,
+  "ptr": [
+   37928
+  ],
+  "jp": "えっ!?\nで、でも、あなたの方がずっと年上だし・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0080",
+  "offset": 44058,
+  "ptr": [
+   37932
+  ],
+  "jp": "私はあなたを補佐し、\n助言を行う役目に徹するつもりです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0081",
+  "offset": 44113,
+  "ptr": [
+   37936
+  ],
+  "jp": "決定権はあくまであなたにある。\n決断を下す人間が助言者にへりくだっていては\n何かと具合が悪いでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0082",
+  "offset": 44213,
+  "ptr": [
+   37940
+  ],
+  "jp": "そんなことで具合が悪いなんて言う人は\nぼくの仲間にはいませんよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0083",
+  "offset": 44276,
+  "ptr": [
+   37944
+  ],
+  "jp": "では、言い直しましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0084",
+  "offset": 44300,
+  "ptr": [
+   37948
+  ],
+  "jp": "敬語で話されると距離を置かれている気がします。\n仲間と認めていただけるなら、\nもう少し親密さが感じられる話し方をお願いしたい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0085",
+  "offset": 44424,
+  "ptr": [
+   37952
+  ],
+  "jp": "そ、それはお互い様じゃないかと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0086",
+  "offset": 44460,
+  "ptr": [
+   37956
+  ],
+  "jp": "この話し方は私の個性ですから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0087",
+  "offset": 44490,
+  "ptr": [
+   37960
+  ],
+  "jp": "ずるいなあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0088",
+  "offset": 44506,
+  "ptr": [
+   37964
+  ],
+  "jp": "わかったよ、レギウス。\nこれでいい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0089",
+  "offset": 44541,
+  "ptr": [
+   37968
+  ],
+  "jp": "はい、結構です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0090",
+  "offset": 44557,
+  "ptr": [
+   37972
+  ],
+  "jp": "『レギウス』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0091",
+  "offset": 44585,
+  "ptr": [
+   37976
+  ],
+  "jp": "それでは、ここを出ましょう。\n長居をするには少々寒い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0092",
+  "offset": 44638,
+  "ptr": [
+   37980
+  ],
+  "jp": "あ、ここの本は？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0093",
+  "offset": 44654,
+  "ptr": [
+   37984
+  ],
+  "jp": "このまま置いて行きます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0094",
+  "offset": 44678,
+  "ptr": [
+   37988
+  ],
+  "jp": "ざっと目を通しましたが、残念ながら\nほとんどはすでに知っていることか、\n根拠の怪しいことしか書いてありませんでした。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0095",
+  "offset": 44792,
+  "ptr": [
+   37992
+  ],
+  "jp": "有益だったのは船のことが載っている本くらいです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0096",
+  "offset": 44840,
+  "ptr": [
+   37996
+  ],
+  "jp": "そう・・・\nちょっともったいないな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0097",
+  "offset": 44879,
+  "ptr": [
+   38000
+  ],
+  "jp": "この本にも、\nたいしたことは書かれていないな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0098",
+  "offset": 44928,
+  "ptr": [
+   38004
+  ],
+  "jp": "ようこそおいで下さいました。\n@PLYER@PLYERさん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0099",
+  "offset": 44975,
+  "ptr": [
+   38008
+  ],
+  "jp": "私は@21レギウス@20と申します。\nごらんのように古書を漁り\n学者のマネゴトをしている者です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0100",
+  "offset": 45063,
+  "ptr": [
+   38012
+  ],
+  "jp": "例えば、船です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0101",
+  "offset": 45079,
+  "ptr": [
+   38016
+  ],
+  "jp": "約200年前に書かれたこの本によれば、\n当時は川や海の上を進む船という乗り物があった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0102",
+  "offset": 45161,
+  "ptr": [
+   38020
+  ],
+  "jp": "そう迷っていた時に、\nあなたがたのことを知りました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0103",
+  "offset": 45212,
+  "ptr": [
+   38024
+  ],
+  "jp": "そして、賭けてみようと考えたのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0104",
+  "offset": 45248,
+  "ptr": [
+   38028
+  ],
+  "jp": "そう言えば、このヒオニ山にもひとつ\n奇妙なことがあるのをご存知ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0105",
+  "offset": 45317,
+  "ptr": [
+   38032
+  ],
+  "jp": "奇妙なこと・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0106",
+  "offset": 45335,
+  "ptr": [
+   38036
+  ],
+  "jp": "西へまっすぐ進んでいるのに、\n同じ場所に戻って来ちゃうこと、かな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0107",
+  "offset": 45400,
+  "ptr": [
+   38040
+  ],
+  "jp": "はい。\nそれも、私が解き明かしたい謎のひとつです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0108",
+  "offset": 45449,
+  "ptr": [
+   38044
+  ],
+  "jp": "残念ながら、未だ手がかりすら\nつかめてはいませんが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0109",
+  "offset": 45500,
+  "ptr": [
+   38048
+  ],
+  "jp": "それでは、今後の方針についてご相談したいので\n一度、砦に戻りませんか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0110",
+  "offset": 45569,
+  "ptr": [
+   38052
+  ],
+  "jp": "◆朱キ斧を追わないと…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0111",
+  "offset": 45591,
+  "ptr": [
+   38056
+  ],
+  "jp": "◆わかった。そうしよう。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0112",
+  "offset": 45615,
+  "ptr": [
+   38060
+  ],
+  "jp": "第３枝団があの人数で捜しても見つからないのです。\n我々が何の情報もないまま加わっても無意味。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0113",
+  "offset": 45706,
+  "ptr": [
+   38064
+  ],
+  "jp": "それよりもまず情報と状況を把握し、\nしっかりと方針を立てるべきです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0114",
+  "offset": 45773,
+  "ptr": [
+   38068
+  ],
+  "jp": "それに、メリスマ平原の先には\n空を飛ぶテラスファルマがいて、\n朱キ斧を捜すどころではないでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0115",
+  "offset": 45869,
+  "ptr": [
+   38072
+  ],
+  "jp": "あれを退治する方策についても\nお話ししたいのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0116",
+  "offset": 45918,
+  "ptr": [
+   38076
+  ],
+  "jp": "ご理解いただきありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0117",
+  "offset": 45954,
+  "ptr": [
+   38080
+  ],
+  "jp": "早く朱キ斧を追撃したいところですが、\nメリスマ平原の先には空を飛ぶテラスファルマがいて\n朱キ斧を捜すどころではない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0118",
+  "offset": 46068,
+  "ptr": [
+   38084
+  ],
+  "jp": "西へずっと進んでみて下さい。\nそうすればわかります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0119",
+  "offset": 46119,
+  "ptr": [
+   38088
+  ],
+  "jp": "ここからさらに西の方に向かうと\nその奇妙な場所があります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0120",
+  "offset": 46176,
+  "ptr": [
+   38092
+  ],
+  "jp": "ここからがその奇妙な場所になります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0121",
+  "offset": 46212,
+  "ptr": [
+   38096
+  ],
+  "jp": "とりあえずこのまま行ってみましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0122",
+  "offset": 46248,
+  "ptr": [
+   38100
+  ],
+  "jp": "気がする、のではなく\n実際に同じ場所へ戻っています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0123",
+  "offset": 46299,
+  "ptr": [
+   38104
+  ],
+  "jp": "我々はこの山を越えることができない。\n実に不可思議な現象です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0124",
+  "offset": 46360,
+  "ptr": [
+   38108
+  ],
+  "jp": "ワイバーンの巣と同じだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0125",
+  "offset": 46388,
+  "ptr": [
+   38112
+  ],
+  "jp": "ええ。\nこれも、私が解き明かしたい謎のひとつです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0126",
+  "offset": 46437,
+  "ptr": [
+   38116
+  ],
+  "jp": "◆朱キ斧を追わないと！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0127",
+  "offset": 46459,
+  "ptr": [
+   38120
+  ],
+  "jp": "これ以上先に行っても仕方が無い・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0128",
+  "offset": 46495,
+  "ptr": [
+   38124
+  ],
+  "jp": "いったん戻ろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0129",
+  "offset": 46511,
+  "ptr": [
+   38128
+  ],
+  "jp": "@21バザルト@20閣下。\n封印容器の解放準備、できております。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0130",
+  "offset": 46568,
+  "ptr": [
+   38132
+  ],
+  "jp": "よし。\nでは結界を開くぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0131",
+  "offset": 46593,
+  "ptr": [
+   38136
+  ],
+  "jp": "バザルト様っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0132",
+  "offset": 46607,
+  "ptr": [
+   38140
+  ],
+  "jp": "なにごとか!?\n術の邪魔をするなと言い置いたはず！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0133",
+  "offset": 46654,
+  "ptr": [
+   38144
+  ],
+  "jp": "それが・・・!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0134",
+  "offset": 46668,
+  "ptr": [
+   38148
+  ],
+  "jp": "これはこれは。\n珍しいところで地蟲の長と会うものですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0135",
+  "offset": 46723,
+  "ptr": [
+   38152
+  ],
+  "jp": "皇妃殿下・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0136",
+  "offset": 46739,
+  "ptr": [
+   38156
+  ],
+  "jp": "ごきげんよう、バザルト・ルガム。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0137",
+  "offset": 46771,
+  "ptr": [
+   38160
+  ],
+  "jp": "先ほど、術が何やらと聞こえましたけれど\nこのようなところで何を？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0138",
+  "offset": 46834,
+  "ptr": [
+   38164
+  ],
+  "jp": "それに、そこにある奇妙な箱も\nおまえたちが持って来たのですか？\n中に何が入っているのです？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0139",
+  "offset": 46922,
+  "ptr": [
+   38168
+  ],
+  "jp": "それは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0140",
+  "offset": 46934,
+  "ptr": [
+   38172
+  ],
+  "jp": "言えませんか？\nならばわたくしが代わりに言ってあげましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0141",
+  "offset": 46993,
+  "ptr": [
+   38176
+  ],
+  "jp": "その箱に入っているのはテラスファルマ。\n叡智の館で飼っていたもの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0142",
+  "offset": 47058,
+  "ptr": [
+   38180
+  ],
+  "jp": "これより例の術で結界の一部を開き\n箱の中身を外に放とうとしていたところ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0143",
+  "offset": 47129,
+  "ptr": [
+   38184
+  ],
+  "jp": "違いますか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0144",
+  "offset": 47141,
+  "ptr": [
+   38188
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0145",
+  "offset": 47159,
+  "ptr": [
+   38192
+  ],
+  "jp": "・・・そう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0146",
+  "offset": 47171,
+  "ptr": [
+   38196
+  ],
+  "jp": "答えられないのは\n天に誇れぬことをしているという\n自覚があるからでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0147",
+  "offset": 47243,
+  "ptr": [
+   38200
+  ],
+  "jp": "ならば今すぐおやめなさい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0148",
+  "offset": 47269,
+  "ptr": [
+   38204
+  ],
+  "jp": "・・・皇妃殿下・・・\nこれは聖皇陛下もご承知のことなのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0149",
+  "offset": 47328,
+  "ptr": [
+   38208
+  ],
+  "jp": "それがどうしました？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0150",
+  "offset": 47348,
+  "ptr": [
+   38212
+  ],
+  "jp": "・・・なんですと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0151",
+  "offset": 47366,
+  "ptr": [
+   38216
+  ],
+  "jp": "夫の名を出せばわたくしが引き下がるとでも\n思いましたか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0152",
+  "offset": 47421,
+  "ptr": [
+   38220
+  ],
+  "jp": "聖皇レネフェリアス４世ともあろうお方が\nその程度の女を妻に迎えたと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0153",
+  "offset": 47488,
+  "ptr": [
+   38224
+  ],
+  "jp": "あいにくでしたね。\nわたくしは得心のいかぬことは見過ごせぬ性分。\nたとえそれが陛下のなさることであってもです！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0154",
+  "offset": 47596,
+  "ptr": [
+   38228
+  ],
+  "jp": "くっ・・・\n後悔なさいますぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0155",
+  "offset": 47625,
+  "ptr": [
+   38232
+  ],
+  "jp": "おまえたち、しばし抑えろ！\nその間に結界を開く！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0156",
+  "offset": 47672,
+  "ptr": [
+   38236
+  ],
+  "jp": "貴様らっ!!\n皇妃殿下に弓引くつもりかっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0157",
+  "offset": 47711,
+  "ptr": [
+   38240
+  ],
+  "jp": "つくづく・・・侮られたものですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0158",
+  "offset": 47745,
+  "ptr": [
+   38244
+  ],
+  "jp": "なにっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0159",
+  "offset": 47753,
+  "ptr": [
+   38248
+  ],
+  "jp": "バザルトの術はわたくしが封じます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0160",
+  "offset": 47787,
+  "ptr": [
+   38252
+  ],
+  "jp": "マクシモス！　ラドニーン！\nこの者たちを討ちなさい!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0161",
+  "offset": 47838,
+  "ptr": [
+   38256
+  ],
+  "jp": "御意！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0162",
+  "offset": 47844,
+  "ptr": [
+   38260
+  ],
+  "jp": "かくなる上はっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0163",
+  "offset": 47860,
+  "ptr": [
+   38264
+  ],
+  "jp": "貴様ら！　何を・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0164",
+  "offset": 47880,
+  "ptr": [
+   38268
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0165",
+  "offset": 47898,
+  "ptr": [
+   38272
+  ],
+  "jp": "殿下。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0166",
+  "offset": 47904,
+  "ptr": [
+   38276
+  ],
+  "jp": "わかっています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0167",
+  "offset": 47920,
+  "ptr": [
+   38280
+  ],
+  "jp": "@PLYER@PLYERの話・・・\n真実と認めざるを得ないようですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0168",
+  "offset": 47977,
+  "ptr": [
+   38284
+  ],
+  "jp": "なぜだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0169",
+  "offset": 47989,
+  "ptr": [
+   38288
+  ],
+  "jp": "なぜ森羅宮は・・・陛下は\nこんな恐ろしいことを・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0170",
+  "offset": 48042,
+  "ptr": [
+   38292
+  ],
+  "jp": "我が夫君を直接問い質さねばなりません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0171",
+  "offset": 48080,
+  "ptr": [
+   38296
+  ],
+  "jp": "ただし、今すぐではない。\n今の森羅宮に乗り込むには\nそれなりの準備が要ります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0172",
+  "offset": 48156,
+  "ptr": [
+   38300
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0173",
+  "offset": 48162,
+  "ptr": [
+   38304
+  ],
+  "jp": "わたくしとバザルトの他に\n結界を解けるのは陛下だけ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0174",
+  "offset": 48213,
+  "ptr": [
+   38308
+  ],
+  "jp": "そして、陛下は森羅宮をお出になりません。\nこのようなおぞましい行為が\nこれ以上続くことはないでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0175",
+  "offset": 48313,
+  "ptr": [
+   38312
+  ],
+  "jp": "ひとまずゼフテロス砦に戻ります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0176",
+  "offset": 48345,
+  "ptr": [
+   38316
+  ],
+  "jp": "御意。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0177",
+  "offset": 48351,
+  "ptr": [
+   38320
+  ],
+  "jp": "時代樹の苗木を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0178",
+  "offset": 48375,
+  "ptr": [
+   38324
+  ],
+  "jp": "・・・珍しいな。\n人間がこんなところに来るとは。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0179",
+  "offset": 48422,
+  "ptr": [
+   38328
+  ],
+  "jp": "あなたがビーアーガさんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0180",
+  "offset": 48452,
+  "ptr": [
+   38332
+  ],
+  "jp": "・・・珍しいな。\n人間がこんなところに来るとは。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0181",
+  "offset": 48499,
+  "ptr": [
+   38336
+  ],
+  "jp": "・・・そうか。\nおまえたちがヘイドレクの言っていた連中だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0182",
+  "offset": 48558,
+  "ptr": [
+   38340
+  ],
+  "jp": "100年後の未来から来たなどと\nとうてい信じられんが\nあのヘイドレクが言うからには本当なのだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0183",
+  "offset": 48651,
+  "ptr": [
+   38344
+  ],
+  "jp": "で、そんな連中が俺に何の用だ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0184",
+  "offset": 48681,
+  "ptr": [
+   38348
+  ],
+  "jp": "その前に、教えて下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0185",
+  "offset": 48705,
+  "ptr": [
+   38352
+  ],
+  "jp": "あなたは戦いが終わってから\nずっとひとりでここにいると聞きました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0186",
+  "offset": 48770,
+  "ptr": [
+   38356
+  ],
+  "jp": "フェザートライブの英雄なのに・・・\nどうしてなんです？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0187",
+  "offset": 48823,
+  "ptr": [
+   38360
+  ],
+  "jp": "・・・その話か。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0188",
+  "offset": 48839,
+  "ptr": [
+   38364
+  ],
+  "jp": "おまえたち、\n狩人が獲物を狩るのは何のためだと思う？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0189",
+  "offset": 48890,
+  "ptr": [
+   38368
+  ],
+  "jp": "え・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0190",
+  "offset": 48900,
+  "ptr": [
+   38372
+  ],
+  "jp": "食うためだ。\n殺して食うために狩るのだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0191",
+  "offset": 48939,
+  "ptr": [
+   38376
+  ],
+  "jp": "狩人に限らん。\n動物はみな、食うために殺す。\n殺して食わねば生きていけん。それが摂理だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0192",
+  "offset": 49025,
+  "ptr": [
+   38380
+  ],
+  "jp": "だが俺は・・・食いもせんのに\n殺して、殺して、殺しまくった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0193",
+  "offset": 49084,
+  "ptr": [
+   38384
+  ],
+  "jp": "相手が100年目の怪物で、\n殺さねば大勢の同胞が死ぬとはいえ・・・な。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0194",
+  "offset": 49150,
+  "ptr": [
+   38388
+  ],
+  "jp": "で、でもそれは！\n仕方ないじゃないですか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0195",
+  "offset": 49191,
+  "ptr": [
+   38392
+  ],
+  "jp": "そうだ。仕方がなかった。\nそんなことはわかっている。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0196",
+  "offset": 49242,
+  "ptr": [
+   38396
+  ],
+  "jp": "だが、これは俺自身のケジメなのだ。\n摂理に反する殺生をやらかして汚れた己を\n戒めるためのな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0197",
+  "offset": 49332,
+  "ptr": [
+   38400
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0198",
+  "offset": 49350,
+  "ptr": [
+   38404
+  ],
+  "jp": "・・・なんだ？\nまだ何かあるのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0199",
+  "offset": 49383,
+  "ptr": [
+   38408
+  ],
+  "jp": "◆技を教えて下さい。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0200",
+  "offset": 49403,
+  "ptr": [
+   38412
+  ],
+  "jp": "◆いえ、別に。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0201",
+  "offset": 49417,
+  "ptr": [
+   38416
+  ],
+  "jp": "俺の技だと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0202",
+  "offset": 49429,
+  "ptr": [
+   38420
+  ],
+  "jp": "あなたはこんなところに引きこもって\n自分の技を誰にも伝えなかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0203",
+  "offset": 49494,
+  "ptr": [
+   38424
+  ],
+  "jp": "そのせいで、100年後のわたしたちには\n怪物と戦う手段がひとつ欠けた。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0204",
+  "offset": 49560,
+  "ptr": [
+   38428
+  ],
+  "jp": "あなたには、その技を伝える義務が\nあると思うけど？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0205",
+  "offset": 49609,
+  "ptr": [
+   38432
+  ],
+  "jp": "・・・面白いことを言う女だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0206",
+  "offset": 49637,
+  "ptr": [
+   38436
+  ],
+  "jp": "ひとつ条件がある。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0207",
+  "offset": 49655,
+  "ptr": [
+   38440
+  ],
+  "jp": "なに？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0208",
+  "offset": 49661,
+  "ptr": [
+   38444
+  ],
+  "jp": "技をおぼえるには、\n生きた獲物を射て殺さねばならん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0209",
+  "offset": 49712,
+  "ptr": [
+   38448
+  ],
+  "jp": "が、技をおぼえるために殺すなど摂理に反する。\nせめて、殺したら食え。\n食えぬものを殺すな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0210",
+  "offset": 49800,
+  "ptr": [
+   38452
+  ],
+  "jp": "守れるか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0211",
+  "offset": 49810,
+  "ptr": [
+   38456
+  ],
+  "jp": "わかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0212",
+  "offset": 49820,
+  "ptr": [
+   38460
+  ],
+  "jp": "よし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0213",
+  "offset": 49826,
+  "ptr": [
+   38464
+  ],
+  "jp": "この辺りにバイフーという獣がいる。\nヤツから取れるバイフーの肉を１０個持ってこい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0214",
+  "offset": 49907,
+  "ptr": [
+   38468
+  ],
+  "jp": "技をおぼえるためではなく\n自分たちで食うために、な。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0215",
+  "offset": 49958,
+  "ptr": [
+   38472
+  ],
+  "jp": "なら一人にしてくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0216",
+  "offset": 49978,
+  "ptr": [
+   38476
+  ],
+  "jp": "ほう、持ってきたか・・・\nでは約束どおり技を教えてやろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0217",
+  "offset": 50035,
+  "ptr": [
+   38480
+  ],
+  "jp": "ほう・・・驚いたな。\nこれがそうか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0218",
+  "offset": 50070,
+  "ptr": [
+   38484
+  ],
+  "jp": "本当に・・・あなたの技そのものが\n体の中に入って来たような感じ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0219",
+  "offset": 50137,
+  "ptr": [
+   38488
+  ],
+  "jp": "ありがとう！　ビーアーガ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0220",
+  "offset": 50163,
+  "ptr": [
+   38492
+  ],
+  "jp": "礼には及ばん。\n技を伝えるのは俺の義務なのだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0221",
+  "offset": 50212,
+  "ptr": [
+   38496
+  ],
+  "jp": "え・・・\nそれは、確かにそう言ったけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0222",
+  "offset": 50255,
+  "ptr": [
+   38500
+  ],
+  "jp": "その技で・・・\n一族の子孫たちも守ってやってくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0223",
+  "offset": 50304,
+  "ptr": [
+   38504
+  ],
+  "jp": "ビーアーガ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0224",
+  "offset": 50320,
+  "ptr": [
+   38508
+  ],
+  "jp": "ええ、任せて！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0225",
+  "offset": 50334,
+  "ptr": [
+   38512
+  ],
+  "jp": "『ビーアーガ』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0226",
+  "offset": 50364,
+  "ptr": [
+   38516
+  ],
+  "jp": "バイフーの肉を１０個だ。\nそれだけ持ってきたら俺の技を教えてやる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0227",
+  "offset": 50429,
+  "ptr": [
+   38520
+  ],
+  "jp": "戦いが終わった後、\nトルマリーに住み着いたヤツだと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0228",
+  "offset": 50480,
+  "ptr": [
+   38524
+  ],
+  "jp": "ああ、あの男のことか。\n何か用でもあるのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0229",
+  "offset": 50523,
+  "ptr": [
+   38528
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0230",
+  "offset": 50529,
+  "ptr": [
+   38532
+  ],
+  "jp": "ふん・・・いいだろう。\n時代樹の苗木とやらをよこせ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0231",
+  "offset": 50580,
+  "ptr": [
+   38536
+  ],
+  "jp": "それをトルマリーに植えねば\nおまえたちはそこに行けんのだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0232",
+  "offset": 50641,
+  "ptr": [
+   38540
+  ],
+  "jp": "◆お願いします。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0233",
+  "offset": 50657,
+  "ptr": [
+   38544
+  ],
+  "jp": "◆今すぐじゃなくて…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0234",
+  "offset": 50677,
+  "ptr": [
+   38548
+  ],
+  "jp": "時代樹の苗木を持って来たか？\nあるなら俺がトルマリーに植えて来てやるが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0235",
+  "offset": 50748,
+  "ptr": [
+   38552
+  ],
+  "jp": "◆また別の時に。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0236",
+  "offset": 50764,
+  "ptr": [
+   38556
+  ],
+  "jp": "別の用事があるのか？\nならそっちを済ませて出直せ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0237",
+  "offset": 50813,
+  "ptr": [
+   38560
+  ],
+  "jp": "時代樹の苗木を渡した",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0238",
+  "offset": 50833,
+  "ptr": [
+   38564
+  ],
+  "jp": "確かに預かった。\n少し待っていろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0239",
+  "offset": 50866,
+  "ptr": [
+   38568
+  ],
+  "jp": "この時代のトルマリーに行きたいのなら\n時代樹の苗木とやらを持って来い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0240",
+  "offset": 50935,
+  "ptr": [
+   38572
+  ],
+  "jp": "シダスの森でフェザートライブと一緒に\n暮らしている人間？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0241",
+  "offset": 50990,
+  "ptr": [
+   38576
+  ],
+  "jp": "それも指輪職人だと？\n@21オルマール@20に間違いないだろうな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0242",
+  "offset": 51049,
+  "ptr": [
+   38580
+  ],
+  "jp": "フェザートライブのことが好きでたまらないと\n公言してはばからない男だった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0243",
+  "offset": 51122,
+  "ptr": [
+   38584
+  ],
+  "jp": "その人に会えますか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0244",
+  "offset": 51142,
+  "ptr": [
+   38588
+  ],
+  "jp": "時代樹の苗木とやらをシダスの森に\n植えて来ればいいのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0245",
+  "offset": 51197,
+  "ptr": [
+   38592
+  ],
+  "jp": "それは構わんが・・・\n会えるかどうかはわからんぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0246",
+  "offset": 51246,
+  "ptr": [
+   38596
+  ],
+  "jp": "どうしてです？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0247",
+  "offset": 51260,
+  "ptr": [
+   38600
+  ],
+  "jp": "あの男はもともと相当な年寄りだった上に、\n100年目の怪物との戦いで精魂使い果たした。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0248",
+  "offset": 51342,
+  "ptr": [
+   38604
+  ],
+  "jp": "俺が最後に会った時にも、\nいつ死んでもおかしくないほど弱っていたのだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0249",
+  "offset": 51411,
+  "ptr": [
+   38608
+  ],
+  "jp": "本人も死期を悟っていたからこそ\n好きなフェザートライブと共に過ごすことを\n望んだのだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0250",
+  "offset": 51499,
+  "ptr": [
+   38612
+  ],
+  "jp": "そう・・・なんですか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0251",
+  "offset": 51525,
+  "ptr": [
+   38616
+  ],
+  "jp": "行ってもまだ生きているかどうか\nわからんが・・・どうする？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0252",
+  "offset": 51582,
+  "ptr": [
+   38620
+  ],
+  "jp": "◆考えさせて下さい。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0253",
+  "offset": 51602,
+  "ptr": [
+   38624
+  ],
+  "jp": "どうだ？\nシダスの森に行く決心はついたか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0254",
+  "offset": 51643,
+  "ptr": [
+   38628
+  ],
+  "jp": "◆いえ、まだ…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0255",
+  "offset": 51657,
+  "ptr": [
+   38632
+  ],
+  "jp": "・・・そうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0256",
+  "offset": 51671,
+  "ptr": [
+   38636
+  ],
+  "jp": "シダスの森に行きたいのなら\n時代樹の苗木とやらを持って来い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0257",
+  "offset": 51730,
+  "ptr": [
+   38640
+  ],
+  "jp": "わかった。\nシダスの森に行って来る。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0258",
+  "offset": 51765,
+  "ptr": [
+   38644
+  ],
+  "jp": "あなたは・・・ユガの忍者ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0259",
+  "offset": 51797,
+  "ptr": [
+   38648
+  ],
+  "jp": "@MYGROUP@MYGROUPと確認。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0260",
+  "offset": 51821,
+  "ptr": [
+   38652
+  ],
+  "jp": "忍者不在。\n接触終了。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0261",
+  "offset": 51842,
+  "ptr": [
+   38656
+  ],
+  "jp": "えっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0262",
+  "offset": 51848,
+  "ptr": [
+   38660
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0263",
+  "offset": 51866,
+  "ptr": [
+   38664
+  ],
+  "jp": "あ、あの・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0264",
+  "offset": 51882,
+  "ptr": [
+   38668
+  ],
+  "jp": "えぇと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0265",
+  "offset": 51894,
+  "ptr": [
+   38672
+  ],
+  "jp": "忍者確認。\n皇妃殿下の通達に合致。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0266",
+  "offset": 51927,
+  "ptr": [
+   38676
+  ],
+  "jp": "忍術、伝達用意。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0267",
+  "offset": 51943,
+  "ptr": [
+   38680
+  ],
+  "jp": "アストリッド殿下から、我々に忍術を伝えよと\n通達があった、ということのようです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0268",
+  "offset": 52022,
+  "ptr": [
+   38684
+  ],
+  "jp": "アストリッドさんが？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0269",
+  "offset": 52042,
+  "ptr": [
+   38688
+  ],
+  "jp": "そちらの方。\nお名前だけでも聞かせていただけますか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0270",
+  "offset": 52093,
+  "ptr": [
+   38692
+  ],
+  "jp": "@21サティヤカ@20。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0271",
+  "offset": 52111,
+  "ptr": [
+   38696
+  ],
+  "jp": "ではサティヤカ殿。\nあなたの忍術、拝見しましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0272",
+  "offset": 52160,
+  "ptr": [
+   38700
+  ],
+  "jp": "同行。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0273",
+  "offset": 52166,
+  "ptr": [
+   38704
+  ],
+  "jp": "ついて来て修行せよと？\nわかりました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0274",
+  "offset": 52203,
+  "ptr": [
+   38708
+  ],
+  "jp": "よくわかるね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0275",
+  "offset": 52221,
+  "ptr": [
+   38712
+  ],
+  "jp": "皇妃殿下から通達があったようです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0276",
+  "offset": 52255,
+  "ptr": [
+   38716
+  ],
+  "jp": "私たちが来たら忍術を伝えるようにと\n言われているのではないでしょうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0277",
+  "offset": 52324,
+  "ptr": [
+   38720
+  ],
+  "jp": "そちらの方。\nお名前をお聞かせ下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0278",
+  "offset": 52361,
+  "ptr": [
+   38724
+  ],
+  "jp": "サティヤカ様ですか。\nでは、よろしくお願いいたします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0279",
+  "offset": 52414,
+  "ptr": [
+   38728
+  ],
+  "jp": "ついて来いとおっしゃるのですね。\nわかりました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0280",
+  "offset": 52461,
+  "ptr": [
+   38732
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0281",
+  "offset": 52479,
+  "ptr": [
+   38736
+  ],
+  "jp": "忍者確認。\n修行再開。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0282",
+  "offset": 52500,
+  "ptr": [
+   38740
+  ],
+  "jp": "帰還意図の有無。\n要確認。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0283",
+  "offset": 52525,
+  "ptr": [
+   38744
+  ],
+  "jp": "◆帰りません。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0284",
+  "offset": 52539,
+  "ptr": [
+   38748
+  ],
+  "jp": "◆ちょっと戻ります。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0285",
+  "offset": 52559,
+  "ptr": [
+   38752
+  ],
+  "jp": "了解。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0286",
+  "offset": 52565,
+  "ptr": [
+   38756
+  ],
+  "jp": "入室拒否。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0287",
+  "offset": 52575,
+  "ptr": [
+   38760
+  ],
+  "jp": "ここには入りたくないってことですか？\nどうしてです？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0288",
+  "offset": 52626,
+  "ptr": [
+   38764
+  ],
+  "jp": "監視対象。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0289",
+  "offset": 52636,
+  "ptr": [
+   38768
+  ],
+  "jp": "監視対象って・・・\nナリシュヤさんとドミティアさんが？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0290",
+  "offset": 52689,
+  "ptr": [
+   38772
+  ],
+  "jp": "監視対象って・・・\nこの中にいる人が？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0291",
+  "offset": 52726,
+  "ptr": [
+   38776
+  ],
+  "jp": "む？\n珍しい客人だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0292",
+  "offset": 52747,
+  "ptr": [
+   38780
+  ],
+  "jp": "ここは子供の来るところではありません。\n早くお帰りなさい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0293",
+  "offset": 52804,
+  "ptr": [
+   38784
+  ],
+  "jp": "あの、ニクンバさんに話を聞いて来ました。\n@MYGROUP@MYGROUPの@PLYER@PLYERです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0294",
+  "offset": 52881,
+  "ptr": [
+   38788
+  ],
+  "jp": "な・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0295",
+  "offset": 52891,
+  "ptr": [
+   38792
+  ],
+  "jp": "まさかと思ったが・・・\n老師のお言葉どおりであれば・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0296",
+  "offset": 52946,
+  "ptr": [
+   38796
+  ],
+  "jp": "@MYGROUP@MYGROUPの@PLYER@PLYER殿とは\n200年後の未来からの客人・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0297",
+  "offset": 53014,
+  "ptr": [
+   38800
+  ],
+  "jp": "ええ、そうです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0298",
+  "offset": 53030,
+  "ptr": [
+   38804
+  ],
+  "jp": "そ、そんな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0299",
+  "offset": 53046,
+  "ptr": [
+   38808
+  ],
+  "jp": "信じられませんわっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0300",
+  "offset": 53066,
+  "ptr": [
+   38812
+  ],
+  "jp": "ああ・・・それは無理ないと思います。\n未来から来たなんて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0301",
+  "offset": 53127,
+  "ptr": [
+   38816
+  ],
+  "jp": "そうではありません！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0302",
+  "offset": 53147,
+  "ptr": [
+   38820
+  ],
+  "jp": "あなたがたが呪術を身につけているということが\n信じられないと言っているのです！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0303",
+  "offset": 53224,
+  "ptr": [
+   38824
+  ],
+  "jp": "・・・はい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0304",
+  "offset": 53236,
+  "ptr": [
+   38828
+  ],
+  "jp": "この数十年、ユガの技を取り入れるために\nアイオニアがどれだけの労力を払ったと思いますの!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0305",
+  "offset": 53323,
+  "ptr": [
+   38832
+  ],
+  "jp": "なのに、何とか忍術を使えるようになった者が\nわずか数名！\n呪石を作れるようになったのはわたくしのみ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0306",
+  "offset": 53421,
+  "ptr": [
+   38836
+  ],
+  "jp": "呪術に至っては、簡単な術ひとつすら\n誰ひとりとして習得できずにいるのです！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0307",
+  "offset": 53494,
+  "ptr": [
+   38840
+  ],
+  "jp": "それほどに困難な術を！\nあなたがたが扱えるなどとっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0308",
+  "offset": 53545,
+  "ptr": [
+   38844
+  ],
+  "jp": "@21ドミティア@20殿、少し落ち着かれよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0309",
+  "offset": 53583,
+  "ptr": [
+   38848
+  ],
+  "jp": "・・・そ、そうですわね。\nつい興奮してしまいましたわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0310",
+  "offset": 53636,
+  "ptr": [
+   38852
+  ],
+  "jp": "失礼いたした。\n私はユガの呪術師@21ナリシュヤ@20と申す。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0311",
+  "offset": 53691,
+  "ptr": [
+   38856
+  ],
+  "jp": "こちらはアイオニアの岩の根に属する職人で\nユガの技の受け入れに関する一切を\n担当しておられる・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0312",
+  "offset": 53787,
+  "ptr": [
+   38860
+  ],
+  "jp": "ドミティアと申しますわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0313",
+  "offset": 53811,
+  "ptr": [
+   38864
+  ],
+  "jp": "ナリシュヤさんとドミティアさんですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0314",
+  "offset": 53849,
+  "ptr": [
+   38868
+  ],
+  "jp": "貴殿らのことは老師ニクンバより\nうかがっておる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0315",
+  "offset": 53896,
+  "ptr": [
+   38872
+  ],
+  "jp": "あの方が虚言やつくりごとを弄するとは\n思えぬゆえ、全て事実であろうと\n受け入れるよりほかないのだが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0316",
+  "offset": 53998,
+  "ptr": [
+   38876
+  ],
+  "jp": "しかし、ドミティア殿も言われたように\n貴殿らが呪術師を擁しているという点のみは\n私も少々信じ難い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0317",
+  "offset": 54094,
+  "ptr": [
+   38880
+  ],
+  "jp": "ぼくが言うのも変ですけど、\n未来から子孫が来たなんて話よりは\nよっぽど信じられると思いますよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0318",
+  "offset": 54186,
+  "ptr": [
+   38884
+  ],
+  "jp": "わたくしたちにとっては\nそうではありませんわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0319",
+  "offset": 54231,
+  "ptr": [
+   38888
+  ],
+  "jp": "かつてユガの民は特有の技や術を遺したいと望み、\nアイオニアもテラスファルマに対抗する必要上\n強力な忍術や呪術に興味がありました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0320",
+  "offset": 54357,
+  "ptr": [
+   38892
+  ],
+  "jp": "両者の利害が一致して\n受け入れ計画が開始されたのです。\nしかし・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0321",
+  "offset": 54423,
+  "ptr": [
+   38896
+  ],
+  "jp": "なぜかはわからぬが、アイオニア人には\nユガの技も術もひどく難しいようでな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0322",
+  "offset": 54496,
+  "ptr": [
+   38900
+  ],
+  "jp": "数十年を費やしても\n成果は先ほどのドミティア殿の言葉どおり。\nアイオニア人の呪術師は未だひとりもおらぬ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0323",
+  "offset": 54598,
+  "ptr": [
+   38904
+  ],
+  "jp": "そこへ、200年後にはユガ人以外の呪術師が\n何人もおると聞かされても\n容易に信じられぬのはご理解いただけよう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0324",
+  "offset": 54703,
+  "ptr": [
+   38908
+  ],
+  "jp": "むろん、事実であれば\n私の願いはかなったことになるのだから\n喜ばしきことなのだがな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0325",
+  "offset": 54785,
+  "ptr": [
+   38912
+  ],
+  "jp": "証拠を見せていただきたいものですわ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0326",
+  "offset": 54821,
+  "ptr": [
+   38916
+  ],
+  "jp": "すみません。\n今日は呪術師を連れて来てないんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0327",
+  "offset": 54870,
+  "ptr": [
+   38920
+  ],
+  "jp": "何ですって!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0328",
+  "offset": 54882,
+  "ptr": [
+   38924
+  ],
+  "jp": "ナリシュヤ様を訪ねておいて\n呪術師を連れて来ないなんてあり得ませんわ！\nやはりウソなのですね!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0329",
+  "offset": 54974,
+  "ptr": [
+   38928
+  ],
+  "jp": "老師ニクンバのお言葉を疑いたくはないが\nこれでは話にならぬ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0330",
+  "offset": 55033,
+  "ptr": [
+   38932
+  ],
+  "jp": "今日のところはお引き取り願おう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0331",
+  "offset": 55065,
+  "ptr": [
+   38936
+  ],
+  "jp": "呪術師がおらぬのでは話にならぬ。\nお引き取り願おう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0332",
+  "offset": 55116,
+  "ptr": [
+   38940
+  ],
+  "jp": "あなたがたが呪術を継いでいるという証拠を\n見せていただきたいものですわ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0333",
+  "offset": 55187,
+  "ptr": [
+   38944
+  ],
+  "jp": "いいだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0334",
+  "offset": 55199,
+  "ptr": [
+   38948
+  ],
+  "jp": "貴殿が呪術師か？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0335",
+  "offset": 55215,
+  "ptr": [
+   38952
+  ],
+  "jp": "ああ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0336",
+  "offset": 55221,
+  "ptr": [
+   38956
+  ],
+  "jp": "それほど証拠が見たければ見せてやる。\n表に出ろ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0337",
+  "offset": 55268,
+  "ptr": [
+   38960
+  ],
+  "jp": "お待ちなさい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0338",
+  "offset": 55282,
+  "ptr": [
+   38964
+  ],
+  "jp": "何だ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0339",
+  "offset": 55288,
+  "ptr": [
+   38968
+  ],
+  "jp": "この呪石を使っていただきましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0340",
+  "offset": 55322,
+  "ptr": [
+   38972
+  ],
+  "jp": "わたくしたちの知らない石を使われては\nあなたが本当に呪術を使ったのかどうか\n判断できませんから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0341",
+  "offset": 55416,
+  "ptr": [
+   38976
+  ],
+  "jp": "用心深いことだな。\nまあ、いいだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0342",
+  "offset": 55453,
+  "ptr": [
+   38980
+  ],
+  "jp": "では、見せていただこうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0343",
+  "offset": 55479,
+  "ptr": [
+   38984
+  ],
+  "jp": "お、驚きました・・・\nまさか・・・本当に呪術を・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0344",
+  "offset": 55530,
+  "ptr": [
+   38988
+  ],
+  "jp": "最初からそう言っているだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0345",
+  "offset": 55560,
+  "ptr": [
+   38992
+  ],
+  "jp": "ゆえなく疑ったことには\nお詫び申し上げる・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0346",
+  "offset": 55605,
+  "ptr": [
+   38996
+  ],
+  "jp": "が、それならば・・・\n老師ニクンバのもうひとつのお話も\nまことであるということなのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0347",
+  "offset": 55689,
+  "ptr": [
+   39000
+  ],
+  "jp": "宿星なる者どうしの間では\n瞬時にして術を継承することも可能、\nというあのお話も！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0348",
+  "offset": 55767,
+  "ptr": [
+   39004
+  ],
+  "jp": "ええ、もちろんそうですけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0349",
+  "offset": 55799,
+  "ptr": [
+   39008
+  ],
+  "jp": "ならば我が術、\nそちらの呪術師に継いでいただきたい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0350",
+  "offset": 55850,
+  "ptr": [
+   39012
+  ],
+  "jp": "俺に？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0351",
+  "offset": 55856,
+  "ptr": [
+   39016
+  ],
+  "jp": "ユガ呪術の奥義のひとつだ。\nアイオニア人に伝えることはおそらくできまい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0352",
+  "offset": 55927,
+  "ptr": [
+   39020
+  ],
+  "jp": "誰にも継承されぬまま\n私の死とともにこの世から消え去るのみと\n諦めていたが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0353",
+  "offset": 56005,
+  "ptr": [
+   39024
+  ],
+  "jp": "もし・・・\nもし私が宿星であれば！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0354",
+  "offset": 56038,
+  "ptr": [
+   39028
+  ],
+  "jp": "な、なにっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0355",
+  "offset": 56050,
+  "ptr": [
+   39032
+  ],
+  "jp": "今のは・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0356",
+  "offset": 56064,
+  "ptr": [
+   39036
+  ],
+  "jp": "宿星の力の継承です！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0357",
+  "offset": 56084,
+  "ptr": [
+   39040
+  ],
+  "jp": "貴様の術、確かに受け取ったぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0358",
+  "offset": 56114,
+  "ptr": [
+   39044
+  ],
+  "jp": "そ、そうか・・・\nこれが・・・そうなのか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0359",
+  "offset": 56159,
+  "ptr": [
+   39048
+  ],
+  "jp": "我が術を・・・遺すことができたのか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0360",
+  "offset": 56195,
+  "ptr": [
+   39052
+  ],
+  "jp": "ナリシュヤ様・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0361",
+  "offset": 56213,
+  "ptr": [
+   39056
+  ],
+  "jp": "これほどの術があったとはな・・・\n呪術の奥義というのもうなずける。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0362",
+  "offset": 56278,
+  "ptr": [
+   39060
+  ],
+  "jp": "礼を言おう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0363",
+  "offset": 56290,
+  "ptr": [
+   39064
+  ],
+  "jp": "いや、礼を言わねばならぬのはこちらだ。\nこれで我が術は忘却から救われる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0364",
+  "offset": 56361,
+  "ptr": [
+   39068
+  ],
+  "jp": "あとは、その術が貴殿らの力となり得るならば\nこれに勝る喜びはない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0365",
+  "offset": 56426,
+  "ptr": [
+   39072
+  ],
+  "jp": "それは俺の力量しだいだが・・・\n任せてもらおうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0366",
+  "offset": 56475,
+  "ptr": [
+   39076
+  ],
+  "jp": "ああ。\nよろしく・・・頼む。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0367",
+  "offset": 56502,
+  "ptr": [
+   39080
+  ],
+  "jp": "『ナリシュヤ』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0368",
+  "offset": 56532,
+  "ptr": [
+   39084
+  ],
+  "jp": "ではお見せしよう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0369",
+  "offset": 56550,
+  "ptr": [
+   39088
+  ],
+  "jp": "貴殿が・・・呪術師か？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0370",
+  "offset": 56572,
+  "ptr": [
+   39092
+  ],
+  "jp": "まさか！\nフェザートライブが!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0371",
+  "offset": 56601,
+  "ptr": [
+   39096
+  ],
+  "jp": "フェザートライブとていつまでも\n軟弱な臆病者ではないということだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0372",
+  "offset": 56666,
+  "ptr": [
+   39100
+  ],
+  "jp": "証拠が見たいと言ったのはそちらだろう！\nさっさと表に出てもらおうか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0373",
+  "offset": 56733,
+  "ptr": [
+   39104
+  ],
+  "jp": "ま、待ちなさい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0374",
+  "offset": 56749,
+  "ptr": [
+   39108
+  ],
+  "jp": "何だ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0375",
+  "offset": 56755,
+  "ptr": [
+   39112
+  ],
+  "jp": "ふん、いいだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0376",
+  "offset": 56773,
+  "ptr": [
+   39116
+  ],
+  "jp": "俺は正真正銘の呪術師！\n呪石の選り好みなどせん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0377",
+  "offset": 56820,
+  "ptr": [
+   39120
+  ],
+  "jp": "お、驚きました・・・まさか・・・\nフェザートライブが本当に呪術を・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0378",
+  "offset": 56889,
+  "ptr": [
+   39124
+  ],
+  "jp": "思い知ったか！\nくははははははは!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0379",
+  "offset": 56922,
+  "ptr": [
+   39128
+  ],
+  "jp": "なに!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0380",
+  "offset": 56928,
+  "ptr": [
+   39132
+  ],
+  "jp": "おお・・・俺の中に・・・\n新たな術がしみ通る・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0381",
+  "offset": 56979,
+  "ptr": [
+   39136
+  ],
+  "jp": "いや、さすが奥義と言うだけのことはある！\nこれはものすごい術だな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0382",
+  "offset": 57044,
+  "ptr": [
+   39140
+  ],
+  "jp": "実にありがたい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0383",
+  "offset": 57060,
+  "ptr": [
+   39144
+  ],
+  "jp": "いや、ありがたいのはこちらも同じ。\nこれで我が術は忘却から救われる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0384",
+  "offset": 57127,
+  "ptr": [
+   39148
+  ],
+  "jp": "おお！　俺がこの術で\n我等を勝利に導いてくれよう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0385",
+  "offset": 57176,
+  "ptr": [
+   39152
+  ],
+  "jp": "ああ。\n私も・・・そう願う。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0386",
+  "offset": 57203,
+  "ptr": [
+   39156
+  ],
+  "jp": "まさか、あなたがたの中に\n本物の呪術師がいるなんて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0387",
+  "offset": 57258,
+  "ptr": [
+   39160
+  ],
+  "jp": "ということは、呪石職人もいるのでしょう？\nぜひ連れて来ていただきたいものですわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0388",
+  "offset": 57337,
+  "ptr": [
+   39164
+  ],
+  "jp": "わかりました。\nちょっと待っててください。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0389",
+  "offset": 57378,
+  "ptr": [
+   39168
+  ],
+  "jp": "ウッツェさんを連れてこよう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0390",
+  "offset": 57406,
+  "ptr": [
+   39172
+  ],
+  "jp": "◆ウッツェ",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0391",
+  "offset": 57416,
+  "ptr": [
+   39176
+  ],
+  "jp": "◆グワイニー",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0392",
+  "offset": 57428,
+  "ptr": [
+   39180
+  ],
+  "jp": "へい！　お呼びですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0393",
+  "offset": 57450,
+  "ptr": [
+   39184
+  ],
+  "jp": "あ、あなたが!?\n呪石職人だと言うのですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0394",
+  "offset": 57491,
+  "ptr": [
+   39188
+  ],
+  "jp": "へい、ウッツェと申します。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0395",
+  "offset": 57517,
+  "ptr": [
+   39192
+  ],
+  "jp": "な、なんてうさん臭い・・・\nとても信じられませんわ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0396",
+  "offset": 57568,
+  "ptr": [
+   39196
+  ],
+  "jp": "いやあ、よく言われますよ！\nでもホントに呪石職人なんですなあ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0397",
+  "offset": 57629,
+  "ptr": [
+   39200
+  ],
+  "jp": "では証拠をお見せなさい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0398",
+  "offset": 57653,
+  "ptr": [
+   39204
+  ],
+  "jp": "またですか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0399",
+  "offset": 57669,
+  "ptr": [
+   39208
+  ],
+  "jp": "呪石職人ならば作った呪石があるはず！\nそれを見せていただきましょう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0400",
+  "offset": 57736,
+  "ptr": [
+   39212
+  ],
+  "jp": "呪石を持って来ましたか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0401",
+  "offset": 57760,
+  "ptr": [
+   39216
+  ],
+  "jp": "私が呪石職人ですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0402",
+  "offset": 57780,
+  "ptr": [
+   39220
+  ],
+  "jp": "あ、あなたが!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0403",
+  "offset": 57794,
+  "ptr": [
+   39224
+  ],
+  "jp": "はい。\nグワイニーと申します。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0404",
+  "offset": 57823,
+  "ptr": [
+   39228
+  ],
+  "jp": "フェザートライブだから\n疑うわけではありませんが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0405",
+  "offset": 57876,
+  "ptr": [
+   39232
+  ],
+  "jp": "証拠を見せていただけますか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0406",
+  "offset": 57904,
+  "ptr": [
+   39236
+  ],
+  "jp": "証拠？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0407",
+  "offset": 57910,
+  "ptr": [
+   39240
+  ],
+  "jp": "呪石職人ならば作った呪石があるはず。\nそれを拝見させて下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0408",
+  "offset": 57971,
+  "ptr": [
+   39244
+  ],
+  "jp": "はい、これでいかがでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0409",
+  "offset": 57999,
+  "ptr": [
+   39248
+  ],
+  "jp": "呪石はご用意いただけましたか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0410",
+  "offset": 58029,
+  "ptr": [
+   39252
+  ],
+  "jp": "はいはい！\nこれでどうです？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0411",
+  "offset": 58056,
+  "ptr": [
+   39256
+  ],
+  "jp": "・・・確かに、呪石のようですが・・・\nまだ足りません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0412",
+  "offset": 58109,
+  "ptr": [
+   39260
+  ],
+  "jp": "ええっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0413",
+  "offset": 58117,
+  "ptr": [
+   39264
+  ],
+  "jp": "もっと様々な種類の呪石を見せていただかなければ\n納得できないと申し上げているのですわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0414",
+  "offset": 58202,
+  "ptr": [
+   39268
+  ],
+  "jp": "そうですね・・・\n５種類の呪石を作って持って来て下さい。\nそうすれば信じましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0415",
+  "offset": 58282,
+  "ptr": [
+   39272
+  ],
+  "jp": "５種類ですか!?\nそいつは厳しいですねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0416",
+  "offset": 58325,
+  "ptr": [
+   39276
+  ],
+  "jp": "・・・なるほど・・・\nこれは・・・認めざるを得ないようですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0417",
+  "offset": 58386,
+  "ptr": [
+   39280
+  ],
+  "jp": "うさん臭いなどと申し上げてしまい\nたいへん失礼いたしました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0418",
+  "offset": 58445,
+  "ptr": [
+   39284
+  ],
+  "jp": "いやあ、わかってもらえたんなら\n別にいいんですがね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0419",
+  "offset": 58496,
+  "ptr": [
+   39288
+  ],
+  "jp": "それより、お姉さんも呪石職人なんでしょ？\nせっかくですから、お得意の呪石があったら\n教えてもらえませんかねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0420",
+  "offset": 58604,
+  "ptr": [
+   39292
+  ],
+  "jp": "ええ、疑ったお詫びもありますし\n構いませんけれど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0421",
+  "offset": 58657,
+  "ptr": [
+   39296
+  ],
+  "jp": "えっ・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0422",
+  "offset": 58669,
+  "ptr": [
+   39300
+  ],
+  "jp": "おっ！\n来ました来ましたっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0423",
+  "offset": 58696,
+  "ptr": [
+   39304
+  ],
+  "jp": "い、今のは・・・\nナリシュヤ様と同じ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0424",
+  "offset": 58733,
+  "ptr": [
+   39308
+  ],
+  "jp": "これで・・・伝わったのですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0425",
+  "offset": 58763,
+  "ptr": [
+   39312
+  ],
+  "jp": "はい、そういうことで！\nどうもありがとうございます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0426",
+  "offset": 58814,
+  "ptr": [
+   39316
+  ],
+  "jp": "この現象は・・・どういう理屈で\n起きているのでしょう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0427",
+  "offset": 58867,
+  "ptr": [
+   39320
+  ],
+  "jp": "同じことができれば、アイオニア人が\n呪術や呪石作りを身につけるのも\n容易になるでしょうに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0428",
+  "offset": 58959,
+  "ptr": [
+   39324
+  ],
+  "jp": "いやあ、そのへんはあっしにもサッパリですがね。\nでもダメなんじゃないですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0429",
+  "offset": 59034,
+  "ptr": [
+   39328
+  ],
+  "jp": "あっしはもともと呪石職人だから\n呪石の作り方を受け取れるんだと思いますよ。\nド素人がいきなり達人にはならねえでしょ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0430",
+  "offset": 59148,
+  "ptr": [
+   39332
+  ],
+  "jp": "そ、そうですね・・・\nわたくしも・・・そんな気がします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0431",
+  "offset": 59203,
+  "ptr": [
+   39336
+  ],
+  "jp": "『ドミティア』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0432",
+  "offset": 59233,
+  "ptr": [
+   39340
+  ],
+  "jp": "・・・確かに、呪石ですね・・・\nしかし、これでは少々不足です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0433",
+  "offset": 59294,
+  "ptr": [
+   39344
+  ],
+  "jp": "え・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0434",
+  "offset": 59304,
+  "ptr": [
+   39348
+  ],
+  "jp": "もっと様々な種類の呪石を見せていただかなければ\n納得いたしかねます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0435",
+  "offset": 59371,
+  "ptr": [
+   39352
+  ],
+  "jp": "５種類もですか・・・\nこれは困りましたな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0436",
+  "offset": 59416,
+  "ptr": [
+   39356
+  ],
+  "jp": "・・・なるほど・・・確かに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0437",
+  "offset": 59444,
+  "ptr": [
+   39360
+  ],
+  "jp": "これはたいへん失礼いたしました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0438",
+  "offset": 59476,
+  "ptr": [
+   39364
+  ],
+  "jp": "いえ、わかっていただけて幸いです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0439",
+  "offset": 59510,
+  "ptr": [
+   39368
+  ],
+  "jp": "お詫びと言っては何ですけれど、\nよろしければ私の呪石生成術を・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0440",
+  "offset": 59575,
+  "ptr": [
+   39372
+  ],
+  "jp": "おお・・・これは私の知らない呪石ですね!?\n素晴らしい・・・!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0441",
+  "offset": 59634,
+  "ptr": [
+   39376
+  ],
+  "jp": "はい。\nありがとうございます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0442",
+  "offset": 59663,
+  "ptr": [
+   39380
+  ],
+  "jp": "そのあたりは私にもよくわかりませんが・・・\nそれは違うように思います。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0443",
+  "offset": 59732,
+  "ptr": [
+   39384
+  ],
+  "jp": "呪石職人が新たな呪石生成術を得ることはできても\n呪石職人でないものが呪石職人になることは\nできないのではないでしょうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0444",
+  "offset": 59850,
+  "ptr": [
+   39388
+  ],
+  "jp": "うちでも、そんな例はありませんし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0445",
+  "offset": 59884,
+  "ptr": [
+   39392
+  ],
+  "jp": "また来たのですか？\nここには面白い話など何もありませんよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0446",
+  "offset": 59941,
+  "ptr": [
+   39396
+  ],
+  "jp": "・・・ああ、でも・・・\n興味があるかどうかわかりませんが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0447",
+  "offset": 60002,
+  "ptr": [
+   39400
+  ],
+  "jp": "ヒオニ村に、聖都タクシスでとても有名な\n@21ホルテンシウス@20という料理人が来ています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0448",
+  "offset": 60087,
+  "ptr": [
+   39404
+  ],
+  "jp": "肉料理の帝王とまで呼ばれ、\n貴族や軍幹部の間で絶大な人気を誇る彼が\nなぜあんな寒村に滞在しているのか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0449",
+  "offset": 60191,
+  "ptr": [
+   39408
+  ],
+  "jp": "べ、別にわたくしは興味ありませんけれど。\nどうせわたくしのお給金では\nホルテンシウスの料理など夢のまた夢ですし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0450",
+  "offset": 60301,
+  "ptr": [
+   39412
+  ],
+  "jp": "でも、あなたがたが会ってみたいと言うなら\n時代樹の苗木を植えて来てさしあげても\nよろしいですわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0451",
+  "offset": 60395,
+  "ptr": [
+   39416
+  ],
+  "jp": "◆ぜひお願いします。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0452",
+  "offset": 60415,
+  "ptr": [
+   39420
+  ],
+  "jp": "◆特に興味は…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0453",
+  "offset": 60429,
+  "ptr": [
+   39424
+  ],
+  "jp": "どうしました？\nやはり肉料理の帝王に会ってみたいのですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0454",
+  "offset": 60486,
+  "ptr": [
+   39428
+  ],
+  "jp": "◆はい、ぜひ。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0455",
+  "offset": 60500,
+  "ptr": [
+   39432
+  ],
+  "jp": "・・・そうですか。\n恵まれた食生活を送っているのですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0456",
+  "offset": 60555,
+  "ptr": [
+   39436
+  ],
+  "jp": "・・・そうですか。\nわかりました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0457",
+  "offset": 60588,
+  "ptr": [
+   39440
+  ],
+  "jp": "では、時代樹の苗木をお預かりしましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0458",
+  "offset": 60628,
+  "ptr": [
+   39444
+  ],
+  "jp": "これが時代樹の苗木ですか・・・\n特に変わったところがあるようには見えませんが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0459",
+  "offset": 60705,
+  "ptr": [
+   39448
+  ],
+  "jp": "ともかく、ヒオニ村に行って参ります。\nしばしお待ちなさい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0460",
+  "offset": 60762,
+  "ptr": [
+   39452
+  ],
+  "jp": "ええ、お願いします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0461",
+  "offset": 60782,
+  "ptr": [
+   39456
+  ],
+  "jp": "『サティヤカ』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0462",
+  "offset": 60812,
+  "ptr": [
+   39460
+  ],
+  "jp": "ユガ源流忍術・・・\n確かに受け取りました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0463",
+  "offset": 60853,
+  "ptr": [
+   39464
+  ],
+  "jp": "接触終了。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0464",
+  "offset": 60863,
+  "ptr": [
+   39468
+  ],
+  "jp": "あっ！\n消えた!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0465",
+  "offset": 60878,
+  "ptr": [
+   39472
+  ],
+  "jp": "役目は終わったということでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0466",
+  "offset": 60912,
+  "ptr": [
+   39476
+  ],
+  "jp": "ぼくからもお礼を言いたかったんだけどな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0467",
+  "offset": 60952,
+  "ptr": [
+   39480
+  ],
+  "jp": "これが・・・ユガ源流忍術ですか・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0468",
+  "offset": 60990,
+  "ptr": [
+   39484
+  ],
+  "jp": "こんなすごいモノを・・・\nレギウス先生を差し置いて私が・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0469",
+  "offset": 61051,
+  "ptr": [
+   39488
+  ],
+  "jp": "役目が終われば直ちに去る。\n忍者の鑑のような方です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0470",
+  "offset": 61102,
+  "ptr": [
+   39492
+  ],
+  "jp": "俺の技で100年後の一族も守ってやってくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0471",
+  "offset": 61143,
+  "ptr": [
+   39496
+  ],
+  "jp": "なんだ？\n用がないなら一人にしてくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0472",
+  "offset": 61180,
+  "ptr": [
+   39500
+  ],
+  "jp": "オルマールの指輪が・・・な。\nヤツも己の技術を遺したかったのだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0473",
+  "offset": 61247,
+  "ptr": [
+   39504
+  ],
+  "jp": "ドミティア殿なら不在だ。\n貴殿らの用事で出かけられたのではないのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0474",
+  "offset": 61314,
+  "ptr": [
+   39508
+  ],
+  "jp": "ホルテンシウス氏には会えましたか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0475",
+  "offset": 61348,
+  "ptr": [
+   39512
+  ],
+  "jp": "・・・そうですか。\nではわたくしの役目は終わりましたね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0476",
+  "offset": 61403,
+  "ptr": [
+   39516
+  ],
+  "jp": "まずは奇妙な現象が見られる場所に\n行ってみましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0477",
+  "offset": 61454,
+  "ptr": [
+   39520
+  ],
+  "jp": "start event!!\nダミー222!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0478",
+  "offset": 61479,
+  "ptr": [
+   39524
+  ],
+  "jp": "start event!!\nダミー223!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0479",
+  "offset": 61504,
+  "ptr": [
+   39528
+  ],
+  "jp": "start event!!\nダミー224!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0480",
+  "offset": 61529,
+  "ptr": [
+   39532
+  ],
+  "jp": "start event!!\nダミー225!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0481",
+  "offset": 61554,
+  "ptr": [
+   39536
+  ],
+  "jp": "start event!!\nダミー226!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0482",
+  "offset": 61579,
+  "ptr": [
+   39540
+  ],
+  "jp": "start event!!\nダミー227!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0483",
+  "offset": 61604,
+  "ptr": [
+   39544
+  ],
+  "jp": "start event!!\nダミー228!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s36_0484",
+  "offset": 61629,
+  "ptr": [
+   39548
+  ],
+  "jp": "start event!!\nダミー229!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

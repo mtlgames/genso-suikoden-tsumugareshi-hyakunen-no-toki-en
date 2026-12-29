@@ -1,0 +1,1692 @@
+[
+ {
+  "id": "s25_0000",
+  "offset": 17716,
+  "ptr": [
+   17192
+  ],
+  "jp": "うわあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0001",
+  "offset": 17728,
+  "ptr": [
+   17196
+  ],
+  "jp": "スゴいな、この町は・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0002",
+  "offset": 17752,
+  "ptr": [
+   17200
+  ],
+  "jp": "大きくて、キレイで・・・\nなんだか圧倒されます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0003",
+  "offset": 17799,
+  "ptr": [
+   17204
+  ],
+  "jp": "いや、まったく。\n聖都とか言うだけのことはある。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0004",
+  "offset": 17846,
+  "ptr": [
+   17208
+  ],
+  "jp": "なんでおまえまで感心してるんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0005",
+  "offset": 17878,
+  "ptr": [
+   17212
+  ],
+  "jp": "俺ら田舎の兵隊が聖都に来ることなんか\nめったにねえんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0006",
+  "offset": 17933,
+  "ptr": [
+   17216
+  ],
+  "jp": "俺だって10年ぶりくらいだぞ。\n久々に見りゃ感心するさ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0007",
+  "offset": 17986,
+  "ptr": [
+   17220
+  ],
+  "jp": "へえ。田舎者なのか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0008",
+  "offset": 18006,
+  "ptr": [
+   17224
+  ],
+  "jp": "おまえらくらいにはな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0009",
+  "offset": 18028,
+  "ptr": [
+   17228
+  ],
+  "jp": "うるさい黙れこのオヤジ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0010",
+  "offset": 18052,
+  "ptr": [
+   17232
+  ],
+  "jp": "まあまあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0011",
+  "offset": 18066,
+  "ptr": [
+   17236
+  ],
+  "jp": "さて・・・と。\n用事はてっとり早くすましちまうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0012",
+  "offset": 18115,
+  "ptr": [
+   17240
+  ],
+  "jp": "大通りの一番奥に見えるでっけえ建物が\n聖皇陛下の宮殿、@22森羅宮@20だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0013",
+  "offset": 18184,
+  "ptr": [
+   17244
+  ],
+  "jp": "まずはあそこで聖皇陛下に\n100年目の怪物のことを話してもらう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0014",
+  "offset": 18244,
+  "ptr": [
+   17248
+  ],
+  "jp": "あそこに・・・アイオニアの聖皇が・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0015",
+  "offset": 18282,
+  "ptr": [
+   17252
+  ],
+  "jp": "なんか・・・思ってたのと違うと言うか\nうまく丸め込まれたと言うか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0016",
+  "offset": 18351,
+  "ptr": [
+   17256
+  ],
+  "jp": "丸め込まれたってことはないと思うけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0017",
+  "offset": 18389,
+  "ptr": [
+   17260
+  ],
+  "jp": "アイオニアの印象が変わったのは確かですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0018",
+  "offset": 18431,
+  "ptr": [
+   17264
+  ],
+  "jp": "よう、おまえら！\nなんか拍子抜けしたってツラだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0019",
+  "offset": 18480,
+  "ptr": [
+   17268
+  ],
+  "jp": "ギリギリ拷問されるとか、\n話が終わったらそのまま牢屋にブチ込まれるとか\n思ってたんじゃねえか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0020",
+  "offset": 18572,
+  "ptr": [
+   17272
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0021",
+  "offset": 18586,
+  "ptr": [
+   17276
+  ],
+  "jp": "◆実は思ってました。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0022",
+  "offset": 18606,
+  "ptr": [
+   17280
+  ],
+  "jp": "◆いや、そこまでは…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0023",
+  "offset": 18626,
+  "ptr": [
+   17284
+  ],
+  "jp": "キツいなあ。\nまあ、無理もねえけどよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0024",
+  "offset": 18663,
+  "ptr": [
+   17288
+  ],
+  "jp": "あたしたちの話なんか聞き流して終わりに\nするんじゃないかとは思ってたけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0025",
+  "offset": 18736,
+  "ptr": [
+   17292
+  ],
+  "jp": "俺は最初から言ってただろ？\nこれはアイオニアにとっても一大事だって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0026",
+  "offset": 18803,
+  "ptr": [
+   17296
+  ],
+  "jp": "おまえらはその大事な証人だ。\nないがしろにゃしねえよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0027",
+  "offset": 18856,
+  "ptr": [
+   17300
+  ],
+  "jp": "デューカスさん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0028",
+  "offset": 18876,
+  "ptr": [
+   17304
+  ],
+  "jp": "さて、今すぐシュラートまで送ってやりてえんだが\n俺の方にもちとヤボ用があってな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0029",
+  "offset": 18955,
+  "ptr": [
+   17308
+  ],
+  "jp": "悪いがしばらく待っててくれねえか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0030",
+  "offset": 18989,
+  "ptr": [
+   17312
+  ],
+  "jp": "別に送ってもらわなくても帰れるよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0031",
+  "offset": 19023,
+  "ptr": [
+   17316
+  ],
+  "jp": "まあ、そう言うなって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0032",
+  "offset": 19045,
+  "ptr": [
+   17320
+  ],
+  "jp": "タクシスは初めてなんだろ？\nちょっと見物してけばいいじゃねえか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0033",
+  "offset": 19108,
+  "ptr": [
+   17324
+  ],
+  "jp": "じゃ、あとで迎えに来るからな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0034",
+  "offset": 19138,
+  "ptr": [
+   17328
+  ],
+  "jp": "あ！　ちょっと待て！\n勝手に決めるな!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0035",
+  "offset": 19175,
+  "ptr": [
+   17332
+  ],
+  "jp": "ちっ、あのオヤジは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0036",
+  "offset": 19199,
+  "ptr": [
+   17336
+  ],
+  "jp": "どうする？　勝手に帰るか？\n物見遊山って場合じゃないだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0037",
+  "offset": 19256,
+  "ptr": [
+   17340
+  ],
+  "jp": "でも、黙って帰るのも悪いよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0038",
+  "offset": 19284,
+  "ptr": [
+   17344
+  ],
+  "jp": "そんなに長い時間じゃないでしょう。\nここは待った方がいいんじゃありませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0039",
+  "offset": 19359,
+  "ptr": [
+   17348
+  ],
+  "jp": "デューカスさんが戻って来るまで\n町を見ていましょうよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0040",
+  "offset": 19412,
+  "ptr": [
+   17352
+  ],
+  "jp": "いらっしゃいませ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0041",
+  "offset": 19430,
+  "ptr": [
+   17356
+  ],
+  "jp": "おやお客さんたち、東の方の人ですね。\nアイオニアは初めてですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0042",
+  "offset": 19493,
+  "ptr": [
+   17360
+  ],
+  "jp": "ご存知かもしれませんが、この国は今から300年前、\nテラスファルマから世界を守るために\n建国されました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0043",
+  "offset": 19592,
+  "ptr": [
+   17364
+  ],
+  "jp": "そしていつからか、\n人々を守り慈しむ希望の大樹に\nなぞらえられるようになったんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0044",
+  "offset": 19674,
+  "ptr": [
+   17368
+  ],
+  "jp": "だから、守りの力そのものである正規軍は\n別名@23鋼の枝@20と言われていますし、\n４つの軍団は枝団と名づけられています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0045",
+  "offset": 19788,
+  "ptr": [
+   17372
+  ],
+  "jp": "国を支える役人の組織が@23岩の根@20、\n聖皇陛下の親衛隊が光葉騎士団と\n呼ばれているのも同じ理由ですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0046",
+  "offset": 19888,
+  "ptr": [
+   17376
+  ],
+  "jp": "ああ、すみません。\n少し話が長くなりました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0047",
+  "offset": 19931,
+  "ptr": [
+   17380
+  ],
+  "jp": "ウチは鋼の枝にも出入りさせていただいてまして\n品質は保証つきですよ。\nどうぞ、ごらんになって下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0048",
+  "offset": 20029,
+  "ptr": [
+   17384
+  ],
+  "jp": "あら、お客さん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0049",
+  "offset": 20045,
+  "ptr": [
+   17388
+  ],
+  "jp": "東の方で例の怪物が出たってウワサなんですけど、\nご存知ありません？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0050",
+  "offset": 20110,
+  "ptr": [
+   17392
+  ],
+  "jp": "まあ、もし本当でも心配はいりませんけどね。\nレネフェリアス陛下が\nきっとなんとかして下さいますから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0051",
+  "offset": 20208,
+  "ptr": [
+   17396
+  ],
+  "jp": "ダムディン将軍もルガト様もいらっしゃるんだし\nアイオニアはビクともしませんよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0052",
+  "offset": 20285,
+  "ptr": [
+   17400
+  ],
+  "jp": "だからあたしたちは\n安心して商売ができるってものです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0053",
+  "offset": 20338,
+  "ptr": [
+   17404
+  ],
+  "jp": "本日定休日",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0054",
+  "offset": 20348,
+  "ptr": [
+   17408
+  ],
+  "jp": "・・・今日は定休日みたいだね。\n他をまわろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0055",
+  "offset": 20393,
+  "ptr": [
+   17412
+  ],
+  "jp": "すみません、\n当ホテルは刀剣類を所持されている方の\n宿泊をお断りさせていただいております。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0056",
+  "offset": 20481,
+  "ptr": [
+   17416
+  ],
+  "jp": "いらっしゃいませ。\nお泊りの際は是非\n当ホテルをご利用ください。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0057",
+  "offset": 20543,
+  "ptr": [
+   17420
+  ],
+  "jp": "おや、お客さん、どこから来たんだい？\nこの町の人間じゃないだろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0058",
+  "offset": 20606,
+  "ptr": [
+   17424
+  ],
+  "jp": "え？　何でわかったのかって？\nそんなの簡単さ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0059",
+  "offset": 20651,
+  "ptr": [
+   17428
+  ],
+  "jp": "この町に住んでるヤツはたいてい、\nどこか気取ってやがるからね。\nまったく鼻につく連中さ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0060",
+  "offset": 20737,
+  "ptr": [
+   17432
+  ],
+  "jp": "でもあんた等は違うみたいだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0061",
+  "offset": 20767,
+  "ptr": [
+   17436
+  ],
+  "jp": "気に入った！\nうちの店の物何でも買っていっていいよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0062",
+  "offset": 20818,
+  "ptr": [
+   17440
+  ],
+  "jp": "まあ、安くしたりはしないけどね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0063",
+  "offset": 20854,
+  "ptr": [
+   17444
+  ],
+  "jp": "美しい町でしょう。\nここに住むことができて\nわたし、本当にうれしいのよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0064",
+  "offset": 20924,
+  "ptr": [
+   17448
+  ],
+  "jp": "美しい建築と美しい草木が融合している。\nそれに、あの森羅宮・・・\nこの町を設計した人は天才じゃ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0065",
+  "offset": 21018,
+  "ptr": [
+   17452
+  ],
+  "jp": "ここは聖皇様のお膝元。\n住む我々にも、それにふさわしい\n品格が必要じゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0066",
+  "offset": 21088,
+  "ptr": [
+   17456
+  ],
+  "jp": "おや、この町の人じゃないね。\nえええっ、聖皇様に呼ばれたって!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0067",
+  "offset": 21149,
+  "ptr": [
+   17460
+  ],
+  "jp": "はっはっは！\n申し訳ないけど、\nそんなすごいことをした人には見えないな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0068",
+  "offset": 21219,
+  "ptr": [
+   17464
+  ],
+  "jp": "もうここに用はないだろ。\n町を見てまわろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0069",
+  "offset": 21262,
+  "ptr": [
+   17468
+  ],
+  "jp": "急げ！\n第１枝団にも出撃命令が出ている！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0070",
+  "offset": 21301,
+  "ptr": [
+   17472
+  ],
+  "jp": "ダムディン将軍はすでに\nトルギアの城へ向かわれたぞ!!\n我等も続け!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0071",
+  "offset": 21365,
+  "ptr": [
+   17476
+  ],
+  "jp": "弓兵隊、魔術師隊は城へ！\n第３、第４槍兵隊は大連絡橋へ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0072",
+  "offset": 21420,
+  "ptr": [
+   17480
+  ],
+  "jp": "我等、鋼の枝の力！\n今こそ示す時だ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0073",
+  "offset": 21455,
+  "ptr": [
+   17484
+  ],
+  "jp": "騒がしいな。\n何かあったのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0074",
+  "offset": 21484,
+  "ptr": [
+   17488
+  ],
+  "jp": "何だろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0075",
+  "offset": 21494,
+  "ptr": [
+   17492
+  ],
+  "jp": "おまえら！\nここにいたか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0076",
+  "offset": 21519,
+  "ptr": [
+   17496
+  ],
+  "jp": "デューカスさん？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0077",
+  "offset": 21535,
+  "ptr": [
+   17500
+  ],
+  "jp": "いいか、しばらくここを動くな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0078",
+  "offset": 21565,
+  "ptr": [
+   17504
+  ],
+  "jp": "はあ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0079",
+  "offset": 21571,
+  "ptr": [
+   17508
+  ],
+  "jp": "どういうことです？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0080",
+  "offset": 21589,
+  "ptr": [
+   17512
+  ],
+  "jp": "シュラートが・・・\n怪物どもの大群に襲われてるらしい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0081",
+  "offset": 21642,
+  "ptr": [
+   17516
+  ],
+  "jp": "っ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0082",
+  "offset": 21646,
+  "ptr": [
+   17520
+  ],
+  "jp": "シュラートが!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0083",
+  "offset": 21660,
+  "ptr": [
+   17524
+  ],
+  "jp": "しかも奴等、橋を渡って\nこっちにも向かって来てやがる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0084",
+  "offset": 21713,
+  "ptr": [
+   17528
+  ],
+  "jp": "俺の部隊も今から出撃だ。\n戻って来たら送ってやるから\nそれまでここで待ってろ！　いいな!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0085",
+  "offset": 21799,
+  "ptr": [
+   17532
+  ],
+  "jp": "おい、勝手に決めるなって!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0086",
+  "offset": 21825,
+  "ptr": [
+   17536
+  ],
+  "jp": "なにがいいな、だ。\nいいわけあるか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0087",
+  "offset": 21860,
+  "ptr": [
+   17540
+  ],
+  "jp": "シュラートが・・・\nお、お父様・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0088",
+  "offset": 21897,
+  "ptr": [
+   17544
+  ],
+  "jp": "ぼくたちも行こう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0089",
+  "offset": 21915,
+  "ptr": [
+   17548
+  ],
+  "jp": "あたりまえだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0090",
+  "offset": 21929,
+  "ptr": [
+   17552
+  ],
+  "jp": "ほら、イリアも！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0091",
+  "offset": 21945,
+  "ptr": [
+   17556
+  ],
+  "jp": "そ、そうですね・・・\n行きましょう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0092",
+  "offset": 21980,
+  "ptr": [
+   17560
+  ],
+  "jp": "ずいぶん静かだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0093",
+  "offset": 21998,
+  "ptr": [
+   17564
+  ],
+  "jp": "西からクイネリア将軍の部隊が迫っているので\n住民の大半は避難しています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0094",
+  "offset": 22069,
+  "ptr": [
+   17568
+  ],
+  "jp": "第１枝団の残存部隊も市町を放棄し\n森羅宮の中で我々を迎え撃つつもりでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0095",
+  "offset": 22144,
+  "ptr": [
+   17572
+  ],
+  "jp": "そうか・・・\nじゃあ、ぼくたちも行くしかないな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0096",
+  "offset": 22191,
+  "ptr": [
+   17576
+  ],
+  "jp": "おや？\nお客様はアイオニア軍の方ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0097",
+  "offset": 22230,
+  "ptr": [
+   17580
+  ],
+  "jp": "ありがとうございました。\nまたのお越しをお待ちしております。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0098",
+  "offset": 22289,
+  "ptr": [
+   17584
+  ],
+  "jp": "ありがとうございました。\nまたいつでもお越しください。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0099",
+  "offset": 22342,
+  "ptr": [
+   17588
+  ],
+  "jp": "何かいかがですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0100",
+  "offset": 22360,
+  "ptr": [
+   17592
+  ],
+  "jp": "ありがとうございました！\nまた来てくださいね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0101",
+  "offset": 22405,
+  "ptr": [
+   17596
+  ],
+  "jp": "ああ、お客様ですか？\n戦になったら在庫が残ってしまうので\n何か買っていただけませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0102",
+  "offset": 22489,
+  "ptr": [
+   17600
+  ],
+  "jp": "ありがとうございました。\nまた来てくださいね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0103",
+  "offset": 22534,
+  "ptr": [
+   17604
+  ],
+  "jp": "あら、お客さん？\nなんでもいいから買ってってよ。\n戦になったら今ある在庫が売れ残っちゃう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0104",
+  "offset": 22622,
+  "ptr": [
+   17608
+  ],
+  "jp": "ありがとうね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0105",
+  "offset": 22636,
+  "ptr": [
+   17612
+  ],
+  "jp": "誰もいない・・・\n避難したのか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0106",
+  "offset": 22667,
+  "ptr": [
+   17616
+  ],
+  "jp": "泊り客もひとりもいないようだ。\n避難は徹底されているようだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0107",
+  "offset": 22728,
+  "ptr": [
+   17620
+  ],
+  "jp": "腹が減っては戦はできぬ！\nさあ、新鮮なうちに買ってってよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0108",
+  "offset": 22785,
+  "ptr": [
+   17624
+  ],
+  "jp": "ありがとうございました！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0109",
+  "offset": 22809,
+  "ptr": [
+   17628
+  ],
+  "jp": "ありがとさん！\nまた来てくれよな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0110",
+  "offset": 22842,
+  "ptr": [
+   17632
+  ],
+  "jp": "誰もいないようだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0111",
+  "offset": 22862,
+  "ptr": [
+   17636
+  ],
+  "jp": "誰もいない。\n避難したようだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0112",
+  "offset": 22891,
+  "ptr": [
+   17640
+  ],
+  "jp": "誰もいないね。\n・・・ここにいた人たちは\nいま何を思っているんだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0113",
+  "offset": 22959,
+  "ptr": [
+   17644
+  ],
+  "jp": "生活の跡が残っている。\nあわてて避難したって感じだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0114",
+  "offset": 23012,
+  "ptr": [
+   17648
+  ],
+  "jp": "申し訳ありません！　@PLYER@PLYER様の\n謁見は終了されたと聞いております。\nお引取りを！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0115",
+  "offset": 23096,
+  "ptr": [
+   17652
+  ],
+  "jp": "ここにはあまり近づかない方がよさそうだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0116",
+  "offset": 23140,
+  "ptr": [
+   17656
+  ],
+  "jp": "第４枝団第１先遣隊長デューカスだ。\n例の連中を連れて来た。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0117",
+  "offset": 23197,
+  "ptr": [
+   17660
+  ],
+  "jp": "報告は受けております！\n謁見の間へお進み下さい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0118",
+  "offset": 23244,
+  "ptr": [
+   17664
+  ],
+  "jp": "いよいよだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0119",
+  "offset": 23258,
+  "ptr": [
+   17668
+  ],
+  "jp": "うん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0120",
+  "offset": 23264,
+  "ptr": [
+   17672
+  ],
+  "jp": "おいおい・・・\nまずは聖皇陛下に謁見すると言っただろ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0121",
+  "offset": 23321,
+  "ptr": [
+   17676
+  ],
+  "jp": "観光は用事をすませてからしろよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0122",
+  "offset": 23357,
+  "ptr": [
+   17680
+  ],
+  "jp": "ここから移動する事はできません",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0123",
+  "offset": 23387,
+  "ptr": [
+   17684
+  ],
+  "jp": "start event!!\nダミー113!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0124",
+  "offset": 23412,
+  "ptr": [
+   17688
+  ],
+  "jp": "start event!!\nダミー114!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0125",
+  "offset": 23437,
+  "ptr": [
+   17692
+  ],
+  "jp": "start event!!\nダミー115!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0126",
+  "offset": 23462,
+  "ptr": [
+   17696
+  ],
+  "jp": "start event!!\nダミー116!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0127",
+  "offset": 23487,
+  "ptr": [
+   17700
+  ],
+  "jp": "start event!!\nダミー117!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0128",
+  "offset": 23512,
+  "ptr": [
+   17704
+  ],
+  "jp": "start event!!\nダミー118!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25_0129",
+  "offset": 23537,
+  "ptr": [
+   17708
+  ],
+  "jp": "start event!!\nダミー119!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

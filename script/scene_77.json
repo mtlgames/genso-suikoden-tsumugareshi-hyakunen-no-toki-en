@@ -1,0 +1,418 @@
+[
+ {
+  "id": "s77_0000",
+  "offset": 4272,
+  "ptr": [
+   4140
+  ],
+  "jp": "ここは・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0001",
+  "offset": 4286,
+  "ptr": [
+   4144
+  ],
+  "jp": "あなたは・・・アストリッド皇妃殿下？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0002",
+  "offset": 4322,
+  "ptr": [
+   4148
+  ],
+  "jp": "ええ・・・\nあなたは英雄トルワドですね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0003",
+  "offset": 4361,
+  "ptr": [
+   4152
+  ],
+  "jp": "@PLYER@PLYERはともかく、\nあなたと顔を合わせることは\nできないものと思っていましたが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0004",
+  "offset": 4449,
+  "ptr": [
+   4156
+  ],
+  "jp": "そうだったはずです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0005",
+  "offset": 4469,
+  "ptr": [
+   4160
+  ],
+  "jp": "ならば、なぜ・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0006",
+  "offset": 4489,
+  "ptr": [
+   4164
+  ],
+  "jp": "因果の呪縛が解けたからだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0007",
+  "offset": 4517,
+  "ptr": [
+   4168
+  ],
+  "jp": "ゼフォン！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0008",
+  "offset": 4527,
+  "ptr": [
+   4172
+  ],
+  "jp": "お疲れ様。\nキミたち、本当にがんばってくれたね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0009",
+  "offset": 4574,
+  "ptr": [
+   4176
+  ],
+  "jp": "特に@PLYER@PLYER。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0010",
+  "offset": 4592,
+  "ptr": [
+   4180
+  ],
+  "jp": "キミが全ての星をつないでくれたおかげで\n真の時代樹の力は最大に高まった。\nもうテラスファルマは完全に消滅したよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0011",
+  "offset": 4702,
+  "ptr": [
+   4184
+  ],
+  "jp": "え・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0012",
+  "offset": 4712,
+  "ptr": [
+   4188
+  ],
+  "jp": "真の時代樹の力が？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0013",
+  "offset": 4730,
+  "ptr": [
+   4192
+  ],
+  "jp": "どういう意味です？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0014",
+  "offset": 4748,
+  "ptr": [
+   4196
+  ],
+  "jp": "真の時代樹は、過去から未来に向かって\n無限に分岐する百万世界そのもの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0015",
+  "offset": 4817,
+  "ptr": [
+   4200
+  ],
+  "jp": "だから、もう300年の因果に\n縛られる必要はなくなったんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0016",
+  "offset": 4873,
+  "ptr": [
+   4204
+  ],
+  "jp": "キミたちは新しい世界で\nそれぞれの未来を拓くといい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0017",
+  "offset": 4924,
+  "ptr": [
+   4208
+  ],
+  "jp": "ゼフォン!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0018",
+  "offset": 4934,
+  "ptr": [
+   4212
+  ],
+  "jp": "待ってくれ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0019",
+  "offset": 4946,
+  "ptr": [
+   4216
+  ],
+  "jp": "まだ聞きたいことが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0020",
+  "offset": 4970,
+  "ptr": [
+   4220
+  ],
+  "jp": "ありがとう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0021",
+  "offset": 4986,
+  "ptr": [
+   4224
+  ],
+  "jp": "これでボクも安心して眠れるよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0022",
+  "offset": 5020,
+  "ptr": [
+   4228
+  ],
+  "jp": "start event!!\nダミー600!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0023",
+  "offset": 5045,
+  "ptr": [
+   4232
+  ],
+  "jp": "start event!!\nダミー601!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0024",
+  "offset": 5070,
+  "ptr": [
+   4236
+  ],
+  "jp": "start event!!\nダミー602!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0025",
+  "offset": 5095,
+  "ptr": [
+   4240
+  ],
+  "jp": "start event!!\nダミー603!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0026",
+  "offset": 5120,
+  "ptr": [
+   4244
+  ],
+  "jp": "start event!!\nダミー604!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0027",
+  "offset": 5145,
+  "ptr": [
+   4248
+  ],
+  "jp": "start event!!\nダミー605!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0028",
+  "offset": 5170,
+  "ptr": [
+   4252
+  ],
+  "jp": "start event!!\nダミー606!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0029",
+  "offset": 5195,
+  "ptr": [
+   4256
+  ],
+  "jp": "start event!!\nダミー607!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0030",
+  "offset": 5220,
+  "ptr": [
+   4260
+  ],
+  "jp": "start event!!\nダミー608!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s77_0031",
+  "offset": 5245,
+  "ptr": [
+   4264
+  ],
+  "jp": "start event!!\nダミー609!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

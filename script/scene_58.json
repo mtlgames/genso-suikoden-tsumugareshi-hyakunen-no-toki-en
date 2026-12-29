@@ -1,0 +1,1679 @@
+[
+ {
+  "id": "s58_0000",
+  "offset": 12288,
+  "ptr": [
+   11768
+  ],
+  "jp": "・・・来た！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0001",
+  "offset": 12300,
+  "ptr": [
+   11772
+  ],
+  "jp": "ようこそいらっしゃいました。\nわざわざご足労いただき申しわけありませんわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0002",
+  "offset": 12373,
+  "ptr": [
+   11776
+  ],
+  "jp": "でも、罠だとはお思いになりませんでしたの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0003",
+  "offset": 12415,
+  "ptr": [
+   11780
+  ],
+  "jp": "思ったよ。\nそれでもアーロンと話をしたかったんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0004",
+  "offset": 12464,
+  "ptr": [
+   11784
+  ],
+  "jp": "まあ、それはそれは。\nきっとアーロン様もお喜びになりますわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0005",
+  "offset": 12523,
+  "ptr": [
+   11788
+  ],
+  "jp": "その当人はどうしました？\n姿が見当たりませんが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0006",
+  "offset": 12570,
+  "ptr": [
+   11792
+  ],
+  "jp": "あの方はこの廃墟の一番奥で\n皆さんをお待ちです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0007",
+  "offset": 12617,
+  "ptr": [
+   11796
+  ],
+  "jp": "そこまでたどり着けないようでしたら\n残念ながらあの方にお会いする資格はない、\nということになりますわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0008",
+  "offset": 12717,
+  "ptr": [
+   11800
+  ],
+  "jp": "そんなお遊びをしに来たんじゃない！\n本当に話さなきゃいけないことがあるんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0009",
+  "offset": 12792,
+  "ptr": [
+   11804
+  ],
+  "jp": "まあ、お遊びだなんて。\nよほど自信がおありですのね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0010",
+  "offset": 12843,
+  "ptr": [
+   11808
+  ],
+  "jp": "でしたら、そのお力であの方のもとまで\n進めばよろしいのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0011",
+  "offset": 12902,
+  "ptr": [
+   11812
+  ],
+  "jp": "あの方も皆さんにお会いするのを\n楽しみにしていらっしゃいますのよ。\nどうかアーロン様を失望させないで下さいまし！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0012",
+  "offset": 13012,
+  "ptr": [
+   11816
+  ],
+  "jp": "どうやら、完全な罠というわけでも\nなさそうですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0013",
+  "offset": 13061,
+  "ptr": [
+   11820
+  ],
+  "jp": "でも・・・\nこんなことしてる場合じゃないのに！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0014",
+  "offset": 13106,
+  "ptr": [
+   11824
+  ],
+  "jp": "テラスファルマ!?\nこんなものまで!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0015",
+  "offset": 13139,
+  "ptr": [
+   11828
+  ],
+  "jp": "アーロン・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0016",
+  "offset": 13155,
+  "ptr": [
+   11832
+  ],
+  "jp": "よく来てくれた。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0017",
+  "offset": 13171,
+  "ptr": [
+   11836
+  ],
+  "jp": "君たちならば必ずここまでたどり着くと\n確信してはいたが、予想以上に早かったよ。\nさすがだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0018",
+  "offset": 13261,
+  "ptr": [
+   11840
+  ],
+  "jp": "ぼくたちは話があるから来た。\nでも、呼びつけたのはそっちだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0019",
+  "offset": 13320,
+  "ptr": [
+   11844
+  ],
+  "jp": "だからそっちの話を先に聞くよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0020",
+  "offset": 13350,
+  "ptr": [
+   11848
+  ],
+  "jp": "まあ、せっかちですのね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0021",
+  "offset": 13374,
+  "ptr": [
+   11852
+  ],
+  "jp": "ふふ・・・\nでは、単刀直入に行こう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0022",
+  "offset": 13409,
+  "ptr": [
+   11856
+  ],
+  "jp": "我々は近くアイオニア聖皇国に対し\n総攻撃を開始する。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0023",
+  "offset": 13460,
+  "ptr": [
+   11860
+  ],
+  "jp": "!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0024",
+  "offset": 13462,
+  "ptr": [
+   11864
+  ],
+  "jp": "東にある@22アクリテスの長城@20を突破すれば\nタクシスは目と鼻の先だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0025",
+  "offset": 13529,
+  "ptr": [
+   11868
+  ],
+  "jp": "我々の志が成就する日も近い。\nしかし、敵の第１、第２枝団は未だ健在。\n頑強に抵抗するだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0026",
+  "offset": 13619,
+  "ptr": [
+   11872
+  ],
+  "jp": "そこで提案、いや要請なのだが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0027",
+  "offset": 13649,
+  "ptr": [
+   11876
+  ],
+  "jp": "その総攻撃に@MYGROUP@MYGROUPも\n参加してくれないだろうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0028",
+  "offset": 13706,
+  "ptr": [
+   11880
+  ],
+  "jp": "な・・・!?\n何を・・・言ってるんだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0029",
+  "offset": 13741,
+  "ptr": [
+   11884
+  ],
+  "jp": "以前、私は君たちを取るに足らぬ勢力と\n評したことがあったと思う。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0030",
+  "offset": 13804,
+  "ptr": [
+   11888
+  ],
+  "jp": "その時の非礼を率直に詫びよう。\n君たちは小規模ながら驚くほど強大に成長した。\n我々一同、賛辞を惜しまない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0031",
+  "offset": 13908,
+  "ptr": [
+   11892
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0032",
+  "offset": 13926,
+  "ptr": [
+   11896
+  ],
+  "jp": "そしてもうひとつ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0033",
+  "offset": 13944,
+  "ptr": [
+   11900
+  ],
+  "jp": "私の部下の中に、君たちを\nアイオニアに尻尾を振る犬と誹謗した者が\nいるだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0034",
+  "offset": 14020,
+  "ptr": [
+   11904
+  ],
+  "jp": "その件についても代表者として謝罪したい。\nなぜなら、事実に反するからだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0035",
+  "offset": 14091,
+  "ptr": [
+   11908
+  ],
+  "jp": "なに・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0036",
+  "offset": 14103,
+  "ptr": [
+   11912
+  ],
+  "jp": "君たちは\nアイオニアに従うことを良しとしていない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0037",
+  "offset": 14152,
+  "ptr": [
+   11916
+  ],
+  "jp": "それゆえアイオニア軍に加わらず\n独自に行動しているのだろう。\n違うかね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0038",
+  "offset": 14222,
+  "ptr": [
+   11920
+  ],
+  "jp": "そ、それは・・・\nそのとおりだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0039",
+  "offset": 14261,
+  "ptr": [
+   11924
+  ],
+  "jp": "ならば、朱キ斧と@MYGROUP@MYGROUPは\n手を携えることができると思うのだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0040",
+  "offset": 14330,
+  "ptr": [
+   11928
+  ],
+  "jp": "君たちが我々のやり方を嫌っているのは\n承知している。\n朱キ斧の同志になれとは言わない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0041",
+  "offset": 14414,
+  "ptr": [
+   11932
+  ],
+  "jp": "ただ、アイオニアという毒樹を斬り倒す。\nその一点においてのみであれば\n協力できないかと言っているのだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0042",
+  "offset": 14514,
+  "ptr": [
+   11936
+  ],
+  "jp": "どうかね？\n私は本気で提案しているつもりだが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0043",
+  "offset": 14559,
+  "ptr": [
+   11940
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0044",
+  "offset": 14573,
+  "ptr": [
+   11944
+  ],
+  "jp": "◆…考えてもいい。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0045",
+  "offset": 14591,
+  "ptr": [
+   11948
+  ],
+  "jp": "◆断る！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0046",
+  "offset": 14599,
+  "ptr": [
+   11952
+  ],
+  "jp": "ほう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0047",
+  "offset": 14605,
+  "ptr": [
+   11956
+  ],
+  "jp": "でも、その前にこっちの話を聞いてくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0048",
+  "offset": 14643,
+  "ptr": [
+   11960
+  ],
+  "jp": "ほう・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0049",
+  "offset": 14655,
+  "ptr": [
+   11964
+  ],
+  "jp": "もうそんなこと言ってる場合じゃないんだ。\nこっちの話も聞いてくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0050",
+  "offset": 14720,
+  "ptr": [
+   11968
+  ],
+  "jp": "ああ、君たちも話があるのだったな。\nいいだろう、話したまえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0051",
+  "offset": 14779,
+  "ptr": [
+   11972
+  ],
+  "jp": "さっき、アイオニアに総攻撃をかけるって\n言ったな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0052",
+  "offset": 14828,
+  "ptr": [
+   11976
+  ],
+  "jp": "考え直してほしい。\n本当に危険なんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0053",
+  "offset": 14865,
+  "ptr": [
+   11980
+  ],
+  "jp": "やれやれ・・・話とはそんなことかね？\n実にくだらんな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0054",
+  "offset": 14918,
+  "ptr": [
+   11984
+  ],
+  "jp": "くだらなくても聞いてもらうよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0055",
+  "offset": 14948,
+  "ptr": [
+   11988
+  ],
+  "jp": "おまえたちはテラスファルマがどんなに危険か\nわかってるのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0056",
+  "offset": 15007,
+  "ptr": [
+   11992
+  ],
+  "jp": "何を今さら。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0057",
+  "offset": 15019,
+  "ptr": [
+   11996
+  ],
+  "jp": "確かに危険な怪物だが、\n我々はすでに扱い方を確立している。\n今では重要な戦力だよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0058",
+  "offset": 15099,
+  "ptr": [
+   12000
+  ],
+  "jp": "そんな簡単なモノじゃない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0059",
+  "offset": 15125,
+  "ptr": [
+   12004
+  ],
+  "jp": "テラスファルマはもう世界のほとんどを\n滅ぼしてしまってるんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0060",
+  "offset": 15186,
+  "ptr": [
+   12008
+  ],
+  "jp": "なに・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0061",
+  "offset": 15198,
+  "ptr": [
+   12012
+  ],
+  "jp": "北はオロスク山まで、西はヒオニ山まで、\n南はアピロ砂漠まで。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0062",
+  "offset": 15257,
+  "ptr": [
+   12016
+  ],
+  "jp": "東は確かめてないけど、たぶんテルベの里から\nそんなに遠くじゃないと思う。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0063",
+  "offset": 15328,
+  "ptr": [
+   12020
+  ],
+  "jp": "たったそれだけの土地が、\nぼくたちに残された世界の全てなんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0064",
+  "offset": 15389,
+  "ptr": [
+   12024
+  ],
+  "jp": "その外側にはテラスファルマしかいない。\nおまえたちが使ってるのより何倍も何十倍も\n大きいのがいっぱいで、地面も見えないくらいだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0065",
+  "offset": 15515,
+  "ptr": [
+   12028
+  ],
+  "jp": "何もかも・・・食い尽くされたんだよ。\n300年前にね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0066",
+  "offset": 15565,
+  "ptr": [
+   12032
+  ],
+  "jp": "ば・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0067",
+  "offset": 15573,
+  "ptr": [
+   12036
+  ],
+  "jp": "バカバカしい！\nあなた、空想癖でもありますの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0068",
+  "offset": 15618,
+  "ptr": [
+   12040
+  ],
+  "jp": "じゃあ、ぼくがさっき言った範囲の外に\n行ったことがあるか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0069",
+  "offset": 15675,
+  "ptr": [
+   12044
+  ],
+  "jp": "北でも南でも、東でも西でもいい。\n何があるか知ってるか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0070",
+  "offset": 15730,
+  "ptr": [
+   12048
+  ],
+  "jp": "そ、それは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0071",
+  "offset": 15746,
+  "ptr": [
+   12052
+  ],
+  "jp": "その範囲に結界が張られてるんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0072",
+  "offset": 15778,
+  "ptr": [
+   12056
+  ],
+  "jp": "だからぼくたちは食われずに生きていられる。\n外に出られない代わりに、\n恐ろしい現実を見ないですんでる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0073",
+  "offset": 15878,
+  "ptr": [
+   12060
+  ],
+  "jp": "そして・・・その結界を守ってるのは\nアイオニアなんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0074",
+  "offset": 15931,
+  "ptr": [
+   12064
+  ],
+  "jp": "っ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0075",
+  "offset": 15935,
+  "ptr": [
+   12068
+  ],
+  "jp": "・・・ふ・・・\n何を言い出すかと思えば。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0076",
+  "offset": 15974,
+  "ptr": [
+   12072
+  ],
+  "jp": "そんな作り話で我々が手を引くとでも\n思ったのかね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0077",
+  "offset": 16023,
+  "ptr": [
+   12076
+  ],
+  "jp": "すぐに信じてもらえるとは思ってない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0078",
+  "offset": 16059,
+  "ptr": [
+   12080
+  ],
+  "jp": "でも、ぼくはこの目で見た。\n・・・結界の外を。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0079",
+  "offset": 16104,
+  "ptr": [
+   12084
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0080",
+  "offset": 16122,
+  "ptr": [
+   12088
+  ],
+  "jp": "たとえ君の話が真実だとしても\n我々の行動は変わらんよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0081",
+  "offset": 16175,
+  "ptr": [
+   12092
+  ],
+  "jp": "なっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0082",
+  "offset": 16181,
+  "ptr": [
+   12096
+  ],
+  "jp": "アイオニアが数千数万の人々を殺して来たのは\n厳然たる事実。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0083",
+  "offset": 16238,
+  "ptr": [
+   12100
+  ],
+  "jp": "その罪はアイオニアの存在意義によって\n相殺されるものではない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0084",
+  "offset": 16299,
+  "ptr": [
+   12104
+  ],
+  "jp": "アイオニアを滅ぼせば結界が消えて\n我々も全て食らい尽くされると言うのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0085",
+  "offset": 16370,
+  "ptr": [
+   12108
+  ],
+  "jp": "ならばその結界とやらを維持する手段、\n我等が手中に収めればすむことだ。\n森羅宮に巣くう害虫どもを一掃してな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0086",
+  "offset": 16476,
+  "ptr": [
+   12112
+  ],
+  "jp": "アーロンっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0087",
+  "offset": 16488,
+  "ptr": [
+   12116
+  ],
+  "jp": "話はここまでのようだな。\nわざわざご足労願ったのに残念だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0088",
+  "offset": 16545,
+  "ptr": [
+   12120
+  ],
+  "jp": "待って下さい。\n最後にひとつ聞きたいことがあります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0089",
+  "offset": 16596,
+  "ptr": [
+   12124
+  ],
+  "jp": "岩の根とつるんで\n何を企んでいるのですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0090",
+  "offset": 16637,
+  "ptr": [
+   12128
+  ],
+  "jp": "!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0091",
+  "offset": 16639,
+  "ptr": [
+   12132
+  ],
+  "jp": "・・・何のことかね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0092",
+  "offset": 16659,
+  "ptr": [
+   12136
+  ],
+  "jp": "待てっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0093",
+  "offset": 16667,
+  "ptr": [
+   12140
+  ],
+  "jp": "協力を拒んだ以上、\nどうなるかはおわかりでしょう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0094",
+  "offset": 16716,
+  "ptr": [
+   12144
+  ],
+  "jp": "ここにもか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0095",
+  "offset": 16728,
+  "ptr": [
+   12148
+  ],
+  "jp": "あれだけ言っても・・・ダメなのか・・・\nどうしてわからないんだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0096",
+  "offset": 16791,
+  "ptr": [
+   12152
+  ],
+  "jp": "彼等は予告どおり\nアクリテスの長城を攻めるでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0097",
+  "offset": 16842,
+  "ptr": [
+   12156
+  ],
+  "jp": "もはや彼等の潜伏地を探す時間はありません。\n先回りしてアクリテスで迎え撃つべきです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0098",
+  "offset": 16925,
+  "ptr": [
+   12160
+  ],
+  "jp": "・・・そうだね。\nいったんオアシスに戻ろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0099",
+  "offset": 16968,
+  "ptr": [
+   12164
+  ],
+  "jp": "これ・・・何だろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0100",
+  "offset": 16988,
+  "ptr": [
+   12168
+  ],
+  "jp": "古い忍び道具ですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0101",
+  "offset": 17008,
+  "ptr": [
+   12172
+  ],
+  "jp": "忍び道具って、忍者の？\nなんでこんなところに？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0102",
+  "offset": 17053,
+  "ptr": [
+   12176
+  ],
+  "jp": "数十年前、ペフトの廃墟で忍術の訓練が\n行われていたとの記録があります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0103",
+  "offset": 17122,
+  "ptr": [
+   12180
+  ],
+  "jp": "アイオニア流忍術の創始者とも言うべき\n@21ケルシウス@20という貴族が\n仕切っていたそうですが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0104",
+  "offset": 17216,
+  "ptr": [
+   12184
+  ],
+  "jp": "あっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0105",
+  "offset": 17222,
+  "ptr": [
+   12188
+  ],
+  "jp": "レギウス！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0106",
+  "offset": 17232,
+  "ptr": [
+   12192
+  ],
+  "jp": "はい・・・今の一瞬で、\n私は新しい忍術を習得しました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0107",
+  "offset": 17285,
+  "ptr": [
+   12196
+  ],
+  "jp": "どうやらこの忍び道具も\n宿星が遺した品のようですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0108",
+  "offset": 17336,
+  "ptr": [
+   12200
+  ],
+  "jp": "あるいは、ケルシウス本人が\nそうなのかもしれません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0109",
+  "offset": 17387,
+  "ptr": [
+   12204
+  ],
+  "jp": "『ケルシウス』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0110",
+  "offset": 17417,
+  "ptr": [
+   12208
+  ],
+  "jp": "古い忍び道具のようですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0111",
+  "offset": 17443,
+  "ptr": [
+   12212
+  ],
+  "jp": "私には何とも。\nレギウス先生なら何かおわかりかもしれませんが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0112",
+  "offset": 17504,
+  "ptr": [
+   12216
+  ],
+  "jp": "あっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0113",
+  "offset": 17510,
+  "ptr": [
+   12220
+  ],
+  "jp": "ギジェリガー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0114",
+  "offset": 17524,
+  "ptr": [
+   12224
+  ],
+  "jp": "これは・・・宿星の・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0115",
+  "offset": 17550,
+  "ptr": [
+   12228
+  ],
+  "jp": "しまった！\nレギウス先生を差し置いて\n私が先にこんな恩恵を受けてしまうとは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0116",
+  "offset": 17624,
+  "ptr": [
+   12232
+  ],
+  "jp": "不覚ですっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0117",
+  "offset": 17636,
+  "ptr": [
+   12236
+  ],
+  "jp": "・・・いいんじゃないかな、\nそのくらい・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0118",
+  "offset": 17679,
+  "ptr": [
+   12240
+  ],
+  "jp": "よく分からないし、今はこのままにして\n今度、誰か連れてこよう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0119",
+  "offset": 17740,
+  "ptr": [
+   12244
+  ],
+  "jp": "start event!!\nダミー420!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0120",
+  "offset": 17765,
+  "ptr": [
+   12248
+  ],
+  "jp": "start event!!\nダミー421!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0121",
+  "offset": 17790,
+  "ptr": [
+   12252
+  ],
+  "jp": "start event!!\nダミー422!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0122",
+  "offset": 17815,
+  "ptr": [
+   12256
+  ],
+  "jp": "start event!!\nダミー423!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0123",
+  "offset": 17840,
+  "ptr": [
+   12260
+  ],
+  "jp": "start event!!\nダミー424!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0124",
+  "offset": 17865,
+  "ptr": [
+   12264
+  ],
+  "jp": "start event!!\nダミー425!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0125",
+  "offset": 17890,
+  "ptr": [
+   12268
+  ],
+  "jp": "start event!!\nダミー426!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0126",
+  "offset": 17915,
+  "ptr": [
+   12272
+  ],
+  "jp": "start event!!\nダミー427!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0127",
+  "offset": 17940,
+  "ptr": [
+   12276
+  ],
+  "jp": "start event!!\nダミー428!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58_0128",
+  "offset": 17965,
+  "ptr": [
+   12280
+  ],
+  "jp": "start event!!\nダミー429!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

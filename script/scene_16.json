@@ -1,0 +1,3434 @@
+[
+ {
+  "id": "s16_0000",
+  "offset": 20284,
+  "ptr": [
+   19224
+  ],
+  "jp": "どこ行くんだよ？\n今日はもういいだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0001",
+  "offset": 20321,
+  "ptr": [
+   19228
+  ],
+  "jp": "おっ！　戻って来たな。\n湖の遺跡は片づいたか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0002",
+  "offset": 20366,
+  "ptr": [
+   19232
+  ],
+  "jp": "あそこはなあ、100年前に\nこの里の英雄トルワドと仲間たちが\n根城にしてた砦なんだぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0003",
+  "offset": 20447,
+  "ptr": [
+   19236
+  ],
+  "jp": "知ってるよ、そんなの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0004",
+  "offset": 20469,
+  "ptr": [
+   19240
+  ],
+  "jp": "おお、そうだったそうだった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0005",
+  "offset": 20497,
+  "ptr": [
+   19244
+  ],
+  "jp": "@PLYER@PLYERはトルワドの\n子孫だったな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0006",
+  "offset": 20536,
+  "ptr": [
+   19248
+  ],
+  "jp": "うん。\nみたいだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0007",
+  "offset": 20555,
+  "ptr": [
+   19252
+  ],
+  "jp": "トルワドってのは\nそりゃあスゴいお人だったらしい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0008",
+  "offset": 20604,
+  "ptr": [
+   19256
+  ],
+  "jp": "自分も超一流の剣士だったんだが、\nただ強かっただけじゃねえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0009",
+  "offset": 20663,
+  "ptr": [
+   19260
+  ],
+  "jp": "ここいらのツワモノたちをまとめ上げて、\nほとんどアイオニアの助けを借りずに\n怪物どもを蹴散らしたんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0010",
+  "offset": 20763,
+  "ptr": [
+   19264
+  ],
+  "jp": "いやあ、この@22テルベの里@20の誇りだねえ！\nおめえらもトルワドみてえな\n大物になってくれよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0011",
+  "offset": 20853,
+  "ptr": [
+   19268
+  ],
+  "jp": "いや、おめえらならきっとなれる！\nウチの武具がありゃあな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0012",
+  "offset": 20910,
+  "ptr": [
+   19272
+  ],
+  "jp": "・・・ってなわけで\nなんか買ってかねえか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0013",
+  "offset": 20951,
+  "ptr": [
+   19276
+  ],
+  "jp": "それがオチか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0014",
+  "offset": 20969,
+  "ptr": [
+   19280
+  ],
+  "jp": "おお、おまえさんら。\nそこで頭領に会うたじゃろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0015",
+  "offset": 21016,
+  "ptr": [
+   19284
+  ],
+  "jp": "アイオニアがまたなんぞ言うて来よってな。\nまったく困ったもんじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0016",
+  "offset": 21081,
+  "ptr": [
+   19288
+  ],
+  "jp": "連中の兵隊は強いし数も多いでの、\nもし例の怪物どもが出りゃ\n頼りになるんは確かじゃろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0017",
+  "offset": 21165,
+  "ptr": [
+   19292
+  ],
+  "jp": "100年前も200年前も、連中がおらなんだら\n人間は怪物どもに食い尽くされとったと\n言われとるしな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0018",
+  "offset": 21257,
+  "ptr": [
+   19296
+  ],
+  "jp": "じゃからと言うて連中、調子に乗りすぎじゃ！\n二言目にゃ黙って言うとおりにせえとぬかすわ、\n逆ろうたら兵隊出して力ずくで黙らせるわ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0019",
+  "offset": 21385,
+  "ptr": [
+   19300
+  ],
+  "jp": "シュラートの町も\nそれでいっぺん焼き払われとるし\nもっと西の方でも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0020",
+  "offset": 21455,
+  "ptr": [
+   19304
+  ],
+  "jp": "・・・いや、すまん。\nおぬしらにする話ではなかったのう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0021",
+  "offset": 21514,
+  "ptr": [
+   19308
+  ],
+  "jp": "よお、今日の修行はおしまいか？\n腹減っただろ。\n早く帰ったほうがいいぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0022",
+  "offset": 21584,
+  "ptr": [
+   19312
+  ],
+  "jp": "今日もまた\n湖の遺跡の獣を狩ってたの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0023",
+  "offset": 21621,
+  "ptr": [
+   19316
+  ],
+  "jp": "それは大変だったでしょ\nご苦労様。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0024",
+  "offset": 21654,
+  "ptr": [
+   19320
+  ],
+  "jp": "@21ルルサ@20さんが美味しいご飯を作って\n待っていると思うわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0025",
+  "offset": 21715,
+  "ptr": [
+   19324
+  ],
+  "jp": "ご飯が温かい内に早く帰ったら？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0026",
+  "offset": 21745,
+  "ptr": [
+   19328
+  ],
+  "jp": "おやあんたたち、お帰り！\n思ったより早かったね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0027",
+  "offset": 21792,
+  "ptr": [
+   19332
+  ],
+  "jp": "悪いんだけど、\nまだ夕飯の支度ができてないんだよ。\nそこらで時間つぶしててくれるかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0028",
+  "offset": 21876,
+  "ptr": [
+   19336
+  ],
+  "jp": "おや、お帰り！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0029",
+  "offset": 21890,
+  "ptr": [
+   19340
+  ],
+  "jp": "ただいま、ルルサさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0030",
+  "offset": 21912,
+  "ptr": [
+   19344
+  ],
+  "jp": "おなか減ってるだろ？\n夕飯できてるよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0031",
+  "offset": 21949,
+  "ptr": [
+   19348
+  ],
+  "jp": "早く食わせて・・・\n食ったら寝る。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0032",
+  "offset": 21982,
+  "ptr": [
+   19352
+  ],
+  "jp": "わかったわかった。\nほら、座んな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0033",
+  "offset": 22015,
+  "ptr": [
+   19356
+  ],
+  "jp": "なんだよ、また米と野菜ばっかりじゃねーか。\nたまには肉食わしてくれよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0034",
+  "offset": 22084,
+  "ptr": [
+   19360
+  ],
+  "jp": "うるさいね、この子は！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0035",
+  "offset": 22106,
+  "ptr": [
+   19364
+  ],
+  "jp": "これがいちばん体にいいんだって\n何回言わせるんだい!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0036",
+  "offset": 22157,
+  "ptr": [
+   19368
+  ],
+  "jp": "だいたい、肉なんか食ってたら\n体がクサくなってモテなくなっちまうよ！\nそれでもいいのかい!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0037",
+  "offset": 22245,
+  "ptr": [
+   19372
+  ],
+  "jp": "ホントかよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0038",
+  "offset": 22261,
+  "ptr": [
+   19376
+  ],
+  "jp": "あんたも@PLYER@PLYERを見習いな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0039",
+  "offset": 22293,
+  "ptr": [
+   19380
+  ],
+  "jp": "この子はあたしの料理に文句つけたことも\n残したことも１回もないんだからね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0040",
+  "offset": 22366,
+  "ptr": [
+   19384
+  ],
+  "jp": "だって、おいしいし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0041",
+  "offset": 22386,
+  "ptr": [
+   19388
+  ],
+  "jp": "だーーーっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0042",
+  "offset": 22398,
+  "ptr": [
+   19392
+  ],
+  "jp": "そんな草ばっか食ってっから\n@PLYER@PLYERは迫力が足りねーんだよっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0043",
+  "offset": 22463,
+  "ptr": [
+   19396
+  ],
+  "jp": "そ、そうかな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0044",
+  "offset": 22481,
+  "ptr": [
+   19400
+  ],
+  "jp": "姉貴だって肉食いてーだろ!?\nなんか言ってやれよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0045",
+  "offset": 22528,
+  "ptr": [
+   19404
+  ],
+  "jp": "別に・・・あたしもこれでいいよ。\nうまいし、体にいいし・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0046",
+  "offset": 22587,
+  "ptr": [
+   19408
+  ],
+  "jp": "太らねーしな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0047",
+  "offset": 22601,
+  "ptr": [
+   19412
+  ],
+  "jp": "そうそう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0048",
+  "offset": 22615,
+  "ptr": [
+   19416
+  ],
+  "jp": "何だとっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0049",
+  "offset": 22625,
+  "ptr": [
+   19420
+  ],
+  "jp": "何だよ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0050",
+  "offset": 22633,
+  "ptr": [
+   19424
+  ],
+  "jp": "まあまあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0051",
+  "offset": 22647,
+  "ptr": [
+   19428
+  ],
+  "jp": "おはよう、ミュラ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0052",
+  "offset": 22665,
+  "ptr": [
+   19432
+  ],
+  "jp": "あ～～～・・・まだ眠い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0053",
+  "offset": 22689,
+  "ptr": [
+   19436
+  ],
+  "jp": "昨日は夕飯のあと\nすぐ寝たんじゃなかったっけ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0054",
+  "offset": 22734,
+  "ptr": [
+   19440
+  ],
+  "jp": "ああ、すぐ寝た。\nでも眠い・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0055",
+  "offset": 22765,
+  "ptr": [
+   19444
+  ],
+  "jp": "ほら、しっかり。\nジーノはもう材料の仕入れに行ったよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0056",
+  "offset": 22818,
+  "ptr": [
+   19448
+  ],
+  "jp": "お、おいっ!!\n姉貴!!　@PLYER@PLYERっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0057",
+  "offset": 22855,
+  "ptr": [
+   19452
+  ],
+  "jp": "えっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0058",
+  "offset": 22861,
+  "ptr": [
+   19456
+  ],
+  "jp": "たいへんだっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0059",
+  "offset": 22875,
+  "ptr": [
+   19460
+  ],
+  "jp": "ジーノ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0060",
+  "offset": 22883,
+  "ptr": [
+   19464
+  ],
+  "jp": "仕入れに行ったんじゃ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0061",
+  "offset": 22909,
+  "ptr": [
+   19468
+  ],
+  "jp": "それどころじゃねーよ!!\nアイオニアの兵隊がこっちに向かってる!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0062",
+  "offset": 22970,
+  "ptr": [
+   19472
+  ],
+  "jp": "もう@22東方街道@20に入ったあたりだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0063",
+  "offset": 23006,
+  "ptr": [
+   19476
+  ],
+  "jp": "な・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0064",
+  "offset": 23014,
+  "ptr": [
+   19480
+  ],
+  "jp": "なんだって!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0065",
+  "offset": 23026,
+  "ptr": [
+   19484
+  ],
+  "jp": "数は!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0066",
+  "offset": 23032,
+  "ptr": [
+   19488
+  ],
+  "jp": "10人ちょっと、ってとこかな。\n攻めて来たわけじゃねーと思うけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0067",
+  "offset": 23099,
+  "ptr": [
+   19492
+  ],
+  "jp": "それでもロクな用事じゃないな。\n頭領がいない時に・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0068",
+  "offset": 23152,
+  "ptr": [
+   19496
+  ],
+  "jp": "どうするか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0069",
+  "offset": 23168,
+  "ptr": [
+   19500
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0070",
+  "offset": 23182,
+  "ptr": [
+   19504
+  ],
+  "jp": "◆頭領に知らせよう！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0071",
+  "offset": 23202,
+  "ptr": [
+   19508
+  ],
+  "jp": "◆話をつけに行こう！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0072",
+  "offset": 23222,
+  "ptr": [
+   19512
+  ],
+  "jp": "そりゃムリだって！\n東方街道まで来てるって言ったろ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0073",
+  "offset": 23273,
+  "ptr": [
+   19516
+  ],
+  "jp": "シュラートまで行く途中で\nハチ合わせるな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0074",
+  "offset": 23318,
+  "ptr": [
+   19520
+  ],
+  "jp": "じゃあ、そこで話をすればいい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0075",
+  "offset": 23348,
+  "ptr": [
+   19524
+  ],
+  "jp": "話するって・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0076",
+  "offset": 23364,
+  "ptr": [
+   19528
+  ],
+  "jp": "話つけに行くって・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0077",
+  "offset": 23386,
+  "ptr": [
+   19532
+  ],
+  "jp": "少人数で来てるってことは\n向こうだって戦う気はないんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0078",
+  "offset": 23441,
+  "ptr": [
+   19536
+  ],
+  "jp": "頭領が留守だって伝えて\n帰ってもらおう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0079",
+  "offset": 23480,
+  "ptr": [
+   19540
+  ],
+  "jp": "そうだな・・・\nあたしもそれがいいと思う。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0080",
+  "offset": 23521,
+  "ptr": [
+   19544
+  ],
+  "jp": "じゃあ、ここで待ってればいいだろ。\nわざわざ行かなくても・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0081",
+  "offset": 23582,
+  "ptr": [
+   19548
+  ],
+  "jp": "いや、里まで来させない方がいい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0082",
+  "offset": 23614,
+  "ptr": [
+   19552
+  ],
+  "jp": "頭領が帰るまで待たせてもらうとか言って\n居座るかもしれないよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0083",
+  "offset": 23675,
+  "ptr": [
+   19556
+  ],
+  "jp": "あとから増援が来て一気に里を制圧・・・\nってことも絶対ないとは言えないしな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0084",
+  "offset": 23750,
+  "ptr": [
+   19560
+  ],
+  "jp": "そうだね・・・急ごう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0085",
+  "offset": 23772,
+  "ptr": [
+   19564
+  ],
+  "jp": "ジーノはどうする？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0086",
+  "offset": 23790,
+  "ptr": [
+   19568
+  ],
+  "jp": "お、オレ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0087",
+  "offset": 23800,
+  "ptr": [
+   19572
+  ],
+  "jp": "アイオニアの兵隊相手に\nオレがいたってしょうがねーだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0088",
+  "offset": 23855,
+  "ptr": [
+   19576
+  ],
+  "jp": "おまえだって\n少しは武道かじってたじゃないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0089",
+  "offset": 23900,
+  "ptr": [
+   19580
+  ],
+  "jp": "ガキのころの話だろ。\nもうなんもおぼえてねーよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0090",
+  "offset": 23947,
+  "ptr": [
+   19584
+  ],
+  "jp": "じゃあ、ここで待ってるんだな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0091",
+  "offset": 23977,
+  "ptr": [
+   19588
+  ],
+  "jp": "そりゃ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0092",
+  "offset": 23989,
+  "ptr": [
+   19592
+  ],
+  "jp": "い、いや、やっぱりオレも行く！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0093",
+  "offset": 24019,
+  "ptr": [
+   19596
+  ],
+  "jp": "姉貴たちだけ行かせて\n待ってるだけなんざ性に合わねー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0094",
+  "offset": 24072,
+  "ptr": [
+   19600
+  ],
+  "jp": "よーし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0095",
+  "offset": 24080,
+  "ptr": [
+   19604
+  ],
+  "jp": "ジーノ・・・\nミュラの思うツボだよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0096",
+  "offset": 24119,
+  "ptr": [
+   19608
+  ],
+  "jp": "ホントに・・・大丈夫みたいだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0097",
+  "offset": 24151,
+  "ptr": [
+   19612
+  ],
+  "jp": "@PLYER@PLYER！\n時代樹とか、過去を変えたとかって話は・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0098",
+  "offset": 24208,
+  "ptr": [
+   19616
+  ],
+  "jp": "わかってる。みんなには内緒にしよう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0099",
+  "offset": 24244,
+  "ptr": [
+   19620
+  ],
+  "jp": "みんなホントは死んでたんだ、なんて話は\nしたくないからね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0100",
+  "offset": 24305,
+  "ptr": [
+   19624
+  ],
+  "jp": "ふたりでなにコソコソ話してんの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0101",
+  "offset": 24337,
+  "ptr": [
+   19628
+  ],
+  "jp": "うわ！　ジーノ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0102",
+  "offset": 24353,
+  "ptr": [
+   19632
+  ],
+  "jp": "な、なんでもないんだ、うん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0103",
+  "offset": 24381,
+  "ptr": [
+   19636
+  ],
+  "jp": "ふーーーん・・・???",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0104",
+  "offset": 24400,
+  "ptr": [
+   19640
+  ],
+  "jp": "おっ！\nみんな出て来た！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0105",
+  "offset": 24423,
+  "ptr": [
+   19644
+  ],
+  "jp": "ああ！\nミュラ！　@PLYER@PLYER！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0106",
+  "offset": 24454,
+  "ptr": [
+   19648
+  ],
+  "jp": "おお、おお！\nふたりとも無事じゃったか!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0107",
+  "offset": 24493,
+  "ptr": [
+   19652
+  ],
+  "jp": "ふたりだけで100年目の怪物と戦ったんだってな！\nまったく無茶しやがる！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0108",
+  "offset": 24561,
+  "ptr": [
+   19656
+  ],
+  "jp": "みんなも・・・無事で・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0109",
+  "offset": 24587,
+  "ptr": [
+   19660
+  ],
+  "jp": "よかった・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0110",
+  "offset": 24603,
+  "ptr": [
+   19664
+  ],
+  "jp": "いや、無事でよかったってのは\nこっちのセリフなんだけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0111",
+  "offset": 24658,
+  "ptr": [
+   19668
+  ],
+  "jp": "姉貴も@PLYER@PLYERも\nさっきからなんかヘンじゃねえ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0112",
+  "offset": 24709,
+  "ptr": [
+   19672
+  ],
+  "jp": "あ、ああ、えっと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0113",
+  "offset": 24731,
+  "ptr": [
+   19676
+  ],
+  "jp": "そ、そう！　こっちにも怪物が\n来たんじゃないかって思ったんだよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0114",
+  "offset": 24794,
+  "ptr": [
+   19680
+  ],
+  "jp": "そうなのよ、来たのよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0115",
+  "offset": 24816,
+  "ptr": [
+   19684
+  ],
+  "jp": "怪物が出たってジーノが駆け込んで来たからよ、\n様子見に出てみたらよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0116",
+  "offset": 24883,
+  "ptr": [
+   19688
+  ],
+  "jp": "ふもとの登り口のあたりに\n気色の悪いバケモノがウジャウジャいやがってよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0117",
+  "offset": 24954,
+  "ptr": [
+   19692
+  ],
+  "jp": "こいつはフツウじぇねえ、\n100年目の怪物にちげえねえ、って\n俺も一目で思ったぜ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0118",
+  "offset": 25031,
+  "ptr": [
+   19696
+  ],
+  "jp": "そいつらが里に押し寄せて来よったら\nおしまいかもしれんと覚悟したんじゃが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0119",
+  "offset": 25108,
+  "ptr": [
+   19700
+  ],
+  "jp": "どういうわけか里には上がって来んで\nどこかヨソへ行ってしもうたんじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0120",
+  "offset": 25177,
+  "ptr": [
+   19704
+  ],
+  "jp": "・・・そうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0121",
+  "offset": 25195,
+  "ptr": [
+   19708
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0122",
+  "offset": 25213,
+  "ptr": [
+   19712
+  ],
+  "jp": "さて、ミュラと@PLYER@PLYERも戻ったが\nこれからどうしたもんかのう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0123",
+  "offset": 25278,
+  "ptr": [
+   19716
+  ],
+  "jp": "そりゃあ、こんだけの一大事だ。\n頭領に知らせなきゃいけねえだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0124",
+  "offset": 25341,
+  "ptr": [
+   19720
+  ],
+  "jp": "うむ・・・\nまだシュラートにおるじゃろうからな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0125",
+  "offset": 25388,
+  "ptr": [
+   19724
+  ],
+  "jp": "それなら、ぼくたちが行くよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0126",
+  "offset": 25416,
+  "ptr": [
+   19728
+  ],
+  "jp": "あんたとミュラが？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0127",
+  "offset": 25434,
+  "ptr": [
+   19732
+  ],
+  "jp": "ああ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0128",
+  "offset": 25440,
+  "ptr": [
+   19736
+  ],
+  "jp": "あたしたちは実際にあの怪物と戦ってるから\n頭領に詳しい話ができる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0129",
+  "offset": 25505,
+  "ptr": [
+   19740
+  ],
+  "jp": "むう・・・確かに。\nそれが一番じゃろうな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0130",
+  "offset": 25546,
+  "ptr": [
+   19744
+  ],
+  "jp": "若いモンに押しつけるようですまんが、\n頼まれてくれるか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0131",
+  "offset": 25601,
+  "ptr": [
+   19748
+  ],
+  "jp": "もちろん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0132",
+  "offset": 25611,
+  "ptr": [
+   19752
+  ],
+  "jp": "じゃ、オレも一緒に・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0133",
+  "offset": 25635,
+  "ptr": [
+   19756
+  ],
+  "jp": "ジーノはダメだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0134",
+  "offset": 25651,
+  "ptr": [
+   19760
+  ],
+  "jp": "なんでだよ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0135",
+  "offset": 25663,
+  "ptr": [
+   19764
+  ],
+  "jp": "ジーノ、100年目の怪物が出たんだよ。\nこれからは魔石がいくらでも要る。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0136",
+  "offset": 25731,
+  "ptr": [
+   19768
+  ],
+  "jp": "おまえは魔石作りに専念するんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0137",
+  "offset": 25763,
+  "ptr": [
+   19772
+  ],
+  "jp": "うっ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0138",
+  "offset": 25773,
+  "ptr": [
+   19776
+  ],
+  "jp": "わかったよ！\nそれがオレの仕事だもんな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0139",
+  "offset": 25812,
+  "ptr": [
+   19780
+  ],
+  "jp": "ジーノ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0140",
+  "offset": 25824,
+  "ptr": [
+   19784
+  ],
+  "jp": "そんじゃ、頼んだぜ！\n俺たちゃ里の守りを固めてるからよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0141",
+  "offset": 25879,
+  "ptr": [
+   19788
+  ],
+  "jp": "うん、行って来るよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0142",
+  "offset": 25899,
+  "ptr": [
+   19792
+  ],
+  "jp": "あんたたち・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0143",
+  "offset": 25915,
+  "ptr": [
+   19796
+  ],
+  "jp": "ルルサさん？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0144",
+  "offset": 25927,
+  "ptr": [
+   19800
+  ],
+  "jp": "どうかした？\n顔色悪いよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0145",
+  "offset": 25952,
+  "ptr": [
+   19804
+  ],
+  "jp": "ああ・・・なんだかね、\n頭がおかしくなっちまいそうだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0146",
+  "offset": 26007,
+  "ptr": [
+   19808
+  ],
+  "jp": "頭がって・・・どういうこと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0147",
+  "offset": 26035,
+  "ptr": [
+   19812
+  ],
+  "jp": "あたしたち、湖の砦にいただろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0148",
+  "offset": 26065,
+  "ptr": [
+   19816
+  ],
+  "jp": "あんたたちは怪物を退治しに出て行って、\nしばらくして戻って来た時は\nえらい慌てようだった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0149",
+  "offset": 26153,
+  "ptr": [
+   19820
+  ],
+  "jp": "う、うん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0150",
+  "offset": 26167,
+  "ptr": [
+   19824
+  ],
+  "jp": "だからあたしは、里で何かあったのかと思って\nここまで来てみたんだよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0151",
+  "offset": 26238,
+  "ptr": [
+   19828
+  ],
+  "jp": "えっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0152",
+  "offset": 26244,
+  "ptr": [
+   19832
+  ],
+  "jp": "そこで・・・見ちまったんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0153",
+  "offset": 26272,
+  "ptr": [
+   19836
+  ],
+  "jp": "この里が、グチャグチャになってて・・・\nみんな死んじまってるのを！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0154",
+  "offset": 26337,
+  "ptr": [
+   19840
+  ],
+  "jp": "おばちゃん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0155",
+  "offset": 26353,
+  "ptr": [
+   19844
+  ],
+  "jp": "あたしは頭が真っ白になって・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0156",
+  "offset": 26385,
+  "ptr": [
+   19848
+  ],
+  "jp": "気がついたら砦に戻ってた。\n自分でもよくわからないけど、\nたぶんあんたたちを捜そうとしたんだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0157",
+  "offset": 26481,
+  "ptr": [
+   19852
+  ],
+  "jp": "でも、あんたたちはいなくて・・・\n途方に暮れてたら・・・その時だよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0158",
+  "offset": 26548,
+  "ptr": [
+   19856
+  ],
+  "jp": "急に頭ン中に、妙な考えが入り込んで来たんだ。\n里は無事だ、っていう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0159",
+  "offset": 26619,
+  "ptr": [
+   19860
+  ],
+  "jp": "!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0160",
+  "offset": 26621,
+  "ptr": [
+   19864
+  ],
+  "jp": "あたしは・・・\n里がやられてるのをこの目で見た。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0161",
+  "offset": 26668,
+  "ptr": [
+   19868
+  ],
+  "jp": "なのに、そんなことは起きてないっていう\n記憶もあってさ・・・\nわけがわからなくなっちまった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0162",
+  "offset": 26758,
+  "ptr": [
+   19872
+  ],
+  "jp": "それで、確かめようと思って\nもう１回ここに来てみたら・・・\n里は、無事だった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0163",
+  "offset": 26834,
+  "ptr": [
+   19876
+  ],
+  "jp": "これって、どういうことなんだろ？\nあたしがおかしくなっちまったのかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0164",
+  "offset": 26903,
+  "ptr": [
+   19880
+  ],
+  "jp": "そ、それは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0165",
+  "offset": 26919,
+  "ptr": [
+   19884
+  ],
+  "jp": "おばさん、疲れてるんですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0166",
+  "offset": 26947,
+  "ptr": [
+   19888
+  ],
+  "jp": "な・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0167",
+  "offset": 26955,
+  "ptr": [
+   19892
+  ],
+  "jp": "おや、あんたは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0168",
+  "offset": 26975,
+  "ptr": [
+   19896
+  ],
+  "jp": "いきなり怪物が現れたりしましたからね。\nムリもないです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0169",
+  "offset": 27030,
+  "ptr": [
+   19900
+  ],
+  "jp": "ゆっくり休めばきっと落ち着きますよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0170",
+  "offset": 27066,
+  "ptr": [
+   19904
+  ],
+  "jp": "そ、そう・・・かい？\nそうかも・・・しれないね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0171",
+  "offset": 27117,
+  "ptr": [
+   19908
+  ],
+  "jp": "悪かったね、妙なこと言って。\nその子の言うとおり、\nちょっと休ませてもらうことにするよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0172",
+  "offset": 27203,
+  "ptr": [
+   19912
+  ],
+  "jp": "お大事に。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0173",
+  "offset": 27213,
+  "ptr": [
+   19916
+  ],
+  "jp": "・・・よくも口からデマカセを・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0174",
+  "offset": 27247,
+  "ptr": [
+   19920
+  ],
+  "jp": "ここで事情をぜんぶ説明すると\n面倒なことになっちゃうでしょ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0175",
+  "offset": 27306,
+  "ptr": [
+   19924
+  ],
+  "jp": "それは、そうだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0176",
+  "offset": 27330,
+  "ptr": [
+   19928
+  ],
+  "jp": "でも、どうしてルルサさんは\n過去が変わる前のことをおぼえてるんだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0177",
+  "offset": 27399,
+  "ptr": [
+   19932
+  ],
+  "jp": "詳しくはわからないけど\nそれも時代樹のせいじゃないかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0178",
+  "offset": 27454,
+  "ptr": [
+   19936
+  ],
+  "jp": "あの人、時代樹のすぐそばにいたわけだからね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0179",
+  "offset": 27498,
+  "ptr": [
+   19940
+  ],
+  "jp": "そうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0180",
+  "offset": 27510,
+  "ptr": [
+   19944
+  ],
+  "jp": "いらっしゃい！\nなんか買っていかないか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0181",
+  "offset": 27549,
+  "ptr": [
+   19948
+  ],
+  "jp": "ありがとよ！\nまた来てくれよな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0182",
+  "offset": 27580,
+  "ptr": [
+   19952
+  ],
+  "jp": "アイオニアの兵隊が来るだとお!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0183",
+  "offset": 27610,
+  "ptr": [
+   19956
+  ],
+  "jp": "けっ！　あんなスカした連中、\nウチの武具がありゃあ\nなんっっにも怖がるこたぁねえ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0184",
+  "offset": 27690,
+  "ptr": [
+   19960
+  ],
+  "jp": "ついに100年目の怪物が出やがったか・・・\nエラいことになったな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0185",
+  "offset": 27752,
+  "ptr": [
+   19964
+  ],
+  "jp": "よし、おめえら！\nウチの品物、どれでも好きなのを持ってけ！\nお代はいらねえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0186",
+  "offset": 27826,
+  "ptr": [
+   19968
+  ],
+  "jp": "・・・って言ってやりてえとこなんだがよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0187",
+  "offset": 27866,
+  "ptr": [
+   19972
+  ],
+  "jp": "怪物が出たって話が伝わりゃ、\n武具はどんどん品薄になってくだろうから\nカネがねえと仕入れもできなくなっちまう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0188",
+  "offset": 27974,
+  "ptr": [
+   19976
+  ],
+  "jp": "すまねえが、\nカネ払って買ってってくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0189",
+  "offset": 28013,
+  "ptr": [
+   19980
+  ],
+  "jp": "朱キ斧だか何だか知らねえが\nふざけんなってんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0190",
+  "offset": 28060,
+  "ptr": [
+   19984
+  ],
+  "jp": "おめえら！\nそんな連中に負けるんじゃねえぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0191",
+  "offset": 28103,
+  "ptr": [
+   19988
+  ],
+  "jp": "おめえら、頭領から朱キ斧のこと\n任されたんだってな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0192",
+  "offset": 28154,
+  "ptr": [
+   19992
+  ],
+  "jp": "ガ～ンと行けよ！　ガ～ンと！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0193",
+  "offset": 28182,
+  "ptr": [
+   19996
+  ],
+  "jp": "へえ、@MYGROUP@MYGROUPって\n名乗ることにしたのかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0194",
+  "offset": 28233,
+  "ptr": [
+   20000
+  ],
+  "jp": "いつの間にやら仲間も増えて\nどんどん頼もしくなってくなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0195",
+  "offset": 28290,
+  "ptr": [
+   20004
+  ],
+  "jp": "遠くに行っちまったみたいで\nちょっと寂しい気もするが、\nおめえらがんばってるよな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0196",
+  "offset": 28370,
+  "ptr": [
+   20008
+  ],
+  "jp": "おめえら、とうとう朱キ斧を\nぶっ飛ばしたんだって!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0197",
+  "offset": 28419,
+  "ptr": [
+   20012
+  ],
+  "jp": "やったじゃねえか！\nやっぱおめえは英雄トルワドの再来だよ！\nこいつはめでてえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0198",
+  "offset": 28495,
+  "ptr": [
+   20016
+  ],
+  "jp": "ウチの里の英雄に\nつまらねえ言いがかりつけやがって！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0199",
+  "offset": 28546,
+  "ptr": [
+   20020
+  ],
+  "jp": "@PLYER@PLYER！\nかまわねえからアイオニアの奴等もたたんじまえよ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0200",
+  "offset": 28609,
+  "ptr": [
+   20024
+  ],
+  "jp": "アイオニアは昔っから気に食わなかったけどよ、\nここまで腐ってるとは思わなかったぜ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0201",
+  "offset": 28690,
+  "ptr": [
+   20028
+  ],
+  "jp": "アーロンの言い草じゃねえが、\nもう斬り倒すしかねえだろ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0202",
+  "offset": 28745,
+  "ptr": [
+   20032
+  ],
+  "jp": "いらっしゃい。\nどんな御用でしょう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0203",
+  "offset": 28780,
+  "ptr": [
+   20036
+  ],
+  "jp": "ありがとうございました！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0204",
+  "offset": 28804,
+  "ptr": [
+   20040
+  ],
+  "jp": "アイオニアの兵隊と話をつけるじゃと？\nおぬしらだけで大丈夫かえ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0205",
+  "offset": 28867,
+  "ptr": [
+   20044
+  ],
+  "jp": "わしももう30年若けりゃ\n一緒に行ってやるんじゃが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0206",
+  "offset": 28920,
+  "ptr": [
+   20048
+  ],
+  "jp": "それにしてもアイオニアは何をしとるんじゃ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0207",
+  "offset": 28962,
+  "ptr": [
+   20052
+  ],
+  "jp": "100年目の怪物に備えるためなんぞと\nさんざん偉そうなことを言うておったクセに\nいざ怪物が出ても知らん顔か！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0208",
+  "offset": 29065,
+  "ptr": [
+   20056
+  ],
+  "jp": "アイオニアを倒すために\n100年目の怪物をも使うか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0209",
+  "offset": 29117,
+  "ptr": [
+   20060
+  ],
+  "jp": "気持ちはわからんでもないが\n人のすることではないわのう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0210",
+  "offset": 29176,
+  "ptr": [
+   20064
+  ],
+  "jp": "おまえさんら、湖の砦に移るんか。\nちと寂しゅうなるのう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0211",
+  "offset": 29235,
+  "ptr": [
+   20068
+  ],
+  "jp": "湖の砦に勝手に名前をつけたじゃと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0212",
+  "offset": 29269,
+  "ptr": [
+   20072
+  ],
+  "jp": "ほっほっほ、そんなことで怒るような\n了見の狭いヤツはこの里にはおらんわい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0213",
+  "offset": 29342,
+  "ptr": [
+   20076
+  ],
+  "jp": "おまえさんらが元気でがんばっとるなら\nそれでええ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0214",
+  "offset": 29391,
+  "ptr": [
+   20080
+  ],
+  "jp": "おうおう、お疲れ様じゃったのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0215",
+  "offset": 29423,
+  "ptr": [
+   20084
+  ],
+  "jp": "もう仕事は終わったようなもんじゃろう？\n早う里に帰っておいで。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0216",
+  "offset": 29484,
+  "ptr": [
+   20088
+  ],
+  "jp": "アイオニアめ、これを口実に\n里へも攻め込んで来るじゃろうな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0217",
+  "offset": 29547,
+  "ptr": [
+   20092
+  ],
+  "jp": "じゃが、おまえさんらは気にせんでええ。\nとにかく逃げ回るんじゃ。\nアイオニアごときに捕まらんようにな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0218",
+  "offset": 29647,
+  "ptr": [
+   20096
+  ],
+  "jp": "100年目の怪物までアイオニアの差し金とはのう。\nまさに世も末じゃ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0219",
+  "offset": 29715,
+  "ptr": [
+   20100
+  ],
+  "jp": "いや、世を末にせんために\nおまえさんら戦っとるんじゃったな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0220",
+  "offset": 29774,
+  "ptr": [
+   20104
+  ],
+  "jp": "どうした？　腹減ってないのか？\n早く帰ったほうがいいぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0221",
+  "offset": 29829,
+  "ptr": [
+   20108
+  ],
+  "jp": "@PLYER@PLYERたちが\n三人で修行するようになって何年になるかな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0222",
+  "offset": 29894,
+  "ptr": [
+   20112
+  ],
+  "jp": "お前たちはもう立派な戦士だ。\n頭領たちが留守の間、里の守りは頼んだぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0223",
+  "offset": 29963,
+  "ptr": [
+   20116
+  ],
+  "jp": "アイオニアが里に向かってきてるって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0224",
+  "offset": 29999,
+  "ptr": [
+   20120
+  ],
+  "jp": "大方、百年目の怪物を盾にして\n里を管理下に置こうって腹だろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0225",
+  "offset": 30060,
+  "ptr": [
+   20124
+  ],
+  "jp": "頭領がいないんだ、無茶はするなよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0226",
+  "offset": 30094,
+  "ptr": [
+   20128
+  ],
+  "jp": "そういえば、昔はジーノも拳法の修行をしてただろ。\nミュラに無理矢理やめさせられたんだって\nぼやいてた頃もあったが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0227",
+  "offset": 30210,
+  "ptr": [
+   20132
+  ],
+  "jp": "きっとあいつは、ミュラに言われなくたって\n魔石職人になってたと思うぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0228",
+  "offset": 30279,
+  "ptr": [
+   20136
+  ],
+  "jp": "お前が剣の修行を始めたときは\n里のみんなが驚いたもんさ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0229",
+  "offset": 30334,
+  "ptr": [
+   20140
+  ],
+  "jp": "その短剣を両手で構えて\nシグニイさんも本気でお前の相手をしててさ。\nいつも傷だらけになって帰ってきてたよな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0230",
+  "offset": 30440,
+  "ptr": [
+   20144
+  ],
+  "jp": "@PLYER@PLYERの今の姿をみたら\nシグニイさん・・・きっと喜ぶぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0231",
+  "offset": 30501,
+  "ptr": [
+   20148
+  ],
+  "jp": "あら、どうしたの？\n家でルルサさんが待ってるんじゃないの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0232",
+  "offset": 30558,
+  "ptr": [
+   20152
+  ],
+  "jp": "どうしたの？\n私も何か手伝いましょうか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0233",
+  "offset": 30597,
+  "ptr": [
+   20156
+  ],
+  "jp": "里にアイオニアの兵隊が\n攻めてきてるんですって!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0234",
+  "offset": 30644,
+  "ptr": [
+   20160
+  ],
+  "jp": "頭領が居ない時を見計らって\n攻めてくるなんて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0235",
+  "offset": 30693,
+  "ptr": [
+   20164
+  ],
+  "jp": "相変わらずアイオニアのやり方は\n汚いわね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0236",
+  "offset": 30738,
+  "ptr": [
+   20168
+  ],
+  "jp": "あなた達アイオニアと\n話をつけに行くんでしょ？\n気をつけてね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0237",
+  "offset": 30798,
+  "ptr": [
+   20172
+  ],
+  "jp": "あら、どうしたの？\n何か忘れ物でもした??",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0238",
+  "offset": 30837,
+  "ptr": [
+   20176
+  ],
+  "jp": "あなた達無事だったのね。\nよかった・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0239",
+  "offset": 30876,
+  "ptr": [
+   20180
+  ],
+  "jp": "ジーノからあなた達２人だけで\n化け物と戦っているって聞いたから\nすごく心配してたのよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0240",
+  "offset": 30960,
+  "ptr": [
+   20184
+  ],
+  "jp": "何もないけどゆっくりしていきなさい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0241",
+  "offset": 30996,
+  "ptr": [
+   20188
+  ],
+  "jp": "すまないねえ、おなか空いてるだろうけど\nもうちょっとブラついてておくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0242",
+  "offset": 31067,
+  "ptr": [
+   20192
+  ],
+  "jp": "ほんとに行くのかい？\n無茶するんじゃないよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0243",
+  "offset": 31110,
+  "ptr": [
+   20196
+  ],
+  "jp": "ここはあなたたちの家なんだから\nいつでも帰って来ていいのよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0244",
+  "offset": 31169,
+  "ptr": [
+   20200
+  ],
+  "jp": "@PLYER@PLYER、まだまだ子供だと思ってたけど\n100年目の怪物にも勝てるくらい強くなってたのね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0245",
+  "offset": 31259,
+  "ptr": [
+   20204
+  ],
+  "jp": "でも、無茶はしないでちょうだい。\nあなたに何かあったら\nシグニイさんに申しわけが立たないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0246",
+  "offset": 31349,
+  "ptr": [
+   20208
+  ],
+  "jp": "イリアもつらいでしょうね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0247",
+  "offset": 31379,
+  "ptr": [
+   20212
+  ],
+  "jp": "まあ、@MYGROUP@MYGROUPって名前をつけたの？\nいい名前ね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0248",
+  "offset": 31434,
+  "ptr": [
+   20216
+  ],
+  "jp": "朱キ斧はもうやっつけたんでしょ？\nまだ帰って来ないの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0249",
+  "offset": 31487,
+  "ptr": [
+   20220
+  ],
+  "jp": "え？　里の門の前にあった大きな木？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0250",
+  "offset": 31521,
+  "ptr": [
+   20224
+  ],
+  "jp": "なに言ってるの。\nそんな木ないわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0251",
+  "offset": 31556,
+  "ptr": [
+   20228
+  ],
+  "jp": "誰が何て言っても、\nこの里は最後まであなたたちの味方よ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0252",
+  "offset": 31611,
+  "ptr": [
+   20232
+  ],
+  "jp": "それを忘れないで！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0253",
+  "offset": 31629,
+  "ptr": [
+   20236
+  ],
+  "jp": "アイオニアは大きいわ。\n戦うなら気をつけるのよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0254",
+  "offset": 31676,
+  "ptr": [
+   20240
+  ],
+  "jp": "start event!!\nダミー20!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0255",
+  "offset": 31700,
+  "ptr": [
+   20244
+  ],
+  "jp": "start event!!\nダミー21!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0256",
+  "offset": 31724,
+  "ptr": [
+   20248
+  ],
+  "jp": "start event!!\nダミー22!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0257",
+  "offset": 31748,
+  "ptr": [
+   20252
+  ],
+  "jp": "start event!!\nダミー23!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0258",
+  "offset": 31772,
+  "ptr": [
+   20256
+  ],
+  "jp": "start event!!\nダミー24!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0259",
+  "offset": 31796,
+  "ptr": [
+   20260
+  ],
+  "jp": "start event!!\nダミー25!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0260",
+  "offset": 31820,
+  "ptr": [
+   20264
+  ],
+  "jp": "start event!!\nダミー26!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0261",
+  "offset": 31844,
+  "ptr": [
+   20268
+  ],
+  "jp": "start event!!\nダミー27!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0262",
+  "offset": 31868,
+  "ptr": [
+   20272
+  ],
+  "jp": "start event!!\nダミー28!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s16_0263",
+  "offset": 31892,
+  "ptr": [
+   20276
+  ],
+  "jp": "start event!!\nダミー29!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

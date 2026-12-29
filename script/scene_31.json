@@ -1,0 +1,1523 @@
+[
+ {
+  "id": "s31_0000",
+  "offset": 11324,
+  "ptr": [
+   10852
+  ],
+  "jp": "あっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0001",
+  "offset": 11330,
+  "ptr": [
+   10856
+  ],
+  "jp": "テラスファルマ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0002",
+  "offset": 11346,
+  "ptr": [
+   10860
+  ],
+  "jp": "やべえ！\nあのおっさん、食われるぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0003",
+  "offset": 11381,
+  "ptr": [
+   10864
+  ],
+  "jp": "そこの方！\n逃げて下さいっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0004",
+  "offset": 11408,
+  "ptr": [
+   10868
+  ],
+  "jp": "間に合うかっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0005",
+  "offset": 11422,
+  "ptr": [
+   10872
+  ],
+  "jp": "手出し無用に願おう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0006",
+  "offset": 11442,
+  "ptr": [
+   10876
+  ],
+  "jp": "えっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0007",
+  "offset": 11448,
+  "ptr": [
+   10880
+  ],
+  "jp": "ほおおおおおおっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0008",
+  "offset": 11466,
+  "ptr": [
+   10884
+  ],
+  "jp": "ふん、どれほどの怪物かと思えば！\nとんだ見かけ倒しだなっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0009",
+  "offset": 11523,
+  "ptr": [
+   10888
+  ],
+  "jp": "す、すごい・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0010",
+  "offset": 11539,
+  "ptr": [
+   10892
+  ],
+  "jp": "テラスファルマを素手で・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0011",
+  "offset": 11569,
+  "ptr": [
+   10896
+  ],
+  "jp": "何者なんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0012",
+  "offset": 11581,
+  "ptr": [
+   10900
+  ],
+  "jp": "うむ、私かねっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0013",
+  "offset": 11597,
+  "ptr": [
+   10904
+  ],
+  "jp": "私の名は@21ボールドン@20!!\nオロスク村の村長だっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0014",
+  "offset": 11646,
+  "ptr": [
+   10908
+  ],
+  "jp": "ええっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0015",
+  "offset": 11654,
+  "ptr": [
+   10912
+  ],
+  "jp": "おお、そうかそうか！\n君らはテルベの里の若者か！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0016",
+  "offset": 11701,
+  "ptr": [
+   10916
+  ],
+  "jp": "ハガル先生はお元気かねっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0017",
+  "offset": 11727,
+  "ptr": [
+   10920
+  ],
+  "jp": "頭領のお知り合いですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0018",
+  "offset": 11751,
+  "ptr": [
+   10924
+  ],
+  "jp": "うむっ！\nハガル先生は私の拳法の師なのだっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0019",
+  "offset": 11794,
+  "ptr": [
+   10928
+  ],
+  "jp": "若いころ、それはそれはお世話になったものだよ！\nいやあ、懐かしいっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0020",
+  "offset": 11861,
+  "ptr": [
+   10932
+  ],
+  "jp": "そ、そうだったんですか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0021",
+  "offset": 11889,
+  "ptr": [
+   10936
+  ],
+  "jp": "どうりで・・・強いわけだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0022",
+  "offset": 11915,
+  "ptr": [
+   10940
+  ],
+  "jp": "誰だよ、行方不明とか言ったのは。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0023",
+  "offset": 11947,
+  "ptr": [
+   10944
+  ],
+  "jp": "行方不明？\n誰が？　私がかね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0024",
+  "offset": 11976,
+  "ptr": [
+   10948
+  ],
+  "jp": "はははははっ!!\n愉快なことを言うな、君らは!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0025",
+  "offset": 12019,
+  "ptr": [
+   10952
+  ],
+  "jp": "私は、姿を消した村人について\n独自に調査を進めていたのだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0026",
+  "offset": 12076,
+  "ptr": [
+   10956
+  ],
+  "jp": "そして、朱キ斧の奴等がこの山の洞窟に\n彼等を監禁しているのではないかと睨みっ！\nいま確認に向かっているところなのだよっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0027",
+  "offset": 12194,
+  "ptr": [
+   10960
+  ],
+  "jp": "やっぱり、ここに朱キ斧が・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0028",
+  "offset": 12224,
+  "ptr": [
+   10964
+  ],
+  "jp": "テラスファルマも出たし、決まりだろうな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0029",
+  "offset": 12264,
+  "ptr": [
+   10968
+  ],
+  "jp": "あの、ボールドンさん！\nぼくたちも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0030",
+  "offset": 12303,
+  "ptr": [
+   10972
+  ],
+  "jp": "さあ行くぞっ！　若者たちよ！\nひとり若くないのもいるようだが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0031",
+  "offset": 12364,
+  "ptr": [
+   10976
+  ],
+  "jp": "は・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0032",
+  "offset": 12374,
+  "ptr": [
+   10980
+  ],
+  "jp": "あんたよりは若いけどな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0033",
+  "offset": 12398,
+  "ptr": [
+   10984
+  ],
+  "jp": "あの、行くって・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0034",
+  "offset": 12420,
+  "ptr": [
+   10988
+  ],
+  "jp": "何を聞いていたのかね!?\n洞窟に決まっているではないかっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0035",
+  "offset": 12475,
+  "ptr": [
+   10992
+  ],
+  "jp": "朱キ斧とか言う不逞の輩の所業を暴きっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0036",
+  "offset": 12513,
+  "ptr": [
+   10996
+  ],
+  "jp": "私の村の者に危害を加えていたならば\nこの拳で制裁せねばならんっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0037",
+  "offset": 12576,
+  "ptr": [
+   11000
+  ],
+  "jp": "さあ！　君らも私に続きたまえっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0038",
+  "offset": 12608,
+  "ptr": [
+   11004
+  ],
+  "jp": "『ボールドン』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0039",
+  "offset": 12638,
+  "ptr": [
+   11008
+  ],
+  "jp": "・・・なんだこの人。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0040",
+  "offset": 12658,
+  "ptr": [
+   11012
+  ],
+  "jp": "一緒に行こうって言うつもりだったから\n別にいいんだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0041",
+  "offset": 12717,
+  "ptr": [
+   11016
+  ],
+  "jp": "時代樹の苗木を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0042",
+  "offset": 12741,
+  "ptr": [
+   11020
+  ],
+  "jp": "ん？　見かけねーにーちゃんだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0043",
+  "offset": 12773,
+  "ptr": [
+   11024
+  ],
+  "jp": "ちょっと聞きたいんだけど、\nこのあたりに調剤師の人っていないかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0044",
+  "offset": 12838,
+  "ptr": [
+   11028
+  ],
+  "jp": "ああ！　なんだ！\nムーイーが言ってたにーちゃんか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0045",
+  "offset": 12887,
+  "ptr": [
+   11032
+  ],
+  "jp": "なあ、100年先から来たってホントなのか!?\nそんなことってあんのかよ!?\n信じらんねー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0046",
+  "offset": 12968,
+  "ptr": [
+   11036
+  ],
+  "jp": "・・・いや、でもムーイーが\nウソつくわけねーしな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0047",
+  "offset": 13021,
+  "ptr": [
+   11040
+  ],
+  "jp": "ええと・・・君は？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0048",
+  "offset": 13039,
+  "ptr": [
+   11044
+  ],
+  "jp": "ああ、にーちゃんたちが捜してる調剤師ってのは\nオレだよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0049",
+  "offset": 13094,
+  "ptr": [
+   11048
+  ],
+  "jp": "あ、子供だと思ってバカにしてんな!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0050",
+  "offset": 13128,
+  "ptr": [
+   11052
+  ],
+  "jp": "山の薬草のことなら誰にも負けねーんだぞ！\nムーイーの薬だって\n全部オレが作ってんだからな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0051",
+  "offset": 13216,
+  "ptr": [
+   11056
+  ],
+  "jp": "へえ・・・そうなんだ！\nすごいね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0052",
+  "offset": 13253,
+  "ptr": [
+   11060
+  ],
+  "jp": "へへっ、わかりゃいーんだよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0053",
+  "offset": 13281,
+  "ptr": [
+   11064
+  ],
+  "jp": "オレは@21ポロック@20ってんだ！\nにーちゃんは？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0054",
+  "offset": 13326,
+  "ptr": [
+   11068
+  ],
+  "jp": "ぼくは@PLYER@PLYER。\n君が聞いたとおり、100年後から来たんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0055",
+  "offset": 13386,
+  "ptr": [
+   11072
+  ],
+  "jp": "やっぱりホントなのか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0056",
+  "offset": 13408,
+  "ptr": [
+   11076
+  ],
+  "jp": "うーん、うーん・・・\n信じられねーけど・・・\nうーーーん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0057",
+  "offset": 13468,
+  "ptr": [
+   11080
+  ],
+  "jp": "ま、いーか！\n難しいことわかんねーし！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0058",
+  "offset": 13505,
+  "ptr": [
+   11084
+  ],
+  "jp": "ムーイーの友達ならオレの友達だから\nそれでいーや！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0059",
+  "offset": 13554,
+  "ptr": [
+   11088
+  ],
+  "jp": "そう・・・ありがとう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0060",
+  "offset": 13576,
+  "ptr": [
+   11092
+  ],
+  "jp": "あ、にーちゃん！\nどーした？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0061",
+  "offset": 13603,
+  "ptr": [
+   11096
+  ],
+  "jp": "ぼくの仲間の調剤師を連れて来たんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0062",
+  "offset": 13639,
+  "ptr": [
+   11100
+  ],
+  "jp": "ニドだ。\nよろしく。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0063",
+  "offset": 13658,
+  "ptr": [
+   11104
+  ],
+  "jp": "早速で悪いんだが、\n君が作ってる薬を見せてくれないか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0064",
+  "offset": 13711,
+  "ptr": [
+   11108
+  ],
+  "jp": "んー？\n別にいーけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0065",
+  "offset": 13732,
+  "ptr": [
+   11112
+  ],
+  "jp": "すまないな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0066",
+  "offset": 13744,
+  "ptr": [
+   11116
+  ],
+  "jp": "ふうむ・・・解毒剤がけっこうあるな。\nこれ全部、君が作ったのかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0067",
+  "offset": 13809,
+  "ptr": [
+   11120
+  ],
+  "jp": "大量に調合するには\nちょっとした器材が必要なはずなんだが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0068",
+  "offset": 13866,
+  "ptr": [
+   11124
+  ],
+  "jp": "え？　こんなの簡単に作れるじゃん。\nこのカバンに入ってる道具だけで充分だよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0069",
+  "offset": 13941,
+  "ptr": [
+   11128
+  ],
+  "jp": "なんだって!?\nそんなに簡単に？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0070",
+  "offset": 13970,
+  "ptr": [
+   11132
+  ],
+  "jp": "あれ、知らねーの？\nだったら教えてやってもいいけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0071",
+  "offset": 14025,
+  "ptr": [
+   11136
+  ],
+  "jp": "ぜひお願いしたい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0072",
+  "offset": 14043,
+  "ptr": [
+   11140
+  ],
+  "jp": "これだけ解毒剤が作れれば\nもっとイリアさんの・・・\nあ、いやいや、砦のみんなの役に立てる！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0073",
+  "offset": 14131,
+  "ptr": [
+   11144
+  ],
+  "jp": "ん、わかった。\nえーっと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0074",
+  "offset": 14160,
+  "ptr": [
+   11148
+  ],
+  "jp": "あー、しまった！\n材料の薬草、切らしてたんだった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0075",
+  "offset": 14209,
+  "ptr": [
+   11152
+  ],
+  "jp": "材料を集めたら教えてくれるかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0076",
+  "offset": 14241,
+  "ptr": [
+   11156
+  ],
+  "jp": "うん、そりゃーもちろん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0077",
+  "offset": 14265,
+  "ptr": [
+   11160
+  ],
+  "jp": "この山ん中に生えてるはずだから\n遠くに行かなくてもいーよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0078",
+  "offset": 14322,
+  "ptr": [
+   11164
+  ],
+  "jp": "わかった。\nじゃあ、行こうか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0079",
+  "offset": 14351,
+  "ptr": [
+   11168
+  ],
+  "jp": "あ、オレも行くよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0080",
+  "offset": 14369,
+  "ptr": [
+   11172
+  ],
+  "jp": "あ、にーちゃんたち！\n薬草探しの続き、やんだろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0081",
+  "offset": 14416,
+  "ptr": [
+   11176
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0082",
+  "offset": 14430,
+  "ptr": [
+   11180
+  ],
+  "jp": "◆うん、行こう！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0083",
+  "offset": 14446,
+  "ptr": [
+   11184
+  ],
+  "jp": "◆今はちょっと…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0084",
+  "offset": 14462,
+  "ptr": [
+   11188
+  ],
+  "jp": "えーーー？\n今はちょっとってなんだよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0085",
+  "offset": 14499,
+  "ptr": [
+   11192
+  ],
+  "jp": "ひでーなあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0086",
+  "offset": 14515,
+  "ptr": [
+   11196
+  ],
+  "jp": "おーーー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0087",
+  "offset": 14525,
+  "ptr": [
+   11200
+  ],
+  "jp": "あったあった！　これだこれ！\nこれで解毒剤いっぱい作れるぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0088",
+  "offset": 14584,
+  "ptr": [
+   11204
+  ],
+  "jp": "それじゃ、約束だ。\n調剤法を教えてくれないか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0089",
+  "offset": 14629,
+  "ptr": [
+   11208
+  ],
+  "jp": "わかってるって！\nまずは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0090",
+  "offset": 14658,
+  "ptr": [
+   11212
+  ],
+  "jp": "わあっ!?　なんだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0091",
+  "offset": 14676,
+  "ptr": [
+   11216
+  ],
+  "jp": "ああ！　頭の中に・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0092",
+  "offset": 14698,
+  "ptr": [
+   11220
+  ],
+  "jp": "そうか！　こうすればいいのか！\nどうしてこんな優れた調剤法が\n100年後に伝わってないんだ・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0093",
+  "offset": 14791,
+  "ptr": [
+   11224
+  ],
+  "jp": "今ので教えたことになったのか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0094",
+  "offset": 14821,
+  "ptr": [
+   11228
+  ],
+  "jp": "はーーー・・・\nもうわかんねーことばっかりだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0095",
+  "offset": 14866,
+  "ptr": [
+   11232
+  ],
+  "jp": "ありがとう、ポロック！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0096",
+  "offset": 14888,
+  "ptr": [
+   11236
+  ],
+  "jp": "これで、もっとたくさん薬を作れる。\nイリアさんのため・・・\nいやいや、砦のみんなのために！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0097",
+  "offset": 14976,
+  "ptr": [
+   11240
+  ],
+  "jp": "イリアのためでいいですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0098",
+  "offset": 15002,
+  "ptr": [
+   11244
+  ],
+  "jp": "『ポロック』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0099",
+  "offset": 15030,
+  "ptr": [
+   11248
+  ],
+  "jp": "なんだよにーちゃん。\nもしかして100年後に帰んのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0100",
+  "offset": 15080,
+  "ptr": [
+   11252
+  ],
+  "jp": "◆いや、違うよ。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0101",
+  "offset": 15096,
+  "ptr": [
+   11256
+  ],
+  "jp": "◆うん、悪いけど…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0102",
+  "offset": 15114,
+  "ptr": [
+   11260
+  ],
+  "jp": "なら良かった！\nほら、早く薬草、見つけよーぜ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0103",
+  "offset": 15159,
+  "ptr": [
+   11264
+  ],
+  "jp": "えーーー？　途中なのにひでーよ！\nすぐ戻って来いよな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0104",
+  "offset": 15212,
+  "ptr": [
+   11268
+  ],
+  "jp": "え？　オレの家？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0105",
+  "offset": 15228,
+  "ptr": [
+   11272
+  ],
+  "jp": "ねーよ、そんなもん。\nま、この山全部がオレの家みてーなもんだけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0106",
+  "offset": 15293,
+  "ptr": [
+   11276
+  ],
+  "jp": "オレに言わせりゃ、町のヤツらって\nよくあんな狭苦しい石の箱の中で暮らしてるよな！\nオレだったらガマンできねーよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0107",
+  "offset": 15403,
+  "ptr": [
+   11280
+  ],
+  "jp": "start event!!\nダミー170!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0108",
+  "offset": 15428,
+  "ptr": [
+   11284
+  ],
+  "jp": "start event!!\nダミー171!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0109",
+  "offset": 15453,
+  "ptr": [
+   11288
+  ],
+  "jp": "start event!!\nダミー172!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0110",
+  "offset": 15478,
+  "ptr": [
+   11292
+  ],
+  "jp": "start event!!\nダミー173!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0111",
+  "offset": 15503,
+  "ptr": [
+   11296
+  ],
+  "jp": "start event!!\nダミー174!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0112",
+  "offset": 15528,
+  "ptr": [
+   11300
+  ],
+  "jp": "start event!!\nダミー175!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0113",
+  "offset": 15553,
+  "ptr": [
+   11304
+  ],
+  "jp": "start event!!\nダミー176!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0114",
+  "offset": 15578,
+  "ptr": [
+   11308
+  ],
+  "jp": "start event!!\nダミー177!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0115",
+  "offset": 15603,
+  "ptr": [
+   11312
+  ],
+  "jp": "start event!!\nダミー178!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31_0116",
+  "offset": 15628,
+  "ptr": [
+   11316
+  ],
+  "jp": "start event!!\nダミー179!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

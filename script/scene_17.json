@@ -1,0 +1,3837 @@
+[
+ {
+  "id": "s17_0000",
+  "offset": 23160,
+  "ptr": [
+   21976
+  ],
+  "jp": "はー、やっと着いた・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0001",
+  "offset": 23184,
+  "ptr": [
+   21980
+  ],
+  "jp": "このあたりにはまだ怪物は出てないみたいだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0002",
+  "offset": 23228,
+  "ptr": [
+   21984
+  ],
+  "jp": "ええ。\n間に合って良かったです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0003",
+  "offset": 23259,
+  "ptr": [
+   21988
+  ],
+  "jp": "こんなキレイな町がまた壊されたら\nたまらないもんな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0004",
+  "offset": 23310,
+  "ptr": [
+   21992
+  ],
+  "jp": "・・・そうですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0005",
+  "offset": 23328,
+  "ptr": [
+   21996
+  ],
+  "jp": "まだ安心はできないよ。\n早く町長さんに話をしないと。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0006",
+  "offset": 23379,
+  "ptr": [
+   22000
+  ],
+  "jp": "この時間なら父は役場にいるはずです。\n行ってみましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0007",
+  "offset": 23434,
+  "ptr": [
+   22004
+  ],
+  "jp": "ごめんください。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0008",
+  "offset": 23450,
+  "ptr": [
+   22008
+  ],
+  "jp": "あれ、イリアさん？　どうしたんです？\nつい先日いらしたばかりじゃないですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0009",
+  "offset": 23525,
+  "ptr": [
+   22012
+  ],
+  "jp": "少し事情がありまして。\n父・・・いえ、アーロン町長はこちらに？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0010",
+  "offset": 23586,
+  "ptr": [
+   22016
+  ],
+  "jp": "ああ、町長なら人に会う用事があるとかで\n外出されましたよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0011",
+  "offset": 23643,
+  "ptr": [
+   22020
+  ],
+  "jp": "すぐ戻るとのことでしたが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0012",
+  "offset": 23669,
+  "ptr": [
+   22024
+  ],
+  "jp": "まあ、そうですか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0013",
+  "offset": 23691,
+  "ptr": [
+   22028
+  ],
+  "jp": "こっちは急ぎだってのに！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0014",
+  "offset": 23715,
+  "ptr": [
+   22032
+  ],
+  "jp": "どちらに行かれたかわかりませんか？\n急いでお知らせしたいことがあるんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0015",
+  "offset": 23788,
+  "ptr": [
+   22036
+  ],
+  "jp": "さあ、それが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0016",
+  "offset": 23806,
+  "ptr": [
+   22040
+  ],
+  "jp": "秘書の@21ロシェル@20さんも\n一緒に行ってしまったので\n我々ではわかりかねます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0017",
+  "offset": 23882,
+  "ptr": [
+   22044
+  ],
+  "jp": "行き先も言わないで出かけるなんて\n父にしては珍しいですね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0018",
+  "offset": 23943,
+  "ptr": [
+   22048
+  ],
+  "jp": "わかりました。\nしばらくしたらまた参ります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0019",
+  "offset": 23986,
+  "ptr": [
+   22052
+  ],
+  "jp": "はい。すみませんねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0020",
+  "offset": 24008,
+  "ptr": [
+   22056
+  ],
+  "jp": "まだ町長に会ってもいないのに\n帰っちゃダメだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0021",
+  "offset": 24055,
+  "ptr": [
+   22060
+  ],
+  "jp": "おや、お客さんかの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0022",
+  "offset": 24075,
+  "ptr": [
+   22064
+  ],
+  "jp": "おお、お嬢さんじゃったか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0023",
+  "offset": 24101,
+  "ptr": [
+   22068
+  ],
+  "jp": "もう、おじいさんたら。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0024",
+  "offset": 24123,
+  "ptr": [
+   22072
+  ],
+  "jp": "お嬢さんはよして下さいって\nいつも言ってるじゃないですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0025",
+  "offset": 24180,
+  "ptr": [
+   22076
+  ],
+  "jp": "いやいや、お父上には\nいつもお世話になっとりますからのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0026",
+  "offset": 24237,
+  "ptr": [
+   22080
+  ],
+  "jp": "アーロンさんとお嬢さんがマルティリオンから\n来られたのは、もう20年前になりますか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0027",
+  "offset": 24318,
+  "ptr": [
+   22084
+  ],
+  "jp": "あの時は食い詰めた流れ者にしか見えんかったが\nほんに立派な町長になられた。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0028",
+  "offset": 24391,
+  "ptr": [
+   22088
+  ],
+  "jp": "この町は50年前の因縁で\nアイオニアに反感を持っとる者も多いのに\nアーロン町長はうまいことなだめてくれとる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0029",
+  "offset": 24495,
+  "ptr": [
+   22092
+  ],
+  "jp": "アイオニアとも、争うでもなく、\nさりとて媚びるでもなく、\n上手に駆け引きをやっとるんじゃからのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0030",
+  "offset": 24591,
+  "ptr": [
+   22096
+  ],
+  "jp": "ご自分もご家族を全てアイオニアに奪われたというに\n恨まず憎まず、このシュラートにとって\n一番良い道を選んで下さっとるんじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0031",
+  "offset": 24713,
+  "ptr": [
+   22100
+  ],
+  "jp": "ええ・・・\nわたしも父を尊敬しています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0032",
+  "offset": 24752,
+  "ptr": [
+   22104
+  ],
+  "jp": "同じように天涯孤独になったわたしを\n養女に迎えてくれた恩、忘れたことはありません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0033",
+  "offset": 24833,
+  "ptr": [
+   22108
+  ],
+  "jp": "わたしは12の時にはテルベの里で\n薬使いの修行に入りましたから\n父と暮らしたのは５年ほどですけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0034",
+  "offset": 24931,
+  "ptr": [
+   22112
+  ],
+  "jp": "その５年がなければとうに死んでいるか、\n復讐のためだけに生きる鬼になっていたでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0035",
+  "offset": 25016,
+  "ptr": [
+   22116
+  ],
+  "jp": "わしらも同じですじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0036",
+  "offset": 25038,
+  "ptr": [
+   22120
+  ],
+  "jp": "50年前、わしはまだ子供じゃったが\nアイオニアの兵隊が町を焼き払うのをこの目で見た。\nそりゃあ憎かったし、今でも憎い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0037",
+  "offset": 25152,
+  "ptr": [
+   22124
+  ],
+  "jp": "じゃが、憎い憎いばかりではまさしく鬼じゃ。\n人のありようから外れてしまう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0038",
+  "offset": 25225,
+  "ptr": [
+   22128
+  ],
+  "jp": "それよりも人として幸せになることを考えよ、と\nアーロン町長は示してくれたんじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0039",
+  "offset": 25304,
+  "ptr": [
+   22132
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0040",
+  "offset": 25322,
+  "ptr": [
+   22136
+  ],
+  "jp": "おお、いかんいかん。\n老いぼれの長話につき合わせて申しわけない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0041",
+  "offset": 25385,
+  "ptr": [
+   22140
+  ],
+  "jp": "で、なんぞお探しですかの？\nウチはシュラートで一番の武具屋じゃ。\nささ、何なりと見て行って下され。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0042",
+  "offset": 25481,
+  "ptr": [
+   22144
+  ],
+  "jp": "ああ、いらっしゃいま・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0043",
+  "offset": 25507,
+  "ptr": [
+   22148
+  ],
+  "jp": "こんにちは、@21ニド@20さん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0044",
+  "offset": 25535,
+  "ptr": [
+   22152
+  ],
+  "jp": "やあ、イリアさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0045",
+  "offset": 25553,
+  "ptr": [
+   22156
+  ],
+  "jp": "どうしたんだい？\nこのあいだ寄ってくれたばかりなのに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0046",
+  "offset": 25606,
+  "ptr": [
+   22160
+  ],
+  "jp": "ご迷惑でしたか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0047",
+  "offset": 25622,
+  "ptr": [
+   22164
+  ],
+  "jp": "と、とんでもない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0048",
+  "offset": 25640,
+  "ptr": [
+   22168
+  ],
+  "jp": "イリアさんが迷惑だなんて、\nそんなことあるわけないじゃないか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0049",
+  "offset": 25701,
+  "ptr": [
+   22172
+  ],
+  "jp": "・・・わかりやすい人だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0050",
+  "offset": 25727,
+  "ptr": [
+   22176
+  ],
+  "jp": "え？　何がですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0051",
+  "offset": 25745,
+  "ptr": [
+   22180
+  ],
+  "jp": "何がって・・・わからない？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0052",
+  "offset": 25771,
+  "ptr": [
+   22184
+  ],
+  "jp": "だから、何がです？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0053",
+  "offset": 25789,
+  "ptr": [
+   22188
+  ],
+  "jp": "・・・いや、いい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0054",
+  "offset": 25807,
+  "ptr": [
+   22192
+  ],
+  "jp": "そう言えば、ふたりとも\nこのお店は初めてでしたね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0055",
+  "offset": 25856,
+  "ptr": [
+   22196
+  ],
+  "jp": "こちらはこの薬屋さんの若旦那さんで、ニドさん。\nわたしが使う薬はいつもこの方に\n調合していただいているんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0056",
+  "offset": 25964,
+  "ptr": [
+   22200
+  ],
+  "jp": "お若いのにウデのいい調剤師さんなんですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0057",
+  "offset": 26006,
+  "ptr": [
+   22204
+  ],
+  "jp": "い、いやあ、そんな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0058",
+  "offset": 26030,
+  "ptr": [
+   22208
+  ],
+  "jp": "ニドさん、こちらは里の仲間です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0059",
+  "offset": 26062,
+  "ptr": [
+   22212
+  ],
+  "jp": "どうも、ミュラです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0060",
+  "offset": 26082,
+  "ptr": [
+   22216
+  ],
+  "jp": "はじめまして。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0061",
+  "offset": 26096,
+  "ptr": [
+   22220
+  ],
+  "jp": "ああ、はい、はじめまして。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0062",
+  "offset": 26122,
+  "ptr": [
+   22224
+  ],
+  "jp": "それでイリアさん、\n今日はどんな御用で？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0063",
+  "offset": 26161,
+  "ptr": [
+   22228
+  ],
+  "jp": "・・・イリア以外は興味ないんだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0064",
+  "offset": 26195,
+  "ptr": [
+   22232
+  ],
+  "jp": "うん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0065",
+  "offset": 26205,
+  "ptr": [
+   22236
+  ],
+  "jp": "それが、父に会いに来たんですけど\n留守みたいで・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0066",
+  "offset": 26256,
+  "ptr": [
+   22240
+  ],
+  "jp": "ああ、またか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0067",
+  "offset": 26270,
+  "ptr": [
+   22244
+  ],
+  "jp": "また？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0068",
+  "offset": 26276,
+  "ptr": [
+   22248
+  ],
+  "jp": "うん。\n最近、役場を空けることが多いらしいんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0069",
+  "offset": 26323,
+  "ptr": [
+   22252
+  ],
+  "jp": "父が・・・？\n今までそんなことはなかったのに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0070",
+  "offset": 26372,
+  "ptr": [
+   22256
+  ],
+  "jp": "イリアさん・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0071",
+  "offset": 26390,
+  "ptr": [
+   22260
+  ],
+  "jp": "あ、いや、変なこと言ってごめん！\n今年は例の100年目だから相談やなんかで\nよく出かけてるんじゃないかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0072",
+  "offset": 26491,
+  "ptr": [
+   22264
+  ],
+  "jp": "仕事は今までどおり\nキッチリやってくれてるそうだから\n誰も文句は言ってないし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0073",
+  "offset": 26567,
+  "ptr": [
+   22268
+  ],
+  "jp": "そうですか？\nならいいんですけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0074",
+  "offset": 26600,
+  "ptr": [
+   22272
+  ],
+  "jp": "大丈夫だよ。\nアーロン町長のことだから何も心配ないって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0075",
+  "offset": 26655,
+  "ptr": [
+   22276
+  ],
+  "jp": "まあ、ありがとうございます。\n父をそこまで信頼して下さって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0076",
+  "offset": 26714,
+  "ptr": [
+   22280
+  ],
+  "jp": "は、ははは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0077",
+  "offset": 26730,
+  "ptr": [
+   22284
+  ],
+  "jp": "・・・イリアを元気づけてくれてるのが\nどうしてわからないかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0078",
+  "offset": 26791,
+  "ptr": [
+   22288
+  ],
+  "jp": "あぁ～、すいません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0079",
+  "offset": 26811,
+  "ptr": [
+   22292
+  ],
+  "jp": "今、お昼の休憩中だから、\nまた後でいらして下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0080",
+  "offset": 26860,
+  "ptr": [
+   22296
+  ],
+  "jp": "いらっしゃいませー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0081",
+  "offset": 26880,
+  "ptr": [
+   22300
+  ],
+  "jp": "お客さん、この町初めて？\n建物は新しくてキレイだし、\n道もまっすぐで広いでしょ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0082",
+  "offset": 26958,
+  "ptr": [
+   22304
+  ],
+  "jp": "でもそれって、50年前にゴッソリ\n建て替えたからなんだって。\n生まれるずっと前だからよく知らないけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0083",
+  "offset": 27056,
+  "ptr": [
+   22308
+  ],
+  "jp": "なんでも、アイオニアといろいろモメてたら\n軍隊が攻めて来て、\n町じゅう火をかけられちゃったらしいわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0084",
+  "offset": 27154,
+  "ptr": [
+   22312
+  ],
+  "jp": "でも、ここにはアイオニア本国に渡る橋があるから\n焼けたまんまじゃ向こうも困るってんで\nキレイに建て直したそうよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0085",
+  "offset": 27264,
+  "ptr": [
+   22316
+  ],
+  "jp": "今でもアイオニアを恨んでる人は多いけど\nあたしは町が再建できただけ\nまだマシな方だと思ってるわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0086",
+  "offset": 27358,
+  "ptr": [
+   22320
+  ],
+  "jp": "西のマルティリオンなんか\n全滅したまんまほったらかしに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0087",
+  "offset": 27417,
+  "ptr": [
+   22324
+  ],
+  "jp": "や、やだイリアさん！\nいるなら言って下さいよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0088",
+  "offset": 27462,
+  "ptr": [
+   22328
+  ],
+  "jp": "どうしよう、あたし変なこと言っちゃった！\nごめんなさい!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0089",
+  "offset": 27517,
+  "ptr": [
+   22332
+  ],
+  "jp": "いいんですよ。気にしないで下さい。\n普通の世間話じゃないですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0090",
+  "offset": 27580,
+  "ptr": [
+   22336
+  ],
+  "jp": "そう言ってもらえると・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0091",
+  "offset": 27606,
+  "ptr": [
+   22340
+  ],
+  "jp": "そ、それじゃ、何かいかがですか？\n安くしときますよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0092",
+  "offset": 27657,
+  "ptr": [
+   22344
+  ],
+  "jp": "・・・って、あたしただの店番だから\n勝手に値引きできないんだった・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0093",
+  "offset": 27726,
+  "ptr": [
+   22348
+  ],
+  "jp": "あら、いらっしゃい。\n何か飲んで行きますか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0094",
+  "offset": 27769,
+  "ptr": [
+   22352
+  ],
+  "jp": "ここのお部屋からは、\n町が一望できて素敵なところですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0095",
+  "offset": 27824,
+  "ptr": [
+   22356
+  ],
+  "jp": "疲れた時や何かあったときは、\nここでのんびりするのが一番なのよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0096",
+  "offset": 27887,
+  "ptr": [
+   22360
+  ],
+  "jp": "ほら、良い風。\nシュラートって良い町。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0097",
+  "offset": 27924,
+  "ptr": [
+   22364
+  ],
+  "jp": "ずっとこうしてたいわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0098",
+  "offset": 27946,
+  "ptr": [
+   22368
+  ],
+  "jp": "あら、もうお帰りですか？\nそれでは、お気をつけて。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0099",
+  "offset": 27995,
+  "ptr": [
+   22372
+  ],
+  "jp": "ん？\n町長の娘さんじゃないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0100",
+  "offset": 28024,
+  "ptr": [
+   22376
+  ],
+  "jp": "何の用だい？\nまさか、イリアさんが俺に・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0101",
+  "offset": 28067,
+  "ptr": [
+   22380
+  ],
+  "jp": "いやいや、そんなことは無いな。\nじゃあ、なんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0102",
+  "offset": 28114,
+  "ptr": [
+   22384
+  ],
+  "jp": "まぁ～いいか。\n特に用が無いなら俺はでかけるぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0103",
+  "offset": 28161,
+  "ptr": [
+   22388
+  ],
+  "jp": "ちょっと仕度しないといけないから\nまた後でな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0104",
+  "offset": 28206,
+  "ptr": [
+   22392
+  ],
+  "jp": "ああ、イリアさん！\n町長、戻られてますよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0105",
+  "offset": 28247,
+  "ptr": [
+   22396
+  ],
+  "jp": "そうですか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0106",
+  "offset": 28259,
+  "ptr": [
+   22400
+  ],
+  "jp": "では、すぐに会わせて下さい。\n本当に緊急の用件なんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0107",
+  "offset": 28314,
+  "ptr": [
+   22404
+  ],
+  "jp": "は、はい。どうぞ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0108",
+  "offset": 28336,
+  "ptr": [
+   22408
+  ],
+  "jp": "おーーーい!!\nこっちのガレキの下にまだ人がいるぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0109",
+  "offset": 28385,
+  "ptr": [
+   22412
+  ],
+  "jp": "誰か！　こっちも手を貸してくれ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0110",
+  "offset": 28417,
+  "ptr": [
+   22416
+  ],
+  "jp": "医者は!?　医者はいねえのか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0111",
+  "offset": 28445,
+  "ptr": [
+   22420
+  ],
+  "jp": "おお、おおお・・・またじゃ・・・\n50年前の地獄が、また・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0112",
+  "offset": 28504,
+  "ptr": [
+   22424
+  ],
+  "jp": "@PLYER@PLYER・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0113",
+  "offset": 28522,
+  "ptr": [
+   22428
+  ],
+  "jp": "ミュラ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0114",
+  "offset": 28534,
+  "ptr": [
+   22432
+  ],
+  "jp": "ひどいな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0115",
+  "offset": 28548,
+  "ptr": [
+   22436
+  ],
+  "jp": "アイオニアを倒すって言ってたのに\nどうしてシュラートまで・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0116",
+  "offset": 28609,
+  "ptr": [
+   22440
+  ],
+  "jp": "あたしたちがタクシスに行ったあとで\n第４枝団の本隊がここに来たらしいんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0117",
+  "offset": 28682,
+  "ptr": [
+   22444
+  ],
+  "jp": "湖南の谷にテラスファルマが出たって\n知ったから・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0118",
+  "offset": 28735,
+  "ptr": [
+   22448
+  ],
+  "jp": "だろうな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0119",
+  "offset": 28745,
+  "ptr": [
+   22452
+  ],
+  "jp": "それで、朱キ斧の奴等は\nここでテラスファルマを使った・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0120",
+  "offset": 28802,
+  "ptr": [
+   22456
+  ],
+  "jp": "だからケガ人にアイオニアの兵隊が\n多いのか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0121",
+  "offset": 28849,
+  "ptr": [
+   22460
+  ],
+  "jp": "でも・・・自分が町長をしていた町を\nこんな風にしてしまえるなんて・・・\nやっぱりぼくには信じられない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0122",
+  "offset": 28949,
+  "ptr": [
+   22464
+  ],
+  "jp": "なあ、@PLYER@PLYER・・・\n時代樹で・・・なんとかならないかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0123",
+  "offset": 29010,
+  "ptr": [
+   22468
+  ],
+  "jp": "え？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0124",
+  "offset": 29014,
+  "ptr": [
+   22472
+  ],
+  "jp": "だから、100年前に戻って\nこの町のどこかに時代樹を植えれば・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0125",
+  "offset": 29076,
+  "ptr": [
+   22476
+  ],
+  "jp": "そうか！\nテラスファルマは近づかない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0126",
+  "offset": 29113,
+  "ptr": [
+   22480
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0127",
+  "offset": 29127,
+  "ptr": [
+   22484
+  ],
+  "jp": "◆やってみよう！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0128",
+  "offset": 29143,
+  "ptr": [
+   22488
+  ],
+  "jp": "◆いや・・・無理だよ。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0129",
+  "offset": 29165,
+  "ptr": [
+   22492
+  ],
+  "jp": "ああ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0130",
+  "offset": 29171,
+  "ptr": [
+   22496
+  ],
+  "jp": "あ・・・やっぱりダメだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0131",
+  "offset": 29195,
+  "ptr": [
+   22500
+  ],
+  "jp": "ミュラ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0132",
+  "offset": 29203,
+  "ptr": [
+   22504
+  ],
+  "jp": "おぼえてないのか？\nこの町が50年前に焼かれたって話・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0133",
+  "offset": 29258,
+  "ptr": [
+   22508
+  ],
+  "jp": "100年前に時代樹を植えても・・・\nその時、町と一緒に燃えるだろ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0134",
+  "offset": 29324,
+  "ptr": [
+   22512
+  ],
+  "jp": "そうか・・・\nごめん、忘れてたよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0135",
+  "offset": 29361,
+  "ptr": [
+   22516
+  ],
+  "jp": "どうして!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0136",
+  "offset": 29371,
+  "ptr": [
+   22520
+  ],
+  "jp": "この町は・・・50年前に一度焼き払われてるんだ。\n100年前に時代樹を植えても・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0137",
+  "offset": 29449,
+  "ptr": [
+   22524
+  ],
+  "jp": "あ・・・\nそ、そうだったな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0138",
+  "offset": 29480,
+  "ptr": [
+   22528
+  ],
+  "jp": "ごめん、君たち。\nちょっといいかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0139",
+  "offset": 29515,
+  "ptr": [
+   22532
+  ],
+  "jp": "あ、ニドさん？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0140",
+  "offset": 29529,
+  "ptr": [
+   22536
+  ],
+  "jp": "イリアさんは？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0141",
+  "offset": 29543,
+  "ptr": [
+   22540
+  ],
+  "jp": "役場でケガ人の手当てしてるけど。\nイリアに何か？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0142",
+  "offset": 29590,
+  "ptr": [
+   22544
+  ],
+  "jp": "それにも関係あるんだが・・・\nケガ人が多すぎて薬が足りないんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0143",
+  "offset": 29653,
+  "ptr": [
+   22548
+  ],
+  "jp": "そのことでちょっと\nイリアさんと相談したい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0144",
+  "offset": 29696,
+  "ptr": [
+   22552
+  ],
+  "jp": "わかりました。\n一緒に行きましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0145",
+  "offset": 29731,
+  "ptr": [
+   22556
+  ],
+  "jp": "町役場のイリアに\n会いに行くんじゃないのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0146",
+  "offset": 29774,
+  "ptr": [
+   22560
+  ],
+  "jp": "・・・こんな有様じゃ\n宿屋どころじゃないわ。\nいったいこれからどうすれば・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0147",
+  "offset": 29850,
+  "ptr": [
+   22564
+  ],
+  "jp": "まさか・・・町長がこんな大それたことを・・・\nわしにはまだ信じられんのですじゃ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0148",
+  "offset": 29933,
+  "ptr": [
+   22568
+  ],
+  "jp": "じゃが、わしなんぞよりイリアお嬢さんの方が\n何百倍もおつらいじゃろうて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0149",
+  "offset": 30008,
+  "ptr": [
+   22572
+  ],
+  "jp": "町の者の中には町長ばかりか\nお嬢さんまで悪く言う者もおるが・・・\nお仲間の皆さん、お嬢さんを支えてあげて下され。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0150",
+  "offset": 30118,
+  "ptr": [
+   22576
+  ],
+  "jp": "ありがとさん。\nまた来ておくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0151",
+  "offset": 30149,
+  "ptr": [
+   22580
+  ],
+  "jp": "おお、ニド！　どうだ？\n薬草は調達できそうか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0152",
+  "offset": 30194,
+  "ptr": [
+   22584
+  ],
+  "jp": "父さん、もうちょっと待ってくれ。\n必ずなんとかするから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0153",
+  "offset": 30249,
+  "ptr": [
+   22588
+  ],
+  "jp": "う、うむ・・・頼むぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0154",
+  "offset": 30271,
+  "ptr": [
+   22592
+  ],
+  "jp": "・・・なにか買うかい？\nかろうじて、\nまだ品物は残っているんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0155",
+  "offset": 30333,
+  "ptr": [
+   22596
+  ],
+  "jp": "ありがとよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0156",
+  "offset": 30345,
+  "ptr": [
+   22600
+  ],
+  "jp": "ウチの店はなんとか大丈夫でしたけど・・・\nひどいことになっちゃいましたね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0157",
+  "offset": 30422,
+  "ptr": [
+   22604
+  ],
+  "jp": "ひどいって言えば・・・朱キ斧、でしたっけ？\nあたしが知ってる人の中にも何人か\nあれに入っちゃったらしい人がいるんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0158",
+  "offset": 30538,
+  "ptr": [
+   22608
+  ],
+  "jp": "自分が生まれ育った町を\nこんなにしちゃっても平気なくらい\nアイオニアが憎いんでしょうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0159",
+  "offset": 30628,
+  "ptr": [
+   22612
+  ],
+  "jp": "いらっしゃい！\n今日は何を買ってくれるの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0160",
+  "offset": 30669,
+  "ptr": [
+   22616
+  ],
+  "jp": "ありがとう！\nまた来てね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0161",
+  "offset": 30694,
+  "ptr": [
+   22620
+  ],
+  "jp": "・・・うう・・・\nいったいどうして・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0162",
+  "offset": 30733,
+  "ptr": [
+   22624
+  ],
+  "jp": "町長・・・\n町長はこの町を\n愛してはいなかったのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0163",
+  "offset": 30783,
+  "ptr": [
+   22628
+  ],
+  "jp": "あ、あの・・・\n手当てを・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0164",
+  "offset": 30812,
+  "ptr": [
+   22632
+  ],
+  "jp": "触るな！\nアーロンの娘なんぞに!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0165",
+  "offset": 30843,
+  "ptr": [
+   22636
+  ],
+  "jp": "っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0166",
+  "offset": 30847,
+  "ptr": [
+   22640
+  ],
+  "jp": "この・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0167",
+  "offset": 30857,
+  "ptr": [
+   22644
+  ],
+  "jp": "おい！　あんた!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0168",
+  "offset": 30873,
+  "ptr": [
+   22648
+  ],
+  "jp": "な、なんだ!?\n薬屋の小せがれが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0169",
+  "offset": 30904,
+  "ptr": [
+   22652
+  ],
+  "jp": "彼女が何をしたと言うんだ！\n町のみんなを助けようとしてくれてるんじゃないか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0170",
+  "offset": 30979,
+  "ptr": [
+   22656
+  ],
+  "jp": "それをあんたは!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0171",
+  "offset": 30995,
+  "ptr": [
+   22660
+  ],
+  "jp": "いいんです！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0172",
+  "offset": 31007,
+  "ptr": [
+   22664
+  ],
+  "jp": "イリアさん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0173",
+  "offset": 31023,
+  "ptr": [
+   22668
+  ],
+  "jp": "皆さんが怒るのも・・・\n当然ですから・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0174",
+  "offset": 31064,
+  "ptr": [
+   22672
+  ],
+  "jp": "ふ、ふんっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0175",
+  "offset": 31076,
+  "ptr": [
+   22676
+  ],
+  "jp": "イリア、大丈夫!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0176",
+  "offset": 31092,
+  "ptr": [
+   22680
+  ],
+  "jp": "ごめん！　あたしたちも\n近くにいてあげればよかった・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0177",
+  "offset": 31147,
+  "ptr": [
+   22684
+  ],
+  "jp": "いいえ・・・大丈夫。\n大丈夫です・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0178",
+  "offset": 31184,
+  "ptr": [
+   22688
+  ],
+  "jp": "それで・・・わたしに、何か？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0179",
+  "offset": 31212,
+  "ptr": [
+   22692
+  ],
+  "jp": "あ、ああ・・・薬の在庫がもうないんだ。\nどこかで調達しないと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0180",
+  "offset": 31277,
+  "ptr": [
+   22696
+  ],
+  "jp": "そうですか・・・\nここでは、込み入った話はできませんから・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0181",
+  "offset": 31338,
+  "ptr": [
+   22700
+  ],
+  "jp": "ち・・・父の部屋で・・・\n話しましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0182",
+  "offset": 31377,
+  "ptr": [
+   22704
+  ],
+  "jp": "イリア！　さっきの人たちは？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0183",
+  "offset": 31405,
+  "ptr": [
+   22708
+  ],
+  "jp": "なんとか間に合いました。\n命に別状はないそうです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0184",
+  "offset": 31454,
+  "ptr": [
+   22712
+  ],
+  "jp": "そうか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0185",
+  "offset": 31462,
+  "ptr": [
+   22716
+  ],
+  "jp": "よかった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0186",
+  "offset": 31472,
+  "ptr": [
+   22720
+  ],
+  "jp": "な、オヤジ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0187",
+  "offset": 31484,
+  "ptr": [
+   22724
+  ],
+  "jp": "ああ、まあな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0188",
+  "offset": 31498,
+  "ptr": [
+   22728
+  ],
+  "jp": "しかし・・・あのクソ野郎ども、\n今度はオロスク村か。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0189",
+  "offset": 31549,
+  "ptr": [
+   22732
+  ],
+  "jp": "あんな小さな村でも、\nアイオニア兵がいる限り見逃さねえってわけかよ。\nまったく胸クソ悪い！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0190",
+  "offset": 31637,
+  "ptr": [
+   22736
+  ],
+  "jp": "父も・・・そこにいるんでしょうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0191",
+  "offset": 31671,
+  "ptr": [
+   22740
+  ],
+  "jp": "どうだろう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0192",
+  "offset": 31687,
+  "ptr": [
+   22744
+  ],
+  "jp": "さっきの兵隊の話だと、オロスク村じゃ\nテラスファルマは使ってないらしいけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0193",
+  "offset": 31762,
+  "ptr": [
+   22748
+  ],
+  "jp": "ああ、イリアさん！\nここにいたのか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0194",
+  "offset": 31797,
+  "ptr": [
+   22752
+  ],
+  "jp": "ニドさん？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0195",
+  "offset": 31807,
+  "ptr": [
+   22756
+  ],
+  "jp": "さっき、テルベの里から\n@21ハガル@20さんが来てくれたらしいんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0196",
+  "offset": 31870,
+  "ptr": [
+   22760
+  ],
+  "jp": "頭領が!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0197",
+  "offset": 31878,
+  "ptr": [
+   22764
+  ],
+  "jp": "まあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0198",
+  "offset": 31888,
+  "ptr": [
+   22768
+  ],
+  "jp": "今は町役場にいると思うよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0199",
+  "offset": 31914,
+  "ptr": [
+   22772
+  ],
+  "jp": "ありがとうございます、ニドさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0200",
+  "offset": 31946,
+  "ptr": [
+   22776
+  ],
+  "jp": "@PLYER@PLYER、行こう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0201",
+  "offset": 31968,
+  "ptr": [
+   22780
+  ],
+  "jp": "うん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0202",
+  "offset": 31974,
+  "ptr": [
+   22784
+  ],
+  "jp": "俺もつき合うとするか。\nおまえらの頭領の面構え、拝んでみてえしな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0203",
+  "offset": 32039,
+  "ptr": [
+   22788
+  ],
+  "jp": "頭領に会うんだろ？\n行くのは町役場。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0204",
+  "offset": 32074,
+  "ptr": [
+   22792
+  ],
+  "jp": "イリアさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0205",
+  "offset": 32086,
+  "ptr": [
+   22796
+  ],
+  "jp": "あら？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0206",
+  "offset": 32092,
+  "ptr": [
+   22800
+  ],
+  "jp": "聞いたよ、イリアさん。\n朱キ斧を追うんだって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0207",
+  "offset": 32137,
+  "ptr": [
+   22804
+  ],
+  "jp": "だったら、俺も仲間にいれてくれ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0208",
+  "offset": 32169,
+  "ptr": [
+   22808
+  ],
+  "jp": "え・・・？\nでも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0209",
+  "offset": 32190,
+  "ptr": [
+   22812
+  ],
+  "jp": "いや、一緒に行けないのはわかってる。\n俺は薬を作ることしかできないからね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0210",
+  "offset": 32263,
+  "ptr": [
+   22816
+  ],
+  "jp": "けど、それでもいいから役に立ちたいんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0211",
+  "offset": 32303,
+  "ptr": [
+   22820
+  ],
+  "jp": "ニドさん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0212",
+  "offset": 32317,
+  "ptr": [
+   22824
+  ],
+  "jp": "ありがとうございます！\nニドさんも\n@PLYER@PLYERの力になってくれるんですね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0213",
+  "offset": 32391,
+  "ptr": [
+   22828
+  ],
+  "jp": "・・・え？\nどうして@PLYER@PLYER君の・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0214",
+  "offset": 32434,
+  "ptr": [
+   22832
+  ],
+  "jp": "だって、@PLYER@PLYERが\nわたしたちの責任者ですから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0215",
+  "offset": 32485,
+  "ptr": [
+   22836
+  ],
+  "jp": "は、はあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0216",
+  "offset": 32499,
+  "ptr": [
+   22840
+  ],
+  "jp": "・・・なあ。\nあのねーちゃん、わざと言ってるのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0217",
+  "offset": 32548,
+  "ptr": [
+   22844
+  ],
+  "jp": "わざとじゃないから始末が悪いんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0218",
+  "offset": 32582,
+  "ptr": [
+   22848
+  ],
+  "jp": "なるほど・・・ふびんな男だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0219",
+  "offset": 32612,
+  "ptr": [
+   22852
+  ],
+  "jp": "まったく。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0220",
+  "offset": 32622,
+  "ptr": [
+   22856
+  ],
+  "jp": "えっと・・・ニドさん、\nありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0221",
+  "offset": 32667,
+  "ptr": [
+   22860
+  ],
+  "jp": "それじゃ、ニドさんは湖の砦に行ってて下さい。\nあそこがぼくたちの砦ですから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0222",
+  "offset": 32742,
+  "ptr": [
+   22864
+  ],
+  "jp": "あ、ああ・・・わかったよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0223",
+  "offset": 32768,
+  "ptr": [
+   22868
+  ],
+  "jp": "イリアさん、これからもよろしく！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0224",
+  "offset": 32800,
+  "ptr": [
+   22872
+  ],
+  "jp": "はい、よろしくお願いします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0225",
+  "offset": 32828,
+  "ptr": [
+   22876
+  ],
+  "jp": "メゲねえ男だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0226",
+  "offset": 32844,
+  "ptr": [
+   22880
+  ],
+  "jp": "『ニド』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0227",
+  "offset": 32868,
+  "ptr": [
+   22884
+  ],
+  "jp": "それで、@PLYER@PLYER。\nまずはどうします？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0228",
+  "offset": 32909,
+  "ptr": [
+   22888
+  ],
+  "jp": "朱キ斧を追うんだから、オロスク村に行かないと。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0229",
+  "offset": 32955,
+  "ptr": [
+   22892
+  ],
+  "jp": "ルシル平原の先に@22ラロスの森@20がある。\nそこを抜けりゃオロスク村だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0230",
+  "offset": 33024,
+  "ptr": [
+   22896
+  ],
+  "jp": "知ってるよ、そんなこと。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0231",
+  "offset": 33048,
+  "ptr": [
+   22900
+  ],
+  "jp": "あーそーかい。そりゃ悪かったな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0232",
+  "offset": 33080,
+  "ptr": [
+   22904
+  ],
+  "jp": "・・・じゃ、行こうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0233",
+  "offset": 33102,
+  "ptr": [
+   22908
+  ],
+  "jp": "ふう・・・\nなんとか間に合ったね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0234",
+  "offset": 33135,
+  "ptr": [
+   22912
+  ],
+  "jp": "しかし、本当に大変なのはこれからです。\nアイオニアと本格的にぶつかるのですから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0235",
+  "offset": 33214,
+  "ptr": [
+   22916
+  ],
+  "jp": "でも、もう引くわけにはいかない。\n人を騙して争いあわせるなんて、\n絶対にやめさせる！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0236",
+  "offset": 33296,
+  "ptr": [
+   22920
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0237",
+  "offset": 33302,
+  "ptr": [
+   22924
+  ],
+  "jp": "まずは、テルベの里やシュラートの人々に\n何が起きているのか伝えて\n協力をあおぎましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0238",
+  "offset": 33388,
+  "ptr": [
+   22928
+  ],
+  "jp": "そうだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0239",
+  "offset": 33398,
+  "ptr": [
+   22932
+  ],
+  "jp": "叡智の館の証拠は消されてしまいましたが\nここでは問題にならないでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0240",
+  "offset": 33469,
+  "ptr": [
+   22936
+  ],
+  "jp": "むしろ、我々が朱キ斧の分派だと虚偽情報を流し\n攻め込んでくれたおかげで\nかえって人々を説得しやすくなりました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0241",
+  "offset": 33577,
+  "ptr": [
+   22940
+  ],
+  "jp": "テルベの里やシュラートでは\nそんな吹聴を信じる者はいません。\n逆にアイオニアへの疑念が高まっただけです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0242",
+  "offset": 33679,
+  "ptr": [
+   22944
+  ],
+  "jp": "今なら話を聞いてもらえるかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0243",
+  "offset": 33709,
+  "ptr": [
+   22948
+  ],
+  "jp": "でも、結界のことや時代樹のことは\nまだ言わない方がいいだろうね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0244",
+  "offset": 33776,
+  "ptr": [
+   22952
+  ],
+  "jp": "ええ・・・朱キ斧とテラスファルマの件だけで\n充分でしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0245",
+  "offset": 33833,
+  "ptr": [
+   22956
+  ],
+  "jp": "ともかく、町庁舎に行って下さい。\nハガル頭領たちが待っています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0246",
+  "offset": 33896,
+  "ptr": [
+   22960
+  ],
+  "jp": "町庁舎に行って下さい。\nハガル頭領たちが待っています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0247",
+  "offset": 33949,
+  "ptr": [
+   22964
+  ],
+  "jp": "@PLYER@PLYER。\n次はどうします？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0248",
+  "offset": 33980,
+  "ptr": [
+   22968
+  ],
+  "jp": "ずっと考えてたんだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0249",
+  "offset": 34008,
+  "ptr": [
+   22972
+  ],
+  "jp": "森羅宮も過去を変えられる。\nってことは、ぼくたちをいなかったことにも\nできる・・・よね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0250",
+  "offset": 34094,
+  "ptr": [
+   22976
+  ],
+  "jp": "それは私も危惧していました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0251",
+  "offset": 34122,
+  "ptr": [
+   22980
+  ],
+  "jp": "我々全員を、というのは難しいでしょうが\n例えば過去にテルベの里を滅ぼしてしまえば\nあなたやミュラは生まれて来ないことになる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0252",
+  "offset": 34244,
+  "ptr": [
+   22984
+  ],
+  "jp": "そうすれば恐らく@MYGROUP@MYGROUPは結成されず、\n朱キ斧のカラクリが暴かれることもなく、\n森羅宮の計画は予定どおり続くでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0253",
+  "offset": 34368,
+  "ptr": [
+   22988
+  ],
+  "jp": "そこまで・・・やるかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0254",
+  "offset": 34392,
+  "ptr": [
+   22992
+  ],
+  "jp": "彼等はすでにマルティリオンの惨劇を\n意図的に再現しています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0255",
+  "offset": 34451,
+  "ptr": [
+   22996
+  ],
+  "jp": "今さら過去の里への手出しを\n遠慮するとは思えません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0256",
+  "offset": 34502,
+  "ptr": [
+   23000
+  ],
+  "jp": "そうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0257",
+  "offset": 34514,
+  "ptr": [
+   23004
+  ],
+  "jp": "じゃあ、やっぱりトルワドさんに\n気をつけてもらうように伝えよう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0258",
+  "offset": 34577,
+  "ptr": [
+   23008
+  ],
+  "jp": "いらっしゃい。\n今日は何を買ってくれるんじゃ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0259",
+  "offset": 34622,
+  "ptr": [
+   23012
+  ],
+  "jp": "あ、いらっしゃいませ。\n今日はどんな御用で？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0260",
+  "offset": 34665,
+  "ptr": [
+   23016
+  ],
+  "jp": "ありがとうございました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0261",
+  "offset": 34689,
+  "ptr": [
+   23020
+  ],
+  "jp": "また後でいらして下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0262",
+  "offset": 34713,
+  "ptr": [
+   23024
+  ],
+  "jp": "また、のんびりしたくなったら、\n来てくださいね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0263",
+  "offset": 34760,
+  "ptr": [
+   23028
+  ],
+  "jp": "仕度するから後でな～。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0264",
+  "offset": 34782,
+  "ptr": [
+   23032
+  ],
+  "jp": "町長はまだ外出中です。\nすみませんねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0265",
+  "offset": 34825,
+  "ptr": [
+   23036
+  ],
+  "jp": "町の建て直しには時間がかかるでしょうけど\n人も少しずつ来てくれてます。\n皆さんにはここを格安で使ってもらってるんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0266",
+  "offset": 34941,
+  "ptr": [
+   23040
+  ],
+  "jp": "お、おお、お嬢さん・・・\nこのたびのことは、何とも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0267",
+  "offset": 34996,
+  "ptr": [
+   23044
+  ],
+  "jp": "わしには何もしてさしあげられんが・・・\nどうかお気を強くお持ち下され。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0268",
+  "offset": 35065,
+  "ptr": [
+   23048
+  ],
+  "jp": "お気遣い、ありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0269",
+  "offset": 35097,
+  "ptr": [
+   23052
+  ],
+  "jp": "大丈夫。\nわたしは大丈夫ですから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0270",
+  "offset": 35130,
+  "ptr": [
+   23056
+  ],
+  "jp": "ならええんじゃが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0271",
+  "offset": 35152,
+  "ptr": [
+   23060
+  ],
+  "jp": "武器はどうだ？\nイリアお嬢さんのお仲間なら、\n特別にできのいい武器を選んでやるぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0272",
+  "offset": 35232,
+  "ptr": [
+   23064
+  ],
+  "jp": "・・・なにか買うかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0273",
+  "offset": 35254,
+  "ptr": [
+   23068
+  ],
+  "jp": "君たち、イリアさんを頼むよ。\n無茶をさせないでくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0274",
+  "offset": 35305,
+  "ptr": [
+   23072
+  ],
+  "jp": "言われなくてもさせないって。\n里の仲間なんだから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0275",
+  "offset": 35354,
+  "ptr": [
+   23076
+  ],
+  "jp": "あ、ああ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0276",
+  "offset": 35368,
+  "ptr": [
+   23080
+  ],
+  "jp": "さいわい、流通に支障はないから\n品物がなくなることはないわ。\n遠慮なく買っていってね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0277",
+  "offset": 35452,
+  "ptr": [
+   23084
+  ],
+  "jp": "町がこんなになっちゃって・・・\n建て直しができるまで\nどれくらいかかるでしょうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0278",
+  "offset": 35536,
+  "ptr": [
+   23088
+  ],
+  "jp": "まずは町をキレイに建て直すこと。\nそれができたら、\n新しい町長を選ばないと。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0279",
+  "offset": 35610,
+  "ptr": [
+   23092
+  ],
+  "jp": "過ぎたことをクヨクヨしていても\n仕方ないしな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0280",
+  "offset": 35655,
+  "ptr": [
+   23096
+  ],
+  "jp": "どうして・・・町長、どうしてこんな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0281",
+  "offset": 35695,
+  "ptr": [
+   23100
+  ],
+  "jp": "・・・復興には時間はかかりますが\nやらないわけにはいきません。\nできることからひとつひとつ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0282",
+  "offset": 35789,
+  "ptr": [
+   23104
+  ],
+  "jp": "跡取り息子が店を空けるのは\n正直、反対だったんですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0283",
+  "offset": 35842,
+  "ptr": [
+   23108
+  ],
+  "jp": "朱キ斧をどうにかすることよりも\n店が大事かとえらい剣幕で怒鳴られまして。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0284",
+  "offset": 35913,
+  "ptr": [
+   23112
+  ],
+  "jp": "あのおっとりしたニドがあんな気迫を見せるとは\n親の私にも驚きでしてな。\nこれは好きにさせてやろうと思いました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0285",
+  "offset": 36021,
+  "ptr": [
+   23116
+  ],
+  "jp": "皆さん、不肖の息子ですが\nよろしくしてやって下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0286",
+  "offset": 36072,
+  "ptr": [
+   23120
+  ],
+  "jp": "いらっしゃいませ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0287",
+  "offset": 36090,
+  "ptr": [
+   23124
+  ],
+  "jp": "ありがとうございました。\nまたいらして下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0288",
+  "offset": 36135,
+  "ptr": [
+   23128
+  ],
+  "jp": "start event!!\nダミー33!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0289",
+  "offset": 36159,
+  "ptr": [
+   23132
+  ],
+  "jp": "start event!!\nダミー34!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0290",
+  "offset": 36183,
+  "ptr": [
+   23136
+  ],
+  "jp": "start event!!\nダミー35!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0291",
+  "offset": 36207,
+  "ptr": [
+   23140
+  ],
+  "jp": "start event!!\nダミー36!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0292",
+  "offset": 36231,
+  "ptr": [
+   23144
+  ],
+  "jp": "start event!!\nダミー37!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0293",
+  "offset": 36255,
+  "ptr": [
+   23148
+  ],
+  "jp": "start event!!\nダミー38!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s17_0294",
+  "offset": 36279,
+  "ptr": [
+   23152
+  ],
+  "jp": "start event!!\nダミー39!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

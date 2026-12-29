@@ -1,0 +1,288 @@
+[
+ {
+  "id": "s53_0000",
+  "offset": 3740,
+  "ptr": [
+   3648
+  ],
+  "jp": "くっ!?\nもうこんなところまで来てるのか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0001",
+  "offset": 3779,
+  "ptr": [
+   3652
+  ],
+  "jp": "やはり、テラスファルマは\n湿原の西から来ているようです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0002",
+  "offset": 3834,
+  "ptr": [
+   3656
+  ],
+  "jp": "ああ。\n西に向かおう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0003",
+  "offset": 3855,
+  "ptr": [
+   3660
+  ],
+  "jp": "あっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0004",
+  "offset": 3861,
+  "ptr": [
+   3664
+  ],
+  "jp": "おい！\nしっかりっ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0005",
+  "offset": 3884,
+  "ptr": [
+   3668
+  ],
+  "jp": "@PLYER@PLYER・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0006",
+  "offset": 3902,
+  "ptr": [
+   3672
+  ],
+  "jp": "・・・そう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0007",
+  "offset": 3918,
+  "ptr": [
+   3676
+  ],
+  "jp": "でも・・・どうしてここに朱キ斧が？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0008",
+  "offset": 3952,
+  "ptr": [
+   3680
+  ],
+  "jp": "なんだ!?\nこの異様な気配は・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0009",
+  "offset": 3985,
+  "ptr": [
+   3684
+  ],
+  "jp": "これがゼフォンの言ってた奴か!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0010",
+  "offset": 4015,
+  "ptr": [
+   3688
+  ],
+  "jp": "この異様な気配に挑むか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0011",
+  "offset": 4039,
+  "ptr": [
+   3692
+  ],
+  "jp": "◆退く",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0012",
+  "offset": 4045,
+  "ptr": [
+   3696
+  ],
+  "jp": "◆挑む",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0013",
+  "offset": 4051,
+  "ptr": [
+   3700
+  ],
+  "jp": "start event!!\nダミー371!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0014",
+  "offset": 4076,
+  "ptr": [
+   3704
+  ],
+  "jp": "start event!!\nダミー372!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0015",
+  "offset": 4101,
+  "ptr": [
+   3708
+  ],
+  "jp": "start event!!\nダミー373!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0016",
+  "offset": 4126,
+  "ptr": [
+   3712
+  ],
+  "jp": "start event!!\nダミー374!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0017",
+  "offset": 4151,
+  "ptr": [
+   3716
+  ],
+  "jp": "start event!!\nダミー375!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0018",
+  "offset": 4176,
+  "ptr": [
+   3720
+  ],
+  "jp": "start event!!\nダミー376!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0019",
+  "offset": 4201,
+  "ptr": [
+   3724
+  ],
+  "jp": "start event!!\nダミー377!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0020",
+  "offset": 4226,
+  "ptr": [
+   3728
+  ],
+  "jp": "start event!!\nダミー378!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53_0021",
+  "offset": 4251,
+  "ptr": [
+   3732
+  ],
+  "jp": "start event!!\nダミー379!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -11,6 +11,7 @@ coverage logs for textcover.py.
 import argparse
 import base64
 import hashlib
+import json
 import struct
 import subprocess
 import sys
@@ -120,8 +121,9 @@ def load_eboot_string(idx, elf_path=None):
 
 
 def parse_id_specs(specs, data_dat=None):
-    """Parse specs like '14:0,15:0-3,eboot:3630' into [(label, text), ...]."""
+    """Accept JSON row ids alongside the original bank:index syntax."""
     cache = {}
+    sources = {}
     items = []
     for chunk in specs:
         for tok in chunk.split(","):
@@ -130,7 +132,15 @@ def parse_id_specs(specs, data_dat=None):
                 continue
             head, sep, rest = tok.partition(":")
             if not sep:
-                raise ValueError(f"bad id spec {tok!r}: want SCRIPT:IDX or SCRIPT:LO-HI or eboot:IDX")
+                if not sources:
+                    for path in (ROOT / "script").glob("*.json"):
+                        for row in json.loads(path.read_text("utf-8")):
+                            sources[row["id"]] = row["jp"]
+                if tok not in sources:
+                    raise ValueError(f"unknown script id {tok!r}")
+                from extract import codec
+                items.append((tok, codec().encode(sources[tok]).decode("cp932")))
+                continue
             if "-" in rest:
                 lo_s, hi_s = rest.split("-", 1)
                 indices = range(int(lo_s, 0), int(hi_s, 0) + 1)
@@ -155,6 +165,11 @@ def expand_vars(text, hero="主人公", army="解放軍", home="湖の砦"):
                 .replace("@MYHOMENM", home))
 
 
+def viewer_bytes(text):
+    # Python's cp932 emits ED 95 for 﨑. The game only draws the FA B1 form.
+    return b"\xfa\xb1".join(part.encode("cp932", errors="replace") for part in text.split("﨑"))
+
+
 def show_strings(iso, out_dir, items, *, state=None, speaker=None, hero="主人公", army="解放軍", home="湖の砦",
                  frames_per=6, sheet=False, crop=False, verify_distinct=False):
     out = Path(out_dir)
@@ -172,7 +187,7 @@ def show_strings(iso, out_dir, items, *, state=None, speaker=None, hero="主人�
             _w16(run.ws, DLG_SPEAKER, speaker)
         for label, text in items:
             rendered = expand_vars(text, hero=hero, army=army, home=home)
-            raw = rendered.encode("cp932", errors="replace")[:DLG_BUF_MAX] + b"\x00"
+            raw = viewer_bytes(rendered)[:DLG_BUF_MAX] + b"\x00"
             _wbytes(run.ws, DLG_BUF, raw)
             _w16(run.ws, DLG_CHAR_POS, 0xFFFF)
             cur += frames_per
@@ -214,7 +229,7 @@ def main(argv=None):
     ap.add_argument("--rom", default=str(ROM), help="ISO to boot (default: original ROM)")
     ap.add_argument("--out", required=True, type=Path)
     ap.add_argument("--state", help="optional dialogue savestate (omit for cold boot)")
-    ap.add_argument("--ids", action="append", default=[], help="SCRIPT:IDX or SCRIPT:LO-HI or eboot:IDX, comma-separated")
+    ap.add_argument("--ids", action="append", default=[], help="JSON id, SCRIPT:IDX, SCRIPT:LO-HI or eboot:IDX, comma-separated")
     ap.add_argument("--text", action="append", default=[], help="literal text string(s) to display")
     ap.add_argument("--speaker", type=int, help="override speaker character ID (u16)")
     ap.add_argument("--hero", default="主人公")

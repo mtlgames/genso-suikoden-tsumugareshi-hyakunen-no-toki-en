@@ -1,0 +1,54 @@
+[
+ {
+  "id": "e1a339a",
+  "offset": 1717146,
+  "ptr": [
+   2475584
+  ],
+  "jp": "ゃぁぱばだざがわらやまはなたさかあゅぃぴびぢじぎをりゆみひにちしきいょぅぷぶづずぐんるよむふぬつすくうっぇぺべでぜげ　れーめへねてせけえ　ぉぽぼどぞご　ろ　もほのとそこお",
+  "en": "",
+  "max": null,
+  "box": "grids",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3445",
+  "offset": 1717317,
+  "ptr": [
+   2475588
+  ],
+  "jp": "ャァパバダザガワラヤマハナタサカアュィピビヂジギヲリユミヒニチシキイョゥプブヅズグンルヨムフヌツスクウッェペベデゼゲヴレーメヘネテセケエ　ォポボドゾゴ　ロ　モホノトソコオ",
+  "en": "",
+  "max": null,
+  "box": "grids",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a34f0",
+  "offset": 1717488,
+  "ptr": [
+   2475592
+  ],
+  "jp": "！？ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯ…．ＰＱＲＳＴＵＶＷＸＹＺ　　　　，・０１２３４５６７８９　　　　　～＠　　　　　　　　　　　　　　　＆／　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": null,
+  "box": "grids",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a359b",
+  "offset": 1717659,
+  "ptr": [
+   2475596
+  ],
+  "jp": "!?ABCDEFGHIJKLMNO .PQRSTUVWXYZ    , abcdefghijklmno  pqrstuvwxyz    &/0123456789     ",
+  "en": "",
+  "max": null,
+  "box": "grids",
+  "status": "data",
+  "notes": "Input or layout data"
+ }
+]

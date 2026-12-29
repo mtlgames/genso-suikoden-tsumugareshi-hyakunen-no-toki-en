@@ -1,0 +1,2693 @@
+[
+ {
+  "id": "s21_0000",
+  "offset": 15932,
+  "ptr": [
+   15100
+  ],
+  "jp": "こ・・・ここが・・・\nマルティリオン・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0001",
+  "offset": 15975,
+  "ptr": [
+   15104
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0002",
+  "offset": 15981,
+  "ptr": [
+   15108
+  ],
+  "jp": "かつては北部地方の中心都市であり、\n堅固な城壁で囲まれた城塞都市でも\nありましたが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0003",
+  "offset": 16067,
+  "ptr": [
+   15112
+  ],
+  "jp": "20年前はその城壁が仇となり、\n多くの住民が燃え盛る町から脱出できずに\n焼死したそうです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0004",
+  "offset": 16153,
+  "ptr": [
+   15116
+  ],
+  "jp": "わ・・・わたしも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0005",
+  "offset": 16175,
+  "ptr": [
+   15120
+  ],
+  "jp": "たまたま・・・フェアピークの親戚のおうちに\n行ってたから、助かりましたけど・・・\nここにいた家族は、みんな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0006",
+  "offset": 16285,
+  "ptr": [
+   15124
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0007",
+  "offset": 16303,
+  "ptr": [
+   15128
+  ],
+  "jp": "第３枝団は廃墟の中央あたりに\n陣を構えているようですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0008",
+  "offset": 16358,
+  "ptr": [
+   15132
+  ],
+  "jp": "と言うことは、まだ朱キ斧の本隊を\n発見できていないのでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0009",
+  "offset": 16419,
+  "ptr": [
+   15136
+  ],
+  "jp": "天幕がこんなにたくさん・・・\nすごいな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0010",
+  "offset": 16458,
+  "ptr": [
+   15140
+  ],
+  "jp": "第３枝団の規模からすると、小さな町が\n丸ごと移動して来たようなものですから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0011",
+  "offset": 16533,
+  "ptr": [
+   15144
+  ],
+  "jp": "兵隊じゃない人もけっこういるね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0012",
+  "offset": 16565,
+  "ptr": [
+   15148
+  ],
+  "jp": "これだけの規模の軍隊が長期にわたって\n行動するには、兵員以外の支援が必要です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0013",
+  "offset": 16642,
+  "ptr": [
+   15152
+  ],
+  "jp": "輸送、食料調達、医療、武器や鎧の整備、\n馬の世話から娯楽の提供まで、\n多くを民間人に頼らなければなりません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0014",
+  "offset": 16748,
+  "ptr": [
+   15156
+  ],
+  "jp": "加えて、第３枝団は補助兵力として\n傭兵も集めていますし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0015",
+  "offset": 16803,
+  "ptr": [
+   15160
+  ],
+  "jp": "おかげで部外者の我々もこうして陣地の中を\n怪しまれずに歩き回れるわけですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0016",
+  "offset": 16878,
+  "ptr": [
+   15164
+  ],
+  "jp": "そうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0017",
+  "offset": 16890,
+  "ptr": [
+   15168
+  ],
+  "jp": "でも、ぼくはフェアピークでディロム将軍と\n顔を合わせてるからなあ。\n見つかったらやっぱり追い出されるかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0018",
+  "offset": 16994,
+  "ptr": [
+   15172
+  ],
+  "jp": "良いか、諸君！\n心して聞くがいい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0019",
+  "offset": 17027,
+  "ptr": [
+   15176
+  ],
+  "jp": "この声・・・\nディロム将軍!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0020",
+  "offset": 17054,
+  "ptr": [
+   15180
+  ],
+  "jp": "一番大きな天幕の前あたりですね。\n演説か訓辞でもしているようですが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0021",
+  "offset": 17125,
+  "ptr": [
+   15184
+  ],
+  "jp": "近づかない方がいいかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0022",
+  "offset": 17149,
+  "ptr": [
+   15188
+  ],
+  "jp": "いえ、大丈夫でしょう。\n何を話しているのか興味もあります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0023",
+  "offset": 17206,
+  "ptr": [
+   15192
+  ],
+  "jp": "朱キ斧の主力は未だ発見できておらん！\nこれは由々しき事態と言わねばならない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0024",
+  "offset": 17281,
+  "ptr": [
+   15196
+  ],
+  "jp": "捜索に当たる各隊には\nより一層の奮起を期待する！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0025",
+  "offset": 17328,
+  "ptr": [
+   15200
+  ],
+  "jp": "はっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0026",
+  "offset": 17334,
+  "ptr": [
+   15204
+  ],
+  "jp": "しかし、焦る必要はない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0027",
+  "offset": 17358,
+  "ptr": [
+   15208
+  ],
+  "jp": "奴等はこのまま逃げ去ることも、\nまた我等をかわしてアイオニア本国に\n攻め込むことも決してないのだからな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0028",
+  "offset": 17460,
+  "ptr": [
+   15212
+  ],
+  "jp": "なぜならば、ここマルティリオンこそ朱キ斧の原点！\n20年前の粛清に対する怨恨が奴等の原動力なのだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0029",
+  "offset": 17555,
+  "ptr": [
+   15216
+  ],
+  "jp": "ゆえに奴等は、アイオニア軍が今またこの地を\n制圧しているという事実に耐えられぬはず！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0030",
+  "offset": 17638,
+  "ptr": [
+   15220
+  ],
+  "jp": "愚かしい怒りに駆られ、\n無謀にも我等に挑んで来るに違いない！\nそれこそがこちらの策であるとも知らずにな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0031",
+  "offset": 17740,
+  "ptr": [
+   15224
+  ],
+  "jp": "おお、なるほど！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0032",
+  "offset": 17756,
+  "ptr": [
+   15228
+  ],
+  "jp": "さすがはディロム閣下！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0033",
+  "offset": 17778,
+  "ptr": [
+   15232
+  ],
+  "jp": "奴等がこの陣に攻め寄せる時が、\nすなわち朱キ斧を根絶やしにする絶好の機会！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0034",
+  "offset": 17851,
+  "ptr": [
+   15236
+  ],
+  "jp": "各隊、警戒を密にし\n敵襲あらば直ちに迎撃できるよう\n準戦闘待機を維持せよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0035",
+  "offset": 17923,
+  "ptr": [
+   15240
+  ],
+  "jp": "はっ！　了解いたしました！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0036",
+  "offset": 17949,
+  "ptr": [
+   15244
+  ],
+  "jp": "奴等がテラスファルマを持ち出そうとも、\n戦力はこちらの方が遙かに上だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0037",
+  "offset": 18018,
+  "ptr": [
+   15248
+  ],
+  "jp": "臆することなく各自の任務を果たせと\n兵どもに伝えよ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0038",
+  "offset": 18069,
+  "ptr": [
+   15252
+  ],
+  "jp": "鋼の枝は奴等の斧ごときでは\nびくともせんことを教えてやるのだ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0039",
+  "offset": 18130,
+  "ptr": [
+   15256
+  ],
+  "jp": "ははっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0040",
+  "offset": 18138,
+  "ptr": [
+   15260
+  ],
+  "jp": "なるほど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0041",
+  "offset": 18148,
+  "ptr": [
+   15264
+  ],
+  "jp": "わざわざマルティリオンの廃墟に布陣したのは\nやはりそういう意図でしたか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0042",
+  "offset": 18219,
+  "ptr": [
+   15268
+  ],
+  "jp": "そんなにうまく行くかな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0043",
+  "offset": 18247,
+  "ptr": [
+   15272
+  ],
+  "jp": "私も疑問だと思いますが・・・\nもう少し情報を集めてみましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0044",
+  "offset": 18308,
+  "ptr": [
+   15276
+  ],
+  "jp": "もう少しここで情報を集めてみましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0045",
+  "offset": 18346,
+  "ptr": [
+   15280
+  ],
+  "jp": "あん？　なんだてめえ。\n傭兵か？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0046",
+  "offset": 18377,
+  "ptr": [
+   15284
+  ],
+  "jp": "!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0047",
+  "offset": 18379,
+  "ptr": [
+   15288
+  ],
+  "jp": "けっ！　そんな格好で一人前のつもりか？\n朱キ斧は俺たちアイオニア軍が叩きつぶす！\n傭兵なんぞの出番はねえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0048",
+  "offset": 18483,
+  "ptr": [
+   15292
+  ],
+  "jp": "だいたいてめえら田舎もんは這いつくばって\nアイオニアの言うとおりにしてりゃいいんだよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0049",
+  "offset": 18568,
+  "ptr": [
+   15296
+  ],
+  "jp": "この町だって生意気に逆らいやがったから\nお仕置きされたんだろうが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0050",
+  "offset": 18633,
+  "ptr": [
+   15300
+  ],
+  "jp": "それを、朱キ斧だか何だか知らねえが\n逆恨みしやがって・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0051",
+  "offset": 18690,
+  "ptr": [
+   15304
+  ],
+  "jp": "なんだ、騒がしい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0052",
+  "offset": 18708,
+  "ptr": [
+   15308
+  ],
+  "jp": "酔っ払いか？\nそのへんにしておいたらどうだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0053",
+  "offset": 18751,
+  "ptr": [
+   15312
+  ],
+  "jp": "なんだおい！　てめえもアイオニア人だろ！\n田舎もんの味方すんのか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0054",
+  "offset": 18816,
+  "ptr": [
+   15316
+  ],
+  "jp": "あんまり騒いでいると、\n隊長さんにどやされるんじゃねえか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0055",
+  "offset": 18873,
+  "ptr": [
+   15320
+  ],
+  "jp": "んだよぉ・・・\nちっ・・・面白くねえ!!\n今日のところは見逃してやらあ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0056",
+  "offset": 18941,
+  "ptr": [
+   15324
+  ],
+  "jp": "ふん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0057",
+  "offset": 18947,
+  "ptr": [
+   15328
+  ],
+  "jp": "ああ？　武器の手入れか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0058",
+  "offset": 18971,
+  "ptr": [
+   15332
+  ],
+  "jp": "ならそのへんに置いといてくれ。\n順番にやっとく・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0059",
+  "offset": 19022,
+  "ptr": [
+   15336
+  ],
+  "jp": "おっと、兵隊じゃねえのか。\nしかし職人にゃ見えねえな・・・\n傭兵か？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0060",
+  "offset": 19088,
+  "ptr": [
+   15340
+  ],
+  "jp": "えっと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0061",
+  "offset": 19100,
+  "ptr": [
+   15344
+  ],
+  "jp": "そのようなものです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0062",
+  "offset": 19120,
+  "ptr": [
+   15348
+  ],
+  "jp": "ふん・・・\nアイオニアの兵隊じゃねえならちょうどいい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0063",
+  "offset": 19173,
+  "ptr": [
+   15352
+  ],
+  "jp": "ちょっと聞きてえんだが・・・\nディロム将軍のやり方、どう思う？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0064",
+  "offset": 19234,
+  "ptr": [
+   15356
+  ],
+  "jp": "将軍のやり方、ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0065",
+  "offset": 19256,
+  "ptr": [
+   15360
+  ],
+  "jp": "ああ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0066",
+  "offset": 19262,
+  "ptr": [
+   15364
+  ],
+  "jp": "朱キ斧って奴等を\nブチのめさなきゃならねえのはわかる。\n俺だってアイオニア人だからな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0067",
+  "offset": 19346,
+  "ptr": [
+   15368
+  ],
+  "jp": "けどよ、ここじゃ昔、何百何千って人間が\n無念を遺して死んでいったんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0068",
+  "offset": 19415,
+  "ptr": [
+   15372
+  ],
+  "jp": "そんな土地をわざわざ踏みつけにするような作戦は\nバチ当たりが過ぎやしねえかって思ってよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0069",
+  "offset": 19502,
+  "ptr": [
+   15376
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0070",
+  "offset": 19516,
+  "ptr": [
+   15380
+  ],
+  "jp": "◆そうですね…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0071",
+  "offset": 19530,
+  "ptr": [
+   15384
+  ],
+  "jp": "◆よくわかりません。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0072",
+  "offset": 19550,
+  "ptr": [
+   15388
+  ],
+  "jp": "おめえさんもそう思うか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0073",
+  "offset": 19574,
+  "ptr": [
+   15392
+  ],
+  "jp": "・・・そうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0074",
+  "offset": 19588,
+  "ptr": [
+   15396
+  ],
+  "jp": "若いモンにゃバチ当たりなんて言っても\nわかんねえかもしれねえな。\n・・・けどよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0075",
+  "offset": 19670,
+  "ptr": [
+   15400
+  ],
+  "jp": "こんなマネしてたら、\nロクな死に方しねえんじゃねえかって気がするぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0076",
+  "offset": 19737,
+  "ptr": [
+   15404
+  ],
+  "jp": "おっと、無駄話が過ぎたな。\n仕事の話があるなら聞くぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0077",
+  "offset": 19790,
+  "ptr": [
+   15408
+  ],
+  "jp": "ああ、いらっしゃい・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0078",
+  "offset": 19814,
+  "ptr": [
+   15412
+  ],
+  "jp": "ふう・・・疲れたのう・・・\n朱キ斧とかいう連中は\nまだ見つからんのじゃろうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0079",
+  "offset": 19894,
+  "ptr": [
+   15416
+  ],
+  "jp": "こんだけ捜してもラチがあかんのは\nもうこのあたりには\nおらんからじゃなかろうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0080",
+  "offset": 19976,
+  "ptr": [
+   15420
+  ],
+  "jp": "アイオニア本国には\nいつ帰れるんじゃろうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0081",
+  "offset": 20023,
+  "ptr": [
+   15424
+  ],
+  "jp": "あ？　ああ、気にせんで下さい。\n年寄りの繰り言じゃから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0082",
+  "offset": 20078,
+  "ptr": [
+   15428
+  ],
+  "jp": "おお・・・\nこんなところまでよくきなさったのう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0083",
+  "offset": 20129,
+  "ptr": [
+   15432
+  ],
+  "jp": "あんまり役に立ちそうな情報は\nないみたいだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0084",
+  "offset": 20174,
+  "ptr": [
+   15436
+  ],
+  "jp": "ええ・・・わかったのは、\n今の状況が非常に悪いということだけです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0085",
+  "offset": 20239,
+  "ptr": [
+   15440
+  ],
+  "jp": "悪い？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0086",
+  "offset": 20245,
+  "ptr": [
+   15444
+  ],
+  "jp": "ディロム将軍は、朱キ斧をおびき出すために\nここを選んだようなことを言っていましたが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0087",
+  "offset": 20332,
+  "ptr": [
+   15448
+  ],
+  "jp": "真相は全く逆の可能性が高い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0088",
+  "offset": 20360,
+  "ptr": [
+   15452
+  ],
+  "jp": "逆って・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0089",
+  "offset": 20372,
+  "ptr": [
+   15456
+  ],
+  "jp": "第３枝団がマルティリオンに陣地を作るように\n朱キ斧の方が仕組んだ、ってこと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0090",
+  "offset": 20447,
+  "ptr": [
+   15460
+  ],
+  "jp": "ディロム将軍の性格を考えれば、\nマルティリオンに布陣するよう仕向けるのは\n容易です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0091",
+  "offset": 20529,
+  "ptr": [
+   15464
+  ],
+  "jp": "何のために・・・なんてことは\n考えるまでもないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0092",
+  "offset": 20578,
+  "ptr": [
+   15468
+  ],
+  "jp": "ここに奇襲をかけて\n第３枝団を一気につぶすつもりなんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0093",
+  "offset": 20633,
+  "ptr": [
+   15472
+  ],
+  "jp": "そのとおりです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0094",
+  "offset": 20649,
+  "ptr": [
+   15476
+  ],
+  "jp": "とすると、朱キ斧の本隊は\nここを奇襲するのに適した位置に\n潜んでいるはず。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0095",
+  "offset": 20721,
+  "ptr": [
+   15480
+  ],
+  "jp": "おそらくは、ここから少し北のどこか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0096",
+  "offset": 20757,
+  "ptr": [
+   15484
+  ],
+  "jp": "・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0097",
+  "offset": 20773,
+  "ptr": [
+   15488
+  ],
+  "jp": "◆ぼくたちで捜そう！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0098",
+  "offset": 20793,
+  "ptr": [
+   15492
+  ],
+  "jp": "◆第３枝団に教えないと！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0099",
+  "offset": 20817,
+  "ptr": [
+   15496
+  ],
+  "jp": "いえ、それはやめておきましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0100",
+  "offset": 20849,
+  "ptr": [
+   15500
+  ],
+  "jp": "どうして!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0101",
+  "offset": 20859,
+  "ptr": [
+   15504
+  ],
+  "jp": "これはひとつの仮説にすぎません。\n証拠は何もないのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0102",
+  "offset": 20914,
+  "ptr": [
+   15508
+  ],
+  "jp": "そんな段階で話をして、\n第３枝団がまともに聞き入れると思いますか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0103",
+  "offset": 20979,
+  "ptr": [
+   15512
+  ],
+  "jp": "それは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0104",
+  "offset": 20991,
+  "ptr": [
+   15516
+  ],
+  "jp": "下手をすると痛くもない腹を\n探られることにもなりかねない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0105",
+  "offset": 21048,
+  "ptr": [
+   15520
+  ],
+  "jp": "まずは我々自身で仮説の妥当性を\n確かめてみるべきでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0106",
+  "offset": 21105,
+  "ptr": [
+   15524
+  ],
+  "jp": "そう・・・だね。\nわかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0107",
+  "offset": 21132,
+  "ptr": [
+   15528
+  ],
+  "jp": "北には川と、\n数十年前に水没した@22ホドス村跡地@20があります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0108",
+  "offset": 21193,
+  "ptr": [
+   15532
+  ],
+  "jp": "そのあたりを探索してみましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0109",
+  "offset": 21225,
+  "ptr": [
+   15536
+  ],
+  "jp": "閣下ーーーっ!!\nディロム閣下!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0110",
+  "offset": 21254,
+  "ptr": [
+   15540
+  ],
+  "jp": "なにごとだ!?\n騒々しい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0111",
+  "offset": 21277,
+  "ptr": [
+   15544
+  ],
+  "jp": "そ、それが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0112",
+  "offset": 21289,
+  "ptr": [
+   15548
+  ],
+  "jp": "ホドス村北方の丘陵地帯に\n突如として朱キ斧の軍勢が\n出現したとのことでありますっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0113",
+  "offset": 21369,
+  "ptr": [
+   15552
+  ],
+  "jp": "な・・・なにいっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0114",
+  "offset": 21387,
+  "ptr": [
+   15556
+  ],
+  "jp": "馬鹿なっ!!\nあのあたりはすでに捜索したはずではないか!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0115",
+  "offset": 21440,
+  "ptr": [
+   15560
+  ],
+  "jp": "は、はい！\n確かに捜索はいたしました！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0116",
+  "offset": 21477,
+  "ptr": [
+   15564
+  ],
+  "jp": "その時には何も発見できませんでしたが！\n現に今、奴等があの丘陵からこちらに向かって\n進撃しておりますっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0117",
+  "offset": 21579,
+  "ptr": [
+   15568
+  ],
+  "jp": "見落としたと言うのかっ！\nなんたる無能！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0118",
+  "offset": 21618,
+  "ptr": [
+   15572
+  ],
+  "jp": "それで、奴等の兵力は!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0119",
+  "offset": 21640,
+  "ptr": [
+   15576
+  ],
+  "jp": "はっ！\n兵員数はおおよそ大隊規模！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0120",
+  "offset": 21673,
+  "ptr": [
+   15580
+  ],
+  "jp": "しかしながら、\nテラスファルマ数十体が\n先行しているとの報告です！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0121",
+  "offset": 21737,
+  "ptr": [
+   15584
+  ],
+  "jp": "数十体っ!?\nあのバケモノが数十体だと!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0122",
+  "offset": 21774,
+  "ptr": [
+   15588
+  ],
+  "jp": "な・・・なんということだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0123",
+  "offset": 21804,
+  "ptr": [
+   15592
+  ],
+  "jp": "ディロム閣下・・・\nい、いかがいたしましょう・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0124",
+  "offset": 21855,
+  "ptr": [
+   15596
+  ],
+  "jp": "え、ええい！\n全軍に出撃命令を出せ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0125",
+  "offset": 21890,
+  "ptr": [
+   15600
+  ],
+  "jp": "今すぐだっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0126",
+  "offset": 21902,
+  "ptr": [
+   15604
+  ],
+  "jp": "は、ははっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0127",
+  "offset": 21914,
+  "ptr": [
+   15608
+  ],
+  "jp": "こ、こんなことで鋼の枝は折れはせん！\n折れはせんぞっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0128",
+  "offset": 21967,
+  "ptr": [
+   15612
+  ],
+  "jp": "誰も・・・いない・・・\n第３枝団は・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0129",
+  "offset": 22008,
+  "ptr": [
+   15616
+  ],
+  "jp": "この様子では・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0130",
+  "offset": 22026,
+  "ptr": [
+   15620
+  ],
+  "jp": "待って下さい。\n近くに人がいます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0131",
+  "offset": 22059,
+  "ptr": [
+   15624
+  ],
+  "jp": "ああ・・・なんだ、おめえらか。\n朱キ斧かと思ったぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0132",
+  "offset": 22110,
+  "ptr": [
+   15628
+  ],
+  "jp": "あなたは、鍛冶屋の・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0133",
+  "offset": 22134,
+  "ptr": [
+   15632
+  ],
+  "jp": "朱キ斧が来るってんで\n俺らは避難してたんだが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0134",
+  "offset": 22183,
+  "ptr": [
+   15636
+  ],
+  "jp": "まさかアイオニアの第３枝団が\nここまでボロ負けするとはな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0135",
+  "offset": 22240,
+  "ptr": [
+   15640
+  ],
+  "jp": "ボロ負け・・・ですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0136",
+  "offset": 22262,
+  "ptr": [
+   15644
+  ],
+  "jp": "朱キ斧も半分くらいに減ったらしいが、\n第３枝団の方はほとんど全滅だってよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0137",
+  "offset": 22335,
+  "ptr": [
+   15648
+  ],
+  "jp": "ディロム将軍も戦死したそうだぜ。\n逃げて来た兵隊から聞いた話なんで\n本当かどうかわからねえが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0138",
+  "offset": 22431,
+  "ptr": [
+   15652
+  ],
+  "jp": "この本陣のありさまじゃあ・・・\nたぶん本当だろうな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0139",
+  "offset": 22482,
+  "ptr": [
+   15656
+  ],
+  "jp": "死人を踏みつけるようなマネしてちゃ\nロクな死に方はしねえって心配してたが・・・\nそのとおりになりやがった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0140",
+  "offset": 22586,
+  "ptr": [
+   15660
+  ],
+  "jp": "鋼の枝４本のうち２本が折れちまったな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0141",
+  "offset": 22628,
+  "ptr": [
+   15664
+  ],
+  "jp": "そう・・・ですか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0142",
+  "offset": 22650,
+  "ptr": [
+   15668
+  ],
+  "jp": "朱キ斧の残存兵力は\nどこにいるかご存知ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0143",
+  "offset": 22695,
+  "ptr": [
+   15672
+  ],
+  "jp": "南西に向かったって話だ。\nアイオニア本国に攻め込むつもりだろうぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0144",
+  "offset": 22760,
+  "ptr": [
+   15676
+  ],
+  "jp": "奴等も相当なケガ人抱えてるはずだが\n元気なこった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0145",
+  "offset": 22809,
+  "ptr": [
+   15680
+  ],
+  "jp": "やはり・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0146",
+  "offset": 22821,
+  "ptr": [
+   15684
+  ],
+  "jp": "おめえらは何してたんだ？\n第３枝団と一緒だったんじゃねえのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0147",
+  "offset": 22882,
+  "ptr": [
+   15688
+  ],
+  "jp": "ぼくたちは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0148",
+  "offset": 22898,
+  "ptr": [
+   15692
+  ],
+  "jp": "北の丘陵地帯にあった朱キ斧の拠点を制圧しました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0149",
+  "offset": 22946,
+  "ptr": [
+   15696
+  ],
+  "jp": "少なくともこのあたりに\n朱キ斧のテラスファルマが現れることは\nもうないと言っていいでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0150",
+  "offset": 23036,
+  "ptr": [
+   15700
+  ],
+  "jp": "そう・・・か。\n奴等、そんなところに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0151",
+  "offset": 23077,
+  "ptr": [
+   15704
+  ],
+  "jp": "なんだ、おめえらの方が\nよっぽどちゃんと戦ってるじゃねえか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0152",
+  "offset": 23136,
+  "ptr": [
+   15708
+  ],
+  "jp": "あの、鍛冶屋さん・・・\nこれから、どうするんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0153",
+  "offset": 23187,
+  "ptr": [
+   15712
+  ],
+  "jp": "さて・・・どうしたもんかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0154",
+  "offset": 23215,
+  "ptr": [
+   15716
+  ],
+  "jp": "このままスゴスゴと本国に帰るんじゃ\nどうにもやりきれねえしな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0155",
+  "offset": 23280,
+  "ptr": [
+   15720
+  ],
+  "jp": "良かったら、ぼくたちのところに\n来てくれませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0156",
+  "offset": 23329,
+  "ptr": [
+   15724
+  ],
+  "jp": "ふん・・・その手もあるか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0157",
+  "offset": 23355,
+  "ptr": [
+   15728
+  ],
+  "jp": "おめえらのこと、少しは聞いてるぜ。\nただの傭兵じゃねえんだろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0158",
+  "offset": 23416,
+  "ptr": [
+   15732
+  ],
+  "jp": "@MYGROUP@MYGROUPとか言ったか。\nずっと朱キ斧と戦って来たんだってな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0159",
+  "offset": 23483,
+  "ptr": [
+   15736
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0160",
+  "offset": 23489,
+  "ptr": [
+   15740
+  ],
+  "jp": "・・・わかった。\nその話、乗ったぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0161",
+  "offset": 23524,
+  "ptr": [
+   15744
+  ],
+  "jp": "そうですか！　ありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0162",
+  "offset": 23560,
+  "ptr": [
+   15748
+  ],
+  "jp": "礼を言うのはこっちの方だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0163",
+  "offset": 23586,
+  "ptr": [
+   15752
+  ],
+  "jp": "朱キ斧はどうにかしなきゃならねえが、\n俺にできることはひとつしかねえ。\nそのひとつが活かせる場所をくれるってんだからよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0164",
+  "offset": 23704,
+  "ptr": [
+   15756
+  ],
+  "jp": "俺は@21カドモス@20ってんだ。\nよろしく頼むぜ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0165",
+  "offset": 23749,
+  "ptr": [
+   15760
+  ],
+  "jp": "『カドモス』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0166",
+  "offset": 23777,
+  "ptr": [
+   15764
+  ],
+  "jp": "ここから移動する事はできません",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0167",
+  "offset": 23807,
+  "ptr": [
+   15768
+  ],
+  "jp": "ここは武具屋だったのかな・・・？\n店の人、ちゃんと逃げられてると\nいいけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0168",
+  "offset": 23885,
+  "ptr": [
+   15772
+  ],
+  "jp": "お店の跡みたいだ。\nでも、なんの店だったかわからないくらい\nめちゃくちゃになってる・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0169",
+  "offset": 23971,
+  "ptr": [
+   15776
+  ],
+  "jp": "どこもかしこも瓦礫の山だ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0170",
+  "offset": 24001,
+  "ptr": [
+   15780
+  ],
+  "jp": "めちゃくちゃだ・・・\n激しい戦闘だったんだな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0171",
+  "offset": 24050,
+  "ptr": [
+   15784
+  ],
+  "jp": "@PLYER@PLYER。\n今後の方針について、ひとつ提案があります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0172",
+  "offset": 24107,
+  "ptr": [
+   15788
+  ],
+  "jp": "え？\nぼくは朱キ斧を追うつもりだけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0173",
+  "offset": 24144,
+  "ptr": [
+   15792
+  ],
+  "jp": "その前に、ある場所へ行っておいた方がいいと\n私は考えます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0174",
+  "offset": 24201,
+  "ptr": [
+   15796
+  ],
+  "jp": "ある場所って？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0175",
+  "offset": 24215,
+  "ptr": [
+   15800
+  ],
+  "jp": "ここから西の@22ペリエの森@20を抜けた先に\n@22ティオス砦の跡地@20があります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0176",
+  "offset": 24290,
+  "ptr": [
+   15804
+  ],
+  "jp": "今でこそ廃墟も同然ですが、100年前には\n湖の砦と肩を並べるほどの精鋭部隊が駐留し\nテラスファルマと戦っていました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0177",
+  "offset": 24401,
+  "ptr": [
+   15808
+  ],
+  "jp": "しかも、その部隊はアイオニア軍と\nマルティリオンやフェアピークの義勇兵との\n連合部隊だったとか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0178",
+  "offset": 24495,
+  "ptr": [
+   15812
+  ],
+  "jp": "記録によれば、聖都タクシスから派遣された\nアイオニア屈指の上級魔術師もいたようです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0179",
+  "offset": 24578,
+  "ptr": [
+   15816
+  ],
+  "jp": "◆それは行ってみたい！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0180",
+  "offset": 24600,
+  "ptr": [
+   15820
+  ],
+  "jp": "◆行ってどうするの？",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0181",
+  "offset": 24620,
+  "ptr": [
+   15824
+  ],
+  "jp": "アイオニアの上級魔術師なら\nテラスファルマをよく知ってるはずだよね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0182",
+  "offset": 24687,
+  "ptr": [
+   15828
+  ],
+  "jp": "はい。\n話を聞くことができれば非常に有益です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0183",
+  "offset": 24732,
+  "ptr": [
+   15832
+  ],
+  "jp": "当時のアイオニアはテラスファルマについて\n我々よりも多くの情報を持っているはずです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0184",
+  "offset": 24815,
+  "ptr": [
+   15836
+  ],
+  "jp": "まして聖都の上級魔術師ともなれば\n専門家中の専門家と言えます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0185",
+  "offset": 24876,
+  "ptr": [
+   15840
+  ],
+  "jp": "彼等から話を聞くことができれば\n非常に有益だと思いますが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0186",
+  "offset": 24933,
+  "ptr": [
+   15844
+  ],
+  "jp": "そうか・・・うん、確かに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0187",
+  "offset": 24959,
+  "ptr": [
+   15848
+  ],
+  "jp": "それなら、誰かに時代樹の苗木を\n頼まないと。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0188",
+  "offset": 25002,
+  "ptr": [
+   15852
+  ],
+  "jp": "ワフディさんがいいでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0189",
+  "offset": 25030,
+  "ptr": [
+   15856
+  ],
+  "jp": "そうだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0190",
+  "offset": 25040,
+  "ptr": [
+   15860
+  ],
+  "jp": "おう・・・\n何が欲しいんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0191",
+  "offset": 25067,
+  "ptr": [
+   15864
+  ],
+  "jp": "まぁ、また来いや。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0192",
+  "offset": 25085,
+  "ptr": [
+   15868
+  ],
+  "jp": "いらっしゃい。\n今日は何を買ってくれるんじゃ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0193",
+  "offset": 25130,
+  "ptr": [
+   15872
+  ],
+  "jp": "また来ておくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0194",
+  "offset": 25146,
+  "ptr": [
+   15876
+  ],
+  "jp": "いらっしゃい。\n何をお探しで？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0195",
+  "offset": 25175,
+  "ptr": [
+   15880
+  ],
+  "jp": "ありがとうございました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0196",
+  "offset": 25199,
+  "ptr": [
+   15884
+  ],
+  "jp": "ディロム将軍は自分の天幕に戻ったようです。\n他に見るべきものもないでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0197",
+  "offset": 25274,
+  "ptr": [
+   15888
+  ],
+  "jp": "start event!!\nダミー70!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0198",
+  "offset": 25298,
+  "ptr": [
+   15892
+  ],
+  "jp": "start event!!\nダミー71!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0199",
+  "offset": 25322,
+  "ptr": [
+   15896
+  ],
+  "jp": "start event!!\nダミー72!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0200",
+  "offset": 25346,
+  "ptr": [
+   15900
+  ],
+  "jp": "start event!!\nダミー73!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0201",
+  "offset": 25370,
+  "ptr": [
+   15904
+  ],
+  "jp": "start event!!\nダミー74!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0202",
+  "offset": 25394,
+  "ptr": [
+   15908
+  ],
+  "jp": "start event!!\nダミー75!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0203",
+  "offset": 25418,
+  "ptr": [
+   15912
+  ],
+  "jp": "start event!!\nダミー76!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0204",
+  "offset": 25442,
+  "ptr": [
+   15916
+  ],
+  "jp": "start event!!\nダミー77!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0205",
+  "offset": 25466,
+  "ptr": [
+   15920
+  ],
+  "jp": "start event!!\nダミー78!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s21_0206",
+  "offset": 25490,
+  "ptr": [
+   15924
+  ],
+  "jp": "start event!!\nダミー79!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

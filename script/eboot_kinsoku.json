@@ -1,0 +1,562 @@
+[
+ {
+  "id": "e1a35f4",
+  "offset": 1717748,
+  "ptr": [
+   2475600
+  ],
+  "jp": ".",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a35f8",
+  "offset": 1717752,
+  "ptr": [
+   2475604
+  ],
+  "jp": ",",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a35fc",
+  "offset": 1717756,
+  "ptr": [
+   2475608
+  ],
+  "jp": ";",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3600",
+  "offset": 1717760,
+  "ptr": [
+   2475612
+  ],
+  "jp": ":",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3604",
+  "offset": 1717764,
+  "ptr": [
+   2475616
+  ],
+  "jp": "?",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3608",
+  "offset": 1717768,
+  "ptr": [
+   2475620
+  ],
+  "jp": "!",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a360c",
+  "offset": 1717772,
+  "ptr": [
+   2475624
+  ],
+  "jp": "\"",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3610",
+  "offset": 1717776,
+  "ptr": [
+   2475628
+  ],
+  "jp": "'",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3614",
+  "offset": 1717780,
+  "ptr": [
+   2475632
+  ],
+  "jp": ")",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3618",
+  "offset": 1717784,
+  "ptr": [
+   2475636
+  ],
+  "jp": "}",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a361c",
+  "offset": 1717788,
+  "ptr": [
+   2475640
+  ],
+  "jp": "]",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3620",
+  "offset": 1717792,
+  "ptr": [
+   2475644
+  ],
+  "jp": ">",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3624",
+  "offset": 1717796,
+  "ptr": [
+   2475648
+  ],
+  "jp": "。",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3628",
+  "offset": 1717800,
+  "ptr": [
+   2475652
+  ],
+  "jp": "、",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a362c",
+  "offset": 1717804,
+  "ptr": [
+   2475656
+  ],
+  "jp": "）",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3630",
+  "offset": 1717808,
+  "ptr": [
+   2475660
+  ],
+  "jp": "」",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3634",
+  "offset": 1717812,
+  "ptr": [
+   2475664
+  ],
+  "jp": "？",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3638",
+  "offset": 1717816,
+  "ptr": [
+   2475668
+  ],
+  "jp": "！",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a363c",
+  "offset": 1717820,
+  "ptr": [
+   2475672
+  ],
+  "jp": "ぁ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3640",
+  "offset": 1717824,
+  "ptr": [
+   2475676
+  ],
+  "jp": "ぃ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3644",
+  "offset": 1717828,
+  "ptr": [
+   2475680
+  ],
+  "jp": "ぅ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3648",
+  "offset": 1717832,
+  "ptr": [
+   2475684
+  ],
+  "jp": "ぇ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a364c",
+  "offset": 1717836,
+  "ptr": [
+   2475688
+  ],
+  "jp": "ぉ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3650",
+  "offset": 1717840,
+  "ptr": [
+   2475692
+  ],
+  "jp": "ゃ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3654",
+  "offset": 1717844,
+  "ptr": [
+   2475696
+  ],
+  "jp": "ゅ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3658",
+  "offset": 1717848,
+  "ptr": [
+   2475700
+  ],
+  "jp": "ょ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a365c",
+  "offset": 1717852,
+  "ptr": [
+   2475704
+  ],
+  "jp": "っ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3660",
+  "offset": 1717856,
+  "ptr": [
+   2475708
+  ],
+  "jp": "ァ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3664",
+  "offset": 1717860,
+  "ptr": [
+   2475712
+  ],
+  "jp": "ィ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3668",
+  "offset": 1717864,
+  "ptr": [
+   2475716
+  ],
+  "jp": "ゥ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a366c",
+  "offset": 1717868,
+  "ptr": [
+   2475720
+  ],
+  "jp": "ェ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3670",
+  "offset": 1717872,
+  "ptr": [
+   2475724
+  ],
+  "jp": "ォ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3674",
+  "offset": 1717876,
+  "ptr": [
+   2475728
+  ],
+  "jp": "ャ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3678",
+  "offset": 1717880,
+  "ptr": [
+   2475732
+  ],
+  "jp": "ュ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a367c",
+  "offset": 1717884,
+  "ptr": [
+   2475736
+  ],
+  "jp": "ョ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3680",
+  "offset": 1717888,
+  "ptr": [
+   2475740
+  ],
+  "jp": "ッ",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3684",
+  "offset": 1717892,
+  "ptr": [
+   2475744,
+   2475772
+  ],
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Blank target"
+ },
+ {
+  "id": "e1a3688",
+  "offset": 1717896,
+  "ptr": [
+   2475748
+  ],
+  "jp": "(",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a368c",
+  "offset": 1717900,
+  "ptr": [
+   2475752
+  ],
+  "jp": "{",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3690",
+  "offset": 1717904,
+  "ptr": [
+   2475756
+  ],
+  "jp": "[5B]",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3694",
+  "offset": 1717908,
+  "ptr": [
+   2475760
+  ],
+  "jp": "<",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a3698",
+  "offset": 1717912,
+  "ptr": [
+   2475764
+  ],
+  "jp": "（",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ },
+ {
+  "id": "e1a369c",
+  "offset": 1717916,
+  "ptr": [
+   2475768
+  ],
+  "jp": "「",
+  "en": "",
+  "max": null,
+  "box": "kinsoku",
+  "status": "data",
+  "notes": "Input or layout data"
+ }
+]

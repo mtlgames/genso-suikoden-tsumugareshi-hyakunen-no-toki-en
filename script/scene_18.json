@@ -1,0 +1,3551 @@
+[
+ {
+  "id": "s18_0000",
+  "offset": 20476,
+  "ptr": [
+   19380
+  ],
+  "jp": "ああ、これは朱キ斧の方々。\nお疲れ様です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0001",
+  "offset": 20517,
+  "ptr": [
+   19384
+  ],
+  "jp": "うむ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0002",
+  "offset": 20523,
+  "ptr": [
+   19388
+  ],
+  "jp": "どうだ？\nアイオニアの兵隊がいないと快適だろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0003",
+  "offset": 20570,
+  "ptr": [
+   19392
+  ],
+  "jp": "はい、まったくせいせいいたしました。\nこれも皆様のおかげです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0004",
+  "offset": 20631,
+  "ptr": [
+   19396
+  ],
+  "jp": "いや、我々は当然のことをしたまでだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0005",
+  "offset": 20667,
+  "ptr": [
+   19400
+  ],
+  "jp": "アイオニアが周辺の町や村を\n力で押さえつけるのは間違っている。\n人々は解放されなければならない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0006",
+  "offset": 20761,
+  "ptr": [
+   19404
+  ],
+  "jp": "はい。おっしゃるとおりで。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0007",
+  "offset": 20787,
+  "ptr": [
+   19408
+  ],
+  "jp": "朱キ斧の奴等がウロウロしてるな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0008",
+  "offset": 20819,
+  "ptr": [
+   19412
+  ],
+  "jp": "村の人たちも受け入れてるみたいですけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0009",
+  "offset": 20863,
+  "ptr": [
+   19416
+  ],
+  "jp": "朱キ斧がテラスファルマを使うこと、\n知らないんでしょうか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0010",
+  "offset": 20920,
+  "ptr": [
+   19420
+  ],
+  "jp": "逃げて来たヤツの話だと\nここじゃ使わなかったらしいからな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0011",
+  "offset": 20977,
+  "ptr": [
+   19424
+  ],
+  "jp": "この村の人たちが知らなくても不思議はない、か。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0012",
+  "offset": 21023,
+  "ptr": [
+   19428
+  ],
+  "jp": "それより、どうする？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0013",
+  "offset": 21043,
+  "ptr": [
+   19432
+  ],
+  "jp": "村がどうなってるのか、もう少し詳しく知りたい。\n直接、村の人の話が聞きたいな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0014",
+  "offset": 21120,
+  "ptr": [
+   19436
+  ],
+  "jp": "あたしたちはこのまま村に入ってもいいけど\nこのオヤジは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0015",
+  "offset": 21179,
+  "ptr": [
+   19440
+  ],
+  "jp": "見つかったら即、殺し合いだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0016",
+  "offset": 21209,
+  "ptr": [
+   19444
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0017",
+  "offset": 21223,
+  "ptr": [
+   19448
+  ],
+  "jp": "◆着替えてくれない？",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0018",
+  "offset": 21243,
+  "ptr": [
+   19452
+  ],
+  "jp": "◆村の外で隠れてて。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0019",
+  "offset": 21263,
+  "ptr": [
+   19456
+  ],
+  "jp": "無茶言うな。\n俺のガタイに合う服なんざそうそうねえよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0020",
+  "offset": 21316,
+  "ptr": [
+   19460
+  ],
+  "jp": "この鎧だって特注なんだぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0021",
+  "offset": 21342,
+  "ptr": [
+   19464
+  ],
+  "jp": "仕立屋さんに頼んで、でき上がるまで待つ。\n・・・というわけにもいかないですよね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0022",
+  "offset": 21421,
+  "ptr": [
+   19468
+  ],
+  "jp": "もういい。俺はまわりの森にでも隠れてるよ。\nおまえらだけで行って来い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0023",
+  "offset": 21490,
+  "ptr": [
+   19472
+  ],
+  "jp": "それしかないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0024",
+  "offset": 21506,
+  "ptr": [
+   19476
+  ],
+  "jp": "それが妥当なとこだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0025",
+  "offset": 21528,
+  "ptr": [
+   19480
+  ],
+  "jp": "うん・・・悪いね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0026",
+  "offset": 21546,
+  "ptr": [
+   19484
+  ],
+  "jp": "いいってことよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0027",
+  "offset": 21562,
+  "ptr": [
+   19488
+  ],
+  "jp": "それじゃおまえら、気をつけて行けよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0028",
+  "offset": 21598,
+  "ptr": [
+   19492
+  ],
+  "jp": "デューカスさんも。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0029",
+  "offset": 21616,
+  "ptr": [
+   19496
+  ],
+  "jp": "見つかるなよー、オヤジ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0030",
+  "offset": 21640,
+  "ptr": [
+   19500
+  ],
+  "jp": "ああ？　誰に言ってんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0031",
+  "offset": 21664,
+  "ptr": [
+   19504
+  ],
+  "jp": "さて・・・\nぼくたちも行こうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0032",
+  "offset": 21695,
+  "ptr": [
+   19508
+  ],
+  "jp": "村の方のお話、もう少し聞いてみませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0033",
+  "offset": 21735,
+  "ptr": [
+   19512
+  ],
+  "jp": "おお、お客さんかの。\n外からおいでのようじゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0034",
+  "offset": 21782,
+  "ptr": [
+   19516
+  ],
+  "jp": "この村はウデのええ職人がそろっとるでの。\nええとこに買い物に来なすった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0035",
+  "offset": 21853,
+  "ptr": [
+   19520
+  ],
+  "jp": "・・・が、時期は悪かったかもしれんのう。\n行方知れずになっとる職人が何人かおるでな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0036",
+  "offset": 21936,
+  "ptr": [
+   19524
+  ],
+  "jp": "行方知れず？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0037",
+  "offset": 21948,
+  "ptr": [
+   19528
+  ],
+  "jp": "うむ・・・朱キ斧が来てからのう。\nたぶん、連中に協力するのがイヤで逃げたんじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0038",
+  "offset": 22027,
+  "ptr": [
+   19532
+  ],
+  "jp": "アイオニア軍を追い出してくれた\nありがた～い人たちなんじゃがのう。\nなんで逃げるんじゃろうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0039",
+  "offset": 22119,
+  "ptr": [
+   19536
+  ],
+  "jp": "ああ、うちの店の職人は欠けとらんから\n手抜きもなんもしとらんよ。\n安心して買うておくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0040",
+  "offset": 22205,
+  "ptr": [
+   19540
+  ],
+  "jp": "いらっしゃい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0041",
+  "offset": 22219,
+  "ptr": [
+   19544
+  ],
+  "jp": "おや、見かけない顔だね。\nお客さんたち、ひょっとして\n朱キ斧に入りに来たのかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0042",
+  "offset": 22297,
+  "ptr": [
+   19548
+  ],
+  "jp": "いや、そんな・・・\nちょっと通りがかっただけなんだけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0043",
+  "offset": 22352,
+  "ptr": [
+   19552
+  ],
+  "jp": "なんだ、そうかい？\nもったいないねえ、若いのに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0044",
+  "offset": 22399,
+  "ptr": [
+   19556
+  ],
+  "jp": "朱キ斧はいいよ！\n偉ぶってたアイオニアの兵隊どもを\nぱぱぱーーーっと蹴散らしてくれてさ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0045",
+  "offset": 22485,
+  "ptr": [
+   19560
+  ],
+  "jp": "あたしゃスカーーーっとしたね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0046",
+  "offset": 22515,
+  "ptr": [
+   19564
+  ],
+  "jp": "まあ、難しいことはわかんないけど、\nやっぱアイオニアは良くないよ。\n何かって言うとすぐ兵隊出して来てさ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0047",
+  "offset": 22617,
+  "ptr": [
+   19568
+  ],
+  "jp": "マルティリオンだってシュラートだって\nそれでやられちゃってるわけだし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0048",
+  "offset": 22686,
+  "ptr": [
+   19572
+  ],
+  "jp": "ああ、そうそう！\nシュラートって言えば！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0049",
+  "offset": 22725,
+  "ptr": [
+   19576
+  ],
+  "jp": "朱キ斧が100年目の怪物を操って\nシュラートをメチャメチャにしたってウワサを\n聞いたんだけどさ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0050",
+  "offset": 22816,
+  "ptr": [
+   19580
+  ],
+  "jp": "あの人たちがそんなことするわけないよ！\nあたしゃ信じないね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0051",
+  "offset": 22875,
+  "ptr": [
+   19584
+  ],
+  "jp": "とにかく、これからは朱キ斧の時代さ。\nあんたたちも入っといた方がいいって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0052",
+  "offset": 22948,
+  "ptr": [
+   19588
+  ],
+  "jp": "・・・って、あたしゃ商売もしないで\nなにススメてるんだろうね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0053",
+  "offset": 23009,
+  "ptr": [
+   19592
+  ],
+  "jp": "らっしゃい！\n泊まりかい？　食事かい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0054",
+  "offset": 23046,
+  "ptr": [
+   19596
+  ],
+  "jp": "ウチは肉料理が自慢だ！\nお好みの肉を、お好みの料理にして出すよ！\nどうだい！　肉、食ってかないかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0055",
+  "offset": 23144,
+  "ptr": [
+   19600
+  ],
+  "jp": "ルルサおばちゃんの反対だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0056",
+  "offset": 23172,
+  "ptr": [
+   19604
+  ],
+  "jp": "ルルサ？　ルルサだって？\nあんたらルルサを知ってんのかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0057",
+  "offset": 23229,
+  "ptr": [
+   19608
+  ],
+  "jp": "ん？　あ、はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0058",
+  "offset": 23245,
+  "ptr": [
+   19612
+  ],
+  "jp": "ご主人もルルサさんをご存知なんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0059",
+  "offset": 23283,
+  "ptr": [
+   19616
+  ],
+  "jp": "おおよ！\n俺は@21ビョルン@20ってんだけどよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0060",
+  "offset": 23326,
+  "ptr": [
+   19620
+  ],
+  "jp": "あいつとは、昔おんなじ店で修行した仲でな。\n料理は肉か野菜かで大ゲンカしちゃあ\n師匠にドヤされたもんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0061",
+  "offset": 23428,
+  "ptr": [
+   19624
+  ],
+  "jp": "懐かしいねえ！\nあいつ、今でも野菜料理ばっか作ってんのかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0062",
+  "offset": 23487,
+  "ptr": [
+   19628
+  ],
+  "jp": "ええ、そうですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0063",
+  "offset": 23505,
+  "ptr": [
+   19632
+  ],
+  "jp": "かーーーっ!!\nあいかわらずしょうがねえな、あいつは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0064",
+  "offset": 23556,
+  "ptr": [
+   19636
+  ],
+  "jp": "料理は肉だよ、肉！\n肉がっつり食わねえと力が出ねえだろうが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0065",
+  "offset": 23615,
+  "ptr": [
+   19640
+  ],
+  "jp": "ジーノを連れて来たら喜ぶだろうなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0066",
+  "offset": 23651,
+  "ptr": [
+   19644
+  ],
+  "jp": "おっと、悪い。\nお客の前でつい興奮しちまった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0067",
+  "offset": 23696,
+  "ptr": [
+   19648
+  ],
+  "jp": "それであんたら、\n泊まりかい？　食事かい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0068",
+  "offset": 23737,
+  "ptr": [
+   19652
+  ],
+  "jp": "いえ、少し話を聞かせてほしいんですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0069",
+  "offset": 23775,
+  "ptr": [
+   19656
+  ],
+  "jp": "話ってのは・・・ひょっとして\n朱キ斧のことかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0070",
+  "offset": 23822,
+  "ptr": [
+   19660
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0071",
+  "offset": 23828,
+  "ptr": [
+   19664
+  ],
+  "jp": "ふん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0072",
+  "offset": 23838,
+  "ptr": [
+   19668
+  ],
+  "jp": "ヨソ者には余計なこと言うなって\n口止めされてるんだが\nルルサの知り合いじゃしょうがねえな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0073",
+  "offset": 23926,
+  "ptr": [
+   19672
+  ],
+  "jp": "あんたらがなんで朱キ斧の話を聞きてえのか、\n聞いてどうすんのかは知らねえ。\n俺が勝手に世間話するだけだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0074",
+  "offset": 24028,
+  "ptr": [
+   19676
+  ],
+  "jp": "そういうことでいいかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0075",
+  "offset": 24052,
+  "ptr": [
+   19680
+  ],
+  "jp": "◆ありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0076",
+  "offset": 24076,
+  "ptr": [
+   19684
+  ],
+  "jp": "◆どういうことですか？",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0077",
+  "offset": 24098,
+  "ptr": [
+   19688
+  ],
+  "jp": "おいおい、世間話に礼を言うヤツはいねえよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0078",
+  "offset": 24140,
+  "ptr": [
+   19692
+  ],
+  "jp": "そ、そうですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0079",
+  "offset": 24156,
+  "ptr": [
+   19696
+  ],
+  "jp": "情報源は秘密にして下さいってことですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0080",
+  "offset": 24196,
+  "ptr": [
+   19700
+  ],
+  "jp": "あ、うん、それはもちろん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0081",
+  "offset": 24222,
+  "ptr": [
+   19704
+  ],
+  "jp": "こういうことに疎いのは\n@PLYER@PLYERらしいと言うか何と言うか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0082",
+  "offset": 24287,
+  "ptr": [
+   19708
+  ],
+  "jp": "さて、どっから話したもんか・・・\nそうだなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0083",
+  "offset": 24332,
+  "ptr": [
+   19712
+  ],
+  "jp": "あんたら、俺の他にも村の人間に会ったよな？\nみんな朱キ斧の連中を\n歓迎してるように見えただろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0084",
+  "offset": 24424,
+  "ptr": [
+   19716
+  ],
+  "jp": "けどよ、腹ン中じゃどうも変だって\n思ってるヤツもけっこういるんだ。\n俺も含めてな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0085",
+  "offset": 24504,
+  "ptr": [
+   19720
+  ],
+  "jp": "変、ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0086",
+  "offset": 24516,
+  "ptr": [
+   19724
+  ],
+  "jp": "おう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0087",
+  "offset": 24522,
+  "ptr": [
+   19728
+  ],
+  "jp": "連中、アイオニアの兵隊を\n追い出してくれたのはいいが、\nそのまま居座っちまってるだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0088",
+  "offset": 24606,
+  "ptr": [
+   19732
+  ],
+  "jp": "結局、やってるこたあアイオニアと\nおんなじじゃねえかって話だよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0089",
+  "offset": 24669,
+  "ptr": [
+   19736
+  ],
+  "jp": "アイオニアの兵隊だって迷惑にゃ違いねえが\n少なくともこの村じゃ\nそんなに悪さしてたわけでもねえんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0090",
+  "offset": 24767,
+  "ptr": [
+   19740
+  ],
+  "jp": "かえって朱キ斧の連中の方が\nタチ悪いじゃねえかって言うヤツもいる。\n村の職人をコキ使ってやがるからな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0091",
+  "offset": 24867,
+  "ptr": [
+   19744
+  ],
+  "jp": "武器や鎧を作らせてる？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0092",
+  "offset": 24889,
+  "ptr": [
+   19748
+  ],
+  "jp": "そういうこった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0093",
+  "offset": 24905,
+  "ptr": [
+   19752
+  ],
+  "jp": "けど、俺らがおかしいと思ってんのは\nそればっかりじゃねえ。\n村のモンが何人もいなくなってんだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0094",
+  "offset": 24999,
+  "ptr": [
+   19756
+  ],
+  "jp": "朱キ斧に協力したくなくて\n村を離れた人もいるんじゃありませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0095",
+  "offset": 25062,
+  "ptr": [
+   19760
+  ],
+  "jp": "おう、確かにそれもあるけどよ。\n全部が全部そうとも思えねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0096",
+  "offset": 25121,
+  "ptr": [
+   19764
+  ],
+  "jp": "それに、村長まで消えちまってるのがな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0097",
+  "offset": 25159,
+  "ptr": [
+   19768
+  ],
+  "jp": "村長さんも・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0098",
+  "offset": 25177,
+  "ptr": [
+   19772
+  ],
+  "jp": "さっき、この村じゃアイオニアの兵隊は\nそんなに悪さしてなかったって言っただろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0099",
+  "offset": 25254,
+  "ptr": [
+   19776
+  ],
+  "jp": "ありゃあ村長がカラダ張って\n好き勝手やらせねえように\nがんばってくれてたからなんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0100",
+  "offset": 25336,
+  "ptr": [
+   19780
+  ],
+  "jp": "あの人が村をほっぽってどっかに行くはずはねえ！\n絶対なんかあったに違いねえって俺は睨んでる！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0101",
+  "offset": 25427,
+  "ptr": [
+   19784
+  ],
+  "jp": "なんかって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0102",
+  "offset": 25439,
+  "ptr": [
+   19788
+  ],
+  "jp": "それが分かりゃ苦労しねえよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0103",
+  "offset": 25467,
+  "ptr": [
+   19792
+  ],
+  "jp": "ですよね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0104",
+  "offset": 25477,
+  "ptr": [
+   19796
+  ],
+  "jp": "さて、俺が話せるのはこんなとこだが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0105",
+  "offset": 25517,
+  "ptr": [
+   19800
+  ],
+  "jp": "あの、すみません。\n最後にひとつだけ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0106",
+  "offset": 25554,
+  "ptr": [
+   19804
+  ],
+  "jp": "ん？　なんだい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0107",
+  "offset": 25570,
+  "ptr": [
+   19808
+  ],
+  "jp": "朱キ斧の幹部、と言うか指導者のような人は\nこの村に来ましたか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0108",
+  "offset": 25631,
+  "ptr": [
+   19812
+  ],
+  "jp": "いや、俺が見た限りじゃみんな似たような感じで\nどいつが偉いとかはわかんなかったが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0109",
+  "offset": 25716,
+  "ptr": [
+   19816
+  ],
+  "jp": "・・・そうですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0110",
+  "offset": 25734,
+  "ptr": [
+   19820
+  ],
+  "jp": "イリア・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0111",
+  "offset": 25746,
+  "ptr": [
+   19824
+  ],
+  "jp": "ビョルンさん、ありがとうございました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0112",
+  "offset": 25784,
+  "ptr": [
+   19828
+  ],
+  "jp": "だから、ただの世間話だってのに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0113",
+  "offset": 25816,
+  "ptr": [
+   19832
+  ],
+  "jp": "まあ、せめて村長がどこでどうしてるか\nわかりゃいいんだけどな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0114",
+  "offset": 25881,
+  "ptr": [
+   19836
+  ],
+  "jp": "おっと、これも世間話、な。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0115",
+  "offset": 25907,
+  "ptr": [
+   19840
+  ],
+  "jp": "朱キ斧の方たちが来てくれなかったら\nいまだにアイオニア兵の、あのイヤーな顔を\n見てなくちゃいけなかったんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0116",
+  "offset": 26013,
+  "ptr": [
+   19844
+  ],
+  "jp": "まったく、朱キ斧様々だよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0117",
+  "offset": 26039,
+  "ptr": [
+   19848
+  ],
+  "jp": "あの巨大なアイオニアに立ち向かうなんて\n朱キ斧の人たちってかっこいいよな。\n俺も朱キ斧にはいろっかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0118",
+  "offset": 26139,
+  "ptr": [
+   19852
+  ],
+  "jp": "さて、あのオヤジ、\n見つかってないだろうな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0119",
+  "offset": 26182,
+  "ptr": [
+   19856
+  ],
+  "jp": "だから、誰に言ってんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0120",
+  "offset": 26206,
+  "ptr": [
+   19860
+  ],
+  "jp": "デューカス、お待たせ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0121",
+  "offset": 26228,
+  "ptr": [
+   19864
+  ],
+  "jp": "よう。\n何かわかったか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0122",
+  "offset": 26251,
+  "ptr": [
+   19868
+  ],
+  "jp": "朱キ斧は、ここじゃテラスファルマを使ってない。\nそれは確かみたいだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0123",
+  "offset": 26320,
+  "ptr": [
+   19872
+  ],
+  "jp": "でも、きっとどこかに隠してると思う。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0124",
+  "offset": 26356,
+  "ptr": [
+   19876
+  ],
+  "jp": "シュラートで使ったのが全部ってことは\nあり得ないよな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0125",
+  "offset": 26409,
+  "ptr": [
+   19880
+  ],
+  "jp": "ああ、そいつは俺も同感だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0126",
+  "offset": 26435,
+  "ptr": [
+   19884
+  ],
+  "jp": "あとは、村長さんも含めて村の人が\n何人も姿を消してる、ってことですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0127",
+  "offset": 26504,
+  "ptr": [
+   19888
+  ],
+  "jp": "そうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0128",
+  "offset": 26516,
+  "ptr": [
+   19892
+  ],
+  "jp": "それと関係あるかもしれんが、\n俺が隠れて待ってる間に\n奴等、何人か森に入ってったぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0129",
+  "offset": 26598,
+  "ptr": [
+   19896
+  ],
+  "jp": "ラロスの森に？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0130",
+  "offset": 26612,
+  "ptr": [
+   19900
+  ],
+  "jp": "村から逃げた人を\n捜しに行ったのかもしれないな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0131",
+  "offset": 26659,
+  "ptr": [
+   19904
+  ],
+  "jp": "さっき森で出くわした奴等も\nそのクチだったわけか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0132",
+  "offset": 26708,
+  "ptr": [
+   19908
+  ],
+  "jp": "どういう理由で誰を捜してるのかわかりませんけど\n気になりますね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0133",
+  "offset": 26775,
+  "ptr": [
+   19912
+  ],
+  "jp": "ぼくたちも行ってみよう。\nその人を見つければ何かわかるかもしれない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0134",
+  "offset": 26842,
+  "ptr": [
+   19916
+  ],
+  "jp": "じゃ、俺はそのへんで待ってるぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0135",
+  "offset": 26874,
+  "ptr": [
+   19920
+  ],
+  "jp": "では、私とデューカス君は\n村の外で待っているぞっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0136",
+  "offset": 26923,
+  "ptr": [
+   19924
+  ],
+  "jp": "どうしたんだろう？\n朱キ斧の連中が見当たらない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0137",
+  "offset": 26970,
+  "ptr": [
+   19928
+  ],
+  "jp": "妙だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0138",
+  "offset": 26978,
+  "ptr": [
+   19932
+  ],
+  "jp": "あっ！　村長!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0139",
+  "offset": 26992,
+  "ptr": [
+   19936
+  ],
+  "jp": "村長～～～っ!!\nお帰り～～～っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0140",
+  "offset": 27023,
+  "ptr": [
+   19940
+  ],
+  "jp": "むうっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0141",
+  "offset": 27031,
+  "ptr": [
+   19944
+  ],
+  "jp": "君たち！　なぜここにいるのだっ!?\n村に戻らず隠れていろと言ったではないかっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0142",
+  "offset": 27106,
+  "ptr": [
+   19948
+  ],
+  "jp": "大丈夫だよ！\n朱キ斧の奴等、もういないんだから！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0143",
+  "offset": 27153,
+  "ptr": [
+   19952
+  ],
+  "jp": "なんとっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0144",
+  "offset": 27163,
+  "ptr": [
+   19956
+  ],
+  "jp": "どういうこと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0145",
+  "offset": 27177,
+  "ptr": [
+   19960
+  ],
+  "jp": "いや、言われたとおり森に隠れて\n様子見てたらよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0146",
+  "offset": 27224,
+  "ptr": [
+   19964
+  ],
+  "jp": "俺たちのすぐ後から朱キ斧の奴等が大勢\n山を降りて来て、村にいたのと一緒に\n西の方に行っちまったんだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0147",
+  "offset": 27324,
+  "ptr": [
+   19968
+  ],
+  "jp": "撤収したってのか？\nそれにしちゃ動きが早すぎるぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0148",
+  "offset": 27373,
+  "ptr": [
+   19972
+  ],
+  "jp": "もともとここに長居する気はなかったんでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0149",
+  "offset": 27419,
+  "ptr": [
+   19976
+  ],
+  "jp": "父の・・・いえ、アーロンの標的は\nあくまでアイオニア本国ですから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0150",
+  "offset": 27484,
+  "ptr": [
+   19980
+  ],
+  "jp": "もう、いいんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0151",
+  "offset": 27502,
+  "ptr": [
+   19984
+  ],
+  "jp": "さっき、あの人と話したことと・・・\n@PLYER@PLYERの言葉で吹っ切れました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0152",
+  "offset": 27573,
+  "ptr": [
+   19988
+  ],
+  "jp": "わたしも、朱キ斧を止めたいです。\nたとえ、あの人を殺すことになっても！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0153",
+  "offset": 27642,
+  "ptr": [
+   19992
+  ],
+  "jp": "そう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0154",
+  "offset": 27652,
+  "ptr": [
+   19996
+  ],
+  "jp": "そんな顔しないで下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0155",
+  "offset": 27676,
+  "ptr": [
+   20000
+  ],
+  "jp": "さっきの@PLYER@PLYER、カッコ良かったですよ？\nわたし、年甲斐もなくときめいちゃいました@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0156",
+  "offset": 27764,
+  "ptr": [
+   20004
+  ],
+  "jp": "えっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0157",
+  "offset": 27770,
+  "ptr": [
+   20008
+  ],
+  "jp": "うん、そうだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0158",
+  "offset": 27786,
+  "ptr": [
+   20012
+  ],
+  "jp": "いつの間にこんな大将らしくなったのかって\nあたしも驚いた。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0159",
+  "offset": 27843,
+  "ptr": [
+   20016
+  ],
+  "jp": "な、なんだよミュラまで！\nカンベンしてよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0160",
+  "offset": 27884,
+  "ptr": [
+   20020
+  ],
+  "jp": "いいや、カンベンならんっ!!\n行くぞっ!!!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0161",
+  "offset": 27923,
+  "ptr": [
+   20024
+  ],
+  "jp": "わあっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0162",
+  "offset": 27931,
+  "ptr": [
+   20028
+  ],
+  "jp": "な、なんです？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0163",
+  "offset": 27945,
+  "ptr": [
+   20032
+  ],
+  "jp": "朱キ斧はカンベンならんと言っているのだっ!!\n私は追うぞ!!　君たちは追わんのかねっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0164",
+  "offset": 28026,
+  "ptr": [
+   20036
+  ],
+  "jp": "◆もちろん追います！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0165",
+  "offset": 28046,
+  "ptr": [
+   20040
+  ],
+  "jp": "◆でも、村のことは…？",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0166",
+  "offset": 28068,
+  "ptr": [
+   20044
+  ],
+  "jp": "うむっ！\n君ならばそう言ってくれると思っていたっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0167",
+  "offset": 28117,
+  "ptr": [
+   20048
+  ],
+  "jp": "だよなあ。\nあんた村長だろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0168",
+  "offset": 28144,
+  "ptr": [
+   20052
+  ],
+  "jp": "やっと朱キ斧がいなくなったんですから\n村の人たちと一緒にいてあげた方が・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0169",
+  "offset": 28219,
+  "ptr": [
+   20056
+  ],
+  "jp": "ふっ！　心配無用っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0170",
+  "offset": 28239,
+  "ptr": [
+   20060
+  ],
+  "jp": "オロスク村の者は\n自分の村さえ良ければいいなどという\n狭い了見の村長など望んでおらんっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0171",
+  "offset": 28325,
+  "ptr": [
+   20064
+  ],
+  "jp": "朱キ斧、許すまじっ！\n奴等の野望は我が拳で粉砕するっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0172",
+  "offset": 28378,
+  "ptr": [
+   20068
+  ],
+  "jp": "この決意！\n村の皆も支持してくれるに違いないっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0173",
+  "offset": 28425,
+  "ptr": [
+   20072
+  ],
+  "jp": "・・・いいこと言ってるのに\nなんでうっとうしいんだろう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0174",
+  "offset": 28484,
+  "ptr": [
+   20076
+  ],
+  "jp": "では、出発しようではないか！\n奴等が西へ向かったのなら必ず追いつけるはずだっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0175",
+  "offset": 28561,
+  "ptr": [
+   20080
+  ],
+  "jp": "必ず？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0176",
+  "offset": 28567,
+  "ptr": [
+   20084
+  ],
+  "jp": "・・・いやしかし、奴等があのことを\n知らんとも思えんのだが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0177",
+  "offset": 28630,
+  "ptr": [
+   20088
+  ],
+  "jp": "あのことって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0178",
+  "offset": 28644,
+  "ptr": [
+   20092
+  ],
+  "jp": "いや、いい！\nまずは行ってみるまでっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0179",
+  "offset": 28681,
+  "ptr": [
+   20096
+  ],
+  "jp": "西には@22エパト橋@20がある！\nアイオニア本国を目指すならそこを通るはずっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0180",
+  "offset": 28754,
+  "ptr": [
+   20100
+  ],
+  "jp": "わかりました。\nぼくたちも急ぎましょう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0181",
+  "offset": 28793,
+  "ptr": [
+   20104
+  ],
+  "jp": "おっ！　いたいた！\nおーーーい!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0182",
+  "offset": 28824,
+  "ptr": [
+   20108
+  ],
+  "jp": "ビョルンさん？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0183",
+  "offset": 28838,
+  "ptr": [
+   20112
+  ],
+  "jp": "いやまったく、あんたらスゲえな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0184",
+  "offset": 28870,
+  "ptr": [
+   20116
+  ],
+  "jp": "村長を見つけてくれた上に\n朱キ斧まで追っ払っちまった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0185",
+  "offset": 28923,
+  "ptr": [
+   20120
+  ],
+  "jp": "◆いやあ、それほどでも。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0186",
+  "offset": 28947,
+  "ptr": [
+   20124
+  ],
+  "jp": "◆いえ、結果的に…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0187",
+  "offset": 28965,
+  "ptr": [
+   20128
+  ],
+  "jp": "うむっ！\nこの若者たちは実にたいしたものだぞっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0188",
+  "offset": 29012,
+  "ptr": [
+   20132
+  ],
+  "jp": "いやいやいや！\nそう謙遜することはないぞっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0189",
+  "offset": 29055,
+  "ptr": [
+   20136
+  ],
+  "jp": "朱キ斧の総帥を前に一歩もひかぬ胆力！\nこの私も感服したほどだっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0190",
+  "offset": 29118,
+  "ptr": [
+   20140
+  ],
+  "jp": "・・・いや、あの・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0191",
+  "offset": 29140,
+  "ptr": [
+   20144
+  ],
+  "jp": "そうかいそうかい！\n村長がそこまで言うとはね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0192",
+  "offset": 29185,
+  "ptr": [
+   20148
+  ],
+  "jp": "よし、決めた！\n俺もあんたらの仲間に交ぜてくれよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0193",
+  "offset": 29234,
+  "ptr": [
+   20152
+  ],
+  "jp": "えっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0194",
+  "offset": 29240,
+  "ptr": [
+   20156
+  ],
+  "jp": "つっても、俺にゃあメシ作るくらいしか\n能がねえけどな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0195",
+  "offset": 29293,
+  "ptr": [
+   20160
+  ],
+  "jp": "ただ、俺だって朱キ斧が気に食わねえ。\nあんたらや村長の手伝いがしてえんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0196",
+  "offset": 29366,
+  "ptr": [
+   20164
+  ],
+  "jp": "それに、あんたらんとこにゃルルサがいるんだろ？\nあいつと久々に料理勝負すんのも悪くねえさ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0197",
+  "offset": 29455,
+  "ptr": [
+   20168
+  ],
+  "jp": "ジーノが喜ぶだろうな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0198",
+  "offset": 29477,
+  "ptr": [
+   20172
+  ],
+  "jp": "ビョルンさん、ありがとうございます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0199",
+  "offset": 29513,
+  "ptr": [
+   20176
+  ],
+  "jp": "いいってことよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0200",
+  "offset": 29529,
+  "ptr": [
+   20180
+  ],
+  "jp": "湖の砦だよな？\nそれじゃ、行ってるぜ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0201",
+  "offset": 29566,
+  "ptr": [
+   20184
+  ],
+  "jp": "『ビョルン』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0202",
+  "offset": 29594,
+  "ptr": [
+   20188
+  ],
+  "jp": "いらっしゃい。\n今日は何を買ってくれるんじゃ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0203",
+  "offset": 29639,
+  "ptr": [
+   20192
+  ],
+  "jp": "ありがとさん。\nまた来ておくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0204",
+  "offset": 29670,
+  "ptr": [
+   20196
+  ],
+  "jp": "やっぱり朱キ斧は\nロクでもない連中じゃったか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0205",
+  "offset": 29715,
+  "ptr": [
+   20200
+  ],
+  "jp": "わしも薄々は思うとったよ。\n朱キ斧がこの村でやっとることは\nアイオニア軍と変わらんのじゃないかとな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0206",
+  "offset": 29813,
+  "ptr": [
+   20204
+  ],
+  "jp": "じゃが、とてもそんなことを\n言える雰囲気ではなかったからのう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0207",
+  "offset": 29878,
+  "ptr": [
+   20208
+  ],
+  "jp": "まあ連中も、村長とおまえさんらのおかげで\nおらんようになった。\nありがたいことじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0208",
+  "offset": 29960,
+  "ptr": [
+   20212
+  ],
+  "jp": "村長はふだん暑苦しいだけじゃが\nやる時はやるからのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0209",
+  "offset": 30013,
+  "ptr": [
+   20216
+  ],
+  "jp": "ほお、ユディエラも無事じゃったか！\n良かった良かった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0210",
+  "offset": 30066,
+  "ptr": [
+   20220
+  ],
+  "jp": "じゃが、おまえさんらの砦に\n行ってしもうたんはちと残念じゃのう。\n村でも指折りの職人じゃったからのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0211",
+  "offset": 30166,
+  "ptr": [
+   20224
+  ],
+  "jp": "皮の装備を追加したぞい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0212",
+  "offset": 30190,
+  "ptr": [
+   20228
+  ],
+  "jp": "朱キ斧の姿が消えたじゃと!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0213",
+  "offset": 30216,
+  "ptr": [
+   20232
+  ],
+  "jp": "そんなバカな！\n奴等、確かに西へ行ったはずじゃ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0214",
+  "offset": 30263,
+  "ptr": [
+   20236
+  ],
+  "jp": "きっとまたどこぞに隠れとるんじゃろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0215",
+  "offset": 30301,
+  "ptr": [
+   20240
+  ],
+  "jp": "朱キ斧は鋼の枝の２本目も折ってしもうたか。\nどこまでやるんじゃろうなあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0216",
+  "offset": 30376,
+  "ptr": [
+   20244
+  ],
+  "jp": "お客さんら、朱キ斧を止めたそうじゃな。\nふう、やれやれじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0217",
+  "offset": 30435,
+  "ptr": [
+   20248
+  ],
+  "jp": "この村を朱キ斧から助けてくれた恩人を\n朱キ斧の一味じゃなどと！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0218",
+  "offset": 30496,
+  "ptr": [
+   20252
+  ],
+  "jp": "わしらはそんな与太話、信じやせんから\n安心して買い物に来ておくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0219",
+  "offset": 30561,
+  "ptr": [
+   20256
+  ],
+  "jp": "アイオニア軍がシュラートに攻めて来たそうじゃな。\nまた昔のように戦争になるんじゃろうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0220",
+  "offset": 30648,
+  "ptr": [
+   20260
+  ],
+  "jp": "結局、アイオニアでも朱キ斧でもなく\nあんたがたが正しかったんじゃなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0221",
+  "offset": 30717,
+  "ptr": [
+   20264
+  ],
+  "jp": "わしには何もできんが、がんばっておくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0222",
+  "offset": 30757,
+  "ptr": [
+   20268
+  ],
+  "jp": "いらっしゃい！\n今日は何が欲しいんだい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0223",
+  "offset": 30796,
+  "ptr": [
+   20272
+  ],
+  "jp": "ありがとね！\nまた来てちょうだい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0224",
+  "offset": 30829,
+  "ptr": [
+   20276
+  ],
+  "jp": "朱キ斧の連中、村の人間を\n100年目の怪物に食わせようとしたんだって!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0225",
+  "offset": 30895,
+  "ptr": [
+   20280
+  ],
+  "jp": "怪物を使ってシュラートを\nメチャメチャにしたって話も本当だったんだね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0226",
+  "offset": 30964,
+  "ptr": [
+   20284
+  ],
+  "jp": "ああ、すっかり騙された！\nあたしゃ自分が情けないよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0227",
+  "offset": 31015,
+  "ptr": [
+   20288
+  ],
+  "jp": "でも、村長とあんたらが\nあいつら追っ払ってくれたんだろ？\nありがとね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0228",
+  "offset": 31083,
+  "ptr": [
+   20292
+  ],
+  "jp": "これからあいつら追っかけるんだって？\n村長も一緒に行くんだろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0229",
+  "offset": 31144,
+  "ptr": [
+   20296
+  ],
+  "jp": "うちの村長、よろしく頼むよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0230",
+  "offset": 31172,
+  "ptr": [
+   20300
+  ],
+  "jp": "村の若いモンが何人か足りないんで\n逃げたまま戻って来てないんだと思ってたけど！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0231",
+  "offset": 31249,
+  "ptr": [
+   20304
+  ],
+  "jp": "どうやら、朱キ斧に\n入っちまったヤツもいるらしいんだよ！\nあたしゃ情けなくて情けなくて！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0232",
+  "offset": 31335,
+  "ptr": [
+   20308
+  ],
+  "jp": "朱キ斧はもうおしまいだってね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0233",
+  "offset": 31365,
+  "ptr": [
+   20312
+  ],
+  "jp": "ウチの村から朱キ斧に入ったヤツらも\n目を覚まして帰って来ればいいんだけどねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0234",
+  "offset": 31442,
+  "ptr": [
+   20316
+  ],
+  "jp": "@MYGROUP@MYGROUPにはウチの村長もいるのに\n朱キ斧の仲間なわけないじゃないか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0235",
+  "offset": 31517,
+  "ptr": [
+   20320
+  ],
+  "jp": "アイオニアってのは\nほんっっっとにどうしようもないね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0236",
+  "offset": 31570,
+  "ptr": [
+   20324
+  ],
+  "jp": "アイオニアは虎の子の浮城まで出したのに\n逃げ帰ったんだってね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0237",
+  "offset": 31631,
+  "ptr": [
+   20328
+  ],
+  "jp": "こいつはとんだお笑い草だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0238",
+  "offset": 31657,
+  "ptr": [
+   20332
+  ],
+  "jp": "やっぱウチの村長はさすがだねえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0239",
+  "offset": 31689,
+  "ptr": [
+   20336
+  ],
+  "jp": "@MYGROUP@MYGROUPが一番\nみんなのためにがんばってくれるって\n見抜いてたんだねえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0240",
+  "offset": 31767,
+  "ptr": [
+   20340
+  ],
+  "jp": "せめて村長がどこでどうしてるか\nわかりゃいいんだけどな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0241",
+  "offset": 31826,
+  "ptr": [
+   20344
+  ],
+  "jp": "ビョルンさん、どこ行っちゃったんだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0242",
+  "offset": 31866,
+  "ptr": [
+   20348
+  ],
+  "jp": "あ！　村の恩人さんたちだ！\nいらっしゃい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0243",
+  "offset": 31907,
+  "ptr": [
+   20352
+  ],
+  "jp": "え、ビョルンさん？\nさっきまでいたんですけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0244",
+  "offset": 31956,
+  "ptr": [
+   20356
+  ],
+  "jp": "せっかく村の恩人さんたちが来てくれたのに\nどこ行っちゃったんだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0245",
+  "offset": 32023,
+  "ptr": [
+   20360
+  ],
+  "jp": "ビョルンさんの料理がなくなったら\nこの宿、つぶれるかも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0246",
+  "offset": 32082,
+  "ptr": [
+   20364
+  ],
+  "jp": "ええっ!?　ビョルンさん、\n皆さんのところに行っちゃったんですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0247",
+  "offset": 32145,
+  "ptr": [
+   20368
+  ],
+  "jp": "ど、どうするんだろう・・・\nこの宿、他に料理作れる人いないのに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0248",
+  "offset": 32212,
+  "ptr": [
+   20372
+  ],
+  "jp": "ああ、あなたたちですか！\nいらっしゃい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0249",
+  "offset": 32251,
+  "ptr": [
+   20376
+  ],
+  "jp": "朱キ斧って全滅したんでしょ？\nビョルンさん、帰って来ないのかなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0250",
+  "offset": 32316,
+  "ptr": [
+   20380
+  ],
+  "jp": "ビョルンさんは最初から朱キ斧を嫌ってたのに\n一味だなんてヒドい言いがかりですよね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0251",
+  "offset": 32397,
+  "ptr": [
+   20384
+  ],
+  "jp": "ビョルンさんも無事なんですね!?\n良かった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0252",
+  "offset": 32438,
+  "ptr": [
+   20388
+  ],
+  "jp": "ビョルンさんにはこのまま@MYGROUP@MYGROUPで\nがんばってほしいです！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0253",
+  "offset": 32503,
+  "ptr": [
+   20392
+  ],
+  "jp": "そんで、アイオニアなんか\nぶっ飛ばしちゃって下さい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0254",
+  "offset": 32554,
+  "ptr": [
+   20396
+  ],
+  "jp": "朱キ斧の連中、\n村長様にまで剣を向けるような\nごろつき共だったなんて！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0255",
+  "offset": 32622,
+  "ptr": [
+   20400
+  ],
+  "jp": "イヤだイヤだ。\nそんな連中にだまされていたなんて\n歳はとりたくないもんだよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0256",
+  "offset": 32696,
+  "ptr": [
+   20404
+  ],
+  "jp": "よかった。俺、朱キ斧に入ろうかなって\n考えてたんだ。\n村長のおかげでバカなことしなくてすんだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0257",
+  "offset": 32790,
+  "ptr": [
+   20408
+  ],
+  "jp": "待ちたまえ！　村には朱キ斧の奴等がいる！\nいま私が姿を見せると面倒なことになるぞっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0258",
+  "offset": 32873,
+  "ptr": [
+   20412
+  ],
+  "jp": "あっ、そうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0259",
+  "offset": 32887,
+  "ptr": [
+   20416
+  ],
+  "jp": "俺と村の外で待ってるしかねえだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0260",
+  "offset": 32921,
+  "ptr": [
+   20420
+  ],
+  "jp": "このおっさんとふたりっきりかと思うと\nゾッとするけどよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0261",
+  "offset": 32976,
+  "ptr": [
+   20424
+  ],
+  "jp": "いいではないか！\nたまには中年どうし語り合おう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0262",
+  "offset": 33023,
+  "ptr": [
+   20428
+  ],
+  "jp": "一緒にすんな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0263",
+  "offset": 33037,
+  "ptr": [
+   20432
+  ],
+  "jp": "そ、それじゃ、行って来るから・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0264",
+  "offset": 33071,
+  "ptr": [
+   20436
+  ],
+  "jp": "またこのおっさんとかよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0265",
+  "offset": 33099,
+  "ptr": [
+   20440
+  ],
+  "jp": "start event!!\nダミー42!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0266",
+  "offset": 33123,
+  "ptr": [
+   20444
+  ],
+  "jp": "start event!!\nダミー43!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0267",
+  "offset": 33147,
+  "ptr": [
+   20448
+  ],
+  "jp": "start event!!\nダミー44!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0268",
+  "offset": 33171,
+  "ptr": [
+   20452
+  ],
+  "jp": "start event!!\nダミー45!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0269",
+  "offset": 33195,
+  "ptr": [
+   20456
+  ],
+  "jp": "start event!!\nダミー46!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0270",
+  "offset": 33219,
+  "ptr": [
+   20460
+  ],
+  "jp": "start event!!\nダミー47!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0271",
+  "offset": 33243,
+  "ptr": [
+   20464
+  ],
+  "jp": "start event!!\nダミー48!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s18_0272",
+  "offset": 33267,
+  "ptr": [
+   20468
+  ],
+  "jp": "start event!!\nダミー49!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,2134 @@
+[
+ {
+  "id": "s27_0000",
+  "offset": 12620,
+  "ptr": [
+   11960
+  ],
+  "jp": "来たっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0001",
+  "offset": 12628,
+  "ptr": [
+   11964
+  ],
+  "jp": "止まれ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0002",
+  "offset": 12636,
+  "ptr": [
+   11968
+  ],
+  "jp": "なんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0003",
+  "offset": 12644,
+  "ptr": [
+   11972
+  ],
+  "jp": "責任者はどなたですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0004",
+  "offset": 12666,
+  "ptr": [
+   11976
+  ],
+  "jp": "この先はテルベの里です。\n里に何の御用か聞かせて下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0005",
+  "offset": 12721,
+  "ptr": [
+   11980
+  ],
+  "jp": "おいおい・・・\n女と子供じゃないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0006",
+  "offset": 12756,
+  "ptr": [
+   11984
+  ],
+  "jp": "おまえら、見かけで判断するな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0007",
+  "offset": 12786,
+  "ptr": [
+   11988
+  ],
+  "jp": "テルベの里にゃ\n女子供でもおっそろしく強いのがいるぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0008",
+  "offset": 12839,
+  "ptr": [
+   11992
+  ],
+  "jp": "あの英雄トルワドが出た里なんだからな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0009",
+  "offset": 12877,
+  "ptr": [
+   11996
+  ],
+  "jp": "は、はい！\n@21デューカス@20隊長！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0010",
+  "offset": 12910,
+  "ptr": [
+   12000
+  ],
+  "jp": "ちょっとはわかってるヤツも\nいるみたいだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0011",
+  "offset": 12953,
+  "ptr": [
+   12004
+  ],
+  "jp": "あなたが責任者ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0012",
+  "offset": 12975,
+  "ptr": [
+   12008
+  ],
+  "jp": "ああ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0013",
+  "offset": 12981,
+  "ptr": [
+   12012
+  ],
+  "jp": "アイオニア聖皇国軍第４枝団\n第１先遣隊長デューカスだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0014",
+  "offset": 13034,
+  "ptr": [
+   12016
+  ],
+  "jp": "あたしはテルベの里のミュラ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0015",
+  "offset": 13062,
+  "ptr": [
+   12020
+  ],
+  "jp": "向こうがジーノ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0016",
+  "offset": 13078,
+  "ptr": [
+   12024
+  ],
+  "jp": "ほう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0017",
+  "offset": 13088,
+  "ptr": [
+   12028
+  ],
+  "jp": "おまえ、蒼閃流だろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0018",
+  "offset": 13108,
+  "ptr": [
+   12032
+  ],
+  "jp": "・・・わかるんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0019",
+  "offset": 13130,
+  "ptr": [
+   12036
+  ],
+  "jp": "蒼閃流の剣士は身のこなしが独特だからな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0020",
+  "offset": 13170,
+  "ptr": [
+   12040
+  ],
+  "jp": "そ、蒼閃流・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0021",
+  "offset": 13188,
+  "ptr": [
+   12044
+  ],
+  "jp": "@23光葉騎士団@20の@21マキア@20様と同じ流派か!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0022",
+  "offset": 13234,
+  "ptr": [
+   12048
+  ],
+  "jp": "ほら見ろ、おまえら。\n見かけで判断するなって言っただろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0023",
+  "offset": 13289,
+  "ptr": [
+   12052
+  ],
+  "jp": "ここでケンカ売ってたら\n俺たち皆殺しにされてたかもしれねえぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0024",
+  "offset": 13350,
+  "ptr": [
+   12056
+  ],
+  "jp": "ぼくはまだ修行中の身です。\nそんな力はありません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0025",
+  "offset": 13399,
+  "ptr": [
+   12060
+  ],
+  "jp": "もし力があっても\n話も聞かずに人を斬ったりは\nしないつもりですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0026",
+  "offset": 13463,
+  "ptr": [
+   12064
+  ],
+  "jp": "おまえら人殺しと一緒にすんな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0027",
+  "offset": 13493,
+  "ptr": [
+   12068
+  ],
+  "jp": "なんだとっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0028",
+  "offset": 13505,
+  "ptr": [
+   12072
+  ],
+  "jp": "待て待て待て！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0029",
+  "offset": 13519,
+  "ptr": [
+   12076
+  ],
+  "jp": "・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0030",
+  "offset": 13525,
+  "ptr": [
+   12080
+  ],
+  "jp": "なあ、おい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0031",
+  "offset": 13537,
+  "ptr": [
+   12084
+  ],
+  "jp": "いきなり押しかけたのは悪かったが、\n俺たちゃまだなんにもしてねえだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0032",
+  "offset": 13606,
+  "ptr": [
+   12088
+  ],
+  "jp": "ハナっから親のカタキみてえに見るのは\nやめてくれねえか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0033",
+  "offset": 13661,
+  "ptr": [
+   12092
+  ],
+  "jp": "親のカタキなんだよ!!\n@PLYER@PLYERにとっちゃな!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0034",
+  "offset": 13708,
+  "ptr": [
+   12096
+  ],
+  "jp": "ジーノ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0035",
+  "offset": 13716,
+  "ptr": [
+   12100
+  ],
+  "jp": "言わせてくれよ姉貴!!\nこいつらがシグニイさんを！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0036",
+  "offset": 13763,
+  "ptr": [
+   12104
+  ],
+  "jp": "いや、待て。\nそいつは妙な話だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0037",
+  "offset": 13794,
+  "ptr": [
+   12108
+  ],
+  "jp": "もう20年か30年、ここいらじゃ\nゴタゴタは起きてねえはずだが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0038",
+  "offset": 13853,
+  "ptr": [
+   12112
+  ],
+  "jp": "３年前、ずっと西の方で\nけっこう大きな衝突があっただろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0039",
+  "offset": 13908,
+  "ptr": [
+   12116
+  ],
+  "jp": "ああ・・・なるほど、あそこでか・・・\nそいつは申しわけなかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0040",
+  "offset": 13971,
+  "ptr": [
+   12120
+  ],
+  "jp": "・・・と、言ってやりてえとこだがな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0041",
+  "offset": 14007,
+  "ptr": [
+   12124
+  ],
+  "jp": "なに!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0042",
+  "offset": 14013,
+  "ptr": [
+   12128
+  ],
+  "jp": "あん時はアイオニアの兵隊も\n何十人も死んでる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0043",
+  "offset": 14058,
+  "ptr": [
+   12132
+  ],
+  "jp": "おまえの親に殺られたヤツだって\nいるかもしれねえんだ。\nここはお互い様ってことにしねえか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0044",
+  "offset": 14146,
+  "ptr": [
+   12136
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0045",
+  "offset": 14160,
+  "ptr": [
+   12140
+  ],
+  "jp": "◆納得できません。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0046",
+  "offset": 14178,
+  "ptr": [
+   12144
+  ],
+  "jp": "◆わかっています。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0047",
+  "offset": 14196,
+  "ptr": [
+   12148
+  ],
+  "jp": "もとはと言えばアイオニアが\n仕掛けて来た争いでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0048",
+  "offset": 14249,
+  "ptr": [
+   12152
+  ],
+  "jp": "それをお互い様って言われてもな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0049",
+  "offset": 14281,
+  "ptr": [
+   12156
+  ],
+  "jp": "そっちが仕掛けられるようなことするのも\n悪いんじゃねえか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0050",
+  "offset": 14338,
+  "ptr": [
+   12160
+  ],
+  "jp": "また怪物が出るから協力して退治しようって\nお願いしてんのに、ヤダとか言うからよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0051",
+  "offset": 14417,
+  "ptr": [
+   12164
+  ],
+  "jp": "何もかも言うとおりにしろ、しないと殺す、\nって脅すことをアイオニアじゃ\nお願いって言うのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0052",
+  "offset": 14507,
+  "ptr": [
+   12168
+  ],
+  "jp": "言うヤツもいるかもしれねえな。\n俺は言わねえけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0053",
+  "offset": 14556,
+  "ptr": [
+   12172
+  ],
+  "jp": "母も言っていました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0054",
+  "offset": 14576,
+  "ptr": [
+   12176
+  ],
+  "jp": "剣士が剣を帯びて争いの場に行くのは、\nどんな大義名分があっても結局は\n殺し合いをしに行くということなんだって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0055",
+  "offset": 14684,
+  "ptr": [
+   12180
+  ],
+  "jp": "だから、斬って後悔する資格も\n斬られて恨む資格もないんだって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0056",
+  "offset": 14745,
+  "ptr": [
+   12184
+  ],
+  "jp": "そいつは立派な覚悟だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0057",
+  "offset": 14769,
+  "ptr": [
+   12188
+  ],
+  "jp": "俺もおまえさんの母親に会ってみたかったぜ。\nさぞかしいい女だったんだろうよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0058",
+  "offset": 14844,
+  "ptr": [
+   12192
+  ],
+  "jp": "こ、こいつ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0059",
+  "offset": 14856,
+  "ptr": [
+   12196
+  ],
+  "jp": "ああ、怒るな。\n誤解させたかもしれねえがよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0060",
+  "offset": 14899,
+  "ptr": [
+   12200
+  ],
+  "jp": "俺がいい女っつってんのは\n生きざまが気持ちいい女って意味だからな？\n妙な想像すんなよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0061",
+  "offset": 14983,
+  "ptr": [
+   12204
+  ],
+  "jp": "このオヤジが、ぬけぬけと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0062",
+  "offset": 15013,
+  "ptr": [
+   12208
+  ],
+  "jp": "隊長！　隊長！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0063",
+  "offset": 15027,
+  "ptr": [
+   12212
+  ],
+  "jp": "ああ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0064",
+  "offset": 15033,
+  "ptr": [
+   12216
+  ],
+  "jp": "話が本題から外れております！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0065",
+  "offset": 15061,
+  "ptr": [
+   12220
+  ],
+  "jp": "おお。\nそう言やそうだったな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0066",
+  "offset": 15090,
+  "ptr": [
+   12224
+  ],
+  "jp": "ちょっと話が遠回りしちまったが\n用件を簡単に言うぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0067",
+  "offset": 15141,
+  "ptr": [
+   12228
+  ],
+  "jp": "やっとかよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0068",
+  "offset": 15157,
+  "ptr": [
+   12232
+  ],
+  "jp": "アイオニアからおまえらの里に\n何回か書簡が行ってるはずだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0069",
+  "offset": 15214,
+  "ptr": [
+   12236
+  ],
+  "jp": "怪物に備えるため、テルベの里もアイオニア軍に\n全面的に協力してもらいたい・・・とかなんとか\n書いてあったと思うんだが、里からは返事がねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0070",
+  "offset": 15350,
+  "ptr": [
+   12240
+  ],
+  "jp": "で、直接返事を受け取りに来たわけだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0071",
+  "offset": 15386,
+  "ptr": [
+   12244
+  ],
+  "jp": "と言いつつ圧力をかけに来たと。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0072",
+  "offset": 15416,
+  "ptr": [
+   12248
+  ],
+  "jp": "そう思いたきゃ勝手に思え。\nとにかく、頭領に会わせてもらおうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0073",
+  "offset": 15479,
+  "ptr": [
+   12252
+  ],
+  "jp": "頭領なら留守だよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0074",
+  "offset": 15497,
+  "ptr": [
+   12256
+  ],
+  "jp": "なに？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0075",
+  "offset": 15503,
+  "ptr": [
+   12260
+  ],
+  "jp": "昨日、出かけたきりです。\n里にはいません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0076",
+  "offset": 15544,
+  "ptr": [
+   12264
+  ],
+  "jp": "どこへ行った？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0077",
+  "offset": 15558,
+  "ptr": [
+   12268
+  ],
+  "jp": "さあ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0078",
+  "offset": 15564,
+  "ptr": [
+   12272
+  ],
+  "jp": "ま、言うわけはねえか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0079",
+  "offset": 15586,
+  "ptr": [
+   12276
+  ],
+  "jp": "しかし・・・そうか、いねえのか。\nそれじゃしょうがねえな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0080",
+  "offset": 15643,
+  "ptr": [
+   12280
+  ],
+  "jp": "信じるのでありますか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0081",
+  "offset": 15665,
+  "ptr": [
+   12284
+  ],
+  "jp": "バーカ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0082",
+  "offset": 15673,
+  "ptr": [
+   12288
+  ],
+  "jp": "テルベの里の頭領ともあろう男が、\nこんなセコいウソつかせるために\n若いのを寄こすかよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0083",
+  "offset": 15757,
+  "ptr": [
+   12292
+  ],
+  "jp": "は、はあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0084",
+  "offset": 15771,
+  "ptr": [
+   12296
+  ],
+  "jp": "信じてもらえたのなら話は簡単です。\nそういうことですから、引き揚げてもらえませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0085",
+  "offset": 15854,
+  "ptr": [
+   12300
+  ],
+  "jp": "ほう。\nアイオニア軍に手ぶらで帰れと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0086",
+  "offset": 15891,
+  "ptr": [
+   12304
+  ],
+  "jp": "そうです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0087",
+  "offset": 15901,
+  "ptr": [
+   12308
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0088",
+  "offset": 15919,
+  "ptr": [
+   12312
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0089",
+  "offset": 15937,
+  "ptr": [
+   12316
+  ],
+  "jp": "・・・わかった。\nまあいいだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0090",
+  "offset": 15968,
+  "ptr": [
+   12320
+  ],
+  "jp": "えっ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0091",
+  "offset": 15978,
+  "ptr": [
+   12324
+  ],
+  "jp": "デューカス隊長!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0092",
+  "offset": 15994,
+  "ptr": [
+   12328
+  ],
+  "jp": "おまえら！\n引き揚げるぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0093",
+  "offset": 16019,
+  "ptr": [
+   12332
+  ],
+  "jp": "隊長！\nよろしいのですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0094",
+  "offset": 16044,
+  "ptr": [
+   12336
+  ],
+  "jp": "いいんじゃねえか？\n頭領がいねえんだからよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0095",
+  "offset": 16087,
+  "ptr": [
+   12340
+  ],
+  "jp": "ならばテルベの里まで進駐して\n頭領の帰りを待つべきでは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0096",
+  "offset": 16146,
+  "ptr": [
+   12344
+  ],
+  "jp": "あん？　じゃあおまえ、\nあいつらを突破するってのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0097",
+  "offset": 16197,
+  "ptr": [
+   12348
+  ],
+  "jp": "蒼閃流のボウズもそうだが、\nそっちの魔術師のねえちゃんも手強いぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0098",
+  "offset": 16262,
+  "ptr": [
+   12352
+  ],
+  "jp": "それによ、勝ったところで\n頭領を待たなきゃいけねえのは一緒だろ。\n俺はそんなムダなケンカ、願い下げだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0099",
+  "offset": 16364,
+  "ptr": [
+   12356
+  ],
+  "jp": "わかったら撤収だ！　撤収！\nとっとと帰るぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0100",
+  "offset": 16407,
+  "ptr": [
+   12360
+  ],
+  "jp": "はっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0101",
+  "offset": 16413,
+  "ptr": [
+   12364
+  ],
+  "jp": "邪魔したな。\n今度会う時はもうちっと和やかに頼むぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0102",
+  "offset": 16464,
+  "ptr": [
+   12368
+  ],
+  "jp": "はあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0103",
+  "offset": 16474,
+  "ptr": [
+   12372
+  ],
+  "jp": "今度なんかねーよ！\n二度と来んな!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0104",
+  "offset": 16507,
+  "ptr": [
+   12376
+  ],
+  "jp": "やったな！　追い返したぜ！\nあいつらビビってたじゃねーか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0105",
+  "offset": 16564,
+  "ptr": [
+   12380
+  ],
+  "jp": "はあ～～～、緊張した・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0106",
+  "offset": 16590,
+  "ptr": [
+   12384
+  ],
+  "jp": "まったくな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0107",
+  "offset": 16606,
+  "ptr": [
+   12388
+  ],
+  "jp": "えっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0108",
+  "offset": 16612,
+  "ptr": [
+   12392
+  ],
+  "jp": "あのデューカスって人、相当なウデだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0109",
+  "offset": 16650,
+  "ptr": [
+   12396
+  ],
+  "jp": "槍が相手だと剣は分が悪いし、\nあの人とやりあうことになってたら\n勝てたかどうか自信ないな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0110",
+  "offset": 16738,
+  "ptr": [
+   12400
+  ],
+  "jp": "そーだったのか・・・？\nあのオヤジが？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0111",
+  "offset": 16775,
+  "ptr": [
+   12404
+  ],
+  "jp": "もういいだろ。\nなんとかなったんだし、早く帰ろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0112",
+  "offset": 16824,
+  "ptr": [
+   12408
+  ],
+  "jp": "疲れた。眠い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0113",
+  "offset": 16838,
+  "ptr": [
+   12412
+  ],
+  "jp": "姉貴はそればっかりだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0114",
+  "offset": 16862,
+  "ptr": [
+   12416
+  ],
+  "jp": "うるさい黙れバカ弟。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0115",
+  "offset": 16882,
+  "ptr": [
+   12420
+  ],
+  "jp": "むっ!?\nなんだ貴様ら!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0116",
+  "offset": 16903,
+  "ptr": [
+   12424
+  ],
+  "jp": "名乗る必要があるか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0117",
+  "offset": 16923,
+  "ptr": [
+   12428
+  ],
+  "jp": "湖の砦の剣士・・・\n英雄トルワドだぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0118",
+  "offset": 16960,
+  "ptr": [
+   12432
+  ],
+  "jp": "な、なんでこんな手前で待ち構えてるんだ!?\n湖の砦を奇襲するんじゃなかったのか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0119",
+  "offset": 17037,
+  "ptr": [
+   12436
+  ],
+  "jp": "おまえさんら、ゾロゾロ連れ立って何の用じゃ？\nもうテラスファルマは出やせんぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0120",
+  "offset": 17114,
+  "ptr": [
+   12440
+  ],
+  "jp": "湖の砦とテルベの里は\nアイオニアに敵対する姿勢を示した！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0121",
+  "offset": 17169,
+  "ptr": [
+   12444
+  ],
+  "jp": "ゆえに制圧せよとの命が下ったのだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0122",
+  "offset": 17203,
+  "ptr": [
+   12448
+  ],
+  "jp": "アイオニアに敵対する姿勢、ねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0123",
+  "offset": 17235,
+  "ptr": [
+   12452
+  ],
+  "jp": "ぜんぜん身におぼえがないんだけど、\n何のことだか教えてもらえるかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0124",
+  "offset": 17302,
+  "ptr": [
+   12456
+  ],
+  "jp": "それは我等の関知するところではない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0125",
+  "offset": 17338,
+  "ptr": [
+   12460
+  ],
+  "jp": "総帥閣下じきじきの命、\n鋼の枝の威信にかけて遂行するのみ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0126",
+  "offset": 17395,
+  "ptr": [
+   12464
+  ],
+  "jp": "・・・そうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0127",
+  "offset": 17409,
+  "ptr": [
+   12468
+  ],
+  "jp": "俺の剣はテラスファルマを斬る剣と\n思い定めていたが\nそちらがその気なら仕方ない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0128",
+  "offset": 17487,
+  "ptr": [
+   12472
+  ],
+  "jp": "相手になろう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0129",
+  "offset": 17501,
+  "ptr": [
+   12476
+  ],
+  "jp": "う・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0130",
+  "offset": 17509,
+  "ptr": [
+   12480
+  ],
+  "jp": "テラスファルマに比べりゃ\nモノ足りんがのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0131",
+  "offset": 17552,
+  "ptr": [
+   12484
+  ],
+  "jp": "ま、英雄と呼ばれた男に挑もうって言うんだから\nそれなりの自信と覚悟はあるんだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0132",
+  "offset": 17633,
+  "ptr": [
+   12488
+  ],
+  "jp": "お、おい・・・！\nホントに英雄トルワドとやるのか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0133",
+  "offset": 17682,
+  "ptr": [
+   12492
+  ],
+  "jp": "ええい、ひるむなっ!!\n鋼の枝の武勇を示せ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0134",
+  "offset": 17723,
+  "ptr": [
+   12496
+  ],
+  "jp": "突撃ーーーっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0135",
+  "offset": 17737,
+  "ptr": [
+   12500
+  ],
+  "jp": "ひ、ひいい・・・\nなんて強さだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0136",
+  "offset": 17768,
+  "ptr": [
+   12504
+  ],
+  "jp": "まだ・・・やる気か？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0137",
+  "offset": 17788,
+  "ptr": [
+   12508
+  ],
+  "jp": "お、おのれ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0138",
+  "offset": 17800,
+  "ptr": [
+   12512
+  ],
+  "jp": "兵力はこちらが圧倒的に上なのだ！\n包囲して押しつぶせっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0139",
+  "offset": 17855,
+  "ptr": [
+   12516
+  ],
+  "jp": "た、隊長殿ーーーっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0140",
+  "offset": 17875,
+  "ptr": [
+   12520
+  ],
+  "jp": "どうした！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0141",
+  "offset": 17885,
+  "ptr": [
+   12524
+  ],
+  "jp": "は、はい、シュラートから自警団が出撃！\n我が隊を追跡しております！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0142",
+  "offset": 17950,
+  "ptr": [
+   12528
+  ],
+  "jp": "な、何だと!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0143",
+  "offset": 17962,
+  "ptr": [
+   12532
+  ],
+  "jp": "バカな！\n奴等が動くにはあと半日はかかるはずだ！\n我々の作戦が漏れているとでも言うのかっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0144",
+  "offset": 18050,
+  "ptr": [
+   12536
+  ],
+  "jp": "そ、それはわかりませんが・・・\nこのままでは挟み撃ちにあいます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0145",
+  "offset": 18113,
+  "ptr": [
+   12540
+  ],
+  "jp": "ぬ、ぬうう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0146",
+  "offset": 18129,
+  "ptr": [
+   12544
+  ],
+  "jp": "ええい、撤収だ！\n南方に迂回し\nシュラート自警団を牽制しつつ撤収っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0147",
+  "offset": 18195,
+  "ptr": [
+   12548
+  ],
+  "jp": "はっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0148",
+  "offset": 18201,
+  "ptr": [
+   12552
+  ],
+  "jp": "・・・行ったか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0149",
+  "offset": 18217,
+  "ptr": [
+   12556
+  ],
+  "jp": "シュラートは予定どおりに動いてくれたね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0150",
+  "offset": 18257,
+  "ptr": [
+   12560
+  ],
+  "jp": "が、あの少年が警告してくれなんだら\n危なかったのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0151",
+  "offset": 18308,
+  "ptr": [
+   12564
+  ],
+  "jp": "ああ・・・\n@PLYER@PLYERが言ったとおりになった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0152",
+  "offset": 18355,
+  "ptr": [
+   12568
+  ],
+  "jp": "アイオニアは・・・いや、森羅宮は・・・\n本当にこんなことをするのか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0153",
+  "offset": 18422,
+  "ptr": [
+   12572
+  ],
+  "jp": "時代樹の苗木を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0154",
+  "offset": 18446,
+  "ptr": [
+   12576
+  ],
+  "jp": "start event!!\nダミー130!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0155",
+  "offset": 18471,
+  "ptr": [
+   12580
+  ],
+  "jp": "start event!!\nダミー131!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0156",
+  "offset": 18496,
+  "ptr": [
+   12584
+  ],
+  "jp": "start event!!\nダミー132!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0157",
+  "offset": 18521,
+  "ptr": [
+   12588
+  ],
+  "jp": "start event!!\nダミー133!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0158",
+  "offset": 18546,
+  "ptr": [
+   12592
+  ],
+  "jp": "start event!!\nダミー134!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0159",
+  "offset": 18571,
+  "ptr": [
+   12596
+  ],
+  "jp": "start event!!\nダミー135!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0160",
+  "offset": 18596,
+  "ptr": [
+   12600
+  ],
+  "jp": "start event!!\nダミー136!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0161",
+  "offset": 18621,
+  "ptr": [
+   12604
+  ],
+  "jp": "start event!!\nダミー137!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0162",
+  "offset": 18646,
+  "ptr": [
+   12608
+  ],
+  "jp": "start event!!\nダミー138!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s27_0163",
+  "offset": 18671,
+  "ptr": [
+   12612
+  ],
+  "jp": "start event!!\nダミー139!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

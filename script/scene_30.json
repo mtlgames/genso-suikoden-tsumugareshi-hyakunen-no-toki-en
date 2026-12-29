@@ -1,0 +1,3460 @@
+[
+ {
+  "id": "s30_0000",
+  "offset": 22672,
+  "ptr": [
+   21604
+  ],
+  "jp": "止まって！　何か来る！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0001",
+  "offset": 22694,
+  "ptr": [
+   21608
+  ],
+  "jp": "えっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0002",
+  "offset": 22700,
+  "ptr": [
+   21612
+  ],
+  "jp": "むっ？\nなんだ、おまえたちは？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0003",
+  "offset": 22729,
+  "ptr": [
+   21616
+  ],
+  "jp": "右手に赤い手袋!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0004",
+  "offset": 22745,
+  "ptr": [
+   21620
+  ],
+  "jp": "朱キ斧かっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0005",
+  "offset": 22757,
+  "ptr": [
+   21624
+  ],
+  "jp": "貴様！　その鎧っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0006",
+  "offset": 22775,
+  "ptr": [
+   21628
+  ],
+  "jp": "アイオニア兵がまだこんなところに！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0007",
+  "offset": 22809,
+  "ptr": [
+   21632
+  ],
+  "jp": "今までどうやって我等の手を逃れたか知らんが\n運がなかったな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0008",
+  "offset": 22868,
+  "ptr": [
+   21636
+  ],
+  "jp": "ここで始末してくれる!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0009",
+  "offset": 22890,
+  "ptr": [
+   21640
+  ],
+  "jp": "待って下さい！\nわたしたちは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0010",
+  "offset": 22923,
+  "ptr": [
+   21644
+  ],
+  "jp": "アイオニア人の声を聞く耳など持たん!!\n持つのは貴様らの頭上に振り下ろす斧のみっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0011",
+  "offset": 23002,
+  "ptr": [
+   21648
+  ],
+  "jp": "くっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0012",
+  "offset": 23008,
+  "ptr": [
+   21652
+  ],
+  "jp": "ちっ・・・問答無用で殺し合いかよ。\n奴等ケダモノ以下か。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0013",
+  "offset": 23063,
+  "ptr": [
+   21656
+  ],
+  "jp": "オヤジのせいじゃないのか？\n連中、そのヨロイ見て目の色変えたぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0014",
+  "offset": 23126,
+  "ptr": [
+   21660
+  ],
+  "jp": "しょうがねえだろ。\n俺に裸で歩けってのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0015",
+  "offset": 23167,
+  "ptr": [
+   21664
+  ],
+  "jp": "いや、そのままでいい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0016",
+  "offset": 23189,
+  "ptr": [
+   21668
+  ],
+  "jp": "でも・・・あの人たち、\nこんな森の中でなにをしてたんでしょうか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0017",
+  "offset": 23252,
+  "ptr": [
+   21672
+  ],
+  "jp": "確かに妙だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0018",
+  "offset": 23266,
+  "ptr": [
+   21676
+  ],
+  "jp": "俺を見て驚いたってことは、\n残党狩りってわけでもねえだろうし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0019",
+  "offset": 23327,
+  "ptr": [
+   21680
+  ],
+  "jp": "なにか捜してたのかな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0020",
+  "offset": 23353,
+  "ptr": [
+   21684
+  ],
+  "jp": "オロスク村は西だろ？\nこっちに行っても意味ない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0021",
+  "offset": 23400,
+  "ptr": [
+   21688
+  ],
+  "jp": "あれ？\nなんか上の方から気配が・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0022",
+  "offset": 23435,
+  "ptr": [
+   21692
+  ],
+  "jp": "うわ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0023",
+  "offset": 23441,
+  "ptr": [
+   21696
+  ],
+  "jp": "な、なんだあ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0024",
+  "offset": 23455,
+  "ptr": [
+   21700
+  ],
+  "jp": "あっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0025",
+  "offset": 23461,
+  "ptr": [
+   21704
+  ],
+  "jp": "えっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0026",
+  "offset": 23467,
+  "ptr": [
+   21708
+  ],
+  "jp": "@PLYER@PLYER！\nフェザートライブですよっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0027",
+  "offset": 23508,
+  "ptr": [
+   21712
+  ],
+  "jp": "例の口笛を！\n早くっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0028",
+  "offset": 23529,
+  "ptr": [
+   21716
+  ],
+  "jp": "あ、そ、そうか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0029",
+  "offset": 23545,
+  "ptr": [
+   21720
+  ],
+  "jp": "つっても、もう聞こえねえだろうな。\n気配もしねえくらい遠くに行っちまった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0030",
+  "offset": 23618,
+  "ptr": [
+   21724
+  ],
+  "jp": "・・・だね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0031",
+  "offset": 23630,
+  "ptr": [
+   21728
+  ],
+  "jp": "ああ・・・せっかくフェザートライブの方と\nまたお近づきになれる機会だったのに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0032",
+  "offset": 23711,
+  "ptr": [
+   21732
+  ],
+  "jp": "ごめん・・・いきなりだったから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0033",
+  "offset": 23743,
+  "ptr": [
+   21736
+  ],
+  "jp": "けど、すごかったな。\nああやって手首の羽根ひろげて飛ぶんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0034",
+  "offset": 23802,
+  "ptr": [
+   21740
+  ],
+  "jp": "フェザートライブはもともと\n森に住む種族ですからね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0035",
+  "offset": 23853,
+  "ptr": [
+   21744
+  ],
+  "jp": "高い枝から飛び降りる時に羽根を使うそうですよ。\n鳥みたいに羽ばたいて飛び上がることは\nできないらしいんですけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0036",
+  "offset": 23963,
+  "ptr": [
+   21748
+  ],
+  "jp": "詳しいね、イリア。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0037",
+  "offset": 23981,
+  "ptr": [
+   21752
+  ],
+  "jp": "だって可愛いんですもの@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0038",
+  "offset": 24006,
+  "ptr": [
+   21756
+  ],
+  "jp": "はあ・・・\nお近づきになりたかったです・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0039",
+  "offset": 24049,
+  "ptr": [
+   21760
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0040",
+  "offset": 24067,
+  "ptr": [
+   21764
+  ],
+  "jp": "ま、この森に住んでんならまた会うこともあるだろ。\n今はオロスク村に急ごうぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0041",
+  "offset": 24142,
+  "ptr": [
+   21768
+  ],
+  "jp": "そうだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0042",
+  "offset": 24152,
+  "ptr": [
+   21772
+  ],
+  "jp": "あ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0043",
+  "offset": 24156,
+  "ptr": [
+   21776
+  ],
+  "jp": "@PLYER@PLYER！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0044",
+  "offset": 24170,
+  "ptr": [
+   21780
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0045",
+  "offset": 24184,
+  "ptr": [
+   21784
+  ],
+  "jp": "◆え、なに？",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0046",
+  "offset": 24196,
+  "ptr": [
+   21788
+  ],
+  "jp": "◆わかってる！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0047",
+  "offset": 24210,
+  "ptr": [
+   21792
+  ],
+  "jp": "え、なに、じゃないでしょう!?\n早く!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0048",
+  "offset": 24245,
+  "ptr": [
+   21796
+  ],
+  "jp": "え？　え？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0049",
+  "offset": 24255,
+  "ptr": [
+   21800
+  ],
+  "jp": "あ、そうか。\n口笛か！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0050",
+  "offset": 24276,
+  "ptr": [
+   21804
+  ],
+  "jp": "ミュラはおぼえてたんですね！\nありがとう@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0051",
+  "offset": 24318,
+  "ptr": [
+   21808
+  ],
+  "jp": "まあね。\nでもホントに効くかどうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0052",
+  "offset": 24357,
+  "ptr": [
+   21812
+  ],
+  "jp": "さて、ホントに効くかどうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0053",
+  "offset": 24389,
+  "ptr": [
+   21816
+  ],
+  "jp": "あ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0054",
+  "offset": 24397,
+  "ptr": [
+   21820
+  ],
+  "jp": "効いたらしいな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0055",
+  "offset": 24413,
+  "ptr": [
+   21824
+  ],
+  "jp": "まあ・・・@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0056",
+  "offset": 24426,
+  "ptr": [
+   21828
+  ],
+  "jp": "いまの・・・人間さんたち？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0057",
+  "offset": 24452,
+  "ptr": [
+   21832
+  ],
+  "jp": "ええ、そうですよ@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0058",
+  "offset": 24471,
+  "ptr": [
+   21836
+  ],
+  "jp": "じゃあ、@21メアメイ@20とお友達だよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0059",
+  "offset": 24509,
+  "ptr": [
+   21840
+  ],
+  "jp": "おお！\nすごい効き目だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0060",
+  "offset": 24532,
+  "ptr": [
+   21844
+  ],
+  "jp": "マジか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0061",
+  "offset": 24544,
+  "ptr": [
+   21848
+  ],
+  "jp": "メアメイさんとおっしゃるんですね？\nお名前まで可愛らしい@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0062",
+  "offset": 24602,
+  "ptr": [
+   21852
+  ],
+  "jp": "わたしはイリア。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0063",
+  "offset": 24618,
+  "ptr": [
+   21856
+  ],
+  "jp": "こっちが@PLYER@PLYERとミュラ、\nそれにデューカスさんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0064",
+  "offset": 24675,
+  "ptr": [
+   21860
+  ],
+  "jp": "うん、よろしくー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0065",
+  "offset": 24693,
+  "ptr": [
+   21864
+  ],
+  "jp": "こちらこそ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0066",
+  "offset": 24705,
+  "ptr": [
+   21868
+  ],
+  "jp": "いや、よろしくはいいんだけどよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0067",
+  "offset": 24737,
+  "ptr": [
+   21872
+  ],
+  "jp": "ここでフェザートライブ捕まえて\nどうするつもりなんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0068",
+  "offset": 24790,
+  "ptr": [
+   21876
+  ],
+  "jp": "まあ、デューカスさん！\n捕まえたなんてヒドいこと言わないで下さい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0069",
+  "offset": 24855,
+  "ptr": [
+   21880
+  ],
+  "jp": "メアメイさんとはお友達になったんですよ？\nねえ@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0070",
+  "offset": 24903,
+  "ptr": [
+   21884
+  ],
+  "jp": "ねー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0071",
+  "offset": 24909,
+  "ptr": [
+   21888
+  ],
+  "jp": "メアメイ、また人間さんのお友達ができて\nうれしいのー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0072",
+  "offset": 24962,
+  "ptr": [
+   21892
+  ],
+  "jp": "また？\n他にも人間の友達がいるのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0073",
+  "offset": 24997,
+  "ptr": [
+   21896
+  ],
+  "jp": "うん♪\nメアメイのおうちにいるよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0074",
+  "offset": 25032,
+  "ptr": [
+   21900
+  ],
+  "jp": "おい、もしかしてそいつは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0075",
+  "offset": 25058,
+  "ptr": [
+   21904
+  ],
+  "jp": "オロスク村の・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0076",
+  "offset": 25076,
+  "ptr": [
+   21908
+  ],
+  "jp": "うん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0077",
+  "offset": 25082,
+  "ptr": [
+   21912
+  ],
+  "jp": "ねえ、メアメイ。\nその友達に会わせてくれないかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0078",
+  "offset": 25131,
+  "ptr": [
+   21916
+  ],
+  "jp": "いいよー♪\n会わせてあげるよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0079",
+  "offset": 25162,
+  "ptr": [
+   21920
+  ],
+  "jp": "こっちだよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0080",
+  "offset": 25176,
+  "ptr": [
+   21924
+  ],
+  "jp": "あ、メアメイさん！\n待って下さい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0081",
+  "offset": 25209,
+  "ptr": [
+   21928
+  ],
+  "jp": "追いかけよう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0082",
+  "offset": 25223,
+  "ptr": [
+   21932
+  ],
+  "jp": "メアメイのおうち、こっちだよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0083",
+  "offset": 25255,
+  "ptr": [
+   21936
+  ],
+  "jp": "こっち、って・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0084",
+  "offset": 25273,
+  "ptr": [
+   21940
+  ],
+  "jp": "道なんかねえぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0085",
+  "offset": 25289,
+  "ptr": [
+   21944
+  ],
+  "jp": "ちょっと待つのー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0086",
+  "offset": 25307,
+  "ptr": [
+   21948
+  ],
+  "jp": "ほらー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0087",
+  "offset": 25315,
+  "ptr": [
+   21952
+  ],
+  "jp": "まあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0088",
+  "offset": 25325,
+  "ptr": [
+   21956
+  ],
+  "jp": "すごい・・・\n全然わからなかった・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0089",
+  "offset": 25362,
+  "ptr": [
+   21960
+  ],
+  "jp": "どうぞー♪\nいらっしゃーい♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0090",
+  "offset": 25389,
+  "ptr": [
+   21964
+  ],
+  "jp": "メアメイさんが行ったのは\nそっちじゃありませんよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0091",
+  "offset": 25438,
+  "ptr": [
+   21968
+  ],
+  "jp": "ここがメアメイのおうちだよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0092",
+  "offset": 25468,
+  "ptr": [
+   21972
+  ],
+  "jp": "まあ・・・すてきなおうちですね@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0093",
+  "offset": 25501,
+  "ptr": [
+   21976
+  ],
+  "jp": "そうか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0094",
+  "offset": 25509,
+  "ptr": [
+   21980
+  ],
+  "jp": "そうです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0095",
+  "offset": 25519,
+  "ptr": [
+   21984
+  ],
+  "jp": "@21ノデリ@20ー♪　ノデリー♪\nおともだち連れて来たよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0096",
+  "offset": 25574,
+  "ptr": [
+   21988
+  ],
+  "jp": "ノデリ？　名前か？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0097",
+  "offset": 25592,
+  "ptr": [
+   21992
+  ],
+  "jp": "ねーねー♪\nノデリー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0098",
+  "offset": 25613,
+  "ptr": [
+   21996
+  ],
+  "jp": "ええ？　なんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0099",
+  "offset": 25629,
+  "ptr": [
+   22000
+  ],
+  "jp": "あ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0100",
+  "offset": 25633,
+  "ptr": [
+   22004
+  ],
+  "jp": "・・・誰？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0101",
+  "offset": 25643,
+  "ptr": [
+   22008
+  ],
+  "jp": "そっか。\nあんたたち朱キ斧を追って来たのか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0102",
+  "offset": 25686,
+  "ptr": [
+   22012
+  ],
+  "jp": "ノデリさんはどうしてここに？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0103",
+  "offset": 25714,
+  "ptr": [
+   22016
+  ],
+  "jp": "どうやってメアメイさんと\n仲良くなったんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0104",
+  "offset": 25761,
+  "ptr": [
+   22020
+  ],
+  "jp": "いや、それは関係ねえだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0105",
+  "offset": 25787,
+  "ptr": [
+   22024
+  ],
+  "jp": "あー、うん、でも・・・\nまあいいか。そこから話すよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0106",
+  "offset": 25838,
+  "ptr": [
+   22028
+  ],
+  "jp": "何がまあいいか、なのか\n全然わからないけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0107",
+  "offset": 25881,
+  "ptr": [
+   22032
+  ],
+  "jp": "俺、鍛冶屋やってるんだけど\nウチは村の外れで、この森の近くなんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0108",
+  "offset": 25946,
+  "ptr": [
+   22036
+  ],
+  "jp": "そこで仕事してたら・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0109",
+  "offset": 25970,
+  "ptr": [
+   22040
+  ],
+  "jp": "カーン、カーンって音がすごく良かったよー♪\nだから遊びに行ったんだよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0110",
+  "offset": 26041,
+  "ptr": [
+   22044
+  ],
+  "jp": "なるほど・・・\nフェザートライブは音楽に敏感ですから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0111",
+  "offset": 26094,
+  "ptr": [
+   22048
+  ],
+  "jp": "きっとノデリさんの鎚の音に\n音楽性を感じたんですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0112",
+  "offset": 26145,
+  "ptr": [
+   22052
+  ],
+  "jp": "まあ、そんな感じで仲良くなったんだけど・・・\nこないだ、朱キ斧の連中が村に来てさ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0113",
+  "offset": 26226,
+  "ptr": [
+   22056
+  ],
+  "jp": "アイオニアを倒すために力を貸せって\nあんまりうるさいから村を出たんだ。\nけど、他に行くとこないから・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0114",
+  "offset": 26328,
+  "ptr": [
+   22060
+  ],
+  "jp": "メアメイのおうちに来たんだよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0115",
+  "offset": 26360,
+  "ptr": [
+   22064
+  ],
+  "jp": "おお、話が戻って来た。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0116",
+  "offset": 26382,
+  "ptr": [
+   22068
+  ],
+  "jp": "ああ、ええと、俺からもあんたたちに\n聞きたいことがあるんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0117",
+  "offset": 26441,
+  "ptr": [
+   22072
+  ],
+  "jp": "朱キ斧が100年目の怪物を操ってるとか、\nそれでシュラートをぶっ壊したとかって\nウワサは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0118",
+  "offset": 26530,
+  "ptr": [
+   22076
+  ],
+  "jp": "本当です。\nぼくたちはその場にいました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0119",
+  "offset": 26569,
+  "ptr": [
+   22080
+  ],
+  "jp": "やっぱりな・・・\nそうじゃないかと思った。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0120",
+  "offset": 26610,
+  "ptr": [
+   22084
+  ],
+  "jp": "朱キ斧から逃げたのは、それが理由でもあるんだ。\nそんな奴等に協力なんかできないよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0121",
+  "offset": 26695,
+  "ptr": [
+   22088
+  ],
+  "jp": "おまえ、他にも何か知ってるな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0122",
+  "offset": 26725,
+  "ptr": [
+   22092
+  ],
+  "jp": "え？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0123",
+  "offset": 26729,
+  "ptr": [
+   22096
+  ],
+  "jp": "村の連中は、朱キ斧が怪物を使うってウワサを\nまるで信じてなかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0124",
+  "offset": 26794,
+  "ptr": [
+   22100
+  ],
+  "jp": "でも、あんたには信じる理由があった。\nそうだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0125",
+  "offset": 26843,
+  "ptr": [
+   22104
+  ],
+  "jp": "ああ、まあ、うん。\n信じる理由ってほどでもないけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0126",
+  "offset": 26898,
+  "ptr": [
+   22108
+  ],
+  "jp": "村の北東に@22オロスク山@20って山があってさ。\n朱キ斧の連中がそこに大きな荷物を\nいっぱい運び込んでるのを見たんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0127",
+  "offset": 27010,
+  "ptr": [
+   22112
+  ],
+  "jp": "あの山にはけっこう大きな洞窟があるから\nそこへ持って行ったんだと思う。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0128",
+  "offset": 27079,
+  "ptr": [
+   22116
+  ],
+  "jp": "・・・怪しいですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0129",
+  "offset": 27099,
+  "ptr": [
+   22120
+  ],
+  "jp": "わざわざそんな不便なところに持って行くのは\n見られると困るものだから、だろうね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0130",
+  "offset": 27178,
+  "ptr": [
+   22124
+  ],
+  "jp": "100年目の怪物とかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0131",
+  "offset": 27199,
+  "ptr": [
+   22128
+  ],
+  "jp": "そう言えば奴等、\n変な箱からテラスファルマ出してただろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0132",
+  "offset": 27254,
+  "ptr": [
+   22132
+  ],
+  "jp": "この人が見た大きな荷物の中に\nあの箱も入ってるかもしれない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0133",
+  "offset": 27313,
+  "ptr": [
+   22136
+  ],
+  "jp": "そうなのか・・・\nやっぱり、逃げて良かった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0134",
+  "offset": 27356,
+  "ptr": [
+   22140
+  ],
+  "jp": "ああ、そうだ。\nあと、これは俺のカンだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0135",
+  "offset": 27403,
+  "ptr": [
+   22144
+  ],
+  "jp": "村長とか、他に行方がわからない人も\nあの洞窟に連れて行かれたんじゃないかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0136",
+  "offset": 27478,
+  "ptr": [
+   22148
+  ],
+  "jp": "どうしてそう思うんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0137",
+  "offset": 27504,
+  "ptr": [
+   22152
+  ],
+  "jp": "ああ、うん、いや、\nなんとなくそんな気がするだけなんだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0138",
+  "offset": 27567,
+  "ptr": [
+   22156
+  ],
+  "jp": "どのみち、行ってみるしかなさそうだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0139",
+  "offset": 27605,
+  "ptr": [
+   22160
+  ],
+  "jp": "ああ、それなら・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0140",
+  "offset": 27625,
+  "ptr": [
+   22164
+  ],
+  "jp": "あんたたち、テルベの里の近くに\n砦を構えてるって言ったよな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0141",
+  "offset": 27684,
+  "ptr": [
+   22168
+  ],
+  "jp": "俺もそこに置いてくれないか。\nもちろん、鍛冶屋として働くから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0142",
+  "offset": 27745,
+  "ptr": [
+   22172
+  ],
+  "jp": "◆歓迎します。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0143",
+  "offset": 27759,
+  "ptr": [
+   22176
+  ],
+  "jp": "◆いいんですか？",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0144",
+  "offset": 27775,
+  "ptr": [
+   22180
+  ],
+  "jp": "ああ、うん。\nありがとう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0145",
+  "offset": 27800,
+  "ptr": [
+   22184
+  ],
+  "jp": "でも、メアメイさんはどうするんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0146",
+  "offset": 27838,
+  "ptr": [
+   22188
+  ],
+  "jp": "ノデリー、行っちゃうのー？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0147",
+  "offset": 27864,
+  "ptr": [
+   22192
+  ],
+  "jp": "ああ、でも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0148",
+  "offset": 27880,
+  "ptr": [
+   22196
+  ],
+  "jp": "ずっとここにいて、もし朱キ斧に見つかったら\nメアメイにも迷惑がかかるだろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0149",
+  "offset": 27953,
+  "ptr": [
+   22200
+  ],
+  "jp": "それに、いま俺が村のためにできることは\nたぶんあんたたちに協力することだけだと思うんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0150",
+  "offset": 28040,
+  "ptr": [
+   22204
+  ],
+  "jp": "ノデリー・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0151",
+  "offset": 28054,
+  "ptr": [
+   22208
+  ],
+  "jp": "ああ、うん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0152",
+  "offset": 28070,
+  "ptr": [
+   22212
+  ],
+  "jp": "いま俺が村のためにできることは、\nたぶんあんたたちに協力することだけだと思うんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0153",
+  "offset": 28151,
+  "ptr": [
+   22216
+  ],
+  "jp": "それに・・・\nずっとここにいて、もし朱キ斧に見つかったら\nメアメイにも迷惑がかかるだろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0154",
+  "offset": 28237,
+  "ptr": [
+   22220
+  ],
+  "jp": "じゃあ、メアメイも仲間のところに行って来るよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0155",
+  "offset": 28285,
+  "ptr": [
+   22224
+  ],
+  "jp": "仲間？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0156",
+  "offset": 28291,
+  "ptr": [
+   22228
+  ],
+  "jp": "うんー♪\nずーっと西の方の森にいるよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0157",
+  "offset": 28330,
+  "ptr": [
+   22232
+  ],
+  "jp": "久しぶりにいっぱい遊んで来るよー♪\nじゃあねー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0158",
+  "offset": 28377,
+  "ptr": [
+   22236
+  ],
+  "jp": "あ、メアメイ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0159",
+  "offset": 28395,
+  "ptr": [
+   22240
+  ],
+  "jp": "気を遣わせちまったな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0160",
+  "offset": 28417,
+  "ptr": [
+   22244
+  ],
+  "jp": "ああ、そうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0161",
+  "offset": 28435,
+  "ptr": [
+   22248
+  ],
+  "jp": "メアメイを置き去りにした、って\n俺が思わなくてもすむように・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0162",
+  "offset": 28498,
+  "ptr": [
+   22252
+  ],
+  "jp": "メアメイさん・・・\nなんてけなげな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0163",
+  "offset": 28537,
+  "ptr": [
+   22256
+  ],
+  "jp": "じゃあ、俺もあんたたちの砦に行くよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0164",
+  "offset": 28573,
+  "ptr": [
+   22260
+  ],
+  "jp": "待って下さい。\nこの森の中は朱キ斧がウロウロしてます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0165",
+  "offset": 28626,
+  "ptr": [
+   22264
+  ],
+  "jp": "せめて森を出るまでは一緒に行った方がいい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0166",
+  "offset": 28668,
+  "ptr": [
+   22268
+  ],
+  "jp": "ああ、うん、わかった。\nじゃあ、悪いけどお願いするよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0167",
+  "offset": 28721,
+  "ptr": [
+   22272
+  ],
+  "jp": "『ノデリ』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0168",
+  "offset": 28747,
+  "ptr": [
+   22276
+  ],
+  "jp": "ああ、えっと・・・こっちに出たら\n村に戻っちゃうんだけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0169",
+  "offset": 28804,
+  "ptr": [
+   22280
+  ],
+  "jp": "メアメイさん@HT\n帰ってらしたんですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0170",
+  "offset": 28842,
+  "ptr": [
+   22284
+  ],
+  "jp": "あ♪　イリアー♪\n@PLYER@PLYERー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0171",
+  "offset": 28875,
+  "ptr": [
+   22288
+  ],
+  "jp": "メアメイさん、\nわたしたちと一緒に来ませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0172",
+  "offset": 28920,
+  "ptr": [
+   22292
+  ],
+  "jp": "行くー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0173",
+  "offset": 28928,
+  "ptr": [
+   22296
+  ],
+  "jp": "あっさり!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0174",
+  "offset": 28938,
+  "ptr": [
+   22300
+  ],
+  "jp": "いや、ちゃんと説明しないと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0175",
+  "offset": 28970,
+  "ptr": [
+   22304
+  ],
+  "jp": "わかってるよー♪\nノデリいじめた人たち、やっつけるんだよねー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0176",
+  "offset": 29031,
+  "ptr": [
+   22308
+  ],
+  "jp": "あ、うん。\n簡単に言うとそうなんだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0177",
+  "offset": 29074,
+  "ptr": [
+   22312
+  ],
+  "jp": "100年目の怪物とも戦わなくちゃいけない。\nそれでもいいかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0178",
+  "offset": 29132,
+  "ptr": [
+   22316
+  ],
+  "jp": "うんっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0179",
+  "offset": 29140,
+  "ptr": [
+   22320
+  ],
+  "jp": "メアメイ、歌も楽器も得意だよー♪\n役に立つよー♪　がんばるよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0180",
+  "offset": 29203,
+  "ptr": [
+   22324
+  ],
+  "jp": "問題ないみたいですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0181",
+  "offset": 29225,
+  "ptr": [
+   22328
+  ],
+  "jp": "こんなことなら、ノデリさんと一緒に\n仲間になってもらえばよかったな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0182",
+  "offset": 29292,
+  "ptr": [
+   22332
+  ],
+  "jp": "あの時はメアメイさん、お誘いする前に\n飛び出してしまいましたから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0183",
+  "offset": 29357,
+  "ptr": [
+   22336
+  ],
+  "jp": "それではメアメイさん、\nよろしくお願いします@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0184",
+  "offset": 29403,
+  "ptr": [
+   22340
+  ],
+  "jp": "よろしくね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0185",
+  "offset": 29415,
+  "ptr": [
+   22344
+  ],
+  "jp": "うんー♪\nよろしくー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0186",
+  "offset": 29436,
+  "ptr": [
+   22348
+  ],
+  "jp": "『メアメイ』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0187",
+  "offset": 29464,
+  "ptr": [
+   22352
+  ],
+  "jp": "時代樹の苗木を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0188",
+  "offset": 29488,
+  "ptr": [
+   22356
+  ],
+  "jp": "・・・ああ、君たちかね。\nロルフが言っていたのは。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0189",
+  "offset": 29537,
+  "ptr": [
+   22360
+  ],
+  "jp": "じゃあ、あなたが？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0190",
+  "offset": 29555,
+  "ptr": [
+   22364
+  ],
+  "jp": "ああ・・・ロルフの叔父の@21インゴルフ@20だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0191",
+  "offset": 29599,
+  "ptr": [
+   22368
+  ],
+  "jp": "しかし、もう魔石職人は引退した。\n今では散歩が日課の隠居老人だよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0192",
+  "offset": 29668,
+  "ptr": [
+   22372
+  ],
+  "jp": "君たちの役に立てることなど何もない。\n私のことは放っておいてくれないか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0193",
+  "offset": 29743,
+  "ptr": [
+   22376
+  ],
+  "jp": "魔石職人・・・\nジーノを連れてきてみよう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0194",
+  "offset": 29784,
+  "ptr": [
+   22380
+  ],
+  "jp": "私のことは放っておいてくれと\n言っているだろう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0195",
+  "offset": 29835,
+  "ptr": [
+   22384
+  ],
+  "jp": "まあ、そう言うなよおっさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0196",
+  "offset": 29863,
+  "ptr": [
+   22388
+  ],
+  "jp": "魔石職人は引退したっつっても\n全部忘れちまったわけじゃねーだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0197",
+  "offset": 29926,
+  "ptr": [
+   22392
+  ],
+  "jp": "オレも魔石職人だからさー、\nいい魔石の作り方とか、ちょちょっと教えてくれよ！\nな？　いーだろおっさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0198",
+  "offset": 30026,
+  "ptr": [
+   22396
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0199",
+  "offset": 30044,
+  "ptr": [
+   22400
+  ],
+  "jp": "あれ？\nおーい、おっさん？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0200",
+  "offset": 30069,
+  "ptr": [
+   22404
+  ],
+  "jp": "そんな気分にはなれない・・・\n帰ってくれないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0201",
+  "offset": 30116,
+  "ptr": [
+   22408
+  ],
+  "jp": "ありゃ。\nなーんかマズいこと言ったかなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0202",
+  "offset": 30157,
+  "ptr": [
+   22412
+  ],
+  "jp": "いきなりおっさん呼ばわりは\n良くなかったんじゃないかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0203",
+  "offset": 30212,
+  "ptr": [
+   22416
+  ],
+  "jp": "だっておっさんじゃん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0204",
+  "offset": 30234,
+  "ptr": [
+   22420
+  ],
+  "jp": "そうだけどね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0205",
+  "offset": 30252,
+  "ptr": [
+   22424
+  ],
+  "jp": "・・・まだ私を追い回すのか・・・？\n本当にしつこいな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0206",
+  "offset": 30309,
+  "ptr": [
+   22428
+  ],
+  "jp": "言ったろ？\n何が何でも教えてもらうって！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0207",
+  "offset": 30348,
+  "ptr": [
+   22432
+  ],
+  "jp": "・・・ふう・・・\nわかった。いいだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0208",
+  "offset": 30387,
+  "ptr": [
+   22436
+  ],
+  "jp": "えっ？　ホントか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0209",
+  "offset": 30405,
+  "ptr": [
+   22440
+  ],
+  "jp": "ああ・・・このままでは静かに散歩することも\nできないからね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0210",
+  "offset": 30468,
+  "ptr": [
+   22444
+  ],
+  "jp": "近くに来てくれないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0211",
+  "offset": 30490,
+  "ptr": [
+   22448
+  ],
+  "jp": "おう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0212",
+  "offset": 30496,
+  "ptr": [
+   22452
+  ],
+  "jp": "・・・あれ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0213",
+  "offset": 30508,
+  "ptr": [
+   22456
+  ],
+  "jp": "どうかしたかね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0214",
+  "offset": 30524,
+  "ptr": [
+   22460
+  ],
+  "jp": "いや、技を教えてもらうのって\nピカッと光ってサクッと終わるはずなんだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0215",
+  "offset": 30601,
+  "ptr": [
+   22464
+  ],
+  "jp": "本当だ・・・どうして起きないんだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0216",
+  "offset": 30639,
+  "ptr": [
+   22468
+  ],
+  "jp": "ロルフもそんなことを言っていたが・・・\n何かの間違いではないのかね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0217",
+  "offset": 30706,
+  "ptr": [
+   22472
+  ],
+  "jp": "そんな都合のいいことがあるわけないだろう。\n私の魔石生成術を簡単に説明するから\nちゃんと聞きたまえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0218",
+  "offset": 30804,
+  "ptr": [
+   22476
+  ],
+  "jp": "おっかしいなあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0219",
+  "offset": 30824,
+  "ptr": [
+   22480
+  ],
+  "jp": "ま、しょうがねー。\n地道にやるか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0220",
+  "offset": 30861,
+  "ptr": [
+   22484
+  ],
+  "jp": "では、まず・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0221",
+  "offset": 30877,
+  "ptr": [
+   22488
+  ],
+  "jp": "・・・・・・・・・・・・・・・・・・・・・・・・\n・・・・・・・・・・・・・・・・・・・・・・・・\n・・・・・・・・・・・・・・・・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0222",
+  "offset": 31023,
+  "ptr": [
+   22492
+  ],
+  "jp": "・・・わっかんねーよ！\nあんた、いい加減に教えてんじゃねーの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0223",
+  "offset": 31084,
+  "ptr": [
+   22496
+  ],
+  "jp": "そんなことはない・・・\nいいかね？　もう一度初めから・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0224",
+  "offset": 31141,
+  "ptr": [
+   22500
+  ],
+  "jp": "あーーー！　ぜんっぜんわかんねー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0225",
+  "offset": 31175,
+  "ptr": [
+   22504
+  ],
+  "jp": "やっぱあんた、適当にあしらって\nさっさと追い返そうと思ってんだろ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0226",
+  "offset": 31240,
+  "ptr": [
+   22508
+  ],
+  "jp": "ぬ、ぬうぅ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0227",
+  "offset": 31256,
+  "ptr": [
+   22512
+  ],
+  "jp": "君こそ！\nどうしてこんなこともわからんのだっ!?\nそんなことで他人を守れると思っているのかっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0228",
+  "offset": 31346,
+  "ptr": [
+   22516
+  ],
+  "jp": "何だとおっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0229",
+  "offset": 31358,
+  "ptr": [
+   22520
+  ],
+  "jp": "いいからそこに座れ!!\n基礎からみっちり叩き込んでや・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0230",
+  "offset": 31413,
+  "ptr": [
+   22524
+  ],
+  "jp": "あ・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0231",
+  "offset": 31423,
+  "ptr": [
+   22528
+  ],
+  "jp": "来た・・・!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0232",
+  "offset": 31435,
+  "ptr": [
+   22532
+  ],
+  "jp": "わかった！\nおっさんの技、わかったぞ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0233",
+  "offset": 31472,
+  "ptr": [
+   22536
+  ],
+  "jp": "なんと・・・\nこれが・・・そうなのか・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0234",
+  "offset": 31515,
+  "ptr": [
+   22540
+  ],
+  "jp": "でも、なんで急に来たんだろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0235",
+  "offset": 31543,
+  "ptr": [
+   22544
+  ],
+  "jp": "・・・わからない・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0236",
+  "offset": 31565,
+  "ptr": [
+   22548
+  ],
+  "jp": "・・・いや。\n私が本気になったから・・・か。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0237",
+  "offset": 31608,
+  "ptr": [
+   22552
+  ],
+  "jp": "お？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0238",
+  "offset": 31612,
+  "ptr": [
+   22556
+  ],
+  "jp": "ジーノ君が見抜いたとおりだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0239",
+  "offset": 31642,
+  "ptr": [
+   22560
+  ],
+  "jp": "放っておいてほしかったから・・・\n適当にお茶を濁して早く帰ってもらおうと・・・\n私はそればかり考えていた。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0240",
+  "offset": 31746,
+  "ptr": [
+   22564
+  ],
+  "jp": "だが、君と向き合っているうちに\n息子を相手にしているような気がして来て・・・\n本気で教えたいという気持ちになっていた。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0241",
+  "offset": 31862,
+  "ptr": [
+   22568
+  ],
+  "jp": "そして、気がついたら・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0242",
+  "offset": 31888,
+  "ptr": [
+   22572
+  ],
+  "jp": "ピカッと光ってサクッと終わってた、と。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0243",
+  "offset": 31926,
+  "ptr": [
+   22576
+  ],
+  "jp": "私の中にまだこんな気持ちが残っているとは\n思わなかったよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0244",
+  "offset": 31987,
+  "ptr": [
+   22580
+  ],
+  "jp": "久しぶりに・・・実感した。\n私は、生きているんだ・・・とね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0245",
+  "offset": 32046,
+  "ptr": [
+   22584
+  ],
+  "jp": "インゴルフさん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0246",
+  "offset": 32066,
+  "ptr": [
+   22588
+  ],
+  "jp": "とりあえず・・・ロルフに会おうと思う。\n甥にはさんざん心配をかけたからね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0247",
+  "offset": 32139,
+  "ptr": [
+   22592
+  ],
+  "jp": "それから身の振り方を考えるつもりだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0248",
+  "offset": 32175,
+  "ptr": [
+   22596
+  ],
+  "jp": "・・・おっさん？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0249",
+  "offset": 32191,
+  "ptr": [
+   22600
+  ],
+  "jp": "せっかく100年目の怪物を退けたというのに\n私がこんなありさまでは息子も喜ばないし・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0250",
+  "offset": 32275,
+  "ptr": [
+   22604
+  ],
+  "jp": "毎日散歩だけをして過ごすには\n残りの人生は長すぎる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0251",
+  "offset": 32326,
+  "ptr": [
+   22608
+  ],
+  "jp": "へへ・・・そっか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0252",
+  "offset": 32344,
+  "ptr": [
+   22612
+  ],
+  "jp": "しばらくは湖の砦にいると思う。\n気が向いたらまた顔を見せに来てくれないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0253",
+  "offset": 32417,
+  "ptr": [
+   22616
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0254",
+  "offset": 32423,
+  "ptr": [
+   22620
+  ],
+  "jp": "気が向いたらな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0255",
+  "offset": 32439,
+  "ptr": [
+   22624
+  ],
+  "jp": "『インゴルフ』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0256",
+  "offset": 32469,
+  "ptr": [
+   22628
+  ],
+  "jp": "start event!!\nダミー160!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0257",
+  "offset": 32494,
+  "ptr": [
+   22632
+  ],
+  "jp": "start event!!\nダミー161!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0258",
+  "offset": 32519,
+  "ptr": [
+   22636
+  ],
+  "jp": "start event!!\nダミー162!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0259",
+  "offset": 32544,
+  "ptr": [
+   22640
+  ],
+  "jp": "start event!!\nダミー163!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0260",
+  "offset": 32569,
+  "ptr": [
+   22644
+  ],
+  "jp": "start event!!\nダミー164!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0261",
+  "offset": 32594,
+  "ptr": [
+   22648
+  ],
+  "jp": "start event!!\nダミー165!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0262",
+  "offset": 32619,
+  "ptr": [
+   22652
+  ],
+  "jp": "start event!!\nダミー166!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0263",
+  "offset": 32644,
+  "ptr": [
+   22656
+  ],
+  "jp": "start event!!\nダミー167!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0264",
+  "offset": 32669,
+  "ptr": [
+   22660
+  ],
+  "jp": "start event!!\nダミー168!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30_0265",
+  "offset": 32694,
+  "ptr": [
+   22664
+  ],
+  "jp": "start event!!\nダミー169!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

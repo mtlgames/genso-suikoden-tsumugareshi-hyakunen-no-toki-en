@@ -1,0 +1,2810 @@
+[
+ {
+  "id": "s22_0000",
+  "offset": 15356,
+  "ptr": [
+   14488
+  ],
+  "jp": "ギジェリガー、大丈夫？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0001",
+  "offset": 15378,
+  "ptr": [
+   14492
+  ],
+  "jp": "は、はい・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0002",
+  "offset": 15392,
+  "ptr": [
+   14496
+  ],
+  "jp": "医者か、薬屋は・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0003",
+  "offset": 15412,
+  "ptr": [
+   14500
+  ],
+  "jp": "あら？\n団長さんにレギウスさん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0004",
+  "offset": 15443,
+  "ptr": [
+   14504
+  ],
+  "jp": "スニルさん!?\nどうしてここに!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0005",
+  "offset": 15472,
+  "ptr": [
+   14508
+  ],
+  "jp": "わたし、このオアシスに住んでたの。\nちょっとおうちに荷物を取りに来たところよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0006",
+  "offset": 15549,
+  "ptr": [
+   14512
+  ],
+  "jp": "ちょうど良かった。\nスニルさんのお宅なら薬はありますね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0007",
+  "offset": 15604,
+  "ptr": [
+   14516
+  ],
+  "jp": "ええ、たくさんあるけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0008",
+  "offset": 15632,
+  "ptr": [
+   14520
+  ],
+  "jp": "ケガ人なんです！\n連れて行ってもいいですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0009",
+  "offset": 15675,
+  "ptr": [
+   14524
+  ],
+  "jp": "あら、そうなの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0010",
+  "offset": 15691,
+  "ptr": [
+   14528
+  ],
+  "jp": "もちろんよ。\nすぐ連れて来て。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0011",
+  "offset": 15720,
+  "ptr": [
+   14532
+  ],
+  "jp": "はい、これでいいわ。\n痛くない？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0012",
+  "offset": 15751,
+  "ptr": [
+   14536
+  ],
+  "jp": "は、はい・・・\nお世話を、おかけしました・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0013",
+  "offset": 15796,
+  "ptr": [
+   14540
+  ],
+  "jp": "どういたしまして。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0014",
+  "offset": 15814,
+  "ptr": [
+   14544
+  ],
+  "jp": "よかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0015",
+  "offset": 15824,
+  "ptr": [
+   14548
+  ],
+  "jp": "ギジェリガー、何があった？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0016",
+  "offset": 15850,
+  "ptr": [
+   14552
+  ],
+  "jp": "おまえがあの程度の相手に\nおくれを取るとは思えないが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0017",
+  "offset": 15903,
+  "ptr": [
+   14556
+  ],
+  "jp": "は・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0018",
+  "offset": 15911,
+  "ptr": [
+   14560
+  ],
+  "jp": "朱キ斧本隊の捜索中、\n朱キ斧の幹部と思われる人物を発見し\n密かに追尾しておりました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0019",
+  "offset": 15993,
+  "ptr": [
+   14564
+  ],
+  "jp": "ところが、その人物はこのオアシス北方の廃墟で\n岩の根の関係者らしき人物と接触したのです・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0020",
+  "offset": 16084,
+  "ptr": [
+   14568
+  ],
+  "jp": "なに!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0021",
+  "offset": 16090,
+  "ptr": [
+   14572
+  ],
+  "jp": "岩の根って・・・\nアイオニアの!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0022",
+  "offset": 16121,
+  "ptr": [
+   14576
+  ],
+  "jp": "宰相ルガト・ルガム配下の官僚組織です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0023",
+  "offset": 16159,
+  "ptr": [
+   14580
+  ],
+  "jp": "どうして朱キ斧とアイオニアが・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0024",
+  "offset": 16195,
+  "ptr": [
+   14584
+  ],
+  "jp": "私も・・・\n会談の一片なりと聞き取らねばと焦り・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0025",
+  "offset": 16246,
+  "ptr": [
+   14588
+  ],
+  "jp": "接近しすぎて発見されたのか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0026",
+  "offset": 16274,
+  "ptr": [
+   14592
+  ],
+  "jp": "はい・・・結局、何も聞き取れず・・・\n申しわけありません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0027",
+  "offset": 16331,
+  "ptr": [
+   14596
+  ],
+  "jp": "いや、これはかなり重要な情報だ。\nよくつかんでくれた。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0028",
+  "offset": 16384,
+  "ptr": [
+   14600
+  ],
+  "jp": "は・・・恐縮です、先生。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0029",
+  "offset": 16408,
+  "ptr": [
+   14604
+  ],
+  "jp": "ええと・・・どういうこと？\n難しくてよくわからないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0030",
+  "offset": 16461,
+  "ptr": [
+   14608
+  ],
+  "jp": "アイオニアの中に\n朱キ斧の協力者がいる・・・のかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0031",
+  "offset": 16512,
+  "ptr": [
+   14612
+  ],
+  "jp": "だとしたら、今までアイオニアがいいように\n朱キ斧に引っ張り回されたのも\nわかる気がするけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0032",
+  "offset": 16606,
+  "ptr": [
+   14616
+  ],
+  "jp": "そうですね。\nしかし・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0033",
+  "offset": 16631,
+  "ptr": [
+   14620
+  ],
+  "jp": "しかし？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0034",
+  "offset": 16639,
+  "ptr": [
+   14624
+  ],
+  "jp": "いえ。\n結論を出すには情報が足りません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0035",
+  "offset": 16678,
+  "ptr": [
+   14628
+  ],
+  "jp": "それより@PLYER@PLYER。\n今後はギジェリガーも@MYGROUP@MYGROUPの一員として\n活動させたいのですが、よろしいでしょうか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0036",
+  "offset": 16792,
+  "ptr": [
+   14632
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0037",
+  "offset": 16806,
+  "ptr": [
+   14636
+  ],
+  "jp": "◆もちろんだよ。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0038",
+  "offset": 16822,
+  "ptr": [
+   14640
+  ],
+  "jp": "◆それはかまわないけど…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0039",
+  "offset": 16846,
+  "ptr": [
+   14644
+  ],
+  "jp": "よろしく、ギジェリガー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0040",
+  "offset": 16870,
+  "ptr": [
+   14648
+  ],
+  "jp": "『ギジェリガー』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0041",
+  "offset": 16902,
+  "ptr": [
+   14652
+  ],
+  "jp": "ありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0042",
+  "offset": 16924,
+  "ptr": [
+   14656
+  ],
+  "jp": "ギジェリガーは私が育てた忍者ですが\n身軽さや情報収集能力では私をしのいでいます。\n必ず役に立ってくれるでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0043",
+  "offset": 17034,
+  "ptr": [
+   14660
+  ],
+  "jp": "ギジェリガーはいいの？\n君の意志を聞いておきたい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0044",
+  "offset": 17083,
+  "ptr": [
+   14664
+  ],
+  "jp": "全く異存ありません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0045",
+  "offset": 17103,
+  "ptr": [
+   14668
+  ],
+  "jp": "先生とともに@MYGROUP@MYGROUPで働けることを\n光栄に思います。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0046",
+  "offset": 17162,
+  "ptr": [
+   14672
+  ],
+  "jp": "うん、ならよかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0047",
+  "offset": 17182,
+  "ptr": [
+   14676
+  ],
+  "jp": "せ、先生!?\nそれは過分なお言葉です！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0048",
+  "offset": 17217,
+  "ptr": [
+   14680
+  ],
+  "jp": "レギウスはウソもお世辞も言わないよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0049",
+  "offset": 17253,
+  "ptr": [
+   14684
+  ],
+  "jp": "だから、君は本当にすごい忍者なんだと思う。\n自信を持っていいんじゃないかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0050",
+  "offset": 17328,
+  "ptr": [
+   14688
+  ],
+  "jp": "は・・・あ、ありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0051",
+  "offset": 17362,
+  "ptr": [
+   14692
+  ],
+  "jp": "先生が@PLYER@PLYER閣下に\nお仕えしている理由・・・\n少しわかったような気がします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0052",
+  "offset": 17442,
+  "ptr": [
+   14696
+  ],
+  "jp": "ん？　何か言った？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0053",
+  "offset": 17460,
+  "ptr": [
+   14700
+  ],
+  "jp": "あ、いえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0054",
+  "offset": 17470,
+  "ptr": [
+   14704
+  ],
+  "jp": "それで、みんなこれからどうするの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0055",
+  "offset": 17504,
+  "ptr": [
+   14708
+  ],
+  "jp": "うちに泊まって行くなら、\nお夕飯の買い出しに行かなくちゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0056",
+  "offset": 17561,
+  "ptr": [
+   14712
+  ],
+  "jp": "いや、もう出発しますから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0057",
+  "offset": 17587,
+  "ptr": [
+   14716
+  ],
+  "jp": "朱キ斧とアイオニアの関係者が\n会ってた場所って、確か・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0058",
+  "offset": 17644,
+  "ptr": [
+   14720
+  ],
+  "jp": "このオアシスから少し北にある\n@22ペフトの廃墟@20です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0059",
+  "offset": 17697,
+  "ptr": [
+   14724
+  ],
+  "jp": "今さら行っても手がかりはないでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0060",
+  "offset": 17735,
+  "ptr": [
+   14728
+  ],
+  "jp": "それより、このオアシスでの情報収集を提案します。\nここはアピロ砂漠で最大の町ですから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0061",
+  "offset": 17820,
+  "ptr": [
+   14732
+  ],
+  "jp": "朱キ斧のウワサか何か聞けるかもしれないな・・・\nわかった、そうしよう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0062",
+  "offset": 17889,
+  "ptr": [
+   14736
+  ],
+  "jp": "それじゃ、きっとうちの妹にも会えるわね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0063",
+  "offset": 17929,
+  "ptr": [
+   14740
+  ],
+  "jp": "妹さん、いるんですか？\nこのオアシスに？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0064",
+  "offset": 17968,
+  "ptr": [
+   14744
+  ],
+  "jp": "ええ。\n会ったらびっくりするわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0065",
+  "offset": 18001,
+  "ptr": [
+   14748
+  ],
+  "jp": "もう少し情報を集めてみましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0066",
+  "offset": 18033,
+  "ptr": [
+   14752
+  ],
+  "jp": "いったい何の不満があるって言うの!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0067",
+  "offset": 18067,
+  "ptr": [
+   14756
+  ],
+  "jp": "な、なんだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0068",
+  "offset": 18083,
+  "ptr": [
+   14760
+  ],
+  "jp": "あら、この声・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0069",
+  "offset": 18101,
+  "ptr": [
+   14764
+  ],
+  "jp": "だから！　あんたの矢がすごいのは\nよぉ～～～くわかってるんだって！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0070",
+  "offset": 18166,
+  "ptr": [
+   14768
+  ],
+  "jp": "じゃあ店に置いてよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0071",
+  "offset": 18186,
+  "ptr": [
+   14772
+  ],
+  "jp": "値段が高すぎるんだよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0072",
+  "offset": 18212,
+  "ptr": [
+   14776
+  ],
+  "jp": "いくらモノがよくたって\nそんな高い矢、売れないって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0073",
+  "offset": 18263,
+  "ptr": [
+   14780
+  ],
+  "jp": "いいモノが高いのは当然じゃないの！\nそれを売るのが経営努力でしょう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0074",
+  "offset": 18330,
+  "ptr": [
+   14784
+  ],
+  "jp": "まあまあ、@21エフィル@20ちゃんったら。\nあいかわらずねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0075",
+  "offset": 18387,
+  "ptr": [
+   14788
+  ],
+  "jp": "ん？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0076",
+  "offset": 18391,
+  "ptr": [
+   14792
+  ],
+  "jp": "あら姉さん。\n帰ってたの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0077",
+  "offset": 18416,
+  "ptr": [
+   14796
+  ],
+  "jp": "ええ、ちょっとね。\n@MYGROUP@MYGROUPの団長さんも一緒よ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0078",
+  "offset": 18471,
+  "ptr": [
+   14800
+  ],
+  "jp": "へえ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0079",
+  "offset": 18477,
+  "ptr": [
+   14804
+  ],
+  "jp": "姉さんって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0080",
+  "offset": 18489,
+  "ptr": [
+   14808
+  ],
+  "jp": "団長さん、この子が妹のエフィルちゃんよ。\n弓矢職人なの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0081",
+  "offset": 18544,
+  "ptr": [
+   14812
+  ],
+  "jp": "で、このカッコいい男の子が\n団長の@PLYER@PLYER君。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0082",
+  "offset": 18593,
+  "ptr": [
+   14816
+  ],
+  "jp": "ど、どうも。\nはじめまして。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0083",
+  "offset": 18620,
+  "ptr": [
+   14820
+  ],
+  "jp": "ふうん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0084",
+  "offset": 18632,
+  "ptr": [
+   14824
+  ],
+  "jp": "だいぶ年下のコだって聞いてたから\n大丈夫なのかなって思ってたけど\n目つきも顔つきもいい感じじゃない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0085",
+  "offset": 18730,
+  "ptr": [
+   14828
+  ],
+  "jp": "・・・はい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0086",
+  "offset": 18742,
+  "ptr": [
+   14832
+  ],
+  "jp": "ねえ、あなた。\nあたしの矢、買わない？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0087",
+  "offset": 18779,
+  "ptr": [
+   14836
+  ],
+  "jp": "モノには自信あるのよ。\nほら、見せてあげる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0088",
+  "offset": 18822,
+  "ptr": [
+   14840
+  ],
+  "jp": "へえ・・・\nこれは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0089",
+  "offset": 18845,
+  "ptr": [
+   14844
+  ],
+  "jp": "すごい・・・\nこんなキレイな矢、見たことない・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0090",
+  "offset": 18894,
+  "ptr": [
+   14848
+  ],
+  "jp": "でしょう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0091",
+  "offset": 18904,
+  "ptr": [
+   14852
+  ],
+  "jp": "第２枝団の@21クイネリア・リウイス@20将軍から\nじきじきに矢作りを頼まれたこともあるのよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0092",
+  "offset": 18991,
+  "ptr": [
+   14856
+  ],
+  "jp": "なのにこのお店ったらケチでケチで\n困ってたとこなのよねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0093",
+  "offset": 19052,
+  "ptr": [
+   14860
+  ],
+  "jp": "ケチで悪かったね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0094",
+  "offset": 19070,
+  "ptr": [
+   14864
+  ],
+  "jp": "見事なものですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0095",
+  "offset": 19088,
+  "ptr": [
+   14868
+  ],
+  "jp": "だから、あなたたち@MYGROUP@MYGROUPに\n買ってもらえないかと思って。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0096",
+  "offset": 19153,
+  "ptr": [
+   14872
+  ],
+  "jp": "どう？\n今なら１本5000ポッチにしとくわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0097",
+  "offset": 19192,
+  "ptr": [
+   14876
+  ],
+  "jp": "ええ!?\n矢１本でそんなに!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0098",
+  "offset": 19217,
+  "ptr": [
+   14880
+  ],
+  "jp": "そ。\nそれだけの価値はあると思うけど？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0099",
+  "offset": 19254,
+  "ptr": [
+   14884
+  ],
+  "jp": "すみません。\nいま、手持ちがないので・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0100",
+  "offset": 19295,
+  "ptr": [
+   14888
+  ],
+  "jp": "ええっ!?　たった5000ポッチもないの!?\nホントに!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0101",
+  "offset": 19342,
+  "ptr": [
+   14892
+  ],
+  "jp": "姉さん！\nこんな貧乏集団、抜けた方がいいんじゃない!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0102",
+  "offset": 19393,
+  "ptr": [
+   14896
+  ],
+  "jp": "大丈夫よ、ふだんはこんなことないから。\n今だけ、たまたまよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0103",
+  "offset": 19452,
+  "ptr": [
+   14900
+  ],
+  "jp": "そう・・・？\nホントに？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0104",
+  "offset": 19475,
+  "ptr": [
+   14904
+  ],
+  "jp": "◆か、考えさせて下さい…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0105",
+  "offset": 19499,
+  "ptr": [
+   14908
+  ],
+  "jp": "◆買いましょう！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0106",
+  "offset": 19515,
+  "ptr": [
+   14912
+  ],
+  "jp": "・・・まあ、いいわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0107",
+  "offset": 19535,
+  "ptr": [
+   14916
+  ],
+  "jp": "姉さん、また出かけるんでしょう？\n家、使っていい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0108",
+  "offset": 19584,
+  "ptr": [
+   14920
+  ],
+  "jp": "ええ、かまわないけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0109",
+  "offset": 19610,
+  "ptr": [
+   14924
+  ],
+  "jp": "わたし、しばらく姉さんの家にいるから。\n買う気になったら来て。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0110",
+  "offset": 19671,
+  "ptr": [
+   14928
+  ],
+  "jp": "はあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0111",
+  "offset": 19681,
+  "ptr": [
+   14932
+  ],
+  "jp": "じゃあね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0112",
+  "offset": 19691,
+  "ptr": [
+   14936
+  ],
+  "jp": "あら、来たのね。\nどう？　あたしの矢、買う気になった？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0113",
+  "offset": 19744,
+  "ptr": [
+   14940
+  ],
+  "jp": "◆まだ考えてるところです",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0114",
+  "offset": 19768,
+  "ptr": [
+   14944
+  ],
+  "jp": "◆はい！　買いましょう！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0115",
+  "offset": 19792,
+  "ptr": [
+   14948
+  ],
+  "jp": "そう？\n意外と優柔不断なのね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0116",
+  "offset": 19821,
+  "ptr": [
+   14952
+  ],
+  "jp": "まあいいわ。\n決心がついたらまた来て。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0117",
+  "offset": 19858,
+  "ptr": [
+   14956
+  ],
+  "jp": "ええっ!?　買ってくれるの!?\nホントに!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0118",
+  "offset": 19895,
+  "ptr": [
+   14960
+  ],
+  "jp": "・・・って、足りないじゃないの！\nちゃんとお金持って来なさいよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0119",
+  "offset": 19958,
+  "ptr": [
+   14964
+  ],
+  "jp": "いやあ、言ってみるもんだなーっ!!\nぐわははははははっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0120",
+  "offset": 20011,
+  "ptr": [
+   14968
+  ],
+  "jp": "エフィルさん・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0121",
+  "offset": 20031,
+  "ptr": [
+   14972
+  ],
+  "jp": "この子、いつもこうなのよねえ。\n嬉しいとおじさんみたいになっちゃうの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0122",
+  "offset": 20100,
+  "ptr": [
+   14976
+  ],
+  "jp": "うん、いいじゃない。\n@MYGROUP@MYGROUP、気に入ったわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0123",
+  "offset": 20153,
+  "ptr": [
+   14980
+  ],
+  "jp": "面白そうだからあたしも入ってあげる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0124",
+  "offset": 20189,
+  "ptr": [
+   14984
+  ],
+  "jp": "えっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0125",
+  "offset": 20195,
+  "ptr": [
+   14988
+  ],
+  "jp": "のんびり屋の姉さんが入ったって言うから\nあたしも気になってたのよねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0126",
+  "offset": 20264,
+  "ptr": [
+   14992
+  ],
+  "jp": "あなたたち、運がいいわ。\nこれからはあたしの矢、使い放題よ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0127",
+  "offset": 20323,
+  "ptr": [
+   14996
+  ],
+  "jp": "ま、そんなわけでよろしく！\nぐわははははははっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0128",
+  "offset": 20370,
+  "ptr": [
+   15000
+  ],
+  "jp": "は、はあ・・・\nよろしくお願いします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0129",
+  "offset": 20407,
+  "ptr": [
+   15004
+  ],
+  "jp": "『エフィル』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0130",
+  "offset": 20435,
+  "ptr": [
+   15008
+  ],
+  "jp": "兄ちゃん兄ちゃん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0131",
+  "offset": 20453,
+  "ptr": [
+   15012
+  ],
+  "jp": "え？　ぼく？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0132",
+  "offset": 20465,
+  "ptr": [
+   15016
+  ],
+  "jp": "そうそう。\n兄ちゃんにこれを渡せって頼まれたんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0133",
+  "offset": 20514,
+  "ptr": [
+   15020
+  ],
+  "jp": "手紙を受け取った",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0134",
+  "offset": 20530,
+  "ptr": [
+   15024
+  ],
+  "jp": "手紙？\n誰からだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0135",
+  "offset": 20551,
+  "ptr": [
+   15028
+  ],
+  "jp": "知らない人だったよ。\nそれじゃあ、渡したからなー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0136",
+  "offset": 20600,
+  "ptr": [
+   15032
+  ],
+  "jp": "何が書いてあるのです？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0137",
+  "offset": 20622,
+  "ptr": [
+   15036
+  ],
+  "jp": "うん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0138",
+  "offset": 20632,
+  "ptr": [
+   15040
+  ],
+  "jp": "っ!?\nこれは・・・!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0139",
+  "offset": 20651,
+  "ptr": [
+   15044
+  ],
+  "jp": "見せて下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0140",
+  "offset": 20665,
+  "ptr": [
+   15048
+  ],
+  "jp": "@23ペフトの廃墟にて待つ。\n朱キ斧代表、アーロン・バルカイ。@20",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0141",
+  "offset": 20726,
+  "ptr": [
+   15052
+  ],
+  "jp": "・・・これだけですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0142",
+  "offset": 20748,
+  "ptr": [
+   15056
+  ],
+  "jp": "まさか・・・\n向こうから声をかけて来るとはね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0143",
+  "offset": 20793,
+  "ptr": [
+   15060
+  ],
+  "jp": "レギウスはどう思う？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0144",
+  "offset": 20813,
+  "ptr": [
+   15064
+  ],
+  "jp": "彼等には我々に接触する動機がありません。\n罠の可能性が高いと考えますが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0145",
+  "offset": 20884,
+  "ptr": [
+   15068
+  ],
+  "jp": "◆行かない方がいいかな？",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0146",
+  "offset": 20908,
+  "ptr": [
+   15072
+  ],
+  "jp": "◆それでも、行こう。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0147",
+  "offset": 20928,
+  "ptr": [
+   15076
+  ],
+  "jp": "危険なのは間違いないでしょう。\nしかし好機でもあります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0148",
+  "offset": 20983,
+  "ptr": [
+   15080
+  ],
+  "jp": "アーロンでも、末端の誰かでもいい。\nこの結界世界の真実を伝えることができれば\n朱キ斧の内部に動揺が生まれます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0149",
+  "offset": 21091,
+  "ptr": [
+   15084
+  ],
+  "jp": "それで考え直してくれるかどうかはわからないけど\nこのまま出方を待つだけよりはいい・・・か。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0150",
+  "offset": 21180,
+  "ptr": [
+   15088
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0151",
+  "offset": 21186,
+  "ptr": [
+   15092
+  ],
+  "jp": "今はとにかく接点が欲しいんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0152",
+  "offset": 21216,
+  "ptr": [
+   15096
+  ],
+  "jp": "結界やテラスファルマのことを伝えて\n自分たちがどんなに危険なことをやってるか\nわかってもらわないと。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0153",
+  "offset": 21314,
+  "ptr": [
+   15100
+  ],
+  "jp": "アーロン自身が現れなくても末端の者に教えれば\n朱キ斧内部の動揺を誘うことができますね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0154",
+  "offset": 21399,
+  "ptr": [
+   15104
+  ],
+  "jp": "ああ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0155",
+  "offset": 21405,
+  "ptr": [
+   15108
+  ],
+  "jp": "ただし、彼等が何を仕掛けて来るかわかりません。\n万全の準備を調えてから向かいましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0156",
+  "offset": 21490,
+  "ptr": [
+   15112
+  ],
+  "jp": "わかってる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0157",
+  "offset": 21502,
+  "ptr": [
+   15116
+  ],
+  "jp": "あら、お帰り。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0158",
+  "offset": 21516,
+  "ptr": [
+   15120
+  ],
+  "jp": "エフィルさん？\nどうして？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0159",
+  "offset": 21541,
+  "ptr": [
+   15124
+  ],
+  "jp": "まあ、ちょっとね。\nそれより、どうだった？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0160",
+  "offset": 21582,
+  "ptr": [
+   15128
+  ],
+  "jp": "それが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0161",
+  "offset": 21594,
+  "ptr": [
+   15132
+  ],
+  "jp": "信じてもらえなかっただけならともかく、\nホントでもやることは一緒とか言われちゃ\nどうしようもないわね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0162",
+  "offset": 21694,
+  "ptr": [
+   15136
+  ],
+  "jp": "はい・・・\nもうアクリテスの手前で迎え撃つしかありません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0163",
+  "offset": 21751,
+  "ptr": [
+   15140
+  ],
+  "jp": "ね、あたし、第２枝団のクイネリア将軍と\n知り合いだから、紹介してあげようか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0164",
+  "offset": 21826,
+  "ptr": [
+   15144
+  ],
+  "jp": "アクリテスの長城を守ってるのが第２枝団だから\n顔をつないでおいて損はないんじゃない？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0165",
+  "offset": 21909,
+  "ptr": [
+   15148
+  ],
+  "jp": "◆そうですね…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0166",
+  "offset": 21923,
+  "ptr": [
+   15152
+  ],
+  "jp": "◆今さら頼るなんて…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0167",
+  "offset": 21943,
+  "ptr": [
+   15156
+  ],
+  "jp": "確かに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0168",
+  "offset": 21951,
+  "ptr": [
+   15160
+  ],
+  "jp": "第２枝団に何の断りもなく目の前で戦闘を行えば\n最悪、敵と見なされる可能性もあります。\n事前に話をつけておくべきでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0169",
+  "offset": 22069,
+  "ptr": [
+   15164
+  ],
+  "jp": "まあ、それもあるかもしれないけど\nそういう難しい話じゃなくてね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0170",
+  "offset": 22132,
+  "ptr": [
+   15168
+  ],
+  "jp": "ああ、頼るとかそういうことじゃなくて。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0171",
+  "offset": 22170,
+  "ptr": [
+   15172
+  ],
+  "jp": "@PLYER@PLYER。\n私もエフィルさんの提案に賛成です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0172",
+  "offset": 22219,
+  "ptr": [
+   15176
+  ],
+  "jp": "いや、それもあるかもしれないけど\nそういう難しい話でもなくてね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0173",
+  "offset": 22282,
+  "ptr": [
+   15180
+  ],
+  "jp": "・・・わかりました。\nそれじゃあ、お願いしてもいいですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0174",
+  "offset": 22339,
+  "ptr": [
+   15184
+  ],
+  "jp": "任せて！\nぐわはははははははっ!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0175",
+  "offset": 22369,
+  "ptr": [
+   15188
+  ],
+  "jp": "いらっしゃい！\n何か武具がご入用ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0176",
+  "offset": 22408,
+  "ptr": [
+   15192
+  ],
+  "jp": "ありがとうございました！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0177",
+  "offset": 22432,
+  "ptr": [
+   15196
+  ],
+  "jp": "はあ・・・エフィルさんにも困ったもんだ。\nお客さんたちも災難でしたね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0178",
+  "offset": 22501,
+  "ptr": [
+   15200
+  ],
+  "jp": "ま、気を取り直していきましょう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0179",
+  "offset": 22533,
+  "ptr": [
+   15204
+  ],
+  "jp": "ペフトの廃墟に朱キ斧が出たんですって？\nああ、怖い怖い！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0180",
+  "offset": 22588,
+  "ptr": [
+   15208
+  ],
+  "jp": "こんなご時世、ウチの品物があると安心ですよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0181",
+  "offset": 22632,
+  "ptr": [
+   15212
+  ],
+  "jp": "第２枝団が朱キ斧を撃退したってことは\n残党がまた砂漠に隠れたかもってことでしょ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0182",
+  "offset": 22711,
+  "ptr": [
+   15216
+  ],
+  "jp": "うちらにとってはあんまり\n嬉しくないんですけどねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0183",
+  "offset": 22762,
+  "ptr": [
+   15220
+  ],
+  "jp": "あの、@MYGROUP@MYGROUPが朱キ斧の仲間だって\nウワサなんですけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0184",
+  "offset": 22829,
+  "ptr": [
+   15224
+  ],
+  "jp": "すいませんが、買うモノ買ったら\nすぐ出てってくれませんかねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0185",
+  "offset": 22894,
+  "ptr": [
+   15228
+  ],
+  "jp": "わ、悪いのは全部アイオニアだったんですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0186",
+  "offset": 22936,
+  "ptr": [
+   15232
+  ],
+  "jp": "急にそんなこと言われても\nうちらどうしていいやら・・・ねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0187",
+  "offset": 22995,
+  "ptr": [
+   15236
+  ],
+  "jp": "やっぱりうちに泊まって行く？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0188",
+  "offset": 23023,
+  "ptr": [
+   15240
+  ],
+  "jp": "いえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0189",
+  "offset": 23033,
+  "ptr": [
+   15244
+  ],
+  "jp": "あら、いらっしゃい。\n何もないけれど、ゆっくりしていってね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0190",
+  "offset": 23092,
+  "ptr": [
+   15248
+  ],
+  "jp": "いらっしゃい。\nどんな御用でしょう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0191",
+  "offset": 23127,
+  "ptr": [
+   15252
+  ],
+  "jp": "ありがとうございました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0192",
+  "offset": 23151,
+  "ptr": [
+   15256
+  ],
+  "jp": "おまえさんがた、\nバヤン・オアシスは初めてですかの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0193",
+  "offset": 23202,
+  "ptr": [
+   15260
+  ],
+  "jp": "昔、このオアシスはもっと北にありましてな。\n@22ペフト@20という小さな町もできとりました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0194",
+  "offset": 23289,
+  "ptr": [
+   15264
+  ],
+  "jp": "ところが、何十年か前に水源が\nこのあたりに移ってしまいましたんじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0195",
+  "offset": 23356,
+  "ptr": [
+   15268
+  ],
+  "jp": "おかげでペフトはさびれ果て、\n今や半ば崩れた建物が墓のように建ち並ぶ\n無惨な廃墟。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0196",
+  "offset": 23436,
+  "ptr": [
+   15272
+  ],
+  "jp": "その二の舞にならぬようにと、\nここバヤン・オアシスにはすぐ動かせるような\n簡単な家しかないのですじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0197",
+  "offset": 23536,
+  "ptr": [
+   15276
+  ],
+  "jp": "北の廃墟でなんぞ争いがあったそうですのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0198",
+  "offset": 23578,
+  "ptr": [
+   15280
+  ],
+  "jp": "残った建物がいつ崩れるやらわからんのに\n無茶をしよりますわい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0199",
+  "offset": 23639,
+  "ptr": [
+   15284
+  ],
+  "jp": "@MYGROUP@MYGROUPとは\nおまえさんがたのことですじゃろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0200",
+  "offset": 23692,
+  "ptr": [
+   15288
+  ],
+  "jp": "こうして見てみれば\n朱キ斧の仲間なんぞでないことくらい\n一目でわかりますのにのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0201",
+  "offset": 23772,
+  "ptr": [
+   15292
+  ],
+  "jp": "何やらえらいことになっとるようじゃが。\nなるようになりますじゃろうて。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0202",
+  "offset": 23841,
+  "ptr": [
+   15296
+  ],
+  "jp": "いらっしゃいませ！\n今日はどんな御用で？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0203",
+  "offset": 23880,
+  "ptr": [
+   15300
+  ],
+  "jp": "ありがとうございました！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0204",
+  "offset": 23904,
+  "ptr": [
+   15304
+  ],
+  "jp": "おや、お客さん、\nこの辺の人じゃないね。\nこんなところまでどんな御用で？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0205",
+  "offset": 23974,
+  "ptr": [
+   15308
+  ],
+  "jp": "まあいいや、せっかく来たんだから\nひとつ景気よく買っていってよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0206",
+  "offset": 24037,
+  "ptr": [
+   15312
+  ],
+  "jp": "誰もいないな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0207",
+  "offset": 24051,
+  "ptr": [
+   15316
+  ],
+  "jp": "start event!!\nダミー81!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0208",
+  "offset": 24075,
+  "ptr": [
+   15320
+  ],
+  "jp": "start event!!\nダミー82!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0209",
+  "offset": 24099,
+  "ptr": [
+   15324
+  ],
+  "jp": "start event!!\nダミー83!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0210",
+  "offset": 24123,
+  "ptr": [
+   15328
+  ],
+  "jp": "start event!!\nダミー84!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0211",
+  "offset": 24147,
+  "ptr": [
+   15332
+  ],
+  "jp": "start event!!\nダミー85!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0212",
+  "offset": 24171,
+  "ptr": [
+   15336
+  ],
+  "jp": "start event!!\nダミー86!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0213",
+  "offset": 24195,
+  "ptr": [
+   15340
+  ],
+  "jp": "start event!!\nダミー87!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0214",
+  "offset": 24219,
+  "ptr": [
+   15344
+  ],
+  "jp": "start event!!\nダミー88!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s22_0215",
+  "offset": 24243,
+  "ptr": [
+   15348
+  ],
+  "jp": "start event!!\nダミー89!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

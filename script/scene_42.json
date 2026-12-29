@@ -1,0 +1,11910 @@
+[
+ {
+  "id": "s42_0000",
+  "offset": 66988,
+  "ptr": [
+   63320
+  ],
+  "jp": "ここが・・・ティオス砦？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0001",
+  "offset": 67012,
+  "ptr": [
+   63324
+  ],
+  "jp": "100年前は、です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0002",
+  "offset": 67029,
+  "ptr": [
+   63328
+  ],
+  "jp": "ここと湖の砦が二大激戦地とされ\n優れた戦士が多数集結していたそうですが\n戦いが終わると放棄され・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0003",
+  "offset": 67127,
+  "ptr": [
+   63332
+  ],
+  "jp": "今ではこの状態というわけです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0004",
+  "offset": 67157,
+  "ptr": [
+   63336
+  ],
+  "jp": "湖の砦も、トルワドさんに会うまでは\nボロボロの遺跡だったなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0005",
+  "offset": 67218,
+  "ptr": [
+   63340
+  ],
+  "jp": "まずは時代樹を探しましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0006",
+  "offset": 67246,
+  "ptr": [
+   63344
+  ],
+  "jp": "そうだね。\nワフディさんが植えてくれたはずだから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0007",
+  "offset": 67295,
+  "ptr": [
+   63348
+  ],
+  "jp": "やあ、久しぶりだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0008",
+  "offset": 67315,
+  "ptr": [
+   63352
+  ],
+  "jp": "ゼフォン!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0009",
+  "offset": 67325,
+  "ptr": [
+   63356
+  ],
+  "jp": "大活躍みたいじゃないか。\nトモダチとして鼻が高いよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0010",
+  "offset": 67376,
+  "ptr": [
+   63360
+  ],
+  "jp": "はは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0011",
+  "offset": 67386,
+  "ptr": [
+   63364
+  ],
+  "jp": "あなたがゼフォンですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0012",
+  "offset": 67410,
+  "ptr": [
+   63368
+  ],
+  "jp": "@PLYER@PLYERたちに時代樹の存在と\n使い方を教えたという・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0013",
+  "offset": 67469,
+  "ptr": [
+   63372
+  ],
+  "jp": "あれ～？　そんなことあったかなあ。\n忘れちゃったなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0014",
+  "offset": 67522,
+  "ptr": [
+   63376
+  ],
+  "jp": "あなたにはいろいろと\n聞きたいことがあったのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0015",
+  "offset": 67571,
+  "ptr": [
+   63380
+  ],
+  "jp": "@PLYER@PLYERのご友人でなければ\n手段を選ばず聞き出すのですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0016",
+  "offset": 67632,
+  "ptr": [
+   63384
+  ],
+  "jp": "やだなあ、おじさん。\n目が怖いよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0017",
+  "offset": 67665,
+  "ptr": [
+   63388
+  ],
+  "jp": "ボクは人畜無害で純粋無垢な\nかよわい少年なんだからさあ、\nおどかさないでよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0018",
+  "offset": 67739,
+  "ptr": [
+   63392
+  ],
+  "jp": "ま、まあまあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0019",
+  "offset": 67757,
+  "ptr": [
+   63396
+  ],
+  "jp": "それでゼフォン、どうしてここに？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0020",
+  "offset": 67789,
+  "ptr": [
+   63400
+  ],
+  "jp": "あ、そうだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0021",
+  "offset": 67801,
+  "ptr": [
+   63404
+  ],
+  "jp": "キミに貸した宝珠、\nそろそろ返してもらおうと思って。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0022",
+  "offset": 67852,
+  "ptr": [
+   63408
+  ],
+  "jp": "えっ・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0023",
+  "offset": 67864,
+  "ptr": [
+   63412
+  ],
+  "jp": "初めて会った時に渡してくれた、これ？\n時代樹で過去に行けるのって、\nこの宝珠のおかげなんじゃ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0024",
+  "offset": 67960,
+  "ptr": [
+   63416
+  ],
+  "jp": "うん、まあ、そうだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0025",
+  "offset": 67982,
+  "ptr": [
+   63420
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0026",
+  "offset": 67996,
+  "ptr": [
+   63424
+  ],
+  "jp": "◆今は困る！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0027",
+  "offset": 68008,
+  "ptr": [
+   63428
+  ],
+  "jp": "◆仕方ない…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0028",
+  "offset": 68020,
+  "ptr": [
+   63432
+  ],
+  "jp": "100年前ここにいた人に\n今から話を聞きに行くところなんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0029",
+  "offset": 68076,
+  "ptr": [
+   63436
+  ],
+  "jp": "せめて、それが終わるまで待ってくれないかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0030",
+  "offset": 68120,
+  "ptr": [
+   63440
+  ],
+  "jp": "いいのですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0031",
+  "offset": 68134,
+  "ptr": [
+   63444
+  ],
+  "jp": "・・・うん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0032",
+  "offset": 68146,
+  "ptr": [
+   63448
+  ],
+  "jp": "過去に戻って歴史を変えるなんて\n本当はずっと後ろめたかったんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0033",
+  "offset": 68209,
+  "ptr": [
+   63452
+  ],
+  "jp": "ああ、何か誤解してるみたいだけど\n安心して？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0034",
+  "offset": 68252,
+  "ptr": [
+   63456
+  ],
+  "jp": "別に意地悪してるわけじゃない。\nキミたちにはもう必要ないはずだから\n返してもらうだけだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0035",
+  "offset": 68340,
+  "ptr": [
+   63460
+  ],
+  "jp": "必要ない・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0036",
+  "offset": 68356,
+  "ptr": [
+   63464
+  ],
+  "jp": "まあ、いいからいいから。\nとりあえず渡してよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0037",
+  "offset": 68401,
+  "ptr": [
+   63468
+  ],
+  "jp": "う、うん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0038",
+  "offset": 68415,
+  "ptr": [
+   63472
+  ],
+  "jp": "宝珠を渡した",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0039",
+  "offset": 68427,
+  "ptr": [
+   63476
+  ],
+  "jp": "はい、確かに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0040",
+  "offset": 68441,
+  "ptr": [
+   63480
+  ],
+  "jp": "さ、行こうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0041",
+  "offset": 68455,
+  "ptr": [
+   63484
+  ],
+  "jp": "行くって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0042",
+  "offset": 68465,
+  "ptr": [
+   63488
+  ],
+  "jp": "やだなあ、目の前に時代樹があるじゃない。\nここの100年前に用事あるんじゃないの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0043",
+  "offset": 68543,
+  "ptr": [
+   63492
+  ],
+  "jp": "でも、宝珠がないと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0044",
+  "offset": 68567,
+  "ptr": [
+   63496
+  ],
+  "jp": "あ、ゼフォンが持ってるから大丈夫なのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0045",
+  "offset": 68607,
+  "ptr": [
+   63500
+  ],
+  "jp": "違う違う。キミが行くの。\nボクはついて行くだけ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0046",
+  "offset": 68654,
+  "ptr": [
+   63504
+  ],
+  "jp": "・・・わけがわからないよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0047",
+  "offset": 68680,
+  "ptr": [
+   63508
+  ],
+  "jp": "いいから、やってみてよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0048",
+  "offset": 68704,
+  "ptr": [
+   63512
+  ],
+  "jp": "あれ？\nここの100年前に行くんじゃないの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0049",
+  "offset": 68744,
+  "ptr": [
+   63516
+  ],
+  "jp": "時代樹の苗木を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0050",
+  "offset": 68768,
+  "ptr": [
+   63520
+  ],
+  "jp": "うわっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0051",
+  "offset": 68776,
+  "ptr": [
+   63524
+  ],
+  "jp": "あれ・・・100年前に・・・来た!?\n宝珠がないのに!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0052",
+  "offset": 68824,
+  "ptr": [
+   63528
+  ],
+  "jp": "だから言ったでしょ。\nキミたちにはもう必要ないって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0053",
+  "offset": 68875,
+  "ptr": [
+   63532
+  ],
+  "jp": "いや、最初から必要なかったのかもね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0054",
+  "offset": 68911,
+  "ptr": [
+   63536
+  ],
+  "jp": "どういう意味ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0055",
+  "offset": 68931,
+  "ptr": [
+   63540
+  ],
+  "jp": "ここにいる人が教えてくれるんじゃないかな。\nくれないかもしれないけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0056",
+  "offset": 69000,
+  "ptr": [
+   63544
+  ],
+  "jp": "・・・どっちだよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0057",
+  "offset": 69022,
+  "ptr": [
+   63548
+  ],
+  "jp": "まあ、行ってらっしゃい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0058",
+  "offset": 69046,
+  "ptr": [
+   63552
+  ],
+  "jp": "あ、ボクは別の用事があるから\n途中でいなくなると思うけど、\n気にしなくていいから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0059",
+  "offset": 69126,
+  "ptr": [
+   63556
+  ],
+  "jp": "別の用事？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0060",
+  "offset": 69136,
+  "ptr": [
+   63560
+  ],
+  "jp": "ひ・み・つ@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0061",
+  "offset": 69149,
+  "ptr": [
+   63564
+  ],
+  "jp": "まだここへ来た目的を達していません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0062",
+  "offset": 69185,
+  "ptr": [
+   63568
+  ],
+  "jp": "あ、人が・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0063",
+  "offset": 69199,
+  "ptr": [
+   63572
+  ],
+  "jp": "あら？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0064",
+  "offset": 69205,
+  "ptr": [
+   63576
+  ],
+  "jp": "あらあらあらまあまあまあ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0065",
+  "offset": 69231,
+  "ptr": [
+   63580
+  ],
+  "jp": "あなたが@PLYER@PLYERね？\nワフディから話は聞いていますよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0066",
+  "offset": 69288,
+  "ptr": [
+   63584
+  ],
+  "jp": "は、はい。\n@MYGROUP@MYGROUPの@PLYER@PLYERです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0067",
+  "offset": 69335,
+  "ptr": [
+   63588
+  ],
+  "jp": "こっちが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0068",
+  "offset": 69349,
+  "ptr": [
+   63592
+  ],
+  "jp": "軍師のレギウスよね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0069",
+  "offset": 69369,
+  "ptr": [
+   63596
+  ],
+  "jp": "仏頂面だけどすごいキレモノだって\nワフディが言っていましたよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0070",
+  "offset": 69430,
+  "ptr": [
+   63600
+  ],
+  "jp": "恐縮です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0071",
+  "offset": 69440,
+  "ptr": [
+   63604
+  ],
+  "jp": "わたしは@21ベレニケ・ノビリオス@20。\n聖都タクシスから派遣されて来た魔術師よ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0072",
+  "offset": 69517,
+  "ptr": [
+   63608
+  ],
+  "jp": "じゃあ、あなたが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0073",
+  "offset": 69539,
+  "ptr": [
+   63612
+  ],
+  "jp": "ええ、あなたたちはわたしに会うために\n来てくれたのね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0074",
+  "offset": 69592,
+  "ptr": [
+   63616
+  ],
+  "jp": "それから、あちらが@21ウォーグ@20。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0075",
+  "offset": 69626,
+  "ptr": [
+   63620
+  ],
+  "jp": "マルティリオンの義勇兵を率いて\nこのティオス砦で戦ってくれたの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0076",
+  "offset": 69689,
+  "ptr": [
+   63624
+  ],
+  "jp": "はじめまして。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0077",
+  "offset": 69703,
+  "ptr": [
+   63628
+  ],
+  "jp": "ほう・・・ワフディより若い指揮官と聞いて\nまともに務まるのかと思っていたが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0078",
+  "offset": 69778,
+  "ptr": [
+   63632
+  ],
+  "jp": "なかなかいい面構えではないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0079",
+  "offset": 69808,
+  "ptr": [
+   63636
+  ],
+  "jp": "そ、そうですか・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0080",
+  "offset": 69830,
+  "ptr": [
+   63640
+  ],
+  "jp": "しかしな、\nどうもおまえたちの話は信じがたい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0081",
+  "offset": 69875,
+  "ptr": [
+   63644
+  ],
+  "jp": "100年後だの、時代樹だの・・・\n本当のことなのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0082",
+  "offset": 69923,
+  "ptr": [
+   63648
+  ],
+  "jp": "あらあら、この人はまだそんなことを。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0083",
+  "offset": 69959,
+  "ptr": [
+   63652
+  ],
+  "jp": "ワフディやヘイドレクが\nみんなウソをついていると言うんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0084",
+  "offset": 70020,
+  "ptr": [
+   63656
+  ],
+  "jp": "そうは言わんが、こんな荒唐無稽な話、\nすんなり信じるのもどうかと思うぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0085",
+  "offset": 70091,
+  "ptr": [
+   63660
+  ],
+  "jp": "わたしにはわかりますよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0086",
+  "offset": 70115,
+  "ptr": [
+   63664
+  ],
+  "jp": "ごらんなさい、この子を。\n目元なんかトルワドにそっくりじゃありませんか。\n彼の子孫に間違いないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0087",
+  "offset": 70211,
+  "ptr": [
+   63668
+  ],
+  "jp": "・・・まあ、ベレニケさんがそう言うなら\n俺もあえて異を唱えるつもりはないが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0088",
+  "offset": 70286,
+  "ptr": [
+   63672
+  ],
+  "jp": "あの、ありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0089",
+  "offset": 70314,
+  "ptr": [
+   63676
+  ],
+  "jp": "いいんですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0090",
+  "offset": 70328,
+  "ptr": [
+   63680
+  ],
+  "jp": "さ、わたしに用事があるのでしょう？\n何なりと言ってごらんなさい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0091",
+  "offset": 70391,
+  "ptr": [
+   63684
+  ],
+  "jp": "はい・・・実は・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0092",
+  "offset": 70411,
+  "ptr": [
+   63688
+  ],
+  "jp": "まさか・・・100年後にそんなことが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0093",
+  "offset": 70450,
+  "ptr": [
+   63692
+  ],
+  "jp": "ますますもって信じがたいな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0094",
+  "offset": 70482,
+  "ptr": [
+   63696
+  ],
+  "jp": "わたしを頼って来てくれたのに\n申しわけないのだけれど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0095",
+  "offset": 70539,
+  "ptr": [
+   63700
+  ],
+  "jp": "テラスファルマについて教えてあげられることは\nほとんどないの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0096",
+  "offset": 70600,
+  "ptr": [
+   63704
+  ],
+  "jp": "確かなのは、初めて現れたのが200年前ってこと。\nあなたたちの時代から見れば300年前ね。\nそれから、きっかり100年おきに現れること。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0097",
+  "offset": 70725,
+  "ptr": [
+   63708
+  ],
+  "jp": "途中で現れたとか、テラスファルマを操る技術とか、\nそんな話は全く聞いたこともないわ。\nアイオニア本国でもね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0098",
+  "offset": 70831,
+  "ptr": [
+   63712
+  ],
+  "jp": "そう・・・ですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0099",
+  "offset": 70849,
+  "ptr": [
+   63716
+  ],
+  "jp": "役に立たなくてごめんなさいね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0100",
+  "offset": 70879,
+  "ptr": [
+   63720
+  ],
+  "jp": "いえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0101",
+  "offset": 70885,
+  "ptr": [
+   63724
+  ],
+  "jp": "記録がないだけで以前からあった現象なのではなく、\nこれからの100年で新規に起きた変化だと\n特定できただけでも意義はあります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0102",
+  "offset": 71006,
+  "ptr": [
+   63728
+  ],
+  "jp": "それで何かの役に立つとも思えんが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0103",
+  "offset": 71040,
+  "ptr": [
+   63732
+  ],
+  "jp": "そうね・・・これだけじゃあなたたちも\nわざわざ来た甲斐がないでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0104",
+  "offset": 71109,
+  "ptr": [
+   63736
+  ],
+  "jp": "別のことでお役に立てるかもしれないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0105",
+  "offset": 71147,
+  "ptr": [
+   63740
+  ],
+  "jp": "別のこと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0106",
+  "offset": 71157,
+  "ptr": [
+   63744
+  ],
+  "jp": "ええ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0107",
+  "offset": 71163,
+  "ptr": [
+   63748
+  ],
+  "jp": "わたしと同じ魔術師のお仲間を\n連れておいでなさいな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0108",
+  "offset": 71214,
+  "ptr": [
+   63752
+  ],
+  "jp": "ああ、ならついでに槍兵も連れて来い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0109",
+  "offset": 71250,
+  "ptr": [
+   63756
+  ],
+  "jp": "魔術師と槍兵、ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0110",
+  "offset": 71272,
+  "ptr": [
+   63760
+  ],
+  "jp": "そう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0111",
+  "offset": 71278,
+  "ptr": [
+   63764
+  ],
+  "jp": "術や技を教えてあげたいんだけれど、\nそれだけじゃない・・・と言っておくわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0112",
+  "offset": 71351,
+  "ptr": [
+   63768
+  ],
+  "jp": "あ、少し戦ってもらうことになるから、\nその準備もして来てちょうだいね。\n支度ができたらまたおいでなさい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0113",
+  "offset": 71453,
+  "ptr": [
+   63772
+  ],
+  "jp": "・・・はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0114",
+  "offset": 71465,
+  "ptr": [
+   63776
+  ],
+  "jp": "魔術師のお仲間を連れて\nまたおいでなさいな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0115",
+  "offset": 71508,
+  "ptr": [
+   63780
+  ],
+  "jp": "槍兵も連れていらっしゃいな。\nウォーグの機嫌が悪くなるわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0116",
+  "offset": 71565,
+  "ptr": [
+   63784
+  ],
+  "jp": "魔術師と槍兵、そろっているようね。\nそれじゃあ、始めてもいいかしら？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0117",
+  "offset": 71632,
+  "ptr": [
+   63788
+  ],
+  "jp": "◆いえ、まだ準備が…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0118",
+  "offset": 71652,
+  "ptr": [
+   63792
+  ],
+  "jp": "◆はい、お願いします。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0119",
+  "offset": 71674,
+  "ptr": [
+   63796
+  ],
+  "jp": "そう。\nしっかり支度して来なさいな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0120",
+  "offset": 71709,
+  "ptr": [
+   63800
+  ],
+  "jp": "槍兵と魔術師を連れて来い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0121",
+  "offset": 71735,
+  "ptr": [
+   63804
+  ],
+  "jp": "槍兵と魔術師がそろっているな。\nではベレニケさんに言え。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0122",
+  "offset": 71790,
+  "ptr": [
+   63808
+  ],
+  "jp": "わかったわ。\nこの砦の西の荒野に行きましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0123",
+  "offset": 71835,
+  "ptr": [
+   63812
+  ],
+  "jp": "ここで何を・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0124",
+  "offset": 71853,
+  "ptr": [
+   63816
+  ],
+  "jp": "タチの悪いケダモノどもの退治を\n少々手伝ってもらう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0125",
+  "offset": 71904,
+  "ptr": [
+   63820
+  ],
+  "jp": "テラスファルマどもが来ていた間は\n奴等も必死で隠れていたんだが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0126",
+  "offset": 71967,
+  "ptr": [
+   63824
+  ],
+  "jp": "いなくなったとたん、\n我が物顔で暴れ回るようになってな。\n近在の者が迷惑している。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0127",
+  "offset": 72047,
+  "ptr": [
+   63828
+  ],
+  "jp": "もちろん、本当の目的は退治の間に\nわたしたちの術や技を教えること。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0128",
+  "offset": 72112,
+  "ptr": [
+   63832
+  ],
+  "jp": "そしてもうひとつは、\nある事実を確認することだけど・・・\nそれはその時になればわかるでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0129",
+  "offset": 72204,
+  "ptr": [
+   63836
+  ],
+  "jp": "俺の技とベレニケさんの術を\nしっかり会得するまで帰さんからな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0130",
+  "offset": 72265,
+  "ptr": [
+   63840
+  ],
+  "jp": "根性据えてついて来い！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0131",
+  "offset": 72287,
+  "ptr": [
+   63844
+  ],
+  "jp": "じゃあ、始めましょうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0132",
+  "offset": 72311,
+  "ptr": [
+   63848
+  ],
+  "jp": "どこへ行く！\nまだ終わっとらんぞ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0133",
+  "offset": 72344,
+  "ptr": [
+   63852
+  ],
+  "jp": "あなたたち、トルワドやヘイドレクたちからも\nこうやって技を授けてもらったのね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0134",
+  "offset": 72421,
+  "ptr": [
+   63856
+  ],
+  "jp": "は、はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0135",
+  "offset": 72431,
+  "ptr": [
+   63860
+  ],
+  "jp": "不思議だと思わなかった？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0136",
+  "offset": 72455,
+  "ptr": [
+   63864
+  ],
+  "jp": "自分たちだけがこんなふうに力を受け継いだり、\n時代樹で過去に戻れたりすることを。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0137",
+  "offset": 72534,
+  "ptr": [
+   63868
+  ],
+  "jp": "もちろん思いました・・・と言うか\n今でも思ってますけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0138",
+  "offset": 72593,
+  "ptr": [
+   63872
+  ],
+  "jp": "実は、10年ほど前にこの砦で\n奇妙な文書の断片が発見されたの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0139",
+  "offset": 72652,
+  "ptr": [
+   63876
+  ],
+  "jp": "100年前にこの砦が使われていた時、\n誰かが書き残したものだと思うんだけれど・・・\n部分的すぎてほとんど意味がわからなかったわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0140",
+  "offset": 72775,
+  "ptr": [
+   63880
+  ],
+  "jp": "ただ、こんな記述があったの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0141",
+  "offset": 72803,
+  "ptr": [
+   63884
+  ],
+  "jp": "@23宿星@20は時を越え、過去の宿星から\n光とともに力を受け継ぐことができる・・・って。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0142",
+  "offset": 72886,
+  "ptr": [
+   63888
+  ],
+  "jp": "そ、それってぼくたちの・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0143",
+  "offset": 72916,
+  "ptr": [
+   63892
+  ],
+  "jp": "その宿星とは何です!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0144",
+  "offset": 72936,
+  "ptr": [
+   63896
+  ],
+  "jp": "それが、わからないのよ。\n文書の欠落が多くて。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0145",
+  "offset": 72981,
+  "ptr": [
+   63900
+  ],
+  "jp": "生まれつき特別な存在というわけではなくて、\n普通の人間に@23星@20と呼ばれる存在が\n宿った状態をそう言うらしいのだけれど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0146",
+  "offset": 73103,
+  "ptr": [
+   63904
+  ],
+  "jp": "その星というのが何なのか、\n宿るとはどういうことかがまたわからないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0147",
+  "offset": 73172,
+  "ptr": [
+   63908
+  ],
+  "jp": "夜空の星のこと・・・ではなさそうですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0148",
+  "offset": 73212,
+  "ptr": [
+   63912
+  ],
+  "jp": "ええ。\n何かのたとえだと思うんだけれど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0149",
+  "offset": 73251,
+  "ptr": [
+   63916
+  ],
+  "jp": "あと他に書かれていたことと言えば、\n宿星は時代樹とも関係がある、ということくらいね。\nどう関係があるのかは、やはり謎よ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0150",
+  "offset": 73369,
+  "ptr": [
+   63920
+  ],
+  "jp": "時代樹で過去に戻ったり、\n術や技をもらったりできるのは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0151",
+  "offset": 73428,
+  "ptr": [
+   63924
+  ],
+  "jp": "ぼくたちが宿星・・・だから？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0152",
+  "offset": 73456,
+  "ptr": [
+   63928
+  ],
+  "jp": "そして、我々に力を授けたあなたがたも\nやはり宿星だということになりますね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0153",
+  "offset": 73529,
+  "ptr": [
+   63932
+  ],
+  "jp": "ここで見つかった文書が正しければ、\nの話ですけれどね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0154",
+  "offset": 73582,
+  "ptr": [
+   63936
+  ],
+  "jp": "その文書を見せていただくことは\nできますか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0155",
+  "offset": 73625,
+  "ptr": [
+   63940
+  ],
+  "jp": "ごめんなさい、森羅宮が回収してしまったわ。\nもうわたしでも見せてもらえないでしょうね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0156",
+  "offset": 73710,
+  "ptr": [
+   63944
+  ],
+  "jp": "まさに禁書、というわけですか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0157",
+  "offset": 73744,
+  "ptr": [
+   63948
+  ],
+  "jp": "何やら、わけのわからんことが\n増えただけのような気がするな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0158",
+  "offset": 73803,
+  "ptr": [
+   63952
+  ],
+  "jp": "いえ、なかなか興味深い情報です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0159",
+  "offset": 73835,
+  "ptr": [
+   63956
+  ],
+  "jp": "ぼくもよくわからなくなって来たけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0160",
+  "offset": 73875,
+  "ptr": [
+   63960
+  ],
+  "jp": "確かに・・・何か、\nとても大事なことのような気がする。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0161",
+  "offset": 73928,
+  "ptr": [
+   63964
+  ],
+  "jp": "おかしな話をしてしまったかしら。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0162",
+  "offset": 73960,
+  "ptr": [
+   63968
+  ],
+  "jp": "混乱させてしまっただけだったら\nごめんなさいね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0163",
+  "offset": 74007,
+  "ptr": [
+   63972
+  ],
+  "jp": "いえ。\nいろいろありがとうございました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0164",
+  "offset": 74046,
+  "ptr": [
+   63976
+  ],
+  "jp": "時代樹でもう100年さかのぼることはできんのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0165",
+  "offset": 74091,
+  "ptr": [
+   63980
+  ],
+  "jp": "問題の文書とやらを書いたヤツが\n100年前のこの砦にいたのなら、\n直接会って問い質せばよさそうなものだが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0166",
+  "offset": 74192,
+  "ptr": [
+   63984
+  ],
+  "jp": "どうでしょう・・・\n今のところはムリみたいですけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0167",
+  "offset": 74243,
+  "ptr": [
+   63988
+  ],
+  "jp": "残念ねえ、それができれば\nもっといろんなことがわかるかもしれないのに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0168",
+  "offset": 74312,
+  "ptr": [
+   63992
+  ],
+  "jp": "100年前は、南の@22アピロ砂漠@20に\n最も多くのテラスファルマが現れたの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0169",
+  "offset": 74382,
+  "ptr": [
+   63996
+  ],
+  "jp": "だから、そこにあった砦に\nアイオニア軍の精鋭が集結していたわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0170",
+  "offset": 74443,
+  "ptr": [
+   64000
+  ],
+  "jp": "当時の聖皇陛下のお妃様が将軍として\n陣頭指揮に当たっていらしたそうだから\nテラスファルマに詳しい側近もいたでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0171",
+  "offset": 74557,
+  "ptr": [
+   64004
+  ],
+  "jp": "その砦は、今どうなっていますか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0172",
+  "offset": 74589,
+  "ptr": [
+   64008
+  ],
+  "jp": "ただの廃墟だ。\n行って調べても何も出て来んだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0173",
+  "offset": 74638,
+  "ptr": [
+   64012
+  ],
+  "jp": "本当、もう100年さかのぼれたらねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0174",
+  "offset": 74677,
+  "ptr": [
+   64016
+  ],
+  "jp": "あ、あらあら、ごめんなさい。\nわたしったら勝手なことばかり。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0175",
+  "offset": 74736,
+  "ptr": [
+   64020
+  ],
+  "jp": "それじゃ、@PLYER@PLYER。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0176",
+  "offset": 74760,
+  "ptr": [
+   64024
+  ],
+  "jp": "あ、はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0177",
+  "offset": 74770,
+  "ptr": [
+   64028
+  ],
+  "jp": "あんまりお役に立てなかったわたしが\n偉そうなことを言うのもなんですけれどね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0178",
+  "offset": 74845,
+  "ptr": [
+   64032
+  ],
+  "jp": "あなたたち、しっかりおやりなさい。\nテラスファルマを武器に使うような連中を\n好きにさせてはいけないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0179",
+  "offset": 74945,
+  "ptr": [
+   64036
+  ],
+  "jp": "はい。\n絶対に止めるつもりです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0180",
+  "offset": 74976,
+  "ptr": [
+   64040
+  ],
+  "jp": "いいお返事ね。\nがんばって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0181",
+  "offset": 75003,
+  "ptr": [
+   64044
+  ],
+  "jp": "はい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0182",
+  "offset": 75009,
+  "ptr": [
+   64048
+  ],
+  "jp": "ここから移動する事はできません",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0183",
+  "offset": 75039,
+  "ptr": [
+   64052
+  ],
+  "jp": "宿星のこともテラスファルマのことも\nもう少しわかればよかったんだけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0184",
+  "offset": 75108,
+  "ptr": [
+   64056
+  ],
+  "jp": "ごめんなさいね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0185",
+  "offset": 75124,
+  "ptr": [
+   64060
+  ],
+  "jp": "この砦には、俺たちマルティリオンの義勇軍と\nアイオニア軍との混成部隊がいた。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0186",
+  "offset": 75199,
+  "ptr": [
+   64064
+  ],
+  "jp": "それでもうまく行っていたのは\nベレニケさんの人徳によるところが大きい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0187",
+  "offset": 75268,
+  "ptr": [
+   64068
+  ],
+  "jp": "アイオニア人はあまり信用できんが\nベレニケさんだけは別だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0188",
+  "offset": 75325,
+  "ptr": [
+   64072
+  ],
+  "jp": "おーーーい、ちょっと待ちなよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0189",
+  "offset": 75355,
+  "ptr": [
+   64076
+  ],
+  "jp": "まったく、せっかちだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0190",
+  "offset": 75379,
+  "ptr": [
+   64080
+  ],
+  "jp": "せっかく100年後から来たのに\nそんなに急いで帰ることないだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0191",
+  "offset": 75439,
+  "ptr": [
+   64084
+  ],
+  "jp": "あれ、君は・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0192",
+  "offset": 75457,
+  "ptr": [
+   64088
+  ],
+  "jp": "あたしは指輪職人の@21ルージン@20！\nこの砦の職人頭も兼ねてる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0193",
+  "offset": 75518,
+  "ptr": [
+   64092
+  ],
+  "jp": "職人頭？\nすごいね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0194",
+  "offset": 75541,
+  "ptr": [
+   64096
+  ],
+  "jp": "あ！\nおまえ今、子供なのにって思っただろ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0195",
+  "offset": 75582,
+  "ptr": [
+   64100
+  ],
+  "jp": "あたしはこう見えても今年31だぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0196",
+  "offset": 75614,
+  "ptr": [
+   64104
+  ],
+  "jp": "え・・・えええっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0197",
+  "offset": 75632,
+  "ptr": [
+   64108
+  ],
+  "jp": "はははっ、驚いたか！\nウチの一族はみんな童顔なんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0198",
+  "offset": 75683,
+  "ptr": [
+   64112
+  ],
+  "jp": "ど、童顔ったって限度が・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0199",
+  "offset": 75711,
+  "ptr": [
+   64116
+  ],
+  "jp": "あ、そうか！\nナジンさんのご先祖様だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0200",
+  "offset": 75748,
+  "ptr": [
+   64120
+  ],
+  "jp": "へえ、おまえの仲間にもウチの一族がいるのか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0201",
+  "offset": 75792,
+  "ptr": [
+   64124
+  ],
+  "jp": "100年後でもちゃんとやってんだな！\nそいつは良かった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0202",
+  "offset": 75844,
+  "ptr": [
+   64128
+  ],
+  "jp": "それじゃあ\nなおさらタダじゃ帰せないなあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0203",
+  "offset": 75889,
+  "ptr": [
+   64132
+  ],
+  "jp": "よし、せっかくだから土産を用意してやる！\n持って帰んな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0204",
+  "offset": 75944,
+  "ptr": [
+   64136
+  ],
+  "jp": "お土産・・・ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0205",
+  "offset": 75964,
+  "ptr": [
+   64140
+  ],
+  "jp": "おう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0206",
+  "offset": 75970,
+  "ptr": [
+   64144
+  ],
+  "jp": "おまえら今、テラスファルマと戦ってんだろ？\n可愛い後輩のために役に立ちそうなモンを\nいろいろ見つくろってやるよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0207",
+  "offset": 76080,
+  "ptr": [
+   64148
+  ],
+  "jp": "持って帰って遠慮なく使いな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0208",
+  "offset": 76108,
+  "ptr": [
+   64152
+  ],
+  "jp": "◆ありがとうございます！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0209",
+  "offset": 76132,
+  "ptr": [
+   64156
+  ],
+  "jp": "◆いや、気持ちだけで…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0210",
+  "offset": 76154,
+  "ptr": [
+   64160
+  ],
+  "jp": "なあに、いいっていいって！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0211",
+  "offset": 76180,
+  "ptr": [
+   64164
+  ],
+  "jp": "@PLYER@PLYER、いいのですか？\n過去の物を持ち帰ることはできないはずですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0212",
+  "offset": 76253,
+  "ptr": [
+   64168
+  ],
+  "jp": "あ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0213",
+  "offset": 76257,
+  "ptr": [
+   64172
+  ],
+  "jp": "・・・忘れてた。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0214",
+  "offset": 76273,
+  "ptr": [
+   64176
+  ],
+  "jp": "なんだってえ!?\nあたしの好意が受け取れないってのか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0215",
+  "offset": 76324,
+  "ptr": [
+   64180
+  ],
+  "jp": "いえ・・・過去で何かもらっても、\nぼくたちの時代に帰ると消えちゃうんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0216",
+  "offset": 76397,
+  "ptr": [
+   64184
+  ],
+  "jp": "なに、そうなのか？\nまた妙な話もあるもんだな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0217",
+  "offset": 76446,
+  "ptr": [
+   64188
+  ],
+  "jp": "しかし、それじゃおまえらに渡しても\nしょうがないか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0218",
+  "offset": 76501,
+  "ptr": [
+   64192
+  ],
+  "jp": "よし、わかった！\nこうしよう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0219",
+  "offset": 76530,
+  "ptr": [
+   64196
+  ],
+  "jp": "油紙に包んで、頑丈な箱に密閉して、\nこの砦の@23北西の小屋の前@20に埋めとくからよ。\n100年後に戻って掘り出しな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0220",
+  "offset": 76639,
+  "ptr": [
+   64200
+  ],
+  "jp": "あの・・・\nそこまでしてもらわなくても・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0221",
+  "offset": 76682,
+  "ptr": [
+   64204
+  ],
+  "jp": "北西の小屋の前だからな！\n忘れんなよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0222",
+  "offset": 76719,
+  "ptr": [
+   64208
+  ],
+  "jp": "あ、ちょっと・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0223",
+  "offset": 76739,
+  "ptr": [
+   64212
+  ],
+  "jp": "・・・行っちゃったよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0224",
+  "offset": 76761,
+  "ptr": [
+   64216
+  ],
+  "jp": "ありがたくいただけばいいのではありませんか？\nあの様子ではお断りしても無駄でしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0225",
+  "offset": 76844,
+  "ptr": [
+   64220
+  ],
+  "jp": "みたいだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0226",
+  "offset": 76856,
+  "ptr": [
+   64224
+  ],
+  "jp": "あれ？\nゼフォンがいない・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0227",
+  "offset": 76885,
+  "ptr": [
+   64228
+  ],
+  "jp": "逃げられましたね。\n彼に聞きたいことがさらに増えたというのに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0228",
+  "offset": 76946,
+  "ptr": [
+   64232
+  ],
+  "jp": "いや、別に用事があるって言ってたじゃないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0229",
+  "offset": 76990,
+  "ptr": [
+   64236
+  ],
+  "jp": "仕方がない。\n我々の時代に戻るとしましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0230",
+  "offset": 77033,
+  "ptr": [
+   64240
+  ],
+  "jp": "◆うん。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0231",
+  "offset": 77041,
+  "ptr": [
+   64244
+  ],
+  "jp": "◆置いてっても平気かな？",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0232",
+  "offset": 77065,
+  "ptr": [
+   64248
+  ],
+  "jp": "彼は例の宝珠を持っていますから\n自力で戻れるはずです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0233",
+  "offset": 77118,
+  "ptr": [
+   64252
+  ],
+  "jp": "我々が時代樹を使えるのは宿星だからだとすると\nあの宝珠はいったい何なのかも\n聞きたかったのですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0234",
+  "offset": 77214,
+  "ptr": [
+   64256
+  ],
+  "jp": "そうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0235",
+  "offset": 77226,
+  "ptr": [
+   64260
+  ],
+  "jp": "な・・・なんだこれ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0236",
+  "offset": 77246,
+  "ptr": [
+   64264
+  ],
+  "jp": "穴ですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0237",
+  "offset": 77256,
+  "ptr": [
+   64268
+  ],
+  "jp": "100年前に行くまではなかったよね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0238",
+  "offset": 77289,
+  "ptr": [
+   64272
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0239",
+  "offset": 77295,
+  "ptr": [
+   64276
+  ],
+  "jp": "なんで、こんな・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0240",
+  "offset": 77317,
+  "ptr": [
+   64280
+  ],
+  "jp": "あなたがこの穴を掘ったのですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0241",
+  "offset": 77349,
+  "ptr": [
+   64284
+  ],
+  "jp": "そう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0242",
+  "offset": 77355,
+  "ptr": [
+   64288
+  ],
+  "jp": "全部ひとりで!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0243",
+  "offset": 77369,
+  "ptr": [
+   64292
+  ],
+  "jp": "あの・・・\nどうしてこんなことを？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0244",
+  "offset": 77402,
+  "ptr": [
+   64296
+  ],
+  "jp": "とあるスジから、\nルージンという人の日記を手に入れたの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0245",
+  "offset": 77457,
+  "ptr": [
+   64300
+  ],
+  "jp": "それには、この砦の跡地に\n貴重な宝を埋めたと書いてあったわ。\nだからその宝を探しているの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0246",
+  "offset": 77545,
+  "ptr": [
+   64304
+  ],
+  "jp": "ルージンさん、日記に書いたんだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0247",
+  "offset": 77581,
+  "ptr": [
+   64308
+  ],
+  "jp": "あなたたち、\nヒマだったら手伝ってくれないかしら。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0248",
+  "offset": 77630,
+  "ptr": [
+   64312
+  ],
+  "jp": "宝の中身が武器や宝石、貴金属なんかだったら\n全部あげるから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0249",
+  "offset": 77689,
+  "ptr": [
+   64316
+  ],
+  "jp": "えっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0250",
+  "offset": 77695,
+  "ptr": [
+   64320
+  ],
+  "jp": "その代わり、魔石の素材になりそうなモノは\n私がもらうわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0251",
+  "offset": 77750,
+  "ptr": [
+   64324
+  ],
+  "jp": "ずいぶん破格の条件ですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0252",
+  "offset": 77776,
+  "ptr": [
+   64328
+  ],
+  "jp": "私は魔石研究者よ。\n魔石の素材以外に興味はないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0253",
+  "offset": 77825,
+  "ptr": [
+   64332
+  ],
+  "jp": "魔石職人ではなく？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0254",
+  "offset": 77843,
+  "ptr": [
+   64336
+  ],
+  "jp": "魔石は作るわ。\nでも、それは研究のため。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0255",
+  "offset": 77882,
+  "ptr": [
+   64340
+  ],
+  "jp": "で、どうなの？\n宝探し、手伝ってくれるの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0256",
+  "offset": 77923,
+  "ptr": [
+   64344
+  ],
+  "jp": "◆いいですよ。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0257",
+  "offset": 77937,
+  "ptr": [
+   64348
+  ],
+  "jp": "◆その宝は僕達の物です。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0258",
+  "offset": 77961,
+  "ptr": [
+   64352
+  ],
+  "jp": "交渉成立ね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0259",
+  "offset": 77973,
+  "ptr": [
+   64356
+  ],
+  "jp": "あら、意欲的だこと。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0260",
+  "offset": 77993,
+  "ptr": [
+   64360
+  ],
+  "jp": "そうね、早く見つけ出して\n私たちのものにしましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0261",
+  "offset": 78044,
+  "ptr": [
+   64364
+  ],
+  "jp": "あ、いや、そういう意味じゃなくて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0262",
+  "offset": 78082,
+  "ptr": [
+   64368
+  ],
+  "jp": "・・・まあ、いいか。\nこの人がいなくなるのを待ってたら\nいつまで経っても掘り出せないし・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0263",
+  "offset": 78172,
+  "ptr": [
+   64372
+  ],
+  "jp": "私は@21フォルネ@20。\nよろしくお願いするわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0264",
+  "offset": 78215,
+  "ptr": [
+   64376
+  ],
+  "jp": "早速だけど、まだ掘ってないところを\nどんどん掘り返してみて。\nそんなに深くはないはずだから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0265",
+  "offset": 78305,
+  "ptr": [
+   64380
+  ],
+  "jp": "あの、フォルネさん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0266",
+  "offset": 78325,
+  "ptr": [
+   64384
+  ],
+  "jp": "ぼくたち、\nその宝がどこに埋まってるか知ってます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0267",
+  "offset": 78374,
+  "ptr": [
+   64388
+  ],
+  "jp": "・・・どういうこと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0268",
+  "offset": 78394,
+  "ptr": [
+   64392
+  ],
+  "jp": "話すと長くなるんですが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0269",
+  "offset": 78422,
+  "ptr": [
+   64396
+  ],
+  "jp": "とにかく、こっちへ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0270",
+  "offset": 78442,
+  "ptr": [
+   64400
+  ],
+  "jp": "待ちなさい。\n宝が埋まってる場所、知ってるんじゃなかったの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0271",
+  "offset": 78501,
+  "ptr": [
+   64404
+  ],
+  "jp": "・・・ここがそうなの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0272",
+  "offset": 78523,
+  "ptr": [
+   64408
+  ],
+  "jp": "そのはずです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0273",
+  "offset": 78537,
+  "ptr": [
+   64412
+  ],
+  "jp": "掘ってみましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0274",
+  "offset": 78555,
+  "ptr": [
+   64416
+  ],
+  "jp": "本当にあった・・・驚いたわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0275",
+  "offset": 78583,
+  "ptr": [
+   64420
+  ],
+  "jp": "驚いてるように見えないんだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0276",
+  "offset": 78619,
+  "ptr": [
+   64424
+  ],
+  "jp": "開けますよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0277",
+  "offset": 78631,
+  "ptr": [
+   64428
+  ],
+  "jp": "うわ、いろいろ入ってるなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0278",
+  "offset": 78659,
+  "ptr": [
+   64432
+  ],
+  "jp": "100年経っているのに綺麗なものですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0279",
+  "offset": 78696,
+  "ptr": [
+   64436
+  ],
+  "jp": "でも、魔石の素材になりそうなのは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0280",
+  "offset": 78734,
+  "ptr": [
+   64440
+  ],
+  "jp": "あった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0281",
+  "offset": 78742,
+  "ptr": [
+   64444
+  ],
+  "jp": "ああ・・・こんな貴重なものが入ってるなんて！\n約束どおり、これは私がもらうわ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0282",
+  "offset": 78819,
+  "ptr": [
+   64448
+  ],
+  "jp": "あとは全部あなたたちにあげる。\n好きにしなさい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0283",
+  "offset": 78866,
+  "ptr": [
+   64452
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0284",
+  "offset": 78884,
+  "ptr": [
+   64456
+  ],
+  "jp": "獣神の太刀を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0285",
+  "offset": 78906,
+  "ptr": [
+   64460
+  ],
+  "jp": "ストロングスターを手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0286",
+  "offset": 78934,
+  "ptr": [
+   64464
+  ],
+  "jp": "特効薬を５個手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0287",
+  "offset": 78956,
+  "ptr": [
+   64468
+  ],
+  "jp": "神秘の薬を３個手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0288",
+  "offset": 78980,
+  "ptr": [
+   64472
+  ],
+  "jp": "さて、聞かせてくれるかしら。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0289",
+  "offset": 79008,
+  "ptr": [
+   64476
+  ],
+  "jp": "あなたたちはどうしてこの宝が\nここに埋まっていると知っていたのか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0290",
+  "offset": 79073,
+  "ptr": [
+   64480
+  ],
+  "jp": "さっきも言ったけど、長くなりますよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0291",
+  "offset": 79109,
+  "ptr": [
+   64484
+  ],
+  "jp": "聞くわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0292",
+  "offset": 79117,
+  "ptr": [
+   64488
+  ],
+  "jp": "・・・なるほどね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0293",
+  "offset": 79139,
+  "ptr": [
+   64492
+  ],
+  "jp": "あなたたちがあの@MYGROUP@MYGROUPで、\nしかも時代樹なんてすごい秘密があったとは・・・\nこんなに驚いたのは生まれて初めてよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0294",
+  "offset": 79259,
+  "ptr": [
+   64496
+  ],
+  "jp": "だから、ぜんぜん驚いてるように\n見えないんだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0295",
+  "offset": 79312,
+  "ptr": [
+   64500
+  ],
+  "jp": "わかった。\n私もあなたたちに協力するわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0296",
+  "offset": 79351,
+  "ptr": [
+   64504
+  ],
+  "jp": "え？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0297",
+  "offset": 79355,
+  "ptr": [
+   64508
+  ],
+  "jp": "あなたたちにくっついていれば\nもっと貴重な魔石素材が手に入りそうだから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0298",
+  "offset": 79426,
+  "ptr": [
+   64512
+  ],
+  "jp": "・・・そうですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0299",
+  "offset": 79444,
+  "ptr": [
+   64516
+  ],
+  "jp": "作った魔石もどんどん試してもらえるわけだし。\n魔石研究には理想的な環境だわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0300",
+  "offset": 79519,
+  "ptr": [
+   64520
+  ],
+  "jp": "これから面白くなりそうね。\nふふふふふ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0301",
+  "offset": 79558,
+  "ptr": [
+   64524
+  ],
+  "jp": "・・・楽しそうに笑って下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0302",
+  "offset": 79588,
+  "ptr": [
+   64528
+  ],
+  "jp": "『フォルネ』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0303",
+  "offset": 79616,
+  "ptr": [
+   64532
+  ],
+  "jp": "あら、あなたたち。\n何かあったのかしら？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0304",
+  "offset": 79655,
+  "ptr": [
+   64536
+  ],
+  "jp": "あ、すみません。\n時代樹の苗木を持ってまた来ます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0305",
+  "offset": 79704,
+  "ptr": [
+   64540
+  ],
+  "jp": "ん、お前達。\n何かあったのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0306",
+  "offset": 79733,
+  "ptr": [
+   64544
+  ],
+  "jp": "はい、アピロ砂漠で・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0307",
+  "offset": 79757,
+  "ptr": [
+   64548
+  ],
+  "jp": "そうなの・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0308",
+  "offset": 79771,
+  "ptr": [
+   64552
+  ],
+  "jp": "確かに、鎧のカケラそのものが宿星とは\nちょっと考えにくいわね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0309",
+  "offset": 79832,
+  "ptr": [
+   64556
+  ],
+  "jp": "作った鎧職人が宿星で、その技術がカケラを通じて\nあなたのお仲間に受け継がれたと\n考えたいところだけれど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0310",
+  "offset": 79934,
+  "ptr": [
+   64560
+  ],
+  "jp": "俺たちの手伝いをしてくれた鎧職人は\n@21ダグズマ@20と@21トリマルキオ@20だが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0311",
+  "offset": 80013,
+  "ptr": [
+   64564
+  ],
+  "jp": "ふたりとも、削った骨で鎧を強化したりは\nしていなかったわね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0312",
+  "offset": 80072,
+  "ptr": [
+   64568
+  ],
+  "jp": "だいたい、今のアピロ砂漠には\n砂クジラの骨が転がっている場所などないぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0313",
+  "offset": 80143,
+  "ptr": [
+   64572
+  ],
+  "jp": "そうなんですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0314",
+  "offset": 80159,
+  "ptr": [
+   64576
+  ],
+  "jp": "ああ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0315",
+  "offset": 80165,
+  "ptr": [
+   64580
+  ],
+  "jp": "今からおまえたちの時代までの間に\nそこで砂クジラが死ぬかどうかするんだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0316",
+  "offset": 80240,
+  "ptr": [
+   64584
+  ],
+  "jp": "そのあとでダグズマかトリマルキオが行って\n骨を鎧の強化に使う可能性はあるけれど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0317",
+  "offset": 80323,
+  "ptr": [
+   64588
+  ],
+  "jp": "だとしても、何年後、何十年後って話だから\n今あなたたちが行っても\n仕方がないんじゃないかしら。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0318",
+  "offset": 80415,
+  "ptr": [
+   64592
+  ],
+  "jp": "◆そうですか…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0319",
+  "offset": 80429,
+  "ptr": [
+   64596
+  ],
+  "jp": "◆いや、それでも…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0320",
+  "offset": 80447,
+  "ptr": [
+   64600
+  ],
+  "jp": "ああ、でも・・・そうね。\n一応、行ってみた方がいいかもしれないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0321",
+  "offset": 80512,
+  "ptr": [
+   64604
+  ],
+  "jp": "え・・・どういうことです？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0322",
+  "offset": 80538,
+  "ptr": [
+   64608
+  ],
+  "jp": "あなたたちの時代に巨獣の骨って\n言われてる場所はね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0323",
+  "offset": 80589,
+  "ptr": [
+   64612
+  ],
+  "jp": "100年前、つまりあなたたちから見て200年前に\nアイオニア軍の砦があったところなの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0324",
+  "offset": 80668,
+  "ptr": [
+   64616
+  ],
+  "jp": "以前、話してあげたでしょう？\n時の聖皇レネフェリアス４世陛下のお妃様、\n@21アストリッド@20皇妃殿下がいらした@22ゼフテロス砦@20よ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0325",
+  "offset": 80796,
+  "ptr": [
+   64620
+  ],
+  "jp": "えっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0326",
+  "offset": 80802,
+  "ptr": [
+   64624
+  ],
+  "jp": "行くだけ行ってみたいんです。\n時代樹をお願いできませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0327",
+  "offset": 80859,
+  "ptr": [
+   64628
+  ],
+  "jp": "どうしてもと言うなら頼まれてやらんでもないが\n恐らく無駄だぞ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0328",
+  "offset": 80920,
+  "ptr": [
+   64632
+  ],
+  "jp": "いえ・・・そうね。\n一応、行ってみた方がいいかもしれないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0329",
+  "offset": 80979,
+  "ptr": [
+   64636
+  ],
+  "jp": "ベレニケさん？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0330",
+  "offset": 80993,
+  "ptr": [
+   64640
+  ],
+  "jp": "しかし、あそこは今やただの廃墟だ。\n何もないのはベレニケさんも承知だろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0331",
+  "offset": 81066,
+  "ptr": [
+   64644
+  ],
+  "jp": "この子たちなら、何か見つけるかもしれないわ。\n骨のカケラからだって宿星の力を受け取ったのよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0332",
+  "offset": 81157,
+  "ptr": [
+   64648
+  ],
+  "jp": "むう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0333",
+  "offset": 81167,
+  "ptr": [
+   64652
+  ],
+  "jp": "苗木とやらを出せ！\n俺が植えて来てやる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0334",
+  "offset": 81206,
+  "ptr": [
+   64656
+  ],
+  "jp": "あ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0335",
+  "offset": 81214,
+  "ptr": [
+   64660
+  ],
+  "jp": "ありがとうございます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0336",
+  "offset": 81236,
+  "ptr": [
+   64664
+  ],
+  "jp": "時代樹の苗木を渡した！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0337",
+  "offset": 81258,
+  "ptr": [
+   64668
+  ],
+  "jp": "ふん・・・普通の木と変わらんように見えるな。\nこれが時代樹になるのか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0338",
+  "offset": 81331,
+  "ptr": [
+   64672
+  ],
+  "jp": "では、こいつを植えて現地で待つ。\nすぐに来いよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0339",
+  "offset": 81378,
+  "ptr": [
+   64676
+  ],
+  "jp": "ふふふ・・・あなたたち、\n何を見つけるのかしらね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0340",
+  "offset": 81427,
+  "ptr": [
+   64680
+  ],
+  "jp": "早く行った方がいいわ。\nウォーグは怒らせたら怖いのよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0341",
+  "offset": 81480,
+  "ptr": [
+   64684
+  ],
+  "jp": "『ベレニケ』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0342",
+  "offset": 81508,
+  "ptr": [
+   64688
+  ],
+  "jp": "ああ、これが・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0343",
+  "offset": 81528,
+  "ptr": [
+   64692
+  ],
+  "jp": "@PLYER@PLYER君、いま時代樹の苗木を持っている？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0344",
+  "offset": 81574,
+  "ptr": [
+   64696
+  ],
+  "jp": "ないなら、どこかで取っていらっしゃい。\nちょっといいお話があるのよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0345",
+  "offset": 81641,
+  "ptr": [
+   64700
+  ],
+  "jp": "はい、ありますよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0346",
+  "offset": 81659,
+  "ptr": [
+   64704
+  ],
+  "jp": "じゃあ、もうひとつ聞くわね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0347",
+  "offset": 81687,
+  "ptr": [
+   64708
+  ],
+  "jp": "あなた、森羅宮にも行ったって言っていたけれど\n真っ黒の鎧を着た剣士に会わなかったかしら？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0348",
+  "offset": 81774,
+  "ptr": [
+   64712
+  ],
+  "jp": "え？\nああ、会いました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0349",
+  "offset": 81797,
+  "ptr": [
+   64716
+  ],
+  "jp": "蒼閃流の使い手で、光葉騎士団長の\nマキアさんって女の人です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0350",
+  "offset": 81856,
+  "ptr": [
+   64720
+  ],
+  "jp": "まあ、それなら間違いないわ。\n100年後もザフィール家は続いているのね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0351",
+  "offset": 81924,
+  "ptr": [
+   64724
+  ],
+  "jp": "ザフィール家？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0352",
+  "offset": 81938,
+  "ptr": [
+   64728
+  ],
+  "jp": "アイオニアで一番の剣術の名門よ。\n真っ黒の鎧はその家の剣士にだけ許されているの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0353",
+  "offset": 82017,
+  "ptr": [
+   64732
+  ],
+  "jp": "蒼閃流の創始者は\nマキアさんの先祖だって聞きました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0354",
+  "offset": 82068,
+  "ptr": [
+   64736
+  ],
+  "jp": "それもザフィール家の人なんですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0355",
+  "offset": 82102,
+  "ptr": [
+   64740
+  ],
+  "jp": "ええ、そう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0356",
+  "offset": 82114,
+  "ptr": [
+   64744
+  ],
+  "jp": "それでね、\nこの砦にも先月までザフィール家の剣士がいて、\n一緒にテラスファルマと戦っていたのよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0357",
+  "offset": 82208,
+  "ptr": [
+   64748
+  ],
+  "jp": "今はペリエの森に行っているのだけれど、\n同じ蒼閃流の剣士として会ってみたいでしょう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0358",
+  "offset": 82291,
+  "ptr": [
+   64752
+  ],
+  "jp": "はい、もちろん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0359",
+  "offset": 82307,
+  "ptr": [
+   64756
+  ],
+  "jp": "ああ、それで時代樹の苗木がいるんですね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0360",
+  "offset": 82347,
+  "ptr": [
+   64760
+  ],
+  "jp": "ええ、そういうこと。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0361",
+  "offset": 82367,
+  "ptr": [
+   64764
+  ],
+  "jp": "それで、どうかしら？\nよかったら苗木を植えて来てあげる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0362",
+  "offset": 82422,
+  "ptr": [
+   64768
+  ],
+  "jp": "◆じゃあ、お願いします。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0363",
+  "offset": 82446,
+  "ptr": [
+   64772
+  ],
+  "jp": "◆今すぐはちょっと。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0364",
+  "offset": 82466,
+  "ptr": [
+   64776
+  ],
+  "jp": "どう？\nペリエの森に行ってみる？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0365",
+  "offset": 82497,
+  "ptr": [
+   64780
+  ],
+  "jp": "◆まだ都合がつかなくて。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0366",
+  "offset": 82521,
+  "ptr": [
+   64784
+  ],
+  "jp": "あら、そう？\nじゃあ、支度ができたらまたいらっしゃい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0367",
+  "offset": 82574,
+  "ptr": [
+   64788
+  ],
+  "jp": "わかったわ。\nそれじゃあ、苗木を・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0368",
+  "offset": 82611,
+  "ptr": [
+   64792
+  ],
+  "jp": "あたしが行って来てやるよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0369",
+  "offset": 82637,
+  "ptr": [
+   64796
+  ],
+  "jp": "ルージンさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0370",
+  "offset": 82651,
+  "ptr": [
+   64800
+  ],
+  "jp": "ベレニケ様に使い走りなんかさせられないだろ。\nほら、その苗木、アタシに貸しな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0371",
+  "offset": 82728,
+  "ptr": [
+   64804
+  ],
+  "jp": "まあまあ、ごめんなさいねえ。\nルージンはとってもいい子だわ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0372",
+  "offset": 82787,
+  "ptr": [
+   64808
+  ],
+  "jp": "・・・子ってトシじゃねえって\nいつも言ってんだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0373",
+  "offset": 82836,
+  "ptr": [
+   64812
+  ],
+  "jp": "すみません、じゃあお願いします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0374",
+  "offset": 82868,
+  "ptr": [
+   64816
+  ],
+  "jp": "時代樹の苗木を渡した",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0375",
+  "offset": 82888,
+  "ptr": [
+   64820
+  ],
+  "jp": "よし、ペリエの森だったよな。\nパパっと行って来るぜ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0376",
+  "offset": 82939,
+  "ptr": [
+   64824
+  ],
+  "jp": "気をつけるのよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0377",
+  "offset": 82955,
+  "ptr": [
+   64828
+  ],
+  "jp": "ほら、あなたたちも早く。\nペリエの森に行ってらっしゃい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0378",
+  "offset": 83010,
+  "ptr": [
+   64832
+  ],
+  "jp": "俺の技はおまえたちに伝えられたが\nこの砦には他にも職人たちがいる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0379",
+  "offset": 83075,
+  "ptr": [
+   64836
+  ],
+  "jp": "連中の技術も受け取れるかどうか\n試してみたらどうだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0380",
+  "offset": 83126,
+  "ptr": [
+   64840
+  ],
+  "jp": "もし彼等が宿星でないとしても、\n普通に習えばすむことだしな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0381",
+  "offset": 83185,
+  "ptr": [
+   64844
+  ],
+  "jp": "そうですね。\n仲間を連れて来てみます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0382",
+  "offset": 83222,
+  "ptr": [
+   64848
+  ],
+  "jp": "うむ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0383",
+  "offset": 83228,
+  "ptr": [
+   64852
+  ],
+  "jp": "・・・おっと、そう言えば\n留守にしているヤツがいるな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0384",
+  "offset": 83281,
+  "ptr": [
+   64856
+  ],
+  "jp": "留守？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0385",
+  "offset": 83287,
+  "ptr": [
+   64860
+  ],
+  "jp": "ああ、砦の同志で俺の友人でもある\n@21ゴーセ@20という男だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0386",
+  "offset": 83344,
+  "ptr": [
+   64864
+  ],
+  "jp": "この砦の料理長だったんだが\n戦いが終わった後、\n実家の畑を世話するために里帰りしている。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0387",
+  "offset": 83430,
+  "ptr": [
+   64868
+  ],
+  "jp": "あいつの野菜料理は絶品だからな。\nおまえたちの仲間に料理人がいるなら、あの料理を\n伝えてやりたいが・・・いつ帰って来るかわからん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0388",
+  "offset": 83558,
+  "ptr": [
+   64872
+  ],
+  "jp": "まあ、戻って来たら\nどこかに調理法を書き残すように言っておこう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0389",
+  "offset": 83621,
+  "ptr": [
+   64876
+  ],
+  "jp": "何ヶ月後か、それとも何年後になるかわからんが\n100年後なら読めるだろう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0390",
+  "offset": 83691,
+  "ptr": [
+   64880
+  ],
+  "jp": "ふん・・・ついに来よったか。\nうぬらが天の宿星じゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0391",
+  "offset": 83744,
+  "ptr": [
+   64884
+  ],
+  "jp": "おばあさん！\n宿星のこと、知ってるんですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0392",
+  "offset": 83787,
+  "ptr": [
+   64888
+  ],
+  "jp": "まあ、うぬらより多少はな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0393",
+  "offset": 83813,
+  "ptr": [
+   64892
+  ],
+  "jp": "教えて下さい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0394",
+  "offset": 83827,
+  "ptr": [
+   64896
+  ],
+  "jp": "なんじゃ！　厚かましい！\n今にも死にそうな年寄りを気軽に頼るでないわ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0395",
+  "offset": 83896,
+  "ptr": [
+   64900
+  ],
+  "jp": "す、すみません・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0396",
+  "offset": 83916,
+  "ptr": [
+   64904
+  ],
+  "jp": "でも、今にも死にそうには・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0397",
+  "offset": 83946,
+  "ptr": [
+   64908
+  ],
+  "jp": "なんぞ言うたか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0398",
+  "offset": 83962,
+  "ptr": [
+   64912
+  ],
+  "jp": "いえ、何も。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0399",
+  "offset": 83974,
+  "ptr": [
+   64916
+  ],
+  "jp": "ふん・・・まあええ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0400",
+  "offset": 83994,
+  "ptr": [
+   64920
+  ],
+  "jp": "うぬらは並の人間が持たぬ力を\nいくつも持っておるのじゃ。\nまずは己でやれるところまでやってみよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0401",
+  "offset": 84088,
+  "ptr": [
+   64924
+  ],
+  "jp": "年寄りを頼るのはそれからにするのじゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0402",
+  "offset": 84128,
+  "ptr": [
+   64928
+  ],
+  "jp": "そうですね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0403",
+  "offset": 84144,
+  "ptr": [
+   64932
+  ],
+  "jp": "わかりました。\nやってみます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0404",
+  "offset": 84173,
+  "ptr": [
+   64936
+  ],
+  "jp": "ふん・・・\n何とも小癪な目をしおるわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0405",
+  "offset": 84210,
+  "ptr": [
+   64940
+  ],
+  "jp": "わしは@21ユユドラヤ@20。\nユガの呪術師ユユドラヤじゃ。\nおぼえておくがええ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0406",
+  "offset": 84284,
+  "ptr": [
+   64944
+  ],
+  "jp": "まずは己でやれるところまでやってみよ。\n年寄りを頼るのはそれからにするのじゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0407",
+  "offset": 84363,
+  "ptr": [
+   64948
+  ],
+  "jp": "ほほう・・・\n波乱の星がそろわぬよう時代樹を作った、と？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0408",
+  "offset": 84418,
+  "ptr": [
+   64952
+  ],
+  "jp": "岩の根の長めがそう言うたか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0409",
+  "offset": 84446,
+  "ptr": [
+   64956
+  ],
+  "jp": "はい・・・\n波乱の星って宿星のことですよね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0410",
+  "offset": 84489,
+  "ptr": [
+   64960
+  ],
+  "jp": "どういう意味なのか・・・\nまるでわからなくて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0411",
+  "offset": 84538,
+  "ptr": [
+   64964
+  ],
+  "jp": "・・・いよいよ、かの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0412",
+  "offset": 84560,
+  "ptr": [
+   64968
+  ],
+  "jp": "ユユドラヤさん？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0413",
+  "offset": 84576,
+  "ptr": [
+   64972
+  ],
+  "jp": "わしにも確かなことはようわからん。\nだいぶ想像が混じっておる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0414",
+  "offset": 84637,
+  "ptr": [
+   64976
+  ],
+  "jp": "それでも良いならば話してやろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0415",
+  "offset": 84669,
+  "ptr": [
+   64980
+  ],
+  "jp": "はい！\nお願いします！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0416",
+  "offset": 84690,
+  "ptr": [
+   64984
+  ],
+  "jp": "ふむ、まずは・・・そうじゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0417",
+  "offset": 84720,
+  "ptr": [
+   64988
+  ],
+  "jp": "宿星とは星を宿せし者の意じゃが、\nこれでは説明になっておらぬ。\nそも、星とは何ぞや。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0418",
+  "offset": 84802,
+  "ptr": [
+   64992
+  ],
+  "jp": "夜空の星・・・とは違うんですよね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0419",
+  "offset": 84836,
+  "ptr": [
+   64996
+  ],
+  "jp": "そのくらいは見当がつくか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0420",
+  "offset": 84862,
+  "ptr": [
+   65000
+  ],
+  "jp": "ここで言う星とはな、\n遥か太古には神とも呼ばれ、天の御使いとも呼ばれ、\n精霊とも呼ばれた何者かじゃよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0421",
+  "offset": 84962,
+  "ptr": [
+   65004
+  ],
+  "jp": "人の目には決して見えず、触れることもかなわぬが\n時代が動く時、時代を動かす者の身に宿り\n力を与えると言われておる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0422",
+  "offset": 85074,
+  "ptr": [
+   65008
+  ],
+  "jp": "その、星が宿った人が・・・宿星？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0423",
+  "offset": 85106,
+  "ptr": [
+   65012
+  ],
+  "jp": "そういうことじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0424",
+  "offset": 85124,
+  "ptr": [
+   65016
+  ],
+  "jp": "そしてな、時代を動かしとうない者にとって\n宿星はまさに波乱の星、最悪の敵じゃよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0425",
+  "offset": 85203,
+  "ptr": [
+   65020
+  ],
+  "jp": "っ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0426",
+  "offset": 85207,
+  "ptr": [
+   65024
+  ],
+  "jp": "ゆえに、そういう連中はどうにかして\n宿星を封じようとするじゃろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0427",
+  "offset": 85272,
+  "ptr": [
+   65028
+  ],
+  "jp": "じゃが、相手は神とも精霊とも知れぬもの。\n星が人に宿るのを止めることはできぬ。\nならばどうするか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0428",
+  "offset": 85368,
+  "ptr": [
+   65032
+  ],
+  "jp": "そやつらは考えた。\n百以上もある星がそろって敵になるから怖いのじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0429",
+  "offset": 85435,
+  "ptr": [
+   65036
+  ],
+  "jp": "宿星が時代をまたいで散らばるように\nしてしまえばよい・・・とな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0430",
+  "offset": 85498,
+  "ptr": [
+   65040
+  ],
+  "jp": "そんな・・・どうやって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0431",
+  "offset": 85522,
+  "ptr": [
+   65044
+  ],
+  "jp": "うぬら、真の時代樹は知っておるのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0432",
+  "offset": 85558,
+  "ptr": [
+   65048
+  ],
+  "jp": "はい・・・無限に分岐していく百万世界を\n木に見立てたものだ、ってことくらいは。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0433",
+  "offset": 85635,
+  "ptr": [
+   65052
+  ],
+  "jp": "大雑把な説明じゃが、外れてはおらぬか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0434",
+  "offset": 85673,
+  "ptr": [
+   65056
+  ],
+  "jp": "ならば、この意味もわかろう。\n星はの、真の時代樹の花とも言われるのじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0435",
+  "offset": 85744,
+  "ptr": [
+   65060
+  ],
+  "jp": "真の時代樹の花!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0436",
+  "offset": 85760,
+  "ptr": [
+   65064
+  ],
+  "jp": "むろん、これはできの悪いたとえじゃがな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0437",
+  "offset": 85800,
+  "ptr": [
+   65068
+  ],
+  "jp": "ただ、星が真の時代樹に\n関わるものじゃということは恐らく間違いない。\nすなわち、時間には縛られぬのじゃよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0438",
+  "offset": 85904,
+  "ptr": [
+   65072
+  ],
+  "jp": "時代と時代をつなぐ何かがあれば、\n星にとっては時間の壁など無意味。\nひとつながりの世界と何の変わりもない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0439",
+  "offset": 86008,
+  "ptr": [
+   65076
+  ],
+  "jp": "ゆえに、星はひとつの時代だけでなく\n何かでつながれたいくつかの時代に散らばり\nそこの人間に宿るというわけじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0440",
+  "offset": 86116,
+  "ptr": [
+   65080
+  ],
+  "jp": "その何かが・・・時代樹！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0441",
+  "offset": 86140,
+  "ptr": [
+   65084
+  ],
+  "jp": "うむ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0442",
+  "offset": 86146,
+  "ptr": [
+   65088
+  ],
+  "jp": "じゃがそれは、宿星も時代樹を通じて\n時の間を渡れるということでもある。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0443",
+  "offset": 86215,
+  "ptr": [
+   65092
+  ],
+  "jp": "これが、時代樹を作った者の思惑を\n遥かに超えた結果を招いたようじゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0444",
+  "offset": 86284,
+  "ptr": [
+   65096
+  ],
+  "jp": "宿星をひとつの時代に集まらせないようにするのは\nうまく行ったけど、ぼくたちが\n時代樹を何度も使う原因にもなった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0445",
+  "offset": 86394,
+  "ptr": [
+   65100
+  ],
+  "jp": "そのせいで真の時代樹の力が強くなって\nテラスファルマの絶滅が過去に遡った。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0446",
+  "offset": 86467,
+  "ptr": [
+   65104
+  ],
+  "jp": "でも、宿星が集まるのも怖いから\n時代樹はそのままにしておくしかなかった・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0447",
+  "offset": 86544,
+  "ptr": [
+   65108
+  ],
+  "jp": "ルガトが裏目に出たって言ったのは\nそういうことか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0448",
+  "offset": 86593,
+  "ptr": [
+   65112
+  ],
+  "jp": "初めに言うたが、これが真実かどうかは\nわかったものではないぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0449",
+  "offset": 86654,
+  "ptr": [
+   65116
+  ],
+  "jp": "いえ・・・充分です。\nありがとうございました！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0450",
+  "offset": 86699,
+  "ptr": [
+   65120
+  ],
+  "jp": "あ！　もしかして・・・\nこの砦で100年後に見つかる宿星の古文書って\nユユドラヤさんが書いたんじゃ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0451",
+  "offset": 86798,
+  "ptr": [
+   65124
+  ],
+  "jp": "何の話じゃ？\nわしはそんなもの書いておらぬぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0452",
+  "offset": 86843,
+  "ptr": [
+   65128
+  ],
+  "jp": "今のところは、じゃがな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0453",
+  "offset": 86867,
+  "ptr": [
+   65132
+  ],
+  "jp": "・・・書くつもりなんですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0454",
+  "offset": 86895,
+  "ptr": [
+   65136
+  ],
+  "jp": "ほう。\n呪術師を連れておるようじゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0455",
+  "offset": 86932,
+  "ptr": [
+   65140
+  ],
+  "jp": "俺のことか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0456",
+  "offset": 86944,
+  "ptr": [
+   65144
+  ],
+  "jp": "ふん・・・200年後には\nユガの民でない者が呪術師になるんかの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0457",
+  "offset": 87004,
+  "ptr": [
+   65148
+  ],
+  "jp": "まあ、ユガの術を継いでくれておるだけでも\nありがたいと思わねばならぬのやもしれぬが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0458",
+  "offset": 87087,
+  "ptr": [
+   65152
+  ],
+  "jp": "さて、わしも宿星の役目を果たすとするかの。\n若造、わしを連れて行くが良い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0459",
+  "offset": 87160,
+  "ptr": [
+   65156
+  ],
+  "jp": "なに？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0460",
+  "offset": 87166,
+  "ptr": [
+   65160
+  ],
+  "jp": "わしが直々に呪術の奥義を指南してくれようと\n言うておるのじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0461",
+  "offset": 87227,
+  "ptr": [
+   65164
+  ],
+  "jp": "大丈夫なのか？\n体調があまり良くないと聞いているが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0462",
+  "offset": 87278,
+  "ptr": [
+   65168
+  ],
+  "jp": "ふん、いらぬ世話じゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0463",
+  "offset": 87300,
+  "ptr": [
+   65172
+  ],
+  "jp": "それとも、老いぼれから学ぶことなどないと\nうぬぼれておるのかの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0464",
+  "offset": 87363,
+  "ptr": [
+   65176
+  ],
+  "jp": "・・・いいだろう。\n呪術の奥義、見せてもらうぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0465",
+  "offset": 87410,
+  "ptr": [
+   65180
+  ],
+  "jp": "おお、この俺を呪術師と看破したか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0466",
+  "offset": 87444,
+  "ptr": [
+   65184
+  ],
+  "jp": "ふん・・・わからいでか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0467",
+  "offset": 87468,
+  "ptr": [
+   65188
+  ],
+  "jp": "フェザートライブの呪術師とは少々驚いたが\nまあ、ユガの術を継いでくれておるだけでも\nありがたいと思わねばならぬのやもしれん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0468",
+  "offset": 87590,
+  "ptr": [
+   65192
+  ],
+  "jp": "さて、わしも宿星の役目を果たさねばの。\n若造、わしを連れて行くが良い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0469",
+  "offset": 87659,
+  "ptr": [
+   65196
+  ],
+  "jp": "なに？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0470",
+  "offset": 87665,
+  "ptr": [
+   65200
+  ],
+  "jp": "それは望むところだが\n具合が良くないのではないのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0471",
+  "offset": 87716,
+  "ptr": [
+   65204
+  ],
+  "jp": "むうっ！　そこまで言うのなら\n行ってやろうではないかっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0472",
+  "offset": 87771,
+  "ptr": [
+   65208
+  ],
+  "jp": "おお、うぬらか。\n呪術の修行の続きかの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0473",
+  "offset": 87810,
+  "ptr": [
+   65212
+  ],
+  "jp": "◆今はいいです。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0474",
+  "offset": 87826,
+  "ptr": [
+   65216
+  ],
+  "jp": "ふん・・・感心せぬな。\nうぬら、それほどヒマではあるまいが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0475",
+  "offset": 87885,
+  "ptr": [
+   65220
+  ],
+  "jp": "ふん・・・まあ、ええじゃろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0476",
+  "offset": 87915,
+  "ptr": [
+   65224
+  ],
+  "jp": "待たぬか！\n呪術の修行は途中じゃぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0477",
+  "offset": 87950,
+  "ptr": [
+   65228
+  ],
+  "jp": "◆何でもありません。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0478",
+  "offset": 87970,
+  "ptr": [
+   65232
+  ],
+  "jp": "◆いったん戻ります。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0479",
+  "offset": 87990,
+  "ptr": [
+   65236
+  ],
+  "jp": "なんじゃ、まぎらわしいのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0480",
+  "offset": 88018,
+  "ptr": [
+   65240
+  ],
+  "jp": "ふん、勝手にするがええ！\nこれじゃから若いもんは・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0481",
+  "offset": 88073,
+  "ptr": [
+   65244
+  ],
+  "jp": "北西の角だぞ！\nちゃんと掘り出せよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0482",
+  "offset": 88108,
+  "ptr": [
+   65248
+  ],
+  "jp": "どうだ？\nあたしの土産、ちゃんと掘り出したか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0483",
+  "offset": 88153,
+  "ptr": [
+   65252
+  ],
+  "jp": "はい、いろいろ入ってて助かりました。\nありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0484",
+  "offset": 88212,
+  "ptr": [
+   65256
+  ],
+  "jp": "そっかそっか！\n役に立ったんなら良かった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0485",
+  "offset": 88253,
+  "ptr": [
+   65260
+  ],
+  "jp": "おい、おまえらの仲間に\n指輪職人はいないのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0486",
+  "offset": 88298,
+  "ptr": [
+   65264
+  ],
+  "jp": "えぇ、いますよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0487",
+  "offset": 88314,
+  "ptr": [
+   65268
+  ],
+  "jp": "ちょっと連れてきてくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0488",
+  "offset": 88338,
+  "ptr": [
+   65272
+  ],
+  "jp": "わかりました。\n少し待っててください。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0489",
+  "offset": 88375,
+  "ptr": [
+   65276
+  ],
+  "jp": "誰を連れてこようかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0490",
+  "offset": 88397,
+  "ptr": [
+   65280
+  ],
+  "jp": "◆ナジン",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0491",
+  "offset": 88405,
+  "ptr": [
+   65284
+  ],
+  "jp": "◆リスティル",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0492",
+  "offset": 88417,
+  "ptr": [
+   65288
+  ],
+  "jp": "連れて来ました。\nナジンさんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0493",
+  "offset": 88450,
+  "ptr": [
+   65292
+  ],
+  "jp": "おっ！　おまえ、ウチの一族の子孫だな？\nそいつはいい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0494",
+  "offset": 88503,
+  "ptr": [
+   65296
+  ],
+  "jp": "よし、こっち来な。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0495",
+  "offset": 88521,
+  "ptr": [
+   65300
+  ],
+  "jp": "はい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0496",
+  "offset": 88527,
+  "ptr": [
+   65304
+  ],
+  "jp": "いいから来いっつってんだ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0497",
+  "offset": 88553,
+  "ptr": [
+   65308
+  ],
+  "jp": "あたしやおまえも宿星ってヤツかもしんないだろ。\nもしそうだったら、あたしが持ってる技術、\nおまえに伝えられるじゃないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0498",
+  "offset": 88671,
+  "ptr": [
+   65312
+  ],
+  "jp": "ああ、なるほど！\nわかりました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0499",
+  "offset": 88702,
+  "ptr": [
+   65316
+  ],
+  "jp": "よしよし！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0500",
+  "offset": 88712,
+  "ptr": [
+   65320
+  ],
+  "jp": "さて、あとはどうすりゃ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0501",
+  "offset": 88740,
+  "ptr": [
+   65324
+  ],
+  "jp": "おおっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0502",
+  "offset": 88748,
+  "ptr": [
+   65328
+  ],
+  "jp": "ああ・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0503",
+  "offset": 88760,
+  "ptr": [
+   65332
+  ],
+  "jp": "あー、ビックリした・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0504",
+  "offset": 88784,
+  "ptr": [
+   65336
+  ],
+  "jp": "けど、どうやらお互い\nホントに宿星だったみたいだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0505",
+  "offset": 88835,
+  "ptr": [
+   65340
+  ],
+  "jp": "はい・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0506",
+  "offset": 88845,
+  "ptr": [
+   65344
+  ],
+  "jp": "ルージンさんの技術、確かに受け取りました。\nありがとうございます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0507",
+  "offset": 88910,
+  "ptr": [
+   65348
+  ],
+  "jp": "なあに、いいってことよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0508",
+  "offset": 88934,
+  "ptr": [
+   65352
+  ],
+  "jp": "それより、おまえら大変なんだろ？\nその技使ってがんばれよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0509",
+  "offset": 88991,
+  "ptr": [
+   65356
+  ],
+  "jp": "はい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0510",
+  "offset": 88997,
+  "ptr": [
+   65360
+  ],
+  "jp": "『ルージン』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0511",
+  "offset": 89025,
+  "ptr": [
+   65364
+  ],
+  "jp": "連れて来ました。\nリスティルさんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0512",
+  "offset": 89062,
+  "ptr": [
+   65368
+  ],
+  "jp": "ふーん・・・若いな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0513",
+  "offset": 89082,
+  "ptr": [
+   65372
+  ],
+  "jp": "あなたに言われると変な気分です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0514",
+  "offset": 89114,
+  "ptr": [
+   65376
+  ],
+  "jp": "あはははは！\nそりゃそうかもしんないな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0515",
+  "offset": 89153,
+  "ptr": [
+   65380
+  ],
+  "jp": "まあいい。\nこっち来な。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0516",
+  "offset": 89176,
+  "ptr": [
+   65384
+  ],
+  "jp": "はい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0517",
+  "offset": 89182,
+  "ptr": [
+   65388
+  ],
+  "jp": "ああ！　そうですね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0518",
+  "offset": 89202,
+  "ptr": [
+   65392
+  ],
+  "jp": "ああ・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0519",
+  "offset": 89214,
+  "ptr": [
+   65396
+  ],
+  "jp": "はい・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0520",
+  "offset": 89224,
+  "ptr": [
+   65400
+  ],
+  "jp": "この技術・・・すごいですね。\n長い年月をかけて磨き上げた重みを感じます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0521",
+  "offset": 89295,
+  "ptr": [
+   65404
+  ],
+  "jp": "・・・あたしが年増だって言いたいのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0522",
+  "offset": 89333,
+  "ptr": [
+   65408
+  ],
+  "jp": "いえ！　すみません！\n決してそんなつもりじゃ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0523",
+  "offset": 89382,
+  "ptr": [
+   65412
+  ],
+  "jp": "あはははは！　冗談だ！\nそんなにビビるなって！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0524",
+  "offset": 89427,
+  "ptr": [
+   65416
+  ],
+  "jp": "はあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0525",
+  "offset": 89437,
+  "ptr": [
+   65420
+  ],
+  "jp": "おまえら、時代樹の苗木って持ってるか？\nいや、持ってないならいいんだけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0526",
+  "offset": 89510,
+  "ptr": [
+   65424
+  ],
+  "jp": "例の音楽家に会いに行ってくれるなら\n時代樹の苗木、持って来てくれよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0527",
+  "offset": 89577,
+  "ptr": [
+   65428
+  ],
+  "jp": "ああ、おまえらか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0528",
+  "offset": 89595,
+  "ptr": [
+   65432
+  ],
+  "jp": "じ～～～・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0529",
+  "offset": 89609,
+  "ptr": [
+   65436
+  ],
+  "jp": "あの・・・どうかしました？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0530",
+  "offset": 89635,
+  "ptr": [
+   65440
+  ],
+  "jp": "いや、おまえらは\nそんなにヤワじゃなさそうだなと思って。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0531",
+  "offset": 89690,
+  "ptr": [
+   65444
+  ],
+  "jp": "・・・でも、見た目じゃわかんないか。\n頭ん中まで筋肉詰まってそうなヤツでも\nヘタる時はヘタるしな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0532",
+  "offset": 89790,
+  "ptr": [
+   65448
+  ],
+  "jp": "なんのことです？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0533",
+  "offset": 89806,
+  "ptr": [
+   65452
+  ],
+  "jp": "戦いってのは体だけじゃなくて\n心も痛めつけるって話だよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0534",
+  "offset": 89861,
+  "ptr": [
+   65456
+  ],
+  "jp": "あたしらの仲間に、いい音楽家がいるんだけど\n人も怪物もバタバタ死んでくのを見続けて\n相当こたえたみたいでな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0535",
+  "offset": 89967,
+  "ptr": [
+   65460
+  ],
+  "jp": "戦いが終わってからすっかりふさぎ込んじゃって\nもう音楽どころじゃないって感じなんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0536",
+  "offset": 90050,
+  "ptr": [
+   65464
+  ],
+  "jp": "今、気晴らしになればってことで\n従妹の子と一緒にのんびり旅してるけど・・・\nどうも思わしくないらしい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0537",
+  "offset": 90150,
+  "ptr": [
+   65468
+  ],
+  "jp": "そうなんですか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0538",
+  "offset": 90170,
+  "ptr": [
+   65472
+  ],
+  "jp": "おんなじ音楽家が近くにいりゃあ\nちょっとは刺激になりそうなんだけどなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0539",
+  "offset": 90241,
+  "ptr": [
+   65476
+  ],
+  "jp": "もうひとりいた音楽家は\nどこほっつき歩いてんだかわかんないし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0540",
+  "offset": 90302,
+  "ptr": [
+   65480
+  ],
+  "jp": "それで、な。\nおまえらの仲間にも音楽家がいるんだったら\nそいつ連れて会いに行ってみてくれないか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0541",
+  "offset": 90396,
+  "ptr": [
+   65484
+  ],
+  "jp": "気が向いたらでいいし、\n時代樹ならあたしが植えに行くから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0542",
+  "offset": 90453,
+  "ptr": [
+   65488
+  ],
+  "jp": "◆行ってみます。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0543",
+  "offset": 90469,
+  "ptr": [
+   65492
+  ],
+  "jp": "どうだ？\n例の音楽家に会いに行ってくれるか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0544",
+  "offset": 90512,
+  "ptr": [
+   65496
+  ],
+  "jp": "◆ええ、行ってみます。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0545",
+  "offset": 90534,
+  "ptr": [
+   65500
+  ],
+  "jp": "◆まだちょっと。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0546",
+  "offset": 90550,
+  "ptr": [
+   65504
+  ],
+  "jp": "そっか、おまらにも都合ってモンがあるもんな。\nじゃ、行ける時にまた来てくれよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0547",
+  "offset": 90627,
+  "ptr": [
+   65508
+  ],
+  "jp": "そっか！　悪いな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0548",
+  "offset": 90645,
+  "ptr": [
+   65512
+  ],
+  "jp": "いえ、ぼくたちもいつそうなるかわからないし\n他人ごとじゃありませんから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0549",
+  "offset": 90716,
+  "ptr": [
+   65516
+  ],
+  "jp": "まあ、そうだなあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0550",
+  "offset": 90738,
+  "ptr": [
+   65520
+  ],
+  "jp": "っと、あたしらが暗くなってもしょうがない。\nほら、時代樹の苗木、出しな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0551",
+  "offset": 90809,
+  "ptr": [
+   65524
+  ],
+  "jp": "よし！\nそれじゃ植えて来るからよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0552",
+  "offset": 90842,
+  "ptr": [
+   65528
+  ],
+  "jp": "待って下さい！\n場所はどこです？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0553",
+  "offset": 90873,
+  "ptr": [
+   65532
+  ],
+  "jp": "あれ？　言ってなかったっけ？\n今はアピロ丘陵のあたりにいるってさ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0554",
+  "offset": 90938,
+  "ptr": [
+   65536
+  ],
+  "jp": "おまえらも早く来いよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0555",
+  "offset": 90960,
+  "ptr": [
+   65540
+  ],
+  "jp": "あぁ？　おめえらか？\n100年後から来たってのは。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0556",
+  "offset": 91006,
+  "ptr": [
+   65544
+  ],
+  "jp": "未来のヤツって言うから\nとんでもねえカッコしてんのかと思ったけど\n普通のガキにしか見えねえな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0557",
+  "offset": 91098,
+  "ptr": [
+   65548
+  ],
+  "jp": "ガキって・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0558",
+  "offset": 91112,
+  "ptr": [
+   65552
+  ],
+  "jp": "ああ、言っとくけどアタシは\n確実におめえより年上だからな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0559",
+  "offset": 91169,
+  "ptr": [
+   65556
+  ],
+  "jp": "うちの家系はみんな\nやたら若く見えんだってよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0560",
+  "offset": 91214,
+  "ptr": [
+   65560
+  ],
+  "jp": "あ、ルージンさんと同じなんですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0561",
+  "offset": 91248,
+  "ptr": [
+   65564
+  ],
+  "jp": "ルージンのアネゴは親戚だよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0562",
+  "offset": 91276,
+  "ptr": [
+   65568
+  ],
+  "jp": "アタシは@21チャムジン@20。\n見てのとおり、アイオニア軍の衛生兵だ。\n担当は調剤。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0563",
+  "offset": 91354,
+  "ptr": [
+   65572
+  ],
+  "jp": "@MYGROUP@MYGROUPの@PLYER@PLYERです。\nよろしく。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0564",
+  "offset": 91401,
+  "ptr": [
+   65576
+  ],
+  "jp": "はぁ？　何をよろしくすんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0565",
+  "offset": 91429,
+  "ptr": [
+   65580
+  ],
+  "jp": "なんだよ、ジロジロ見てんじゃねぇぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0566",
+  "offset": 91465,
+  "ptr": [
+   65584
+  ],
+  "jp": "あぁ？　あっちでブツブツ言ってる\nブサイクで気色の悪い猫背野郎か？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0567",
+  "offset": 91530,
+  "ptr": [
+   65588
+  ],
+  "jp": "・・・そこまで言ってませんが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0568",
+  "offset": 91564,
+  "ptr": [
+   65592
+  ],
+  "jp": "@21ツオムジン@20って鍛冶屋だよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0569",
+  "offset": 91600,
+  "ptr": [
+   65596
+  ],
+  "jp": "そんで、アタシの親父だよ！\n悪かったなっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0570",
+  "offset": 91641,
+  "ptr": [
+   65600
+  ],
+  "jp": "いや、誰も悪いなんて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0571",
+  "offset": 91667,
+  "ptr": [
+   65604
+  ],
+  "jp": "悪いだろ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0572",
+  "offset": 91677,
+  "ptr": [
+   65608
+  ],
+  "jp": "アタシがなんでこんな仕事やってっか\n教えてやろうか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0573",
+  "offset": 91728,
+  "ptr": [
+   65612
+  ],
+  "jp": "100年前にバケモノが攻めて来た時、\nアイオニア軍にすげえウデの調剤師がいてよ。\nケガ人をいっぱい助けたんだってよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0574",
+  "offset": 91839,
+  "ptr": [
+   65616
+  ],
+  "jp": "女神サマみたいな人、とか\n言われてたらしいんだけど・・・\n実はアタシらのご先祖様なんだよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0575",
+  "offset": 91927,
+  "ptr": [
+   65620
+  ],
+  "jp": "で、アタシはガラにもなく\nご先祖様に憧れちゃったりして\nおんなじ調剤師になったわけよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0576",
+  "offset": 92011,
+  "ptr": [
+   65624
+  ],
+  "jp": "・・・だってのに・・・\n親父の野郎、血迷いやがって・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0577",
+  "offset": 92066,
+  "ptr": [
+   65628
+  ],
+  "jp": "毒だぞ！　毒!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0578",
+  "offset": 92080,
+  "ptr": [
+   65632
+  ],
+  "jp": "あの野郎、武器に毒仕込むのが何より得意なんだ！\nいや、得意どころかヘラヘラ笑いながら\n嬉しそうに仕込んでやがる!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0579",
+  "offset": 92190,
+  "ptr": [
+   65636
+  ],
+  "jp": "いくらバケモノと戦うための技だっつってもよ、\n女神サマみてえな調剤師の子孫が\n毒ドク大好きとかありえねえだろ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0580",
+  "offset": 92302,
+  "ptr": [
+   65640
+  ],
+  "jp": "ご先祖様に申しわけねえとか思わねえのかよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0581",
+  "offset": 92348,
+  "ptr": [
+   65644
+  ],
+  "jp": "はあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0582",
+  "offset": 92358,
+  "ptr": [
+   65648
+  ],
+  "jp": "とにかくアタシは\nあんな毒ドク大好き親父なんざ認めねえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0583",
+  "offset": 92413,
+  "ptr": [
+   65652
+  ],
+  "jp": "あぁ？　親父の毒ドク技術を教えてほしいだあ？\n正気か？　おめえら。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0584",
+  "offset": 92478,
+  "ptr": [
+   65656
+  ],
+  "jp": "まあ、おめえらがどうしようが\n知ったこっちゃねえけどよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0585",
+  "offset": 92537,
+  "ptr": [
+   65660
+  ],
+  "jp": "親父はあれで仕事にはうるせえからな。\nおめえらの鍛冶のウデがわかるモンを\n持って来て見せてやれよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0586",
+  "offset": 92633,
+  "ptr": [
+   65664
+  ],
+  "jp": "親父がおめえらのウデを認めたら\n教えてくれるんじゃねえか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0587",
+  "offset": 92690,
+  "ptr": [
+   65668
+  ],
+  "jp": "ああ、見せるんなら\nハンパなのも出し惜しみもやめとけ。\nせいいっぱいのを持って来い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0588",
+  "offset": 92772,
+  "ptr": [
+   65672
+  ],
+  "jp": "・・・ま、毒ドク技術なんざ\nアタシは要らねえと思うけどな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0589",
+  "offset": 92829,
+  "ptr": [
+   65676
+  ],
+  "jp": "親父に見せるなら\nせいいっぱいのを持って来いよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0590",
+  "offset": 92876,
+  "ptr": [
+   65680
+  ],
+  "jp": "親父のヤツも宿星だったのか・・・\n驚いたぜ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0591",
+  "offset": 92923,
+  "ptr": [
+   65684
+  ],
+  "jp": "チャムジンさんのおかげです。\nありがとうございました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0592",
+  "offset": 92976,
+  "ptr": [
+   65688
+  ],
+  "jp": "お父さんのこと、よく見てるんですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0593",
+  "offset": 93012,
+  "ptr": [
+   65692
+  ],
+  "jp": "な、なに言ってやがる!?\nあんな毒ドク親父、知るか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0594",
+  "offset": 93061,
+  "ptr": [
+   65696
+  ],
+  "jp": "でも、仕事には厳しいとか\n教えてくれたじゃないですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0595",
+  "offset": 93114,
+  "ptr": [
+   65700
+  ],
+  "jp": "・・・それ以上言ったら泣かす。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0596",
+  "offset": 93144,
+  "ptr": [
+   65704
+  ],
+  "jp": "もしかして・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0597",
+  "offset": 93160,
+  "ptr": [
+   65708
+  ],
+  "jp": "なんだよ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0598",
+  "offset": 93170,
+  "ptr": [
+   65712
+  ],
+  "jp": "チャムジンさんも\n宿星だったりしませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0599",
+  "offset": 93211,
+  "ptr": [
+   65716
+  ],
+  "jp": "はぁ？\nそんなわけないだろ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0600",
+  "offset": 93238,
+  "ptr": [
+   65720
+  ],
+  "jp": "お父さんが宿星だったから\nもしかしたらと思って。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0601",
+  "offset": 93285,
+  "ptr": [
+   65724
+  ],
+  "jp": "知らねぇよ！\nそんなこと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0602",
+  "offset": 93314,
+  "ptr": [
+   65728
+  ],
+  "jp": "じゃあ、試してみますか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0603",
+  "offset": 93338,
+  "ptr": [
+   65732
+  ],
+  "jp": "勝手にしろ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0604",
+  "offset": 93350,
+  "ptr": [
+   65736
+  ],
+  "jp": "では、調剤師を連れてきますね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0605",
+  "offset": 93380,
+  "ptr": [
+   65740
+  ],
+  "jp": "・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0606",
+  "offset": 93386,
+  "ptr": [
+   65744
+  ],
+  "jp": "ニドさんを連れてこよう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0607",
+  "offset": 93410,
+  "ptr": [
+   65748
+  ],
+  "jp": "◆ニド",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0608",
+  "offset": 93416,
+  "ptr": [
+   65752
+  ],
+  "jp": "◆スニル",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0609",
+  "offset": 93424,
+  "ptr": [
+   65756
+  ],
+  "jp": "チャムジンさん、\n君も調剤師なんだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0610",
+  "offset": 93463,
+  "ptr": [
+   65760
+  ],
+  "jp": "あぁ？　ってことはおめえもか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0611",
+  "offset": 93493,
+  "ptr": [
+   65764
+  ],
+  "jp": "ああ、@MYGROUP@MYGROUPのニドだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0612",
+  "offset": 93525,
+  "ptr": [
+   65768
+  ],
+  "jp": "俺が知らない調剤術を知ってるなら、\nぜひ教えてほしい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0613",
+  "offset": 93578,
+  "ptr": [
+   65772
+  ],
+  "jp": "宿星、ってヤツの力でか？\nふん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0614",
+  "offset": 93613,
+  "ptr": [
+   65776
+  ],
+  "jp": "ま、あんな毒ドク親父だって宿星だったんだ。\nアタシだってそうでもおかしかねえよな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0615",
+  "offset": 93694,
+  "ptr": [
+   65780
+  ],
+  "jp": "いいだろ、試してみっか。\nこっち来いや。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0616",
+  "offset": 93733,
+  "ptr": [
+   65784
+  ],
+  "jp": "ああ、ありがとう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0617",
+  "offset": 93751,
+  "ptr": [
+   65788
+  ],
+  "jp": "うわっ・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0618",
+  "offset": 93765,
+  "ptr": [
+   65792
+  ],
+  "jp": "い、今のがそうか・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0619",
+  "offset": 93789,
+  "ptr": [
+   65796
+  ],
+  "jp": "おどかしやがって！\nいきなり来んなよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0620",
+  "offset": 93826,
+  "ptr": [
+   65800
+  ],
+  "jp": "・・・君の調剤術、確かに受け取ったよ。\nとても丁寧な作業が必要なんだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0621",
+  "offset": 93897,
+  "ptr": [
+   65804
+  ],
+  "jp": "こんな薬を作れるなんて・・・\n君は優しい人だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0622",
+  "offset": 93944,
+  "ptr": [
+   65808
+  ],
+  "jp": "なっ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0623",
+  "offset": 93954,
+  "ptr": [
+   65812
+  ],
+  "jp": "あ、い、いや、\nイリアさんの方が優しいけど！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0624",
+  "offset": 93997,
+  "ptr": [
+   65816
+  ],
+  "jp": "はい？　呼びました？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0625",
+  "offset": 94017,
+  "ptr": [
+   65820
+  ],
+  "jp": "うわあああ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0626",
+  "offset": 94029,
+  "ptr": [
+   65824
+  ],
+  "jp": "な、何でもないんだよイリアさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0627",
+  "offset": 94061,
+  "ptr": [
+   65828
+  ],
+  "jp": "・・・なんなんだ、こいつ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0628",
+  "offset": 94087,
+  "ptr": [
+   65832
+  ],
+  "jp": "『チャムジン』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0629",
+  "offset": 94117,
+  "ptr": [
+   65836
+  ],
+  "jp": "て、てめえ！　ふざけんなよ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0630",
+  "offset": 94145,
+  "ptr": [
+   65840
+  ],
+  "jp": "イリアって誰だよ!?\n誰に言いわけしてんだよ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0631",
+  "offset": 94188,
+  "ptr": [
+   65844
+  ],
+  "jp": "あなたも調剤師なんですって？\nわたしもそうなの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0632",
+  "offset": 94235,
+  "ptr": [
+   65848
+  ],
+  "jp": "よろしくね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0633",
+  "offset": 94247,
+  "ptr": [
+   65852
+  ],
+  "jp": "あ・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0634",
+  "offset": 94257,
+  "ptr": [
+   65856
+  ],
+  "jp": "女神サマみたいな・・・調剤師・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0635",
+  "offset": 94291,
+  "ptr": [
+   65860
+  ],
+  "jp": "ご先祖様も・・・\nあんたみたいな人だったのかもな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0636",
+  "offset": 94340,
+  "ptr": [
+   65864
+  ],
+  "jp": "はい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0637",
+  "offset": 94346,
+  "ptr": [
+   65868
+  ],
+  "jp": "なんでもねえよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0638",
+  "offset": 94362,
+  "ptr": [
+   65872
+  ],
+  "jp": "あら、あらあら！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0639",
+  "offset": 94378,
+  "ptr": [
+   65876
+  ],
+  "jp": "ああ？　なんだよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0640",
+  "offset": 94396,
+  "ptr": [
+   65880
+  ],
+  "jp": "よく見たらその服、可愛いわねえ。\nわたしも着てみたいなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0641",
+  "offset": 94453,
+  "ptr": [
+   65884
+  ],
+  "jp": "ね、ちょっと服、\n取り替えっこしない？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0642",
+  "offset": 94490,
+  "ptr": [
+   65888
+  ],
+  "jp": "こんなのただの制服だよ。\n別に可愛くねえよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0643",
+  "offset": 94533,
+  "ptr": [
+   65892
+  ],
+  "jp": "つか、あんたにはキツくて入らねえだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0644",
+  "offset": 94571,
+  "ptr": [
+   65896
+  ],
+  "jp": "まあ！　ひどいわ！\nわたし、そんなに太ってる!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0645",
+  "offset": 94616,
+  "ptr": [
+   65900
+  ],
+  "jp": "身長の話だよっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0646",
+  "offset": 94632,
+  "ptr": [
+   65904
+  ],
+  "jp": "もういいからこっち来いよ！\nあんたも宿星とかってのの力で\nアタシの調剤術、教わりに来たんだろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0647",
+  "offset": 94724,
+  "ptr": [
+   65908
+  ],
+  "jp": "あら？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0648",
+  "offset": 94730,
+  "ptr": [
+   65912
+  ],
+  "jp": "言われてみれば、そうねえ。\nそんなこともできるんだったわね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0649",
+  "offset": 94789,
+  "ptr": [
+   65916
+  ],
+  "jp": "考えてなかったのかよ！\nじゃあ何しに来たんだよっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0650",
+  "offset": 94838,
+  "ptr": [
+   65920
+  ],
+  "jp": "あら、おんなじ調剤師どうし\nお近づきにと思って。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0651",
+  "offset": 94885,
+  "ptr": [
+   65924
+  ],
+  "jp": "・・・なんだこの女・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0652",
+  "offset": 94909,
+  "ptr": [
+   65928
+  ],
+  "jp": "女神サマみてえとか\nご先祖様もこんな人かもとか\nちょっと思った自分にハラが立つ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0653",
+  "offset": 94987,
+  "ptr": [
+   65932
+  ],
+  "jp": "もうつきあってられねえから\nさっさとすませるっつってんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0654",
+  "offset": 95044,
+  "ptr": [
+   65936
+  ],
+  "jp": "まあ・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0655",
+  "offset": 95056,
+  "ptr": [
+   65940
+  ],
+  "jp": "いきなり来やがったな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0656",
+  "offset": 95082,
+  "ptr": [
+   65944
+  ],
+  "jp": "・・・わかるわ・・・\nこれがあなたの・・・お薬なのね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0657",
+  "offset": 95135,
+  "ptr": [
+   65948
+  ],
+  "jp": "とってもステキだわ。\nありがとう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0658",
+  "offset": 95168,
+  "ptr": [
+   65952
+  ],
+  "jp": "・・・ふん、もう用はすんだろ。\nさっさと帰れ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0659",
+  "offset": 95213,
+  "ptr": [
+   65956
+  ],
+  "jp": "うふ、うふふふ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0660",
+  "offset": 95233,
+  "ptr": [
+   65960
+  ],
+  "jp": "刃のここに、ミゾ・・・\n毒たくさん、流れ込む・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0661",
+  "offset": 95282,
+  "ptr": [
+   65964
+  ],
+  "jp": "うふふ、うふふ・・・\nこれは、いい・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0662",
+  "offset": 95321,
+  "ptr": [
+   65968
+  ],
+  "jp": "うふ、うふふふふふ・・・\n毒、どく、ドク・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0663",
+  "offset": 95366,
+  "ptr": [
+   65972
+  ],
+  "jp": "鍛冶屋を連れて来れば\n何か教えてもらえるかも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0664",
+  "offset": 95415,
+  "ptr": [
+   65976
+  ],
+  "jp": "ノデリさんを連れてこよう",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0665",
+  "offset": 95439,
+  "ptr": [
+   65980
+  ],
+  "jp": "◆ノデリ",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0666",
+  "offset": 95447,
+  "ptr": [
+   65984
+  ],
+  "jp": "◆カドモス",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0667",
+  "offset": 95457,
+  "ptr": [
+   65988
+  ],
+  "jp": "ああ、あの、ツオムジンさん？\nあんたの技術、教えてくれないか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0668",
+  "offset": 95518,
+  "ptr": [
+   65992
+  ],
+  "jp": "うふ・・・？\nなぜ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0669",
+  "offset": 95537,
+  "ptr": [
+   65996
+  ],
+  "jp": "いや、まあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0670",
+  "offset": 95553,
+  "ptr": [
+   66000
+  ],
+  "jp": "新しい技術を身につけたいから、としか\n答えられないけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0671",
+  "offset": 95608,
+  "ptr": [
+   66004
+  ],
+  "jp": "うふ、うふふ・・・\nうふふふふふふふ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0672",
+  "offset": 95649,
+  "ptr": [
+   66008
+  ],
+  "jp": "・・・ダメみたいだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0673",
+  "offset": 95671,
+  "ptr": [
+   66012
+  ],
+  "jp": "おい、ツオムジンとやら。\n俺もおめえと同じ鍛冶屋だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0674",
+  "offset": 95722,
+  "ptr": [
+   66016
+  ],
+  "jp": "同業のよしみでおめえの技、\n俺に教えてくれねえか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0675",
+  "offset": 95771,
+  "ptr": [
+   66020
+  ],
+  "jp": "なぜと来やがったか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0676",
+  "offset": 95791,
+  "ptr": [
+   66024
+  ],
+  "jp": "100年後の俺たちは今、戦いのド真ん中でな。\n武器を鍛える技術はいくらでも欲しいんだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0677",
+  "offset": 95875,
+  "ptr": [
+   66028
+  ],
+  "jp": "・・・通じてねえらしいな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0678",
+  "offset": 95901,
+  "ptr": [
+   66032
+  ],
+  "jp": "ツオムジンさん！\n俺が鍛えた武器、持って来た！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0679",
+  "offset": 95946,
+  "ptr": [
+   66036
+  ],
+  "jp": "これでどうだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0680",
+  "offset": 95960,
+  "ptr": [
+   66040
+  ],
+  "jp": "うふ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0681",
+  "offset": 95966,
+  "ptr": [
+   66044
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0682",
+  "offset": 95984,
+  "ptr": [
+   66048
+  ],
+  "jp": "うふ、うふ、うふふ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0683",
+  "offset": 96008,
+  "ptr": [
+   66052
+  ],
+  "jp": "うひひひひひひひ！\nひははははははははははははは!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0684",
+  "offset": 96057,
+  "ptr": [
+   66056
+  ],
+  "jp": "うわっ!?\nツオムジンさん!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0685",
+  "offset": 96082,
+  "ptr": [
+   66060
+  ],
+  "jp": "うふっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0686",
+  "offset": 96090,
+  "ptr": [
+   66064
+  ],
+  "jp": "あ、ああ・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0687",
+  "offset": 96106,
+  "ptr": [
+   66068
+  ],
+  "jp": "うふ、うふふ・・・\n伝わった・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0688",
+  "offset": 96139,
+  "ptr": [
+   66072
+  ],
+  "jp": "・・・ああ、うん、確かに！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0689",
+  "offset": 96165,
+  "ptr": [
+   66076
+  ],
+  "jp": "ありがとう、ツオムジンさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0690",
+  "offset": 96193,
+  "ptr": [
+   66080
+  ],
+  "jp": "うふ、うふふ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0691",
+  "offset": 96211,
+  "ptr": [
+   66084
+  ],
+  "jp": "『ツオムジン』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0692",
+  "offset": 96241,
+  "ptr": [
+   66088
+  ],
+  "jp": "ツオムジン！\nこれが俺の技の全部だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0693",
+  "offset": 96276,
+  "ptr": [
+   66092
+  ],
+  "jp": "お、おい!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0694",
+  "offset": 96286,
+  "ptr": [
+   66096
+  ],
+  "jp": "おお・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0695",
+  "offset": 96298,
+  "ptr": [
+   66100
+  ],
+  "jp": "・・・ああ、こりゃあ・・・\n確かにあんたの技だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0696",
+  "offset": 96345,
+  "ptr": [
+   66104
+  ],
+  "jp": "へっ、認めてくれたってわけか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0697",
+  "offset": 96375,
+  "ptr": [
+   66108
+  ],
+  "jp": "ツオムジンさん！\n俺が鍛えた武器、持って来たけど・・・どうだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0698",
+  "offset": 96436,
+  "ptr": [
+   66112
+  ],
+  "jp": "足りない、足りない・・・\nうふふふふふふふ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0699",
+  "offset": 96483,
+  "ptr": [
+   66116
+  ],
+  "jp": "・・・これじゃダメか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0700",
+  "offset": 96509,
+  "ptr": [
+   66120
+  ],
+  "jp": "おい、俺が鍛えた武器を見せてやる。\nこれでどうだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0701",
+  "offset": 96558,
+  "ptr": [
+   66124
+  ],
+  "jp": "・・・ふん・・・そうかよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0702",
+  "offset": 96584,
+  "ptr": [
+   66128
+  ],
+  "jp": "うふ・・・うふふ・・・\n時代樹の、苗木・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0703",
+  "offset": 96627,
+  "ptr": [
+   66132
+  ],
+  "jp": "え？\n時代樹の苗木を持って来いってことですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0704",
+  "offset": 96672,
+  "ptr": [
+   66136
+  ],
+  "jp": "うふ、うふふ・・・\n毒の原料、取りに行く・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0705",
+  "offset": 96717,
+  "ptr": [
+   66140
+  ],
+  "jp": "リオルタ平原・・・毒矢の、職人・・・\n会う・・・時代樹・・・うふふ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0706",
+  "offset": 96788,
+  "ptr": [
+   66144
+  ],
+  "jp": "ええと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0707",
+  "offset": 96800,
+  "ptr": [
+   66148
+  ],
+  "jp": "これからリオルタ平原に毒の原料を取りに行く。\nそこに毒矢を作る弓矢職人がいるから、\n会いたいなら時代樹の苗木を植えて来てやる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0708",
+  "offset": 96924,
+  "ptr": [
+   66152
+  ],
+  "jp": "・・・ってことですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0709",
+  "offset": 96946,
+  "ptr": [
+   66156
+  ],
+  "jp": "うふ、うふ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0710",
+  "offset": 96958,
+  "ptr": [
+   66160
+  ],
+  "jp": "◆お願いします。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0711",
+  "offset": 96974,
+  "ptr": [
+   66164
+  ],
+  "jp": "◆遠慮しときます。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0712",
+  "offset": 96992,
+  "ptr": [
+   66168
+  ],
+  "jp": "◆…いえ、いいです。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0713",
+  "offset": 97012,
+  "ptr": [
+   66172
+  ],
+  "jp": "うふふ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0714",
+  "offset": 97024,
+  "ptr": [
+   66176
+  ],
+  "jp": "うふ、うふ、うふ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0715",
+  "offset": 97046,
+  "ptr": [
+   66180
+  ],
+  "jp": "うふ・・・行って、来る・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0716",
+  "offset": 97074,
+  "ptr": [
+   66184
+  ],
+  "jp": "・・・よろしく。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0717",
+  "offset": 97090,
+  "ptr": [
+   66188
+  ],
+  "jp": "あれ？　ここの壁に何か文章が刻んである。\nこないだまでなかったと思うけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0718",
+  "offset": 97167,
+  "ptr": [
+   66192
+  ],
+  "jp": "これって・・・料理の作り方？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0719",
+  "offset": 97195,
+  "ptr": [
+   66196
+  ],
+  "jp": "あ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0720",
+  "offset": 97199,
+  "ptr": [
+   66200
+  ],
+  "jp": "もしかしたら\nウォーグさんの言ってた料理人・・・\nゴーセって言ったっけ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0721",
+  "offset": 97269,
+  "ptr": [
+   66204
+  ],
+  "jp": "その人が書き残してくれたのかも！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0722",
+  "offset": 97301,
+  "ptr": [
+   66208
+  ],
+  "jp": "ルルサさんに見てもらおう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0723",
+  "offset": 97327,
+  "ptr": [
+   66212
+  ],
+  "jp": "これは、誰に見せようかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0724",
+  "offset": 97353,
+  "ptr": [
+   66216
+  ],
+  "jp": "◆ルルサ",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0725",
+  "offset": 97361,
+  "ptr": [
+   66220
+  ],
+  "jp": "◆シャルフ",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0726",
+  "offset": 97371,
+  "ptr": [
+   66224
+  ],
+  "jp": "ここの壁に刻んであるのがそうかい？\nどれどれ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0727",
+  "offset": 97420,
+  "ptr": [
+   66228
+  ],
+  "jp": "うーん・・・料理のことが書いてあるのは\n間違いなさそうだけど・・・\nあっちこっち欠けててよくわからないねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0728",
+  "offset": 97526,
+  "ptr": [
+   66232
+  ],
+  "jp": "ダメですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0729",
+  "offset": 97538,
+  "ptr": [
+   66236
+  ],
+  "jp": "これじゃあ、ちょっとねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0730",
+  "offset": 97568,
+  "ptr": [
+   66240
+  ],
+  "jp": "あ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0731",
+  "offset": 97576,
+  "ptr": [
+   66244
+  ],
+  "jp": "『ゴーセ』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0732",
+  "offset": 97602,
+  "ptr": [
+   66248
+  ],
+  "jp": "ルルサさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0733",
+  "offset": 97614,
+  "ptr": [
+   66252
+  ],
+  "jp": "なんとまあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0734",
+  "offset": 97630,
+  "ptr": [
+   66256
+  ],
+  "jp": "欠けてるとこどころか、\nもともと書いてなかった微妙なコツまで\n全部わかっちまったよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0735",
+  "offset": 97712,
+  "ptr": [
+   66260
+  ],
+  "jp": "そうか・・・\nゴーセって人も宿星なんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0736",
+  "offset": 97751,
+  "ptr": [
+   66264
+  ],
+  "jp": "こりゃあいい料理だね！\n早くあんたにも食べさせてあげたいよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0737",
+  "offset": 97810,
+  "ptr": [
+   66268
+  ],
+  "jp": "楽しみにしてます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0738",
+  "offset": 97828,
+  "ptr": [
+   66272
+  ],
+  "jp": "え？　ここの壁に料理の作り方が\n書いてあるって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0739",
+  "offset": 97875,
+  "ptr": [
+   66276
+  ],
+  "jp": "ふーん。\nでも、ボクは読まないよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0740",
+  "offset": 97908,
+  "ptr": [
+   66280
+  ],
+  "jp": "料理は自分でいろいろ試して作り上げるか、\n名人に直接教えてもらう主義なんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0741",
+  "offset": 97983,
+  "ptr": [
+   66284
+  ],
+  "jp": "字で書いたモノなんか読んだってわからないよ。\n少なくとも、ボクにとって大事なことはね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0742",
+  "offset": 98068,
+  "ptr": [
+   66288
+  ],
+  "jp": "シャルフさん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0743",
+  "offset": 98086,
+  "ptr": [
+   66292
+  ],
+  "jp": "それに、欠けてるとこが多くて\nまともに読めないみたいだし・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0744",
+  "offset": 98147,
+  "ptr": [
+   66296
+  ],
+  "jp": "わあ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0745",
+  "offset": 98153,
+  "ptr": [
+   66300
+  ],
+  "jp": "あっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0746",
+  "offset": 98159,
+  "ptr": [
+   66304
+  ],
+  "jp": "あ、あー、あー・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0747",
+  "offset": 98179,
+  "ptr": [
+   66308
+  ],
+  "jp": "へーーーえ・・・\nこれ、名人に直接教えてもらうのと\nおんなじ感じだなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0748",
+  "offset": 98249,
+  "ptr": [
+   66312
+  ],
+  "jp": "全部わかったよ！\n大事なことも、全部！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0749",
+  "offset": 98286,
+  "ptr": [
+   66316
+  ],
+  "jp": "ねえ、早く帰ろうよ！\nこの料理、作ってみたい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0750",
+  "offset": 98331,
+  "ptr": [
+   66320
+  ],
+  "jp": "そうですね。\nぼくも食べてみたいです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0751",
+  "offset": 98368,
+  "ptr": [
+   66324
+  ],
+  "jp": "あ、来た来た！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0752",
+  "offset": 98382,
+  "ptr": [
+   66328
+  ],
+  "jp": "時代樹、ちゃんと植えてくれたんですね。\nありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0753",
+  "offset": 98443,
+  "ptr": [
+   66332
+  ],
+  "jp": "だから大丈夫だって言ったじゃん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0754",
+  "offset": 98475,
+  "ptr": [
+   66336
+  ],
+  "jp": "おいキアロ、この若いのが例のアレか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0755",
+  "offset": 98511,
+  "ptr": [
+   66340
+  ],
+  "jp": "そうだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0756",
+  "offset": 98521,
+  "ptr": [
+   66344
+  ],
+  "jp": "むう・・・話を聞いた時は\nこの小僧ついにおかしくなったかと思ったが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0757",
+  "offset": 98592,
+  "ptr": [
+   66348
+  ],
+  "jp": "あの時代樹とか言うのが見る見る大きくなるのも、\n派手に光ったのも、この連中が光の中から\n出て来るのも見ちまったからな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0758",
+  "offset": 98712,
+  "ptr": [
+   66352
+  ],
+  "jp": "それに、ウソつきには見えん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0759",
+  "offset": 98740,
+  "ptr": [
+   66356
+  ],
+  "jp": "よし！　考えんことにする！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0760",
+  "offset": 98766,
+  "ptr": [
+   66360
+  ],
+  "jp": "・・・は？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0761",
+  "offset": 98776,
+  "ptr": [
+   66364
+  ],
+  "jp": "いや、すまん。\n俺はこの小僧の父親で調剤師の@21オド@20ってんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0762",
+  "offset": 98839,
+  "ptr": [
+   66368
+  ],
+  "jp": "はじめまして。\n@MYGROUP@MYGROUPの@PLYER@PLYERです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0763",
+  "offset": 98890,
+  "ptr": [
+   66372
+  ],
+  "jp": "あんたたち、ここの鎧職人に会いに来たんだろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0764",
+  "offset": 98934,
+  "ptr": [
+   66376
+  ],
+  "jp": "えっ!?\nそうなのか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0765",
+  "offset": 98953,
+  "ptr": [
+   66380
+  ],
+  "jp": "おまえは知らずに苗木を運んで来たのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0766",
+  "offset": 98991,
+  "ptr": [
+   66384
+  ],
+  "jp": "だって聞いてないもん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0767",
+  "offset": 99013,
+  "ptr": [
+   66388
+  ],
+  "jp": "キアロさんが知らないのに\nどうしてわかったんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0768",
+  "offset": 99064,
+  "ptr": [
+   66392
+  ],
+  "jp": "なあに、サウ・ジンに言われて来たって話だからな。\nおんなじ鎧職人がらみだろうと思っただけよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0769",
+  "offset": 99155,
+  "ptr": [
+   66396
+  ],
+  "jp": "しかし、その鎧職人なら今いないぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0770",
+  "offset": 99189,
+  "ptr": [
+   66400
+  ],
+  "jp": "そいつ、@21ケティル@20ってんだが・・・\n少し前に帰っちまったんだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0771",
+  "offset": 99256,
+  "ptr": [
+   66404
+  ],
+  "jp": "ヤツはもともとマルティリオンの職人でな。\n自分の工房もあそこにあるし、\nもう当分ここには来ないんじゃないか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0772",
+  "offset": 99362,
+  "ptr": [
+   66408
+  ],
+  "jp": "そうですか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0773",
+  "offset": 99378,
+  "ptr": [
+   66412
+  ],
+  "jp": "どうする？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0774",
+  "offset": 99388,
+  "ptr": [
+   66416
+  ],
+  "jp": "マルティリオンにも時代樹植えるなら\nまたオレが行ってもいいけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0775",
+  "offset": 99451,
+  "ptr": [
+   66420
+  ],
+  "jp": "・・・いえ。\nマルティリオンはダメなんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0776",
+  "offset": 99494,
+  "ptr": [
+   66424
+  ],
+  "jp": "なんで？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0777",
+  "offset": 99502,
+  "ptr": [
+   66428
+  ],
+  "jp": "マルティリオンに植えても・・・\nぼくたちの時代には届かないんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0778",
+  "offset": 99567,
+  "ptr": [
+   66432
+  ],
+  "jp": "え～～～？　そうなのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0779",
+  "offset": 99591,
+  "ptr": [
+   66436
+  ],
+  "jp": "・・・まあ、あんたがそう言うなら仕方ない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0780",
+  "offset": 99633,
+  "ptr": [
+   66440
+  ],
+  "jp": "キアロ、マルティリオンに行って\nケティルに伝えて来い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0781",
+  "offset": 99686,
+  "ptr": [
+   66444
+  ],
+  "jp": "ちょっとここに戻って来いってな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0782",
+  "offset": 99718,
+  "ptr": [
+   66448
+  ],
+  "jp": "ああ、それは別にいいけど。\nあのおっさん、言うこと聞くかなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0783",
+  "offset": 99779,
+  "ptr": [
+   66452
+  ],
+  "jp": "いいから行って来い！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0784",
+  "offset": 99799,
+  "ptr": [
+   66456
+  ],
+  "jp": "うるさいな！\n行かないなんて言ってないだろ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0785",
+  "offset": 99842,
+  "ptr": [
+   66460
+  ],
+  "jp": "すみません・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0786",
+  "offset": 99858,
+  "ptr": [
+   66464
+  ],
+  "jp": "なあに、いいってことよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0787",
+  "offset": 99882,
+  "ptr": [
+   66468
+  ],
+  "jp": "この小僧、時代樹の葉っぱ持って来て\nこれで薬を作ってくれなんてぬかしやがったからな。\nそのお詫びだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0788",
+  "offset": 99980,
+  "ptr": [
+   66472
+  ],
+  "jp": "葉っぱむしったんじゃないって！\n勝手に落ちたのを拾ったんだよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0789",
+  "offset": 100041,
+  "ptr": [
+   66476
+  ],
+  "jp": "いいですよ、それは。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0790",
+  "offset": 100061,
+  "ptr": [
+   66480
+  ],
+  "jp": "だよな！\n落ちたもんはしょうがないよな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0791",
+  "offset": 100100,
+  "ptr": [
+   66484
+  ],
+  "jp": "おまえはまた調子のいいことを・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0792",
+  "offset": 100134,
+  "ptr": [
+   66488
+  ],
+  "jp": "おっと、やばい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0793",
+  "offset": 100150,
+  "ptr": [
+   66492
+  ],
+  "jp": "それじゃ、行って来るからなー!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0794",
+  "offset": 100180,
+  "ptr": [
+   66496
+  ],
+  "jp": "まったく、あいつは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0795",
+  "offset": 100204,
+  "ptr": [
+   66500
+  ],
+  "jp": "あんなだからいくら調剤術を教えても\n身につかなかったんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0796",
+  "offset": 100261,
+  "ptr": [
+   66504
+  ],
+  "jp": "そうなんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0797",
+  "offset": 100277,
+  "ptr": [
+   66508
+  ],
+  "jp": "ああ、そりゃもう必死に教えたんだが\n傷薬ひとつ満足に作れんありさまでな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0798",
+  "offset": 100348,
+  "ptr": [
+   66512
+  ],
+  "jp": "それがなんで薬術だけ得意なのか\n親の俺にもよくわからん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0799",
+  "offset": 100403,
+  "ptr": [
+   66516
+  ],
+  "jp": "おっと、すまんすまん。\nウチの話じゃなかったな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0800",
+  "offset": 100450,
+  "ptr": [
+   66520
+  ],
+  "jp": "ケティルが来るかどうかわからんが、\n何日かしたらまた様子見に来てくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0801",
+  "offset": 100519,
+  "ptr": [
+   66524
+  ],
+  "jp": "わかりました。\nありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0802",
+  "offset": 100556,
+  "ptr": [
+   66528
+  ],
+  "jp": "こっちからあんたらに連絡する方法がありゃ\nいいんだが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0803",
+  "offset": 100609,
+  "ptr": [
+   66532
+  ],
+  "jp": "不便なもんだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0804",
+  "offset": 100625,
+  "ptr": [
+   66536
+  ],
+  "jp": "そうですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0805",
+  "offset": 100637,
+  "ptr": [
+   66540
+  ],
+  "jp": "キアロがケティルを説得できりゃいいんだが。\n何日かしたら様子を見に来てくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0806",
+  "offset": 100712,
+  "ptr": [
+   66544
+  ],
+  "jp": "キアロのヤツ、まだ戻って来ん。\nなにをやってやがるんだか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0807",
+  "offset": 100773,
+  "ptr": [
+   66548
+  ],
+  "jp": "うまく行かなかったんで\n面目なくて帰れんとか思ってるんじゃ\nないだろうな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0808",
+  "offset": 100849,
+  "ptr": [
+   66552
+  ],
+  "jp": "キアロのヤツ、\nゼフテロス砦に戻ってるだと!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0809",
+  "offset": 100892,
+  "ptr": [
+   66556
+  ],
+  "jp": "まったくあいつは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0810",
+  "offset": 100914,
+  "ptr": [
+   66560
+  ],
+  "jp": "戻って来たら持たせてやろうと思って\n特製の薬を用意してたってのに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0811",
+  "offset": 100979,
+  "ptr": [
+   66564
+  ],
+  "jp": "特製の薬？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0812",
+  "offset": 100989,
+  "ptr": [
+   66568
+  ],
+  "jp": "ああ、あいつは薬使いだから\n薬はいくらでもいるんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0813",
+  "offset": 101040,
+  "ptr": [
+   66572
+  ],
+  "jp": "すまんがあんたら、今度あいつに会ったら\nこの薬を渡してやってくれんか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0814",
+  "offset": 101109,
+  "ptr": [
+   66576
+  ],
+  "jp": "すみません、いったん自分の時代に戻らないと\n別の場所には行けないんですけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0815",
+  "offset": 101188,
+  "ptr": [
+   66580
+  ],
+  "jp": "この時代のモノを持って帰ろうとしても\nその時に消えちゃうんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0816",
+  "offset": 101251,
+  "ptr": [
+   66584
+  ],
+  "jp": "そうなのか？\n面倒な話だな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0817",
+  "offset": 101282,
+  "ptr": [
+   66588
+  ],
+  "jp": "俺が自分で行ければいいんだが、\n奥にいる具合の悪いご老人に\n毎日薬を作ってやらなきゃならんし・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0818",
+  "offset": 101378,
+  "ptr": [
+   66592
+  ],
+  "jp": "そうだ！\nあんたのところにも調剤師はいるだろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0819",
+  "offset": 101423,
+  "ptr": [
+   66596
+  ],
+  "jp": "俺が薬の作り方を教えるから、\nあんたらで作ってキアロに渡してやってくれ。\nそれなら大丈夫だよな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0820",
+  "offset": 101517,
+  "ptr": [
+   66600
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0821",
+  "offset": 101523,
+  "ptr": [
+   66604
+  ],
+  "jp": "俺が@MYGROUP@MYGROUPの調剤師です。\nニドと言います。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0822",
+  "offset": 101574,
+  "ptr": [
+   66608
+  ],
+  "jp": "ニド？\n俺の名前と似てるな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0823",
+  "offset": 101601,
+  "ptr": [
+   66612
+  ],
+  "jp": "もしかしたら\nオドさんの子孫かもしれませんね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0824",
+  "offset": 101646,
+  "ptr": [
+   66616
+  ],
+  "jp": "そうか！\n俺の血筋にこんな男前が生まれるのか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0825",
+  "offset": 101691,
+  "ptr": [
+   66620
+  ],
+  "jp": "いや、別に男前なんかでは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0826",
+  "offset": 101721,
+  "ptr": [
+   66624
+  ],
+  "jp": "俺やキアロに比べりゃ充分男前だと思うがな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0827",
+  "offset": 101763,
+  "ptr": [
+   66628
+  ],
+  "jp": "まあいい。\nそれじゃ、あんたに俺の調剤術を・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0828",
+  "offset": 101810,
+  "ptr": [
+   66632
+  ],
+  "jp": "うおっ!?\nな、なんだ今のは!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0829",
+  "offset": 101837,
+  "ptr": [
+   66636
+  ],
+  "jp": "お互いが宿星、というものどうしだと\n起きる・・・らしいです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0830",
+  "offset": 101896,
+  "ptr": [
+   66640
+  ],
+  "jp": "宿星・・・？\nそうか、これが例の・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0831",
+  "offset": 101933,
+  "ptr": [
+   66644
+  ],
+  "jp": "じゃあ、今ので俺の調剤術が\nあんたに伝わったんだな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0832",
+  "offset": 101984,
+  "ptr": [
+   66648
+  ],
+  "jp": "ええ・・・俺も驚いていますよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0833",
+  "offset": 102014,
+  "ptr": [
+   66652
+  ],
+  "jp": "これは・・・素晴らしい薬ですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0834",
+  "offset": 102046,
+  "ptr": [
+   66656
+  ],
+  "jp": "いやあ、それほどでもないが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0835",
+  "offset": 102074,
+  "ptr": [
+   66660
+  ],
+  "jp": "とにかく、その薬を作って\nキアロに届けてやってくれよ。\n頼んだぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0836",
+  "offset": 102138,
+  "ptr": [
+   66664
+  ],
+  "jp": "ええ、任せて下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0837",
+  "offset": 102158,
+  "ptr": [
+   66668
+  ],
+  "jp": "『オド』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0838",
+  "offset": 102182,
+  "ptr": [
+   66672
+  ],
+  "jp": "わたし、調剤師だけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0839",
+  "offset": 102204,
+  "ptr": [
+   66676
+  ],
+  "jp": "ほお、べっぴんさんだな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0840",
+  "offset": 102228,
+  "ptr": [
+   66680
+  ],
+  "jp": "あら、ありがとう。\nスニルって言うの。よろしくね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0841",
+  "offset": 102277,
+  "ptr": [
+   66684
+  ],
+  "jp": "おう、よろしくな！\nそれじゃ、張り切って教え・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0842",
+  "offset": 102326,
+  "ptr": [
+   66688
+  ],
+  "jp": "うおっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0843",
+  "offset": 102334,
+  "ptr": [
+   66692
+  ],
+  "jp": "あらあら・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0844",
+  "offset": 102348,
+  "ptr": [
+   66696
+  ],
+  "jp": "な、なんだ今のは!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0845",
+  "offset": 102366,
+  "ptr": [
+   66700
+  ],
+  "jp": "宿星っていうものどうしだと\n起きる・・・らしいです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0846",
+  "offset": 102417,
+  "ptr": [
+   66704
+  ],
+  "jp": "宿星・・・？\nああ、聞いたことはあるぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0847",
+  "offset": 102456,
+  "ptr": [
+   66708
+  ],
+  "jp": "そうか、これが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0848",
+  "offset": 102476,
+  "ptr": [
+   66712
+  ],
+  "jp": "ってことは、今ので俺の調剤術が\nべっぴんさんに伝わったのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0849",
+  "offset": 102535,
+  "ptr": [
+   66716
+  ],
+  "jp": "ええ、しっかり。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0850",
+  "offset": 102551,
+  "ptr": [
+   66720
+  ],
+  "jp": "なんだよ、これからべっぴんさんに\nじっくり教えてやろうと思ってたのに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0851",
+  "offset": 102620,
+  "ptr": [
+   66724
+  ],
+  "jp": "じゃあさっそく作ろうかしら。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0852",
+  "offset": 102648,
+  "ptr": [
+   66728
+  ],
+  "jp": "ここで？\n試しに作ってみるんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0853",
+  "offset": 102683,
+  "ptr": [
+   66732
+  ],
+  "jp": "けっこう貴重な材料を使うんだぞ。\nムダになるが、いいのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0854",
+  "offset": 102740,
+  "ptr": [
+   66736
+  ],
+  "jp": "どうしてムダになるの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0855",
+  "offset": 102762,
+  "ptr": [
+   66740
+  ],
+  "jp": "できたらキアロ君のところに\n持って行けばいいじゃない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0856",
+  "offset": 102815,
+  "ptr": [
+   66744
+  ],
+  "jp": "・・・ここからじゃ持って行けないから\n作り方を教えてもらったんですけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0857",
+  "offset": 102886,
+  "ptr": [
+   66748
+  ],
+  "jp": "あら、そう言えばそうね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0858",
+  "offset": 102910,
+  "ptr": [
+   66752
+  ],
+  "jp": "・・・大丈夫なのか、このべっぴんさん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0859",
+  "offset": 102952,
+  "ptr": [
+   66756
+  ],
+  "jp": "そう言や、結局キアロのヤツは\nケティルを説得できなかったんだよな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0860",
+  "offset": 103017,
+  "ptr": [
+   66760
+  ],
+  "jp": "ええ、ぼくたちの話をしても\nぜんぜん信じてくれなかったそうです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0861",
+  "offset": 103080,
+  "ptr": [
+   66764
+  ],
+  "jp": "まあ、あの男らしい気もするが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0862",
+  "offset": 103114,
+  "ptr": [
+   66768
+  ],
+  "jp": "しかし、いいのか？\nあんたら、ケティルに用があったんだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0863",
+  "offset": 103171,
+  "ptr": [
+   66772
+  ],
+  "jp": "ケティルさん個人にってわけじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0864",
+  "offset": 103203,
+  "ptr": [
+   66776
+  ],
+  "jp": "地方の町は森羅宮から独立するべきだって\n言ってる鎧職人がいる、って\nサウ・ジンさんに教えてもらって来たんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0865",
+  "offset": 103311,
+  "ptr": [
+   66780
+  ],
+  "jp": "ああ、確かにあの男はそんなこと言ってたなあ。\n正直、俺はついて行けなかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0866",
+  "offset": 103386,
+  "ptr": [
+   66784
+  ],
+  "jp": "たまに@21ウフレッド@20って貴族と\n独立独立ってでかい声で話しててな。\nうるさいからヨソでやれって思ったもんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0867",
+  "offset": 103494,
+  "ptr": [
+   66788
+  ],
+  "jp": "まあ、ウフレッドも悪いヤツじゃないんだがな。\n拳法の達人で、テラスファルマを何匹も\n倒してるしな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0868",
+  "offset": 103590,
+  "ptr": [
+   66792
+  ],
+  "jp": "拳法の達人・・・ですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0869",
+  "offset": 103614,
+  "ptr": [
+   66796
+  ],
+  "jp": "ウフレッドに会ってみたいなら\n俺がつなぎを取ってもいいぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0870",
+  "offset": 103671,
+  "ptr": [
+   66800
+  ],
+  "jp": "そうか？\nまあ、会いたくないのを無理にとも言わんが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0871",
+  "offset": 103722,
+  "ptr": [
+   66804
+  ],
+  "jp": "そうか、わかった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0872",
+  "offset": 103740,
+  "ptr": [
+   66808
+  ],
+  "jp": "ウフレッドは今、ホドス村にいるらしいから\n時代樹の苗木を植えて来てやるよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0873",
+  "offset": 103813,
+  "ptr": [
+   66812
+  ],
+  "jp": "えっ？　いいんですか？\n毎日薬を作らなきゃいけないって前に・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0874",
+  "offset": 103876,
+  "ptr": [
+   66816
+  ],
+  "jp": "ああ、ユユドラヤの婆さんのことなら\nここんとこ調子いいし、作り置きもあるしな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0875",
+  "offset": 103953,
+  "ptr": [
+   66820
+  ],
+  "jp": "ホドス村なら近いから大丈夫だろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0876",
+  "offset": 103985,
+  "ptr": [
+   66824
+  ],
+  "jp": "そうですか・・・？\nじゃあ、これを。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0877",
+  "offset": 104020,
+  "ptr": [
+   66828
+  ],
+  "jp": "よし、預かった。\nホドス村まで急いで行って来るからな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0878",
+  "offset": 104073,
+  "ptr": [
+   66832
+  ],
+  "jp": "ただ、植えたらすぐ帰るぞ。\n向こうで待っててはやれん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0879",
+  "offset": 104126,
+  "ptr": [
+   66836
+  ],
+  "jp": "それでいいです。\nよろしくお願いします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0880",
+  "offset": 104165,
+  "ptr": [
+   66840
+  ],
+  "jp": "『ユユドラヤ』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0881",
+  "offset": 104195,
+  "ptr": [
+   66844
+  ],
+  "jp": "おお・・・これは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0882",
+  "offset": 104213,
+  "ptr": [
+   66848
+  ],
+  "jp": "ふん・・・わしも宿星じゃったか。\nまあ、間違いなかろうとは踏んでおったが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0883",
+  "offset": 104286,
+  "ptr": [
+   66852
+  ],
+  "jp": "さて、わしがしてやるのはここまでじゃ。\nあとはうぬらで何とかするがええ。\nわしは休ませてもらうとするかの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0884",
+  "offset": 104390,
+  "ptr": [
+   66856
+  ],
+  "jp": "待て！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0885",
+  "offset": 104396,
+  "ptr": [
+   66860
+  ],
+  "jp": "うん？　なんじゃ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0886",
+  "offset": 104414,
+  "ptr": [
+   66864
+  ],
+  "jp": "これほどの術を授けてくれたこと、礼を言う。\nありがたく使わせてもらうぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0887",
+  "offset": 104485,
+  "ptr": [
+   66868
+  ],
+  "jp": "当たり前じゃ。\n使うてもらわねば教えた甲斐がない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0888",
+  "offset": 104534,
+  "ptr": [
+   66872
+  ],
+  "jp": "が、術に溺れれば術に使われる。\nせいぜい気をつけることじゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0889",
+  "offset": 104595,
+  "ptr": [
+   66876
+  ],
+  "jp": "お、おおお・・・!?\nこれは・・・これはすごい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0890",
+  "offset": 104640,
+  "ptr": [
+   66880
+  ],
+  "jp": "おお、師よ！　感謝する！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0891",
+  "offset": 104664,
+  "ptr": [
+   66884
+  ],
+  "jp": "礼などはいらぬ。\nそれよりも立派に使うて見せい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0892",
+  "offset": 104711,
+  "ptr": [
+   66888
+  ],
+  "jp": "ユガの呪術は使い物にならんなどという評判が\n立とうものなら、\nたとえ200年後でも呪うてくれようぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0893",
+  "offset": 104806,
+  "ptr": [
+   66892
+  ],
+  "jp": "なに？　砦の壁に料理の手順が書いてあっただと？\nゴーセが書いたと言うのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0894",
+  "offset": 104879,
+  "ptr": [
+   66896
+  ],
+  "jp": "ゴーセはまだ戻って来ていないし\n俺も何も言っていないぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0895",
+  "offset": 104934,
+  "ptr": [
+   66900
+  ],
+  "jp": "・・・いや、そうか。\n100年後の話だったな。\nまったくややこしい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0896",
+  "offset": 104997,
+  "ptr": [
+   66904
+  ],
+  "jp": "真の時代樹も宿星も未だわからぬことが多い。\nいや、ほとんどわからぬと言うべきじゃろうて。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0897",
+  "offset": 105084,
+  "ptr": [
+   66908
+  ],
+  "jp": "じゃのにわかった風に扱おうとしたがゆえ\n裏目に出たなどと言わねばならぬありさまに\n陥ったのじゃろうよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0898",
+  "offset": 105184,
+  "ptr": [
+   66912
+  ],
+  "jp": "おまえら、そっちはどうだ？\nうまく行ってんのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0899",
+  "offset": 105231,
+  "ptr": [
+   66916
+  ],
+  "jp": "まだなんか用か？\n用がないなら来んな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0900",
+  "offset": 105268,
+  "ptr": [
+   66920
+  ],
+  "jp": "教えた薬、キアロのヤツに届けてやってくれ。\n頼んだぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0901",
+  "offset": 105321,
+  "ptr": [
+   66924
+  ],
+  "jp": "キアロのヤツに届けてくれたか！\nありがとよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0902",
+  "offset": 105364,
+  "ptr": [
+   66928
+  ],
+  "jp": "『ウォーグ』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0903",
+  "offset": 105392,
+  "ptr": [
+   66932
+  ],
+  "jp": "おお・・・\nベレニケさんが言っていたのはこれか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0904",
+  "offset": 105439,
+  "ptr": [
+   66936
+  ],
+  "jp": "まさか本当に起きるとはな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0905",
+  "offset": 105465,
+  "ptr": [
+   66940
+  ],
+  "jp": "魔石がないのか？\nこれを使いな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0906",
+  "offset": 105496,
+  "ptr": [
+   66944
+  ],
+  "jp": "火炎の魔石を１０個手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0907",
+  "offset": 105524,
+  "ptr": [
+   66948
+  ],
+  "jp": "がんばれよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0908",
+  "offset": 105536,
+  "ptr": [
+   66952
+  ],
+  "jp": "start event!!\nダミー282!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0909",
+  "offset": 105561,
+  "ptr": [
+   66956
+  ],
+  "jp": "start event!!\nダミー283!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0910",
+  "offset": 105586,
+  "ptr": [
+   66960
+  ],
+  "jp": "start event!!\nダミー284!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0911",
+  "offset": 105611,
+  "ptr": [
+   66964
+  ],
+  "jp": "start event!!\nダミー285!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0912",
+  "offset": 105636,
+  "ptr": [
+   66968
+  ],
+  "jp": "start event!!\nダミー286!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0913",
+  "offset": 105661,
+  "ptr": [
+   66972
+  ],
+  "jp": "start event!!\nダミー287!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0914",
+  "offset": 105686,
+  "ptr": [
+   66976
+  ],
+  "jp": "start event!!\nダミー288!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42_0915",
+  "offset": 105711,
+  "ptr": [
+   66980
+  ],
+  "jp": "start event!!\nダミー289!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

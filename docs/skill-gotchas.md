@@ -8,3 +8,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/emulator-qa.md` §PPSSPP: under heavy multi-repo host load, `PPSSPPHeadless` can fail at startup with `Memory init failed` before opening the debugger port; wrap `psp.Run(...)` in a short retry loop (3-4 attempts, 5 s sleep).
 - `references/platform-psp.md` — `iso9660.patch` appends an entire grown file. Moving a single asset in an 842 MB archive pushed this test image over 2 GB.
 - `references/pipeline.md` §Identity — gzip member padding can contain arbitrary bytes. Here 49 of 2,328 chunks had non-CD padding, so preserve it with unchanged streams.
+- `references/pipeline.md` §Extract — `tbl.py` interprets literal place suffixes like [15] as bytes. Leave the opening bracket unmapped so it decodes as [5B].
+- `references/platform-psp.md` — The PSP font here has FA B1 for 﨑 and lacks Python cp932's ED 95. Prefer the game's mapping in both the table and viewer.

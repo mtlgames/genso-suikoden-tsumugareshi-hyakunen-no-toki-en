@@ -72,3 +72,5 @@ def test_msgview_parse_and_expand():
     items = msgview.parse_id_specs(["14:0,54:0-1"])
     assert [k for k, _ in items] == ["s14_0000", "s54_0000", "s54_0001"]
     assert all(isinstance(v, str) and len(v) > 0 for _, v in items)
+    assert msgview.parse_id_specs(["s14_0000,e19737c"]) == [items[0], ("e19737c", "森羅宮[15]")]
+    assert msgview.viewer_bytes("﨑[15]") == b"\xfa\xb1[15]"

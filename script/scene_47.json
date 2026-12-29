@@ -1,0 +1,2433 @@
+[
+ {
+  "id": "s47_0000",
+  "offset": 22092,
+  "ptr": [
+   21340
+  ],
+  "jp": "うわぁ・・・大きいね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0001",
+  "offset": 22114,
+  "ptr": [
+   21344
+  ],
+  "jp": "この長城の向こうはアイオニアの中枢です。\n言わば最終防衛線というところでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0002",
+  "offset": 22193,
+  "ptr": [
+   21348
+  ],
+  "jp": "ああ、これはエフィルさん！\nこんにちは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0003",
+  "offset": 22232,
+  "ptr": [
+   21352
+  ],
+  "jp": "ええ、お疲れ様。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0004",
+  "offset": 22248,
+  "ptr": [
+   21356
+  ],
+  "jp": "クイネリア様でしたら\n本陣の方にいらっしゃいますよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0005",
+  "offset": 22299,
+  "ptr": [
+   21360
+  ],
+  "jp": "それはよかったわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0006",
+  "offset": 22317,
+  "ptr": [
+   21364
+  ],
+  "jp": "ね、友達を連れて来たんだけど\n一緒に入ってもいいかしら？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0007",
+  "offset": 22372,
+  "ptr": [
+   21368
+  ],
+  "jp": "はい、もちろんです！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0008",
+  "offset": 22392,
+  "ptr": [
+   21372
+  ],
+  "jp": "エフィルさんのご友人でしたら\nクイネリア様のご友人も同然！\nどうぞお通り下さい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0009",
+  "offset": 22470,
+  "ptr": [
+   21376
+  ],
+  "jp": "そう、ありがとう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0010",
+  "offset": 22488,
+  "ptr": [
+   21380
+  ],
+  "jp": "ほら、こっちこっち。\n入ってもいいって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0011",
+  "offset": 22527,
+  "ptr": [
+   21384
+  ],
+  "jp": "・・・いいのかな・・・\nこんな簡単で。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0012",
+  "offset": 22564,
+  "ptr": [
+   21388
+  ],
+  "jp": "伝令ーーーーーっっ!!!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0013",
+  "offset": 22586,
+  "ptr": [
+   21392
+  ],
+  "jp": "どうした!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0014",
+  "offset": 22596,
+  "ptr": [
+   21396
+  ],
+  "jp": "斥候隊より報告！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0015",
+  "offset": 22612,
+  "ptr": [
+   21400
+  ],
+  "jp": "西の地平に異形の影が多数！\nテラスファルマと思われますっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0016",
+  "offset": 22669,
+  "ptr": [
+   21404
+  ],
+  "jp": "何っ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0017",
+  "offset": 22675,
+  "ptr": [
+   21408
+  ],
+  "jp": "直ちにクイネリア閣下にお知らせしろ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0018",
+  "offset": 22711,
+  "ptr": [
+   21412
+  ],
+  "jp": "はっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0019",
+  "offset": 22717,
+  "ptr": [
+   21416
+  ],
+  "jp": "来たか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0020",
+  "offset": 22725,
+  "ptr": [
+   21420
+  ],
+  "jp": "第２枝団総員に通達！\n準戦闘待機から迎撃態勢に移れ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0021",
+  "offset": 22776,
+  "ptr": [
+   21424
+  ],
+  "jp": "総力戦だ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0022",
+  "offset": 22786,
+  "ptr": [
+   21428
+  ],
+  "jp": "@MYGROUP@MYGROUPも出ます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0023",
+  "offset": 22812,
+  "ptr": [
+   21432
+  ],
+  "jp": "頼む！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0024",
+  "offset": 22818,
+  "ptr": [
+   21436
+  ],
+  "jp": "貴殿はウチの息子の目標だ。\n死んでくれるなよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0025",
+  "offset": 22863,
+  "ptr": [
+   21440
+  ],
+  "jp": "もちろんそのつもりですけど、\n約束はできませんよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0026",
+  "offset": 22912,
+  "ptr": [
+   21444
+  ],
+  "jp": "それでいい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0027",
+  "offset": 22924,
+  "ptr": [
+   21448
+  ],
+  "jp": "わたくしの隊はこの場を確保！\n第３班、第４班は左翼に展開なさい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0028",
+  "offset": 22987,
+  "ptr": [
+   21452
+  ],
+  "jp": "こちらは右から行く！\nアーロン様が来られるまでに露払いを済ませるぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0029",
+  "offset": 23054,
+  "ptr": [
+   21456
+  ],
+  "jp": "我等の前に立ちふさがる者は\n全てねじ伏せ、なぎ払えっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0030",
+  "offset": 23107,
+  "ptr": [
+   21460
+  ],
+  "jp": "ははっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0031",
+  "offset": 23115,
+  "ptr": [
+   21464
+  ],
+  "jp": "始まった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0032",
+  "offset": 23125,
+  "ptr": [
+   21468
+  ],
+  "jp": "我々も出撃しましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0033",
+  "offset": 23147,
+  "ptr": [
+   21472
+  ],
+  "jp": "ああ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0034",
+  "offset": 23153,
+  "ptr": [
+   21476
+  ],
+  "jp": "よし、ここはもういい！\n移動するよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0035",
+  "offset": 23188,
+  "ptr": [
+   21480
+  ],
+  "jp": "はい、ラスカリス隊長！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0036",
+  "offset": 23210,
+  "ptr": [
+   21484
+  ],
+  "jp": "しまった!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0037",
+  "offset": 23220,
+  "ptr": [
+   21488
+  ],
+  "jp": "この距離では弓は・・・!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0038",
+  "offset": 23244,
+  "ptr": [
+   21492
+  ],
+  "jp": "ラスカリスさん!!\n下がって!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0039",
+  "offset": 23271,
+  "ptr": [
+   21496
+  ],
+  "jp": "えっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0040",
+  "offset": 23277,
+  "ptr": [
+   21500
+  ],
+  "jp": "@PLYER@PLYERさんっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0041",
+  "offset": 23297,
+  "ptr": [
+   21504
+  ],
+  "jp": "はああああっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0042",
+  "offset": 23311,
+  "ptr": [
+   21508
+  ],
+  "jp": "@PLYER@PLYERさん！　助かりました！\nありがとうございますっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0043",
+  "offset": 23370,
+  "ptr": [
+   21512
+  ],
+  "jp": "ああ、やっぱりすごいなあ！\nカッコいいなあっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0044",
+  "offset": 23415,
+  "ptr": [
+   21516
+  ],
+  "jp": "いや、それはいいから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0045",
+  "offset": 23437,
+  "ptr": [
+   21520
+  ],
+  "jp": "今のうちに早く行って！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0046",
+  "offset": 23459,
+  "ptr": [
+   21524
+  ],
+  "jp": "はいっ!!\nこのご恩は必ずお返ししますっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0047",
+  "offset": 23498,
+  "ptr": [
+   21528
+  ],
+  "jp": "ありがとうございました!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0048",
+  "offset": 23522,
+  "ptr": [
+   21532
+  ],
+  "jp": "右翼から敵が回り込んでいる！\n第３弓兵隊に牽制させろ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0049",
+  "offset": 23575,
+  "ptr": [
+   21536
+  ],
+  "jp": "クイネリア様!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0050",
+  "offset": 23589,
+  "ptr": [
+   21540
+  ],
+  "jp": "ラスカリス様の隊が途中、\nテラスファルマに奇襲をかけられたものの、\n彼等に救われたとのことです！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0051",
+  "offset": 23683,
+  "ptr": [
+   21544
+  ],
+  "jp": "馬鹿者！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0052",
+  "offset": 23691,
+  "ptr": [
+   21548
+  ],
+  "jp": "戦場ではあれも一分隊長に過ぎん！\n様づけも特別扱いもするなと\n言っておいたはずだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0053",
+  "offset": 23771,
+  "ptr": [
+   21552
+  ],
+  "jp": "はっ！\nも、申しわけありません!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0054",
+  "offset": 23802,
+  "ptr": [
+   21556
+  ],
+  "jp": "・・・が、まあ気を回してくれたことには\n礼を言っておく。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0055",
+  "offset": 23857,
+  "ptr": [
+   21560
+  ],
+  "jp": "い、いえ！\nもったいないお言葉であります！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0056",
+  "offset": 23898,
+  "ptr": [
+   21564
+  ],
+  "jp": "ふっ・・・これでは借りが増えるばかりだな。\nこちらもやることはやって見せねば。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0057",
+  "offset": 23975,
+  "ptr": [
+   21568
+  ],
+  "jp": "西北西！　バケモノどもが来るぞ!!\n第２弓兵隊！　一斉射撃!!\n第１魔術師隊！　魔石を惜しむな!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0058",
+  "offset": 24065,
+  "ptr": [
+   21572
+  ],
+  "jp": "わたしも前線に行く！\nここの守りは頼むぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0059",
+  "offset": 24106,
+  "ptr": [
+   21576
+  ],
+  "jp": "はっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0060",
+  "offset": 24112,
+  "ptr": [
+   21580
+  ],
+  "jp": "ロシェル様！\n敵の抵抗が激しく、未だ突破できません！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0061",
+  "offset": 24163,
+  "ptr": [
+   21584
+  ],
+  "jp": "テラスファルマも各個撃破されております!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0062",
+  "offset": 24203,
+  "ptr": [
+   21588
+  ],
+  "jp": "不甲斐ない！\nザヴィドは何をしていますの!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0063",
+  "offset": 24244,
+  "ptr": [
+   21592
+  ],
+  "jp": "右翼より突入を試みておられます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0064",
+  "offset": 24276,
+  "ptr": [
+   21596
+  ],
+  "jp": "急がせなさい！\nこれではアーロン様をお迎えできませんわ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0065",
+  "offset": 24331,
+  "ptr": [
+   21600
+  ],
+  "jp": "はっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0066",
+  "offset": 24337,
+  "ptr": [
+   21604
+  ],
+  "jp": "しかし・・・そろそろ動く頃合いのはず。\n気配も見えないのは・・・どういうこと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0067",
+  "offset": 24414,
+  "ptr": [
+   21608
+  ],
+  "jp": "なんとか持ちこたえてるね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0068",
+  "offset": 24440,
+  "ptr": [
+   21612
+  ],
+  "jp": "今のところ優勢と言っていいかと。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0069",
+  "offset": 24472,
+  "ptr": [
+   21616
+  ],
+  "jp": "しかし、これで朱キ斧の全戦力とは思えません。\nアーロン率いる本隊の姿が見当たらない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0070",
+  "offset": 24555,
+  "ptr": [
+   21620
+  ],
+  "jp": "あとから援軍として来るつもりかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0071",
+  "offset": 24589,
+  "ptr": [
+   21624
+  ],
+  "jp": "恐らくは。\n警戒を怠らないで下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0072",
+  "offset": 24624,
+  "ptr": [
+   21628
+  ],
+  "jp": "わかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0073",
+  "offset": 24634,
+  "ptr": [
+   21632
+  ],
+  "jp": "!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0074",
+  "offset": 24636,
+  "ptr": [
+   21636
+  ],
+  "jp": "むっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0075",
+  "offset": 24642,
+  "ptr": [
+   21640
+  ],
+  "jp": "ザヴィド!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0076",
+  "offset": 24652,
+  "ptr": [
+   21644
+  ],
+  "jp": "貴様ら！\n本当にアイオニアの犬になり下がったかっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0077",
+  "offset": 24701,
+  "ptr": [
+   21648
+  ],
+  "jp": "志は違えど、アイオニアに服従はせんという\nその心根だけは認めていたものをっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0078",
+  "offset": 24776,
+  "ptr": [
+   21652
+  ],
+  "jp": "弁解する気はないよ。\nおまえたちを止めるまでは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0079",
+  "offset": 24823,
+  "ptr": [
+   21656
+  ],
+  "jp": "ならばもはや容赦せんっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0080",
+  "offset": 24847,
+  "ptr": [
+   21660
+  ],
+  "jp": "貴様らも毒樹アイオニアの枝葉！\nここで斬り飛ばしてくれるっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0081",
+  "offset": 24906,
+  "ptr": [
+   21664
+  ],
+  "jp": "ぐうっ・・・\nお、おのれ・・・不覚・・・っ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0082",
+  "offset": 24949,
+  "ptr": [
+   21668
+  ],
+  "jp": "ザヴィド。\nアーロンはどこにいる？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0083",
+  "offset": 24982,
+  "ptr": [
+   21672
+  ],
+  "jp": "お、俺が・・・しゃべると、思うか・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0084",
+  "offset": 25022,
+  "ptr": [
+   21676
+  ],
+  "jp": "あなたがたが血路を開いた後に\n本隊を率いて突入して来る手はずなのでしょう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0085",
+  "offset": 25095,
+  "ptr": [
+   21680
+  ],
+  "jp": "しかし、それにはもう\n時機を逸しているようですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0086",
+  "offset": 25144,
+  "ptr": [
+   21684
+  ],
+  "jp": "なん・・・だと・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0087",
+  "offset": 25166,
+  "ptr": [
+   21688
+  ],
+  "jp": "ろ、ロシェル様っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0088",
+  "offset": 25184,
+  "ptr": [
+   21692
+  ],
+  "jp": "ザヴィド様が！\nザヴィド様が例の奴等に討たれました！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0089",
+  "offset": 25235,
+  "ptr": [
+   21696
+  ],
+  "jp": "なんですって!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0090",
+  "offset": 25249,
+  "ptr": [
+   21700
+  ],
+  "jp": "左翼もこのままでは総崩れです!!\nアーロン様はまだ来られないのですかっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0091",
+  "offset": 25318,
+  "ptr": [
+   21704
+  ],
+  "jp": "くっ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0092",
+  "offset": 25328,
+  "ptr": [
+   21708
+  ],
+  "jp": "一時撤退します！\n全員に伝えなさい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0093",
+  "offset": 25363,
+  "ptr": [
+   21712
+  ],
+  "jp": "ええっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0094",
+  "offset": 25371,
+  "ptr": [
+   21716
+  ],
+  "jp": "し、しかし、それではアーロン様は!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0095",
+  "offset": 25405,
+  "ptr": [
+   21720
+  ],
+  "jp": "早くなさい!!\nここで全滅したいんですのっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0096",
+  "offset": 25446,
+  "ptr": [
+   21724
+  ],
+  "jp": "わ、わかりましたっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0097",
+  "offset": 25466,
+  "ptr": [
+   21728
+  ],
+  "jp": "クイネリア様!!\n奴等が後退して行きますっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0098",
+  "offset": 25507,
+  "ptr": [
+   21732
+  ],
+  "jp": "そうか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0099",
+  "offset": 25515,
+  "ptr": [
+   21736
+  ],
+  "jp": "追う必要はない！\n伏兵を警戒しつつ、全軍を引き戻せ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0100",
+  "offset": 25566,
+  "ptr": [
+   21740
+  ],
+  "jp": "勝った・・・！\n勝ったぞ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0101",
+  "offset": 25591,
+  "ptr": [
+   21744
+  ],
+  "jp": "ああ！\n勝ったんだ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0102",
+  "offset": 25610,
+  "ptr": [
+   21748
+  ],
+  "jp": "アイオニア万歳っ!!\nクイネリア様、万歳っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0103",
+  "offset": 25651,
+  "ptr": [
+   21752
+  ],
+  "jp": "おまえたち、まだ早いぞ！\n奴等が本当に逃げたと確認できるまで気を抜くな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0104",
+  "offset": 25722,
+  "ptr": [
+   21756
+  ],
+  "jp": "喜びは祝勝会まで取っておけ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0105",
+  "offset": 25750,
+  "ptr": [
+   21760
+  ],
+  "jp": "は、はい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0106",
+  "offset": 25760,
+  "ptr": [
+   21764
+  ],
+  "jp": "おまえも、よくやった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0107",
+  "offset": 25782,
+  "ptr": [
+   21768
+  ],
+  "jp": "うん！\n・・・あっ、は、はい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0108",
+  "offset": 25811,
+  "ptr": [
+   21772
+  ],
+  "jp": "朱キ斧は侵攻を諦めたようですね。\n残存兵力をまとめて後退しています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0109",
+  "offset": 25878,
+  "ptr": [
+   21776
+  ],
+  "jp": "ま、まさ・・・か・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0110",
+  "offset": 25900,
+  "ptr": [
+   21780
+  ],
+  "jp": "アーロンは来なかったな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0111",
+  "offset": 25924,
+  "ptr": [
+   21784
+  ],
+  "jp": "そん・・・な・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0112",
+  "offset": 25942,
+  "ptr": [
+   21788
+  ],
+  "jp": "ザヴィド!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0113",
+  "offset": 25952,
+  "ptr": [
+   21792
+  ],
+  "jp": "・・・失神しただけのようですが\n手当てが必要ですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0114",
+  "offset": 26003,
+  "ptr": [
+   21796
+  ],
+  "jp": "うん。\nアクリテスに連れて行こう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0115",
+  "offset": 26036,
+  "ptr": [
+   21800
+  ],
+  "jp": "レギウス！\nアーロンの行方がわかったって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0116",
+  "offset": 26077,
+  "ptr": [
+   21804
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0117",
+  "offset": 26083,
+  "ptr": [
+   21808
+  ],
+  "jp": "確証を得るには至っていませんが、どうやら\n直属部隊とともに砂漠の北に向かったようです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0118",
+  "offset": 26168,
+  "ptr": [
+   21812
+  ],
+  "jp": "朱キ斧がここで戦っている間に、\n自分だけ・・・ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0119",
+  "offset": 26221,
+  "ptr": [
+   21816
+  ],
+  "jp": "しかも、ロシェルやザヴィドにも知らせてないなんて\nどういうことだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0120",
+  "offset": 26286,
+  "ptr": [
+   21820
+  ],
+  "jp": "私がまだアイオニアにいたころ\n聞いたウワサですが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0121",
+  "offset": 26339,
+  "ptr": [
+   21824
+  ],
+  "jp": "砂漠の北の@22プレゲート山@20には\n森羅宮直轄の秘密施設があるそうです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0122",
+  "offset": 26408,
+  "ptr": [
+   21828
+  ],
+  "jp": "秘密施設・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0123",
+  "offset": 26424,
+  "ptr": [
+   21832
+  ],
+  "jp": "何の施設かはもちろん、\n実際にあるのかどうかすら確認できていません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0124",
+  "offset": 26491,
+  "ptr": [
+   21836
+  ],
+  "jp": "しかし、アーロンが北に向かったならば\nその施設が目的ということも考えられます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0125",
+  "offset": 26568,
+  "ptr": [
+   21840
+  ],
+  "jp": "そうでないとしたら\n他に目的地の見当がつかないという\n消極的な根拠しかありませんが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0126",
+  "offset": 26650,
+  "ptr": [
+   21844
+  ],
+  "jp": "・・・そうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0127",
+  "offset": 26668,
+  "ptr": [
+   21848
+  ],
+  "jp": "その話、本当かっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0128",
+  "offset": 26686,
+  "ptr": [
+   21852
+  ],
+  "jp": "誰だ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0129",
+  "offset": 26692,
+  "ptr": [
+   21856
+  ],
+  "jp": "くっ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0130",
+  "offset": 26702,
+  "ptr": [
+   21860
+  ],
+  "jp": "医務室を抜け出して来たのですか？\n監視がついていたはずですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0131",
+  "offset": 26763,
+  "ptr": [
+   21864
+  ],
+  "jp": "アイオニアの腑抜けどもを\n出し抜くことなど雑作もない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0132",
+  "offset": 26816,
+  "ptr": [
+   21868
+  ],
+  "jp": "無茶です！\nケガだってまだ治ってないんでしょう!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0133",
+  "offset": 26863,
+  "ptr": [
+   21872
+  ],
+  "jp": "余計な世話だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0134",
+  "offset": 26877,
+  "ptr": [
+   21876
+  ],
+  "jp": "そんなことより！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0135",
+  "offset": 26893,
+  "ptr": [
+   21880
+  ],
+  "jp": "アーロン様がアイオニアの施設に向かったという話！\n本当かっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0136",
+  "offset": 26952,
+  "ptr": [
+   21884
+  ],
+  "jp": "その可能性がある、と言っただけです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0137",
+  "offset": 26988,
+  "ptr": [
+   21888
+  ],
+  "jp": "・・・むう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0138",
+  "offset": 27004,
+  "ptr": [
+   21892
+  ],
+  "jp": "ザヴィド！\nどうするつもりなんだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0139",
+  "offset": 27037,
+  "ptr": [
+   21896
+  ],
+  "jp": "知れたこと！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0140",
+  "offset": 27049,
+  "ptr": [
+   21900
+  ],
+  "jp": "俺はアーロン様に会わねばならん！\n会って、我等を戦場に置き去りにした理由を！\nその真意を問わねばならん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0141",
+  "offset": 27151,
+  "ptr": [
+   21904
+  ],
+  "jp": "でなければ・・・\nここで散った同志たちに顔向けできん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0142",
+  "offset": 27204,
+  "ptr": [
+   21908
+  ],
+  "jp": "ザヴィド・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0143",
+  "offset": 27218,
+  "ptr": [
+   21912
+  ],
+  "jp": "じゃあ、一緒に行かないか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0144",
+  "offset": 27244,
+  "ptr": [
+   21916
+  ],
+  "jp": "@PLYER@PLYER？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0145",
+  "offset": 27258,
+  "ptr": [
+   21920
+  ],
+  "jp": "貴様・・・何を考えている？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0146",
+  "offset": 27284,
+  "ptr": [
+   21924
+  ],
+  "jp": "難しいことは何も。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0147",
+  "offset": 27302,
+  "ptr": [
+   21928
+  ],
+  "jp": "行き先は一緒なんだから\n一緒に行けばいいじゃないかと思って。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0148",
+  "offset": 27361,
+  "ptr": [
+   21932
+  ],
+  "jp": "馬鹿か貴様。\n俺たちは敵どうしだぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0149",
+  "offset": 27396,
+  "ptr": [
+   21936
+  ],
+  "jp": "確かに、こないだまではね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0150",
+  "offset": 27422,
+  "ptr": [
+   21940
+  ],
+  "jp": "でも、いま敵対する理由はないよ。\nアーロンを捜すっていう目的は同じだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0151",
+  "offset": 27491,
+  "ptr": [
+   21944
+  ],
+  "jp": "この先、何があるかわかりません。\nひとりじゃ危険ですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0152",
+  "offset": 27546,
+  "ptr": [
+   21948
+  ],
+  "jp": "あなたは意地でもアーロンのところまで\n行かなきゃいけないんでしょう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0153",
+  "offset": 27613,
+  "ptr": [
+   21952
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0154",
+  "offset": 27631,
+  "ptr": [
+   21956
+  ],
+  "jp": "なぜだ？\n俺を同行させて貴様らに何の得がある？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0155",
+  "offset": 27676,
+  "ptr": [
+   21960
+  ],
+  "jp": "一緒の方が\nアーロンと話をしやすそうだから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0156",
+  "offset": 27719,
+  "ptr": [
+   21964
+  ],
+  "jp": "それと、そっちが先にアーロンと会って、\nそのままどこかに逃げられたら困るから。\n・・・ってところでどうかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0157",
+  "offset": 27825,
+  "ptr": [
+   21968
+  ],
+  "jp": "俺に聞いてどうする。\n妙なヤツだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0158",
+  "offset": 27858,
+  "ptr": [
+   21972
+  ],
+  "jp": "アーロン様の話を聞いて納得がいけば、\n俺はその場で貴様らを殺しにかかるかもしれんぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0159",
+  "offset": 27941,
+  "ptr": [
+   21976
+  ],
+  "jp": "その時はその時だよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0160",
+  "offset": 27961,
+  "ptr": [
+   21980
+  ],
+  "jp": "・・・いいだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0161",
+  "offset": 27979,
+  "ptr": [
+   21984
+  ],
+  "jp": "『ザヴィド』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0162",
+  "offset": 28007,
+  "ptr": [
+   21988
+  ],
+  "jp": "よかったですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0163",
+  "offset": 28023,
+  "ptr": [
+   21992
+  ],
+  "jp": "うん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0164",
+  "offset": 28029,
+  "ptr": [
+   21996
+  ],
+  "jp": "でも、これでクイネリアさんとこに行ったら\nザヴィドが捕まっちゃうなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0165",
+  "offset": 28098,
+  "ptr": [
+   22000
+  ],
+  "jp": "アーロンの情報、\n一応伝えとこうと思ってたんだけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0166",
+  "offset": 28149,
+  "ptr": [
+   22004
+  ],
+  "jp": "アイオニアにご注進か？\nそんなことは俺がさせん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0167",
+  "offset": 28196,
+  "ptr": [
+   22008
+  ],
+  "jp": "ザヴィド殿のことは別にしても、\n私も知らせない方がいいと思います。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0168",
+  "offset": 28261,
+  "ptr": [
+   22012
+  ],
+  "jp": "レギウス？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0169",
+  "offset": 28271,
+  "ptr": [
+   22016
+  ],
+  "jp": "まだ確度が高いとは言えない情報です。\n大げさにはしたくありません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0170",
+  "offset": 28336,
+  "ptr": [
+   22020
+  ],
+  "jp": "それに、もし秘密施設のウワサが本当で\nクイネリア将軍もご存知だとしたら\n我々を止めるでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0171",
+  "offset": 28428,
+  "ptr": [
+   22024
+  ],
+  "jp": "そうかな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0172",
+  "offset": 28442,
+  "ptr": [
+   22028
+  ],
+  "jp": "将軍自身のお考えがどうであれ、\n立場上は止めざるを得ないということです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0173",
+  "offset": 28513,
+  "ptr": [
+   22032
+  ],
+  "jp": "アイオニアの秘密施設に近づこうとする者を\nアイオニア軍人であるクイネリア将軍が\n阻止するのは、当然とも言えます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0174",
+  "offset": 28623,
+  "ptr": [
+   22036
+  ],
+  "jp": "・・・わかった。\nぼくたちだけで行こう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0175",
+  "offset": 28662,
+  "ptr": [
+   22040
+  ],
+  "jp": "エフィルさんのご友人でしたら問題ありません。\nどうぞお通り下さい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0176",
+  "offset": 28727,
+  "ptr": [
+   22044
+  ],
+  "jp": "ここはアクリテスの長城です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0177",
+  "offset": 28755,
+  "ptr": [
+   22048
+  ],
+  "jp": "ここがあるかぎり、\nふらち者など一歩たりとも通しません！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0178",
+  "offset": 28810,
+  "ptr": [
+   22052
+  ],
+  "jp": "先日の戦いぶり、お見事でした！\n感服いたしました！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0179",
+  "offset": 28859,
+  "ptr": [
+   22056
+  ],
+  "jp": "ようこそ！\nあなた方が我らと共に戦ってくれたこと、\n皆いつまでも忘れませんよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0180",
+  "offset": 28935,
+  "ptr": [
+   22060
+  ],
+  "jp": "こんなところにいては\n第１枝団の捜索隊に発見されてしまいます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0181",
+  "offset": 28996,
+  "ptr": [
+   22064
+  ],
+  "jp": "自分は見なかったことにしますから\n早く逃げて下さい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0182",
+  "offset": 29047,
+  "ptr": [
+   22068
+  ],
+  "jp": "おお、@PLYER@PLYER殿！\nお気をつけください。\n我が国はあなた方を敵としてしまった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0183",
+  "offset": 29127,
+  "ptr": [
+   22072
+  ],
+  "jp": "我ら第２枝団はもちろんあなた方に\n弓を向けることはありませんが、\nここは安全とは言えません・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0184",
+  "offset": 29221,
+  "ptr": [
+   22076
+  ],
+  "jp": "兵隊さんに見つかったら\nザヴィドさんが捕まっちゃいますよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0185",
+  "offset": 29278,
+  "ptr": [
+   22080
+  ],
+  "jp": "start event!!\nダミー328!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47_0186",
+  "offset": 29303,
+  "ptr": [
+   22084
+  ],
+  "jp": "start event!!\nダミー329!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

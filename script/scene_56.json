@@ -1,0 +1,1406 @@
+[
+ {
+  "id": "s56_0000",
+  "offset": 16500,
+  "ptr": [
+   16064
+  ],
+  "jp": "@PLYER@PLYER・・・わかる？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0001",
+  "offset": 16526,
+  "ptr": [
+   16068
+  ],
+  "jp": "なんとなく、ね。\n気配がする。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0002",
+  "offset": 16555,
+  "ptr": [
+   16072
+  ],
+  "jp": "朱キ斧だろうかっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0003",
+  "offset": 16573,
+  "ptr": [
+   16076
+  ],
+  "jp": "みんな、気をつけて。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0004",
+  "offset": 16593,
+  "ptr": [
+   16080
+  ],
+  "jp": "いた！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0005",
+  "offset": 16599,
+  "ptr": [
+   16084
+  ],
+  "jp": "やっぱり朱キ斧か！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0006",
+  "offset": 16617,
+  "ptr": [
+   16088
+  ],
+  "jp": "むっ!?　侵入者か！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0007",
+  "offset": 16635,
+  "ptr": [
+   16092
+  ],
+  "jp": "こいつら、アイオニア軍じゃないぞ！\n何者だ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0008",
+  "offset": 16678,
+  "ptr": [
+   16096
+  ],
+  "jp": "ちっ！　面倒な！\n生かして帰すなっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0009",
+  "offset": 16713,
+  "ptr": [
+   16100
+  ],
+  "jp": "やっぱり、ここに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0010",
+  "offset": 16735,
+  "ptr": [
+   16104
+  ],
+  "jp": "奥にテラスファルマを隠してるかもしれない。\n使う前に止めないと！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0011",
+  "offset": 16798,
+  "ptr": [
+   16108
+  ],
+  "jp": "おかしいな・・・朱キ斧は最初にいた３人だけだ。\nあの後、ひとりも出て来ない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0012",
+  "offset": 16873,
+  "ptr": [
+   16112
+  ],
+  "jp": "どこかにー、隠れてるのかもー？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0013",
+  "offset": 16903,
+  "ptr": [
+   16116
+  ],
+  "jp": "ならいいんだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0014",
+  "offset": 16925,
+  "ptr": [
+   16120
+  ],
+  "jp": "こ、これ・・・っ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0015",
+  "offset": 16943,
+  "ptr": [
+   16124
+  ],
+  "jp": "テラスファルマ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0016",
+  "offset": 16959,
+  "ptr": [
+   16128
+  ],
+  "jp": "やはり間違いなかったかっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0017",
+  "offset": 16985,
+  "ptr": [
+   16132
+  ],
+  "jp": "いいや、間違いじゃよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0018",
+  "offset": 17007,
+  "ptr": [
+   16136
+  ],
+  "jp": "おまえはっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0019",
+  "offset": 17019,
+  "ptr": [
+   16140
+  ],
+  "jp": "朱キ斧の幹部・・・\n確か、ゾシオムって言ったな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0020",
+  "offset": 17066,
+  "ptr": [
+   16144
+  ],
+  "jp": "ふん・・・\nまったくもって迷惑千万な小僧どもよな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0021",
+  "offset": 17115,
+  "ptr": [
+   16148
+  ],
+  "jp": "第３枝団を引っかけるはずじゃったに、\nどうでもええザコが引っかかりよった。\n大間違いもええところじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0022",
+  "offset": 17215,
+  "ptr": [
+   16152
+  ],
+  "jp": "どういう意味かねっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0023",
+  "offset": 17235,
+  "ptr": [
+   16156
+  ],
+  "jp": "ひゃははははは！　わからぬか!?\nこれは罠じゃと言うておるんじゃ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0024",
+  "offset": 17298,
+  "ptr": [
+   16160
+  ],
+  "jp": "第３枝団をこの山におびき寄せ\nそこのテラスファルマを解き放って\n皆殺しにしてくれようと待ち構えておったのよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0025",
+  "offset": 17404,
+  "ptr": [
+   16164
+  ],
+  "jp": "くっ・・・そういうことか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0026",
+  "offset": 17430,
+  "ptr": [
+   16168
+  ],
+  "jp": "そのためにわざと目立つように動き回り\nダメ押しに途中の村まで襲ったと言うに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0027",
+  "offset": 17509,
+  "ptr": [
+   16172
+  ],
+  "jp": "な・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0028",
+  "offset": 17519,
+  "ptr": [
+   16176
+  ],
+  "jp": "つまらん！\nまったくつまらんわい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0029",
+  "offset": 17552,
+  "ptr": [
+   16180
+  ],
+  "jp": "せめて、わしの仕掛けを台無しにしてくれた報い！\n受けてもらわねばなっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0030",
+  "offset": 17621,
+  "ptr": [
+   16184
+  ],
+  "jp": "むおっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0031",
+  "offset": 17629,
+  "ptr": [
+   16188
+  ],
+  "jp": "テラスファルマがっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0032",
+  "offset": 17649,
+  "ptr": [
+   16192
+  ],
+  "jp": "ひゃはははははははは！\nそやつのエサになるが良いわ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0033",
+  "offset": 17700,
+  "ptr": [
+   16196
+  ],
+  "jp": "うぬっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0034",
+  "offset": 17708,
+  "ptr": [
+   16200
+  ],
+  "jp": "また来ますっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0035",
+  "offset": 17722,
+  "ptr": [
+   16204
+  ],
+  "jp": "はあ、はあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0036",
+  "offset": 17738,
+  "ptr": [
+   16208
+  ],
+  "jp": "さ、さっきのおじいさんはー？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0037",
+  "offset": 17766,
+  "ptr": [
+   16212
+  ],
+  "jp": "むう、とうに逃げたかっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0038",
+  "offset": 17790,
+  "ptr": [
+   16216
+  ],
+  "jp": "ごめん・・・わたしのせい。\nわたしが、朱キ斧を見たなんて言ったから・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0039",
+  "offset": 17861,
+  "ptr": [
+   16220
+  ],
+  "jp": "リュセリは見たままを教えてくれただけだ。\n何も悪くないよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0040",
+  "offset": 17918,
+  "ptr": [
+   16224
+  ],
+  "jp": "そうだよー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0041",
+  "offset": 17930,
+  "ptr": [
+   16228
+  ],
+  "jp": "でもあいつらきっと、わたしが見てたのも知ってた。\nわたしは、泳がされてただけ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0042",
+  "offset": 18011,
+  "ptr": [
+   16232
+  ],
+  "jp": "そうだとしても、\nぼくは引っかけられたとは思わないよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0043",
+  "offset": 18064,
+  "ptr": [
+   16236
+  ],
+  "jp": "え・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0044",
+  "offset": 18074,
+  "ptr": [
+   16240
+  ],
+  "jp": "ぼくたちが来なければ、連中の狙いどおり\nアイオニアの兵隊が来たかもしれない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0045",
+  "offset": 18149,
+  "ptr": [
+   16244
+  ],
+  "jp": "テラスファルマに襲われて\nひどい被害が出たかもしれない。\nヒオニ村までやられたかもしれない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0046",
+  "offset": 18239,
+  "ptr": [
+   16248
+  ],
+  "jp": "それに比べたら、\nぼくたちが少し苦労しただけですんで良かった、\nって思えるだろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0047",
+  "offset": 18317,
+  "ptr": [
+   16252
+  ],
+  "jp": "・・・・・・・・・お人好し。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0048",
+  "offset": 18345,
+  "ptr": [
+   16256
+  ],
+  "jp": "おひとよしー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0049",
+  "offset": 18359,
+  "ptr": [
+   16260
+  ],
+  "jp": "そ、そうかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0050",
+  "offset": 18373,
+  "ptr": [
+   16264
+  ],
+  "jp": "そう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0051",
+  "offset": 18379,
+  "ptr": [
+   16268
+  ],
+  "jp": "でも、ありがとう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0052",
+  "offset": 18397,
+  "ptr": [
+   16272
+  ],
+  "jp": "諸君っ！\nお取り込み中たいへん恐縮だがっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0053",
+  "offset": 18438,
+  "ptr": [
+   16276
+  ],
+  "jp": "お取り込み中って・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0054",
+  "offset": 18460,
+  "ptr": [
+   16280
+  ],
+  "jp": "我々は一度フェアピークに\n戻るべきではないだろうかっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0055",
+  "offset": 18513,
+  "ptr": [
+   16284
+  ],
+  "jp": "そうか・・・\n朱キ斧の狙いは第３枝団だったんだから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0056",
+  "offset": 18564,
+  "ptr": [
+   16288
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0057",
+  "offset": 18578,
+  "ptr": [
+   16292
+  ],
+  "jp": "◆うん…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0058",
+  "offset": 18586,
+  "ptr": [
+   16296
+  ],
+  "jp": "◆いや、でも…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0059",
+  "offset": 18600,
+  "ptr": [
+   16300
+  ],
+  "jp": "フェアピークに何か仕掛けてるかもしれない。\n様子を見に戻った方が良さそうだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0060",
+  "offset": 18677,
+  "ptr": [
+   16304
+  ],
+  "jp": "フェアピークを襲うなら、\n最初からやってるんじゃないかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0061",
+  "offset": 18734,
+  "ptr": [
+   16308
+  ],
+  "jp": "こんなまどろっこしい罠なんか仕掛けないで。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0062",
+  "offset": 18776,
+  "ptr": [
+   16312
+  ],
+  "jp": "それは確かにそうだがっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0063",
+  "offset": 18800,
+  "ptr": [
+   16316
+  ],
+  "jp": "ここからどこへ行くにしたって通り道なんだし\n一応様子を見るくらい、いいと思うけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0064",
+  "offset": 18881,
+  "ptr": [
+   16320
+  ],
+  "jp": "ああ・・・それもそうだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0065",
+  "offset": 18907,
+  "ptr": [
+   16324
+  ],
+  "jp": "スイッチ１を押した！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0066",
+  "offset": 18927,
+  "ptr": [
+   16328
+  ],
+  "jp": "スイッチ２を押した！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0067",
+  "offset": 18947,
+  "ptr": [
+   16332
+  ],
+  "jp": "スイッチ３を押した！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0068",
+  "offset": 18967,
+  "ptr": [
+   16336
+  ],
+  "jp": "スイッチ４を押した！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0069",
+  "offset": 18987,
+  "ptr": [
+   16340
+  ],
+  "jp": "石壁が開いた！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0070",
+  "offset": 19001,
+  "ptr": [
+   16344
+  ],
+  "jp": "これ、何だろう・・・カバンかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0071",
+  "offset": 19033,
+  "ptr": [
+   16348
+  ],
+  "jp": "中にいろいろ入ってるけどみんなボロボロだな。\n古いものなのかも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0072",
+  "offset": 19100,
+  "ptr": [
+   16352
+  ],
+  "jp": "あ、これ・・・楽譜みたいだ。\nでも、ぼくたちが知ってる楽譜とは\nちょっと違う気がするな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0073",
+  "offset": 19186,
+  "ptr": [
+   16356
+  ],
+  "jp": "見せて見せてー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0074",
+  "offset": 19202,
+  "ptr": [
+   16360
+  ],
+  "jp": "うん、いいけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0075",
+  "offset": 19222,
+  "ptr": [
+   16364
+  ],
+  "jp": "あー♪\nこれ、メアメイたちの楽譜だよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0076",
+  "offset": 19261,
+  "ptr": [
+   16368
+  ],
+  "jp": "えっ？\nフェザートライブの楽譜ってこと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0077",
+  "offset": 19300,
+  "ptr": [
+   16372
+  ],
+  "jp": "そうー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0078",
+  "offset": 19308,
+  "ptr": [
+   16376
+  ],
+  "jp": "ほらー、ここに@21クーカブラ@20って書いてあるー♪\nきっとこれ、作曲した人の名前だよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0079",
+  "offset": 19393,
+  "ptr": [
+   16380
+  ],
+  "jp": "んー、でもこれ難しそうだよー。\nメアメイに弾けるかなあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0080",
+  "offset": 19452,
+  "ptr": [
+   16384
+  ],
+  "jp": "うわっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0081",
+  "offset": 19460,
+  "ptr": [
+   16388
+  ],
+  "jp": "えっ!?　なに!?　なにー!!!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0082",
+  "offset": 19486,
+  "ptr": [
+   16392
+  ],
+  "jp": "今のは・・・\n技を受け継ぐ時と同じ・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0083",
+  "offset": 19527,
+  "ptr": [
+   16396
+  ],
+  "jp": "あー、ビックリしたー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0084",
+  "offset": 19549,
+  "ptr": [
+   16400
+  ],
+  "jp": "メアメイ、もしかしてその曲、\n弾けるようになってない？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0085",
+  "offset": 19602,
+  "ptr": [
+   16404
+  ],
+  "jp": "え？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0086",
+  "offset": 19606,
+  "ptr": [
+   16408
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0087",
+  "offset": 19624,
+  "ptr": [
+   16412
+  ],
+  "jp": "ほ、ほんとだー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0088",
+  "offset": 19640,
+  "ptr": [
+   16416
+  ],
+  "jp": "ぜんぜん知らない曲だったのに\nもう楽譜見なくても弾けるよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0089",
+  "offset": 19699,
+  "ptr": [
+   16420
+  ],
+  "jp": "すっごーーーい♪\nどうしてー!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0090",
+  "offset": 19728,
+  "ptr": [
+   16424
+  ],
+  "jp": "クーカブラってフェザートライブも\n宿星だったのかもしれない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0091",
+  "offset": 19787,
+  "ptr": [
+   16428
+  ],
+  "jp": "きっと、トルワドさんたちの技を受け継いだのと\n同じことなんだと思うけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0092",
+  "offset": 19862,
+  "ptr": [
+   16432
+  ],
+  "jp": "ふーん・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0093",
+  "offset": 19876,
+  "ptr": [
+   16436
+  ],
+  "jp": "よくわかんないけど、\n弾けるようになって嬉しいよー♪\nいつでも弾いてあげるよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0094",
+  "offset": 19954,
+  "ptr": [
+   16440
+  ],
+  "jp": "『クーカブラ』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0095",
+  "offset": 19984,
+  "ptr": [
+   16444
+  ],
+  "jp": "うーん、いまいち分からないな\n今度、誰か連れてこよう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0096",
+  "offset": 20037,
+  "ptr": [
+   16448
+  ],
+  "jp": "氷結石を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0097",
+  "offset": 20055,
+  "ptr": [
+   16452
+  ],
+  "jp": "これが氷結石かな。\nダグズマさんのところに持っていこう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0098",
+  "offset": 20110,
+  "ptr": [
+   16456
+  ],
+  "jp": "start event!!\nダミー400!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0099",
+  "offset": 20135,
+  "ptr": [
+   16460
+  ],
+  "jp": "start event!!\nダミー401!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0100",
+  "offset": 20160,
+  "ptr": [
+   16464
+  ],
+  "jp": "start event!!\nダミー402!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0101",
+  "offset": 20185,
+  "ptr": [
+   16468
+  ],
+  "jp": "start event!!\nダミー403!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0102",
+  "offset": 20210,
+  "ptr": [
+   16472
+  ],
+  "jp": "start event!!\nダミー404!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0103",
+  "offset": 20235,
+  "ptr": [
+   16476
+  ],
+  "jp": "start event!!\nダミー405!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0104",
+  "offset": 20260,
+  "ptr": [
+   16480
+  ],
+  "jp": "start event!!\nダミー406!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0105",
+  "offset": 20285,
+  "ptr": [
+   16484
+  ],
+  "jp": "start event!!\nダミー407!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0106",
+  "offset": 20310,
+  "ptr": [
+   16488
+  ],
+  "jp": "start event!!\nダミー408!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s56_0107",
+  "offset": 20335,
+  "ptr": [
+   16492
+  ],
+  "jp": "start event!!\nダミー409!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

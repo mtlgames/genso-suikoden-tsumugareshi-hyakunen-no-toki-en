@@ -1,0 +1,3148 @@
+[
+ {
+  "id": "s48_0000",
+  "offset": 20416,
+  "ptr": [
+   19444
+  ],
+  "jp": "あっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0001",
+  "offset": 20422,
+  "ptr": [
+   19448
+  ],
+  "jp": "光葉騎士団ですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0002",
+  "offset": 20440,
+  "ptr": [
+   19452
+  ],
+  "jp": "マキアさん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0003",
+  "offset": 20456,
+  "ptr": [
+   19456
+  ],
+  "jp": "@MYGROUP@MYGROUP・・・\nいや、@PLYER@PLYER！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0004",
+  "offset": 20499,
+  "ptr": [
+   19460
+  ],
+  "jp": "聖皇陛下から直々にお言葉をいただくほどの\nご信頼を受けていながら\n朱キ斧に通じていたとは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0005",
+  "offset": 20591,
+  "ptr": [
+   19464
+  ],
+  "jp": "裏切ったな！\n私を！　聖皇陛下を裏切ったなっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0006",
+  "offset": 20636,
+  "ptr": [
+   19468
+  ],
+  "jp": "違う！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0007",
+  "offset": 20642,
+  "ptr": [
+   19472
+  ],
+  "jp": "裏切ったのは森羅宮の方だ！\n話を聞いて下さい!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0008",
+  "offset": 20687,
+  "ptr": [
+   19476
+  ],
+  "jp": "問答無用っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0009",
+  "offset": 20699,
+  "ptr": [
+   19480
+  ],
+  "jp": "はあ、はあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0010",
+  "offset": 20715,
+  "ptr": [
+   19484
+  ],
+  "jp": "さすがは聖皇親衛隊、\nたやすく通してはくれませんか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0011",
+  "offset": 20770,
+  "ptr": [
+   19488
+  ],
+  "jp": "覚悟を決めるがいい・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0012",
+  "offset": 20794,
+  "ptr": [
+   19492
+  ],
+  "jp": "聖皇陛下に仇なす者は決して許さん！\n全て斬るっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0013",
+  "offset": 20841,
+  "ptr": [
+   19496
+  ],
+  "jp": "だから！\n話を聞いて下さい!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0014",
+  "offset": 20868,
+  "ptr": [
+   19500
+  ],
+  "jp": "朱キ斧を作ったのは岩の根だ！\nマキアさん！\nあなたもルガトに騙されてる!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0015",
+  "offset": 20938,
+  "ptr": [
+   19504
+  ],
+  "jp": "まだ言うか！\nそのような世迷い事っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0016",
+  "offset": 20973,
+  "ptr": [
+   19508
+  ],
+  "jp": "待ちやがれっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0017",
+  "offset": 20987,
+  "ptr": [
+   19512
+  ],
+  "jp": "なにっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0018",
+  "offset": 20995,
+  "ptr": [
+   19516
+  ],
+  "jp": "スケイルホードだと!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0019",
+  "offset": 21015,
+  "ptr": [
+   19520
+  ],
+  "jp": "ジャグワンさん!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0020",
+  "offset": 21031,
+  "ptr": [
+   19524
+  ],
+  "jp": "待たせたな！　@PLYER@PLYER！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0021",
+  "offset": 21059,
+  "ptr": [
+   19528
+  ],
+  "jp": "おら、野郎ども！\n行けえっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0022",
+  "offset": 21086,
+  "ptr": [
+   19532
+  ],
+  "jp": "へいっ!!\nジャグワンの大将っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0023",
+  "offset": 21115,
+  "ptr": [
+   19536
+  ],
+  "jp": "お、おのれっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0024",
+  "offset": 21129,
+  "ptr": [
+   19540
+  ],
+  "jp": "おい、ぼーっとしてんじゃねえよ！\n今のうちに行くぜ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0025",
+  "offset": 21180,
+  "ptr": [
+   19544
+  ],
+  "jp": "ジャグワンさん！\nでも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0026",
+  "offset": 21207,
+  "ptr": [
+   19548
+  ],
+  "jp": "あいつらが頑丈なのは知ってんだろうが！\nてめえはてめえの仕事をしやがれ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0027",
+  "offset": 21278,
+  "ptr": [
+   19552
+  ],
+  "jp": "・・・はい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0028",
+  "offset": 21290,
+  "ptr": [
+   19556
+  ],
+  "jp": "ま、待てっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0029",
+  "offset": 21302,
+  "ptr": [
+   19560
+  ],
+  "jp": "時代樹の苗木を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0030",
+  "offset": 21326,
+  "ptr": [
+   19564
+  ],
+  "jp": "あらー？\n見かけない人間さんたちですねー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0031",
+  "offset": 21367,
+  "ptr": [
+   19568
+  ],
+  "jp": "いや待て待て、先ほどチクラ殿が\nおっしゃっておられた者たちであろうよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0032",
+  "offset": 21436,
+  "ptr": [
+   19572
+  ],
+  "jp": "まあー！　きっとそうですー！\nさすがあなたー@HT　すてきですよー@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0033",
+  "offset": 21501,
+  "ptr": [
+   19576
+  ],
+  "jp": "カカカッ！\nなんのなんの！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0034",
+  "offset": 21526,
+  "ptr": [
+   19580
+  ],
+  "jp": "このわしの明晰な頭脳を以てすれば\nこのようなこと、自明の理と言えよう！\nクカカカカッ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0035",
+  "offset": 21610,
+  "ptr": [
+   19584
+  ],
+  "jp": "・・・えっと・・・はい、\nチクラさんに言われて来たんですけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0036",
+  "offset": 21675,
+  "ptr": [
+   19588
+  ],
+  "jp": "あなたがイーリンさんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0037",
+  "offset": 21703,
+  "ptr": [
+   19592
+  ],
+  "jp": "はいはいー。\nわたしがイーリンですー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0038",
+  "offset": 21740,
+  "ptr": [
+   19596
+  ],
+  "jp": "そしてこっちがー@HT\n愛しの旦那様の@21ワーン@20ですー@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0039",
+  "offset": 21795,
+  "ptr": [
+   19600
+  ],
+  "jp": "フェザートライブ最初にして唯一の\n呪術師ワーン様とはこのわしのことよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0040",
+  "offset": 21864,
+  "ptr": [
+   19604
+  ],
+  "jp": "粗略に扱えば忌まわしき呪いが降りかかると知れい！\nクカカカカカっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0041",
+  "offset": 21929,
+  "ptr": [
+   19608
+  ],
+  "jp": "まあー@HT　あなたー@HT\nかっこいいですー@HT@HT@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0042",
+  "offset": 21977,
+  "ptr": [
+   19612
+  ],
+  "jp": "・・・あの・・・それでですね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0043",
+  "offset": 22011,
+  "ptr": [
+   19616
+  ],
+  "jp": "いや待て待て、みなまで言うな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0044",
+  "offset": 22041,
+  "ptr": [
+   19620
+  ],
+  "jp": "チクラ殿のお話によると、おぬしらは100年後から\nわしらに呪術と呪石作りを学ぶため\nやって来たとのことだが、相違ないか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0045",
+  "offset": 22156,
+  "ptr": [
+   19624
+  ],
+  "jp": "はい、そうです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0046",
+  "offset": 22172,
+  "ptr": [
+   19628
+  ],
+  "jp": "100年後って、フェザートライブの\n呪術師や呪石職人はいないんですー？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0047",
+  "offset": 22238,
+  "ptr": [
+   19632
+  ],
+  "jp": "いえ、いますよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0048",
+  "offset": 22254,
+  "ptr": [
+   19636
+  ],
+  "jp": "どこにー？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0049",
+  "offset": 22264,
+  "ptr": [
+   19640
+  ],
+  "jp": "今日は連れて来てないんですけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0050",
+  "offset": 22300,
+  "ptr": [
+   19644
+  ],
+  "jp": "なんだー。\nつまんないですー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0051",
+  "offset": 22329,
+  "ptr": [
+   19648
+  ],
+  "jp": "まったくつまらんな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0052",
+  "offset": 22349,
+  "ptr": [
+   19652
+  ],
+  "jp": "あの・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0053",
+  "offset": 22361,
+  "ptr": [
+   19656
+  ],
+  "jp": "ああ、つまらんつまらん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0054",
+  "offset": 22385,
+  "ptr": [
+   19660
+  ],
+  "jp": "ものすごくつまんないですー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0055",
+  "offset": 22413,
+  "ptr": [
+   19664
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0056",
+  "offset": 22431,
+  "ptr": [
+   19668
+  ],
+  "jp": "いえ、いますよ。\n今も呪術師が一緒に来てます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0057",
+  "offset": 22476,
+  "ptr": [
+   19672
+  ],
+  "jp": "ほほう！\nわしの志を継ぐ者がおるか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0058",
+  "offset": 22511,
+  "ptr": [
+   19676
+  ],
+  "jp": "呪石職人はー？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0059",
+  "offset": 22525,
+  "ptr": [
+   19680
+  ],
+  "jp": "待っててください、今連れて来ます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0060",
+  "offset": 22559,
+  "ptr": [
+   19684
+  ],
+  "jp": "あ、私は呪石職人です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0061",
+  "offset": 22581,
+  "ptr": [
+   19688
+  ],
+  "jp": "俺は呪術師だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0062",
+  "offset": 22595,
+  "ptr": [
+   19692
+  ],
+  "jp": "ふたりは兄弟なんですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0063",
+  "offset": 22619,
+  "ptr": [
+   19696
+  ],
+  "jp": "まあー@HT\nすてきですー@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0064",
+  "offset": 22644,
+  "ptr": [
+   19700
+  ],
+  "jp": "わしらは夫婦で呪術師と呪石職人、\nおぬしらは兄弟で、か！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0065",
+  "offset": 22699,
+  "ptr": [
+   19704
+  ],
+  "jp": "クカカカカカっ！\nこれは何やら深い縁を感じるな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0066",
+  "offset": 22746,
+  "ptr": [
+   19708
+  ],
+  "jp": "よかろう！\nわしの術と妻の技、おぬしらに授ける！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0067",
+  "offset": 22793,
+  "ptr": [
+   19712
+  ],
+  "jp": "授けますー@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0068",
+  "offset": 22806,
+  "ptr": [
+   19716
+  ],
+  "jp": "本当ですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0069",
+  "offset": 22818,
+  "ptr": [
+   19720
+  ],
+  "jp": "それはありがたい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0070",
+  "offset": 22836,
+  "ptr": [
+   19724
+  ],
+  "jp": "まずは呪術師！\nおぬしがわしの弟子となり修行せよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0071",
+  "offset": 22885,
+  "ptr": [
+   19728
+  ],
+  "jp": "わたしのはそのあとですー@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0072",
+  "offset": 22912,
+  "ptr": [
+   19732
+  ],
+  "jp": "おお！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0073",
+  "offset": 22918,
+  "ptr": [
+   19736
+  ],
+  "jp": "わかりました。\nよろしくお願いいたします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0074",
+  "offset": 22959,
+  "ptr": [
+   19740
+  ],
+  "jp": "我が一族は100年後も呪術師と呪石職人を\n輩出しておると聞き、心躍ったのだが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0075",
+  "offset": 23033,
+  "ptr": [
+   19744
+  ],
+  "jp": "この目で見られんのではな。\nああ、つまらんつまらん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0076",
+  "offset": 23084,
+  "ptr": [
+   19748
+  ],
+  "jp": "呪術師連れて来ましたよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0077",
+  "offset": 23108,
+  "ptr": [
+   19752
+  ],
+  "jp": "おお、また兄弟を連れて来てくれたか。\nどうだ？　修行の続きをさせるか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0078",
+  "offset": 23177,
+  "ptr": [
+   19756
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0079",
+  "offset": 23191,
+  "ptr": [
+   19760
+  ],
+  "jp": "◆はい、お願いします。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0080",
+  "offset": 23213,
+  "ptr": [
+   19764
+  ],
+  "jp": "◆いえ、今は他に用事が。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0081",
+  "offset": 23237,
+  "ptr": [
+   19768
+  ],
+  "jp": "なんと、修行より大事な用事とは！\nつまらん、つまらんのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0082",
+  "offset": 23294,
+  "ptr": [
+   19772
+  ],
+  "jp": "よしわかった！\nすぐに始めるぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0083",
+  "offset": 23325,
+  "ptr": [
+   19776
+  ],
+  "jp": "むむっ？\n修行の途中だというのにどこへ行くつもりだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0084",
+  "offset": 23376,
+  "ptr": [
+   19780
+  ],
+  "jp": "◆どこにも行きませんよ。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0085",
+  "offset": 23400,
+  "ptr": [
+   19784
+  ],
+  "jp": "◆いったん帰らないと。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0086",
+  "offset": 23422,
+  "ptr": [
+   19788
+  ],
+  "jp": "そうか！\nならば呪術師の修業を続けるぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0087",
+  "offset": 23461,
+  "ptr": [
+   19792
+  ],
+  "jp": "なんと！\n大事な修行を放り出すとぬかすか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0088",
+  "offset": 23502,
+  "ptr": [
+   19796
+  ],
+  "jp": "また来てくださいねー？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0089",
+  "offset": 23524,
+  "ptr": [
+   19800
+  ],
+  "jp": "おや、どちら様で？\n私に何か御用でしょうか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0090",
+  "offset": 23567,
+  "ptr": [
+   19804
+  ],
+  "jp": "リウイス家の執事の方ですか？\nヤンダックさんに聞いて来たんですけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0091",
+  "offset": 23634,
+  "ptr": [
+   19808
+  ],
+  "jp": "おお、あなたがたがそうですか！\n未来から来られたという・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0092",
+  "offset": 23693,
+  "ptr": [
+   19812
+  ],
+  "jp": "アストリッド殿下から通達をいただきましたし\nヤンダック殿からもお話はうかがっております。\n本当に200年後の方々なのですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0093",
+  "offset": 23812,
+  "ptr": [
+   19816
+  ],
+  "jp": "はい。\n@MYGROUP@MYGROUPの@PLYER@PLYERです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0094",
+  "offset": 23855,
+  "ptr": [
+   19820
+  ],
+  "jp": "おお、これは申し遅れました！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0095",
+  "offset": 23883,
+  "ptr": [
+   19824
+  ],
+  "jp": "私、リウイス家にお仕えしております\n執事の@21ヌーマ@20と申します。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0096",
+  "offset": 23948,
+  "ptr": [
+   19828
+  ],
+  "jp": "それで、どういった御用向きでしょうか？\n申しわけないのですが、\n私、ただいま少々多忙でございまして・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0097",
+  "offset": 24050,
+  "ptr": [
+   19832
+  ],
+  "jp": "最近、ずっとこのあたりにいるそうですけど\n何かあったんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0098",
+  "offset": 24111,
+  "ptr": [
+   19836
+  ],
+  "jp": "ヤンダックさんも心配してましたよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0099",
+  "offset": 24145,
+  "ptr": [
+   19840
+  ],
+  "jp": "ああ、いえ、それは・・・\nどうかお構いなく。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0100",
+  "offset": 24188,
+  "ptr": [
+   19844
+  ],
+  "jp": "リウイス家に仕える者として\n自らの手で為さねばならないことですので。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0101",
+  "offset": 24255,
+  "ptr": [
+   19848
+  ],
+  "jp": "これはリウイス家の執事として\n私がひとりで為さねばならないことなのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0102",
+  "offset": 24326,
+  "ptr": [
+   19852
+  ],
+  "jp": "どうかお構いなく。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0103",
+  "offset": 24344,
+  "ptr": [
+   19856
+  ],
+  "jp": "リウイス家のことなら\nぼくにも関係ありますよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0104",
+  "offset": 24389,
+  "ptr": [
+   19860
+  ],
+  "jp": "はっ!?\nあ、あなた様は・・・!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0105",
+  "offset": 24418,
+  "ptr": [
+   19864
+  ],
+  "jp": "我が主、@21モズロマス@20様の面影が\n確かにおありです！\nもしや、あなた様もリウイス家の・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0106",
+  "offset": 24508,
+  "ptr": [
+   19868
+  ],
+  "jp": "はい！\nラスカリス・リウイスです！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0107",
+  "offset": 24541,
+  "ptr": [
+   19872
+  ],
+  "jp": "おお、やはり！\nモズロマス様の子孫の方でいらっしゃいましたか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0108",
+  "offset": 24602,
+  "ptr": [
+   19876
+  ],
+  "jp": "お会いできて光栄でございます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0109",
+  "offset": 24632,
+  "ptr": [
+   19880
+  ],
+  "jp": "ぼくも嬉しいな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0110",
+  "offset": 24648,
+  "ptr": [
+   19884
+  ],
+  "jp": "ご先祖様のために\nこんなに一生懸命な人がいてくれたなんて！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0111",
+  "offset": 24705,
+  "ptr": [
+   19888
+  ],
+  "jp": "い、いえ・・・\n私など、とんだ不忠者でございます・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0112",
+  "offset": 24758,
+  "ptr": [
+   19892
+  ],
+  "jp": "不忠者・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0113",
+  "offset": 24772,
+  "ptr": [
+   19896
+  ],
+  "jp": "ヌーマさんがずっとこのあたりにいることと\n関係があるんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0114",
+  "offset": 24833,
+  "ptr": [
+   19900
+  ],
+  "jp": "話して下さい！\nヌーマさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0115",
+  "offset": 24860,
+  "ptr": [
+   19904
+  ],
+  "jp": "・・・わ、わかりました・・・\nリウイス家の方のお言葉とあれば・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0116",
+  "offset": 24925,
+  "ptr": [
+   19908
+  ],
+  "jp": "実は私、モズロマス様ご愛用の弓を\n探しているのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0117",
+  "offset": 24976,
+  "ptr": [
+   19912
+  ],
+  "jp": "弓？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0118",
+  "offset": 24980,
+  "ptr": [
+   19916
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0119",
+  "offset": 24986,
+  "ptr": [
+   19920
+  ],
+  "jp": "ひと月と少し前・・・ここ南方街道にも\nテラスファルマが侵入して来ておりました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0120",
+  "offset": 25063,
+  "ptr": [
+   19924
+  ],
+  "jp": "それを迎え撃つため、モズロマス様は\n部隊を率いてアクリテスより出陣され、\n私もお供させていただいたのですが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0121",
+  "offset": 25173,
+  "ptr": [
+   19928
+  ],
+  "jp": "戦いのさなか、危機に陥った私を救うために\nモズロマス様はご愛用の弓を\nなくされてしまったのです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0122",
+  "offset": 25267,
+  "ptr": [
+   19932
+  ],
+  "jp": "あの方は・・・\nおまえの命と引き替えならば弓の１本や２本、\n安いものだと笑って下さいましたが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0123",
+  "offset": 25363,
+  "ptr": [
+   19936
+  ],
+  "jp": "私は申しわけなくて申しわけなくて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0124",
+  "offset": 25401,
+  "ptr": [
+   19940
+  ],
+  "jp": "それで、弓を探してるんですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0125",
+  "offset": 25431,
+  "ptr": [
+   19944
+  ],
+  "jp": "モズロマス様は今、重要な会議に出席するため\nタクシスに行っていらっしゃいます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0126",
+  "offset": 25508,
+  "ptr": [
+   19948
+  ],
+  "jp": "お帰りになるまでには\n何としても見つけ出したいのです！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0127",
+  "offset": 25561,
+  "ptr": [
+   19952
+  ],
+  "jp": "ヌーマさん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0128",
+  "offset": 25577,
+  "ptr": [
+   19956
+  ],
+  "jp": "わかりました！\nその弓、一緒に探しましょう!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0129",
+  "offset": 25620,
+  "ptr": [
+   19960
+  ],
+  "jp": "は!?\nい、いえいえいえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0130",
+  "offset": 25643,
+  "ptr": [
+   19964
+  ],
+  "jp": "私の不始末のために\nリウイス家の方のお手を煩わせるわけには！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0131",
+  "offset": 25702,
+  "ptr": [
+   19968
+  ],
+  "jp": "遠慮しないで下さい！\nそんな話聞いちゃったらほっとけませんよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0132",
+  "offset": 25763,
+  "ptr": [
+   19972
+  ],
+  "jp": "ねっ！　@PLYER@PLYERさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0133",
+  "offset": 25789,
+  "ptr": [
+   19976
+  ],
+  "jp": "そうですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0134",
+  "offset": 25801,
+  "ptr": [
+   19980
+  ],
+  "jp": "は・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0135",
+  "offset": 25809,
+  "ptr": [
+   19984
+  ],
+  "jp": "も、申しわけございません・・・\nもう半月あまりも探し回っておりますが\nいっこうに見つからず・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0136",
+  "offset": 25903,
+  "ptr": [
+   19988
+  ],
+  "jp": "途方に暮れていたところでした・・・\nお心遣い、まことにありがたく・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0137",
+  "offset": 25972,
+  "ptr": [
+   19992
+  ],
+  "jp": "いいから、早く探しましょう！\nねっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0138",
+  "offset": 26007,
+  "ptr": [
+   19996
+  ],
+  "jp": "は、はい！\nよろしくお願いいたします！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0139",
+  "offset": 26044,
+  "ptr": [
+   20000
+  ],
+  "jp": "残念ながら・・・モズロマス様の弓は\nまだ見つかっておりません・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0140",
+  "offset": 26109,
+  "ptr": [
+   20004
+  ],
+  "jp": "じゃあ、また一緒に探しましょう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0141",
+  "offset": 26141,
+  "ptr": [
+   20008
+  ],
+  "jp": "◆そうですね。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0142",
+  "offset": 26155,
+  "ptr": [
+   20012
+  ],
+  "jp": "◆今はちょっと…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0143",
+  "offset": 26171,
+  "ptr": [
+   20016
+  ],
+  "jp": "ええっ!?\nダメなんですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0144",
+  "offset": 26196,
+  "ptr": [
+   20020
+  ],
+  "jp": "いえ・・・お構いなく。\n自分で探しますので・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0145",
+  "offset": 26243,
+  "ptr": [
+   20024
+  ],
+  "jp": "大きな強弓を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0146",
+  "offset": 26265,
+  "ptr": [
+   20028
+  ],
+  "jp": "こ、これです！　間違いありません！\nこれがモズロマス様の弓ですっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0147",
+  "offset": 26330,
+  "ptr": [
+   20032
+  ],
+  "jp": "今のヤツが持っていたのか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0148",
+  "offset": 26356,
+  "ptr": [
+   20036
+  ],
+  "jp": "探し回っても見つからないわけですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0149",
+  "offset": 26392,
+  "ptr": [
+   20040
+  ],
+  "jp": "あ、ありがとうございます！\nありがとうございますっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0150",
+  "offset": 26443,
+  "ptr": [
+   20044
+  ],
+  "jp": "ああ、もう何とお礼を申し上げていいか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0151",
+  "offset": 26485,
+  "ptr": [
+   20048
+  ],
+  "jp": "いえいえ！\nぼくの家のことでもありますから！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0152",
+  "offset": 26528,
+  "ptr": [
+   20052
+  ],
+  "jp": "大事な弓なんでしょう？\n早く持って帰った方がいいですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0153",
+  "offset": 26583,
+  "ptr": [
+   20056
+  ],
+  "jp": "それから、ゆっくり休んで下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0154",
+  "offset": 26615,
+  "ptr": [
+   20060
+  ],
+  "jp": "ああ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0155",
+  "offset": 26625,
+  "ptr": [
+   20064
+  ],
+  "jp": "リウイス家の方は200年後も強く優しく！\nまた素晴らしいお仲間にも\n恵まれていらっしゃるのですね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0156",
+  "offset": 26718,
+  "ptr": [
+   20068
+  ],
+  "jp": "リウイス家、万歳！\n@MYGROUP@MYGROUP、万歳っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0157",
+  "offset": 26763,
+  "ptr": [
+   20072
+  ],
+  "jp": "そんな、大げさですよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0158",
+  "offset": 26789,
+  "ptr": [
+   20076
+  ],
+  "jp": "ご恩は必ずお返しいたします！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0159",
+  "offset": 26817,
+  "ptr": [
+   20080
+  ],
+  "jp": "この弓をアクリテスのお屋敷に届けた後、\nまたここに戻って参りますのでお立ち寄り下さい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0160",
+  "offset": 26902,
+  "ptr": [
+   20084
+  ],
+  "jp": "ありがとうございました！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0161",
+  "offset": 26926,
+  "ptr": [
+   20088
+  ],
+  "jp": "あれ？　まだ弓は見つかってませんけど\n帰るんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0162",
+  "offset": 26977,
+  "ptr": [
+   20092
+  ],
+  "jp": "◆もっと探しましょう。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0163",
+  "offset": 26999,
+  "ptr": [
+   20096
+  ],
+  "jp": "◆ええ、すみませんけど。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0164",
+  "offset": 27023,
+  "ptr": [
+   20100
+  ],
+  "jp": "ですよね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0165",
+  "offset": 27033,
+  "ptr": [
+   20104
+  ],
+  "jp": "あ、ありがとうございます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0166",
+  "offset": 27059,
+  "ptr": [
+   20108
+  ],
+  "jp": "ええっ!?\nそんなあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0167",
+  "offset": 27082,
+  "ptr": [
+   20112
+  ],
+  "jp": "いえ、ここまでお手伝いいただいただけで\nもう充分でございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0168",
+  "offset": 27143,
+  "ptr": [
+   20116
+  ],
+  "jp": "どうかお気遣いなく。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0169",
+  "offset": 27163,
+  "ptr": [
+   20120
+  ],
+  "jp": "両方一緒に会えると思ったのにー。\nつまんないですー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0170",
+  "offset": 27214,
+  "ptr": [
+   20124
+  ],
+  "jp": "修行の続きですかー？\nだったら旦那様に言って下さいー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0171",
+  "offset": 27267,
+  "ptr": [
+   20128
+  ],
+  "jp": "ああ、@PLYER@PLYER様！\nその節はどうもありがとうございました！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0172",
+  "offset": 27328,
+  "ptr": [
+   20132
+  ],
+  "jp": "お約束どおり、\n何かご恩返しをさせていただきたいので\nなんでもおっしゃって下さい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0173",
+  "offset": 27408,
+  "ptr": [
+   20136
+  ],
+  "jp": "といっても・・・\n私ができることと言ったら\n料理ぐらいしかありませんが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0174",
+  "offset": 27482,
+  "ptr": [
+   20140
+  ],
+  "jp": "それじゃあ、うちの料理人に\nその料理を教えてあげてください！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0175",
+  "offset": 27541,
+  "ptr": [
+   20144
+  ],
+  "jp": "え・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0176",
+  "offset": 27551,
+  "ptr": [
+   20148
+  ],
+  "jp": "今から料理人を連れてきますので、\nちょっと待っててください！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0177",
+  "offset": 27610,
+  "ptr": [
+   20152
+  ],
+  "jp": "誰を連れてこようかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0178",
+  "offset": 27632,
+  "ptr": [
+   20156
+  ],
+  "jp": "◆ルルサ",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0179",
+  "offset": 27640,
+  "ptr": [
+   20160
+  ],
+  "jp": "◆シャルフ",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0180",
+  "offset": 27650,
+  "ptr": [
+   20164
+  ],
+  "jp": "それじゃあ、あんたの野菜料理を\n教えてもらおうかねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0181",
+  "offset": 27703,
+  "ptr": [
+   20168
+  ],
+  "jp": "野菜料理、ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0182",
+  "offset": 27721,
+  "ptr": [
+   20172
+  ],
+  "jp": "あんた、野菜料理にかけちゃ\n本職の料理人にも負けないそうじゃないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0183",
+  "offset": 27788,
+  "ptr": [
+   20176
+  ],
+  "jp": "はあ、確かにモズロマス様のお食事は\n全て私がお作りしておりますが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0184",
+  "offset": 27853,
+  "ptr": [
+   20180
+  ],
+  "jp": "料理人の方に\nお教えするほどのものかどうかは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0185",
+  "offset": 27902,
+  "ptr": [
+   20184
+  ],
+  "jp": "だから、教えてみなって！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0186",
+  "offset": 27926,
+  "ptr": [
+   20188
+  ],
+  "jp": "わかりました！\nそれでご恩返しになるのでしたら喜んで！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0187",
+  "offset": 27979,
+  "ptr": [
+   20192
+  ],
+  "jp": "では・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0188",
+  "offset": 27989,
+  "ptr": [
+   20196
+  ],
+  "jp": "お、おお！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0189",
+  "offset": 27999,
+  "ptr": [
+   20200
+  ],
+  "jp": "ほお・・・こりゃあ・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0190",
+  "offset": 28025,
+  "ptr": [
+   20204
+  ],
+  "jp": "い、今のが宿星の何とやら・・・でございますか！\nヤンダック殿からうかがってはおりましたが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0191",
+  "offset": 28118,
+  "ptr": [
+   20208
+  ],
+  "jp": "ああ、あんたの料理、しっかりもらったよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0192",
+  "offset": 28158,
+  "ptr": [
+   20212
+  ],
+  "jp": "いやあ、たいしたもんだねえ！\nあんた、執事なんか辞めて料理人になりなよ！\nそっちの方が絶対向いてるって！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0193",
+  "offset": 28260,
+  "ptr": [
+   20216
+  ],
+  "jp": "い、いえ！\nそればかりは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0194",
+  "offset": 28285,
+  "ptr": [
+   20220
+  ],
+  "jp": "モズロマス様にお仕えすることが\n私の何よりの喜びですので！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0195",
+  "offset": 28342,
+  "ptr": [
+   20224
+  ],
+  "jp": "そうかい？\nもったいないねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0196",
+  "offset": 28375,
+  "ptr": [
+   20228
+  ],
+  "jp": "『ヌーマ』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0197",
+  "offset": 28401,
+  "ptr": [
+   20232
+  ],
+  "jp": "じゃあ、野菜料理教えてよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0198",
+  "offset": 28427,
+  "ptr": [
+   20236
+  ],
+  "jp": "得意なんでしょ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0199",
+  "offset": 28443,
+  "ptr": [
+   20240
+  ],
+  "jp": "いいからいいから！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0200",
+  "offset": 28461,
+  "ptr": [
+   20244
+  ],
+  "jp": "わあ！　来た来たっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0201",
+  "offset": 28481,
+  "ptr": [
+   20248
+  ],
+  "jp": "ふーん・・・これはなかなか・・・\n意外なやり方だなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0202",
+  "offset": 28534,
+  "ptr": [
+   20252
+  ],
+  "jp": "あの・・・いかがでしょうか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0203",
+  "offset": 28562,
+  "ptr": [
+   20256
+  ],
+  "jp": "ああ、そっか！\n本職の料理人じゃないからこその発想なんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0204",
+  "offset": 28619,
+  "ptr": [
+   20260
+  ],
+  "jp": "そうだよ、これは普通、考えつかない・・・\nでも、言われてみればすごく理にかなってる！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0205",
+  "offset": 28702,
+  "ptr": [
+   20264
+  ],
+  "jp": "・・・もしもし？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0206",
+  "offset": 28718,
+  "ptr": [
+   20268
+  ],
+  "jp": "ここで・・・入れてみれば・・・\nいや・・・先に火を・・・ううん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0207",
+  "offset": 28785,
+  "ptr": [
+   20272
+  ],
+  "jp": "ああっ！　ダメだ!!\n頭で考えてても実感わかない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0208",
+  "offset": 28832,
+  "ptr": [
+   20276
+  ],
+  "jp": "早く帰って作ってみよう!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0209",
+  "offset": 28856,
+  "ptr": [
+   20280
+  ],
+  "jp": "ってことで、ありがとう！\n執事の人！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0210",
+  "offset": 28891,
+  "ptr": [
+   20284
+  ],
+  "jp": "はあ・・・\nお役に立ったのならいいのですが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0211",
+  "offset": 28938,
+  "ptr": [
+   20288
+  ],
+  "jp": "『ワーン』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0212",
+  "offset": 28964,
+  "ptr": [
+   20292
+  ],
+  "jp": "よしっ！\nこれで新たな術が俺のものになった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0213",
+  "offset": 29007,
+  "ptr": [
+   20296
+  ],
+  "jp": "ワーン師匠！\nお礼を申し上げる！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0214",
+  "offset": 29038,
+  "ptr": [
+   20300
+  ],
+  "jp": "むおお・・・\n今の光で術が伝わったのか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0215",
+  "offset": 29081,
+  "ptr": [
+   20304
+  ],
+  "jp": "ちいっ！\nわしの修行はもっと大変だったというのに！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0216",
+  "offset": 29130,
+  "ptr": [
+   20308
+  ],
+  "jp": "それじゃあー、お兄さんの方に\n呪石職人の技、伝えますねー@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0217",
+  "offset": 29188,
+  "ptr": [
+   20312
+  ],
+  "jp": "はい、よろしくお願いいたします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0218",
+  "offset": 29220,
+  "ptr": [
+   20316
+  ],
+  "jp": "うわー、本当にこれでいいんですねー。\n不思議ですー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0219",
+  "offset": 29271,
+  "ptr": [
+   20320
+  ],
+  "jp": "新たな呪石の作成法、確かにお受けしました。\nありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0220",
+  "offset": 29336,
+  "ptr": [
+   20324
+  ],
+  "jp": "いえいえー。\n100年後でがんばってくださいー@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0221",
+  "offset": 29381,
+  "ptr": [
+   20328
+  ],
+  "jp": "フェザートライブ最初の呪術師と呪石職人から\nじかに指導を受けたのだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0222",
+  "offset": 29448,
+  "ptr": [
+   20332
+  ],
+  "jp": "大いに自慢するがよいぞっ！\nクカカカカカッ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0223",
+  "offset": 29491,
+  "ptr": [
+   20336
+  ],
+  "jp": "『イーリン』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0224",
+  "offset": 29519,
+  "ptr": [
+   20340
+  ],
+  "jp": "わしの子孫の呪術師はどうか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0225",
+  "offset": 29547,
+  "ptr": [
+   20344
+  ],
+  "jp": "わしの術を継いだのだ！\n当然大活躍しておろうな！\nクカカカカカッ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0226",
+  "offset": 29611,
+  "ptr": [
+   20348
+  ],
+  "jp": "光っておぼえるの、ラクでいいですねー。\nでも、わたしは普通の方が好きですー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0227",
+  "offset": 29686,
+  "ptr": [
+   20352
+  ],
+  "jp": "お師匠様のところで修行するの、楽しかったですー。\nお師匠様はどんどんシワが増えてましたけどー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0228",
+  "offset": 29779,
+  "ptr": [
+   20356
+  ],
+  "jp": "ああ、@PLYER@PLYER様。\nまことに申しわけないのですが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0229",
+  "offset": 29836,
+  "ptr": [
+   20360
+  ],
+  "jp": "執事たる私があまり長い間\nお屋敷を留守にするわけにはまいりませんので\nそろそろおいとまさせていただきたく存じます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0230",
+  "offset": 29948,
+  "ptr": [
+   20364
+  ],
+  "jp": "すでにご恩返しを果たせたなどと\n思い上がっているつもりはございませんが\nどうかご理解いただければ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0231",
+  "offset": 30044,
+  "ptr": [
+   20368
+  ],
+  "jp": "では@PLYER@PLYER様、\nこれにて失礼させていただきます。\nご武運を。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0232",
+  "offset": 30108,
+  "ptr": [
+   20372
+  ],
+  "jp": "start event!!\nダミー330!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0233",
+  "offset": 30133,
+  "ptr": [
+   20376
+  ],
+  "jp": "start event!!\nダミー331!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0234",
+  "offset": 30158,
+  "ptr": [
+   20380
+  ],
+  "jp": "start event!!\nダミー332!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0235",
+  "offset": 30183,
+  "ptr": [
+   20384
+  ],
+  "jp": "start event!!\nダミー333!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0236",
+  "offset": 30208,
+  "ptr": [
+   20388
+  ],
+  "jp": "start event!!\nダミー334!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0237",
+  "offset": 30233,
+  "ptr": [
+   20392
+  ],
+  "jp": "start event!!\nダミー335!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0238",
+  "offset": 30258,
+  "ptr": [
+   20396
+  ],
+  "jp": "start event!!\nダミー336!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0239",
+  "offset": 30283,
+  "ptr": [
+   20400
+  ],
+  "jp": "start event!!\nダミー337!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0240",
+  "offset": 30308,
+  "ptr": [
+   20404
+  ],
+  "jp": "start event!!\nダミー338!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48_0241",
+  "offset": 30333,
+  "ptr": [
+   20408
+  ],
+  "jp": "start event!!\nダミー339!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

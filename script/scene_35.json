@@ -1,0 +1,2862 @@
+[
+ {
+  "id": "s35_0000",
+  "offset": 17712,
+  "ptr": [
+   16828
+  ],
+  "jp": "何だ・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0001",
+  "offset": 17724,
+  "ptr": [
+   16832
+  ],
+  "jp": "はあ、はあ・・・\nあれもテラスファルマか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0002",
+  "offset": 17765,
+  "ptr": [
+   16836
+  ],
+  "jp": "これじゃ、いつ襲われるかわからないな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0003",
+  "offset": 17803,
+  "ptr": [
+   16840
+  ],
+  "jp": "ナジンさんに本を預けた人、\nこのあたりで待ってるって言ってたけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0004",
+  "offset": 17872,
+  "ptr": [
+   16844
+  ],
+  "jp": "あの小屋かな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0005",
+  "offset": 17886,
+  "ptr": [
+   16848
+  ],
+  "jp": "またか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0006",
+  "offset": 17894,
+  "ptr": [
+   16852
+  ],
+  "jp": "あのテラスファルマがいる限り、\nここは簡単に通れないな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0007",
+  "offset": 17949,
+  "ptr": [
+   16856
+  ],
+  "jp": "おやおやおや！\n兄さんがた、来てくれたんですか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0008",
+  "offset": 17996,
+  "ptr": [
+   16860
+  ],
+  "jp": "おっかねえのが空を飛び回ってるんで\n来られねえんじゃねえかと心配してたんですがねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0009",
+  "offset": 18079,
+  "ptr": [
+   16864
+  ],
+  "jp": "いやあ、さすがだ！\nあのバケモノどもと\n何度も戦っただけのことはありますなあ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0010",
+  "offset": 18155,
+  "ptr": [
+   16868
+  ],
+  "jp": "は、はあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0011",
+  "offset": 18169,
+  "ptr": [
+   16872
+  ],
+  "jp": "あの・・・あなたがナジンさんに\nご禁制の書物を預けた人、ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0012",
+  "offset": 18232,
+  "ptr": [
+   16876
+  ],
+  "jp": "はいはいはい！\nあっしは@21ウッツェ@20と申しまして。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0013",
+  "offset": 18283,
+  "ptr": [
+   16880
+  ],
+  "jp": "ここで呪石職人をやっとります！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0014",
+  "offset": 18313,
+  "ptr": [
+   16884
+  ],
+  "jp": "呪石・・・って、\n呪術師が使うアレですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0015",
+  "offset": 18354,
+  "ptr": [
+   16888
+  ],
+  "jp": "呪術も呪石も、もう何十年も前に\n扱える人がいなくなったって聞きましたけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0016",
+  "offset": 18431,
+  "ptr": [
+   16892
+  ],
+  "jp": "まあ、そうなんですがね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0017",
+  "offset": 18455,
+  "ptr": [
+   16896
+  ],
+  "jp": "あっしはこの本を読んで\n呪石の作り方を勉強したんですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0018",
+  "offset": 18510,
+  "ptr": [
+   16900
+  ],
+  "jp": "まさか、それも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0019",
+  "offset": 18530,
+  "ptr": [
+   16904
+  ],
+  "jp": "いやあ、兄さん察しがいいねえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0020",
+  "offset": 18560,
+  "ptr": [
+   16908
+  ],
+  "jp": "そのとおり。\nこいつも、200年以上前の本。\nつまりご禁制の書物です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0021",
+  "offset": 18625,
+  "ptr": [
+   16912
+  ],
+  "jp": "・・・どうしてそんな話をぼくたちに？\nあなたと会うのは初めてだと思いますけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0022",
+  "offset": 18702,
+  "ptr": [
+   16916
+  ],
+  "jp": "いやいやいや、\n確かにお会いするのは初めてですがね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0023",
+  "offset": 18753,
+  "ptr": [
+   16920
+  ],
+  "jp": "兄さんがたは一部じゃ有名なんですよ？\nアイオニアとは関係なしに朱キ斧と戦ってて、\nオロスク村を救ったって実績もある！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0024",
+  "offset": 18867,
+  "ptr": [
+   16924
+  ],
+  "jp": "だからあっしも兄さんがたのことは\nちっとばかし知ってるわけで！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0025",
+  "offset": 18928,
+  "ptr": [
+   16928
+  ],
+  "jp": "そ、そうなんですか・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0026",
+  "offset": 18954,
+  "ptr": [
+   16932
+  ],
+  "jp": "そうなんですよそうなんですよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0027",
+  "offset": 18984,
+  "ptr": [
+   16936
+  ],
+  "jp": "で、話の続きなんですがね。\n兄さんがた、ヒオニ村に行ったでしょ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0028",
+  "offset": 19047,
+  "ptr": [
+   16940
+  ],
+  "jp": "100年前、あそこにご禁制の書物があるってんで\nアイオニア軍が探しに行ったんだけど、\n結局見つからなかった、って話はご存知ですかね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0029",
+  "offset": 19174,
+  "ptr": [
+   16944
+  ],
+  "jp": "・・・は、はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0030",
+  "offset": 19190,
+  "ptr": [
+   16948
+  ],
+  "jp": "でもね、実はあったんですよ。\nヒオニ村に、ご禁制の書物。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0031",
+  "offset": 19245,
+  "ptr": [
+   16952
+  ],
+  "jp": "そんなバカな!?\nだって、ぼくたちは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0032",
+  "offset": 19284,
+  "ptr": [
+   16956
+  ],
+  "jp": "は？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0033",
+  "offset": 19288,
+  "ptr": [
+   16960
+  ],
+  "jp": "・・・あ、い、いえ。\n何でもないです・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0034",
+  "offset": 19329,
+  "ptr": [
+   16964
+  ],
+  "jp": "おかしな兄さんだねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0035",
+  "offset": 19355,
+  "ptr": [
+   16968
+  ],
+  "jp": "まあ、いいや。\nなんで見つからなかったかって言うとですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0036",
+  "offset": 19412,
+  "ptr": [
+   16972
+  ],
+  "jp": "村からずっと西の山の中に、\nこっそり隠してあったからなんですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0037",
+  "offset": 19475,
+  "ptr": [
+   16976
+  ],
+  "jp": "え・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0038",
+  "offset": 19485,
+  "ptr": [
+   16980
+  ],
+  "jp": "あっしのこの本も、兄さんがたにさし上げた本も、\nそこから持ち出したモンなんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0039",
+  "offset": 19564,
+  "ptr": [
+   16984
+  ],
+  "jp": "もちろん、この２冊だけじゃねえ。\n他にもまだまだ残ってる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0040",
+  "offset": 19621,
+  "ptr": [
+   16988
+  ],
+  "jp": "どうです？\n興味あるんじゃねえですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0041",
+  "offset": 19658,
+  "ptr": [
+   16992
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0042",
+  "offset": 19672,
+  "ptr": [
+   16996
+  ],
+  "jp": "◆いえ、別に…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0043",
+  "offset": 19686,
+  "ptr": [
+   17000
+  ],
+  "jp": "◆確かに…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0044",
+  "offset": 19696,
+  "ptr": [
+   17004
+  ],
+  "jp": "またまたまた！\n無理しちゃいけねえですよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0045",
+  "offset": 19737,
+  "ptr": [
+   17008
+  ],
+  "jp": "そうでしょうそうでしょう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0046",
+  "offset": 19763,
+  "ptr": [
+   17012
+  ],
+  "jp": "残ってる書物を調べりゃ、\nアイオニアがなんで古い本をご禁制にしてるのか\nわかるかもしれねえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0047",
+  "offset": 19853,
+  "ptr": [
+   17016
+  ],
+  "jp": "いや、もしかしたら\nもっととんでもねえ本だって眠ってるかもだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0048",
+  "offset": 19914,
+  "ptr": [
+   17020
+  ],
+  "jp": "興味ねえわけがねえってもんです！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0049",
+  "offset": 19946,
+  "ptr": [
+   17024
+  ],
+  "jp": "はあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0050",
+  "offset": 19956,
+  "ptr": [
+   17028
+  ],
+  "jp": "さて、それじゃ行くとしますか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0051",
+  "offset": 19986,
+  "ptr": [
+   17032
+  ],
+  "jp": "えっ？\nその、古い本が隠してあるところに、ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0052",
+  "offset": 20035,
+  "ptr": [
+   17036
+  ],
+  "jp": "いえ、そっちは後でご自由にどうぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0053",
+  "offset": 20069,
+  "ptr": [
+   17040
+  ],
+  "jp": "その前に、あっしをここから\n連れ出してもらいたいんで。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0054",
+  "offset": 20122,
+  "ptr": [
+   17044
+  ],
+  "jp": "・・・はい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0055",
+  "offset": 20134,
+  "ptr": [
+   17048
+  ],
+  "jp": "いやね、外に鳥のバケモノみたいなのが\n飛び回ってるでしょ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0056",
+  "offset": 20191,
+  "ptr": [
+   17052
+  ],
+  "jp": "あのヤロウ、あっしがフェアピークから\n帰って来たすぐあとくらいに飛んで来やがったんで。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0057",
+  "offset": 20276,
+  "ptr": [
+   17056
+  ],
+  "jp": "おかげであっしはもう\nひとりじゃここから出ることもできやしねえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0058",
+  "offset": 20339,
+  "ptr": [
+   17060
+  ],
+  "jp": "このままじゃ、ここで飢えて死ぬか、\n出て行ってあのバケモノに食われるか・・・\nよよよよよよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0059",
+  "offset": 20433,
+  "ptr": [
+   17064
+  ],
+  "jp": "・・・わかりました。\n安全なところまで一緒に行きましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0060",
+  "offset": 20490,
+  "ptr": [
+   17068
+  ],
+  "jp": "えっ、いいんですか!?\nそいつはありがてえ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0061",
+  "offset": 20531,
+  "ptr": [
+   17072
+  ],
+  "jp": "いやいやいや、兄さんがた、\nさすが頼りがいがありますなあ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0062",
+  "offset": 20588,
+  "ptr": [
+   17076
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0063",
+  "offset": 20606,
+  "ptr": [
+   17080
+  ],
+  "jp": "そんじゃ行きましょ！\nすぐ行きましょ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0064",
+  "offset": 20643,
+  "ptr": [
+   17084
+  ],
+  "jp": "これは@PLYER@PLYER。\nちょうどいい時に着きましたね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0065",
+  "offset": 20694,
+  "ptr": [
+   17088
+  ],
+  "jp": "レギウス、お疲れ様。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0066",
+  "offset": 20714,
+  "ptr": [
+   17092
+  ],
+  "jp": "本当にテラスファルマがいない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0067",
+  "offset": 20744,
+  "ptr": [
+   17096
+  ],
+  "jp": "どんな手品を使ったんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0068",
+  "offset": 20768,
+  "ptr": [
+   17100
+  ],
+  "jp": "今、テラスファルマは\n第３枝団の部隊を襲っているでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0069",
+  "offset": 20825,
+  "ptr": [
+   17104
+  ],
+  "jp": "えっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0070",
+  "offset": 20831,
+  "ptr": [
+   17108
+  ],
+  "jp": "シダスの森の西側あたりに不審な集団がいると\n第３枝団に思い込ませました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0071",
+  "offset": 20902,
+  "ptr": [
+   17112
+  ],
+  "jp": "思い込ませた、って・・・どうやって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0072",
+  "offset": 20938,
+  "ptr": [
+   17116
+  ],
+  "jp": "それは、またいずれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0073",
+  "offset": 20958,
+  "ptr": [
+   17120
+  ],
+  "jp": "第３枝団はその情報をもとに斥候隊を出し、\nテラスファルマはそれを攻撃するため移動した。\nその結果、こちらが安全になったわけです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0074",
+  "offset": 21084,
+  "ptr": [
+   17124
+  ],
+  "jp": "そんな・・・それじゃ、\nアイオニアの兵隊を犠牲にして・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0075",
+  "offset": 21143,
+  "ptr": [
+   17128
+  ],
+  "jp": "あんた、えげつないことするな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0076",
+  "offset": 21173,
+  "ptr": [
+   17132
+  ],
+  "jp": "そうでしょうか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0077",
+  "offset": 21189,
+  "ptr": [
+   17136
+  ],
+  "jp": "今のうちにテラスファルマとの戦闘を\n経験しておくことは\n第３枝団にとっても有意義だと思いますが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0078",
+  "offset": 21283,
+  "ptr": [
+   17140
+  ],
+  "jp": "何の用意もなく朱キ斧の主力とぶつかり\n数十体ものテラスファルマと戦うハメになれば\nもっと悲惨な結果が待っているはずです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0079",
+  "offset": 21401,
+  "ptr": [
+   17144
+  ],
+  "jp": "それは、そうかもしれないけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0080",
+  "offset": 21435,
+  "ptr": [
+   17148
+  ],
+  "jp": "わたしは同情しない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0081",
+  "offset": 21455,
+  "ptr": [
+   17152
+  ],
+  "jp": "ヒオニ山では、アイオニアの方が\n@PLYER@PLYERをダシに使った。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0082",
+  "offset": 21514,
+  "ptr": [
+   17156
+  ],
+  "jp": "リュセリ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0083",
+  "offset": 21528,
+  "ptr": [
+   17160
+  ],
+  "jp": "さあ、我々も急ぎましょう。\n今のうちにシダスの森へ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0084",
+  "offset": 21579,
+  "ptr": [
+   17164
+  ],
+  "jp": "シダスの森は南東です。\n急いで下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0085",
+  "offset": 21616,
+  "ptr": [
+   17168
+  ],
+  "jp": "時代樹の苗木を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0086",
+  "offset": 21640,
+  "ptr": [
+   17172
+  ],
+  "jp": "んん？\nなんだね？　あんたたちゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0087",
+  "offset": 21673,
+  "ptr": [
+   17176
+  ],
+  "jp": "あたしゃ忙しいんだわよ。\n帰っとくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0088",
+  "offset": 21710,
+  "ptr": [
+   17180
+  ],
+  "jp": "取り付くしまもないな・・・\n鎧職人を連れてくれば話を聞けるかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0089",
+  "offset": 21773,
+  "ptr": [
+   17184
+  ],
+  "jp": "ユディエラさんを連れてきてみよう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0090",
+  "offset": 21807,
+  "ptr": [
+   17188
+  ],
+  "jp": "誰を連れてこよう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0091",
+  "offset": 21825,
+  "ptr": [
+   17192
+  ],
+  "jp": "◆ユディエラ",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0092",
+  "offset": 21837,
+  "ptr": [
+   17196
+  ],
+  "jp": "◆ゴンボスレン",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0093",
+  "offset": 21851,
+  "ptr": [
+   17200
+  ],
+  "jp": "あー！\nオイラの大先輩だー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0094",
+  "offset": 21878,
+  "ptr": [
+   17204
+  ],
+  "jp": "ああ？\n大先輩？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0095",
+  "offset": 21893,
+  "ptr": [
+   17208
+  ],
+  "jp": "オイラも鎧職人なんだー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0096",
+  "offset": 21917,
+  "ptr": [
+   17212
+  ],
+  "jp": "@MYGROUP@MYGROUPの者です。\nバダムハタンさんの紹介で来ました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0097",
+  "offset": 21978,
+  "ptr": [
+   17216
+  ],
+  "jp": "ああ、あんたたちがそうかね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0098",
+  "offset": 22006,
+  "ptr": [
+   17220
+  ],
+  "jp": "あたしゃ@21ダグズマ@20だわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0099",
+  "offset": 22036,
+  "ptr": [
+   17224
+  ],
+  "jp": "オイラ、ゴンボスレンだー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0100",
+  "offset": 22062,
+  "ptr": [
+   17228
+  ],
+  "jp": "人間の鎧いじるのが大好きなんだ！\n大先輩もそうだって聞いたんだー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0101",
+  "offset": 22127,
+  "ptr": [
+   17232
+  ],
+  "jp": "いや、あたしは別に好きでやってるわけじゃ\nないだわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0102",
+  "offset": 22180,
+  "ptr": [
+   17236
+  ],
+  "jp": "違うんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0103",
+  "offset": 22194,
+  "ptr": [
+   17240
+  ],
+  "jp": "スケイルホードが寒さに弱いのは\n知ってるだろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0104",
+  "offset": 22239,
+  "ptr": [
+   17244
+  ],
+  "jp": "最初あたしは、鎧に手を加えて\n寒さを防げるようにしようと思ったんだわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0105",
+  "offset": 22310,
+  "ptr": [
+   17248
+  ],
+  "jp": "けど、スケイルホードは人間みたいに\n全身すっぽり鎧で包んだりしないのだわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0106",
+  "offset": 22383,
+  "ptr": [
+   17252
+  ],
+  "jp": "確かに、バダムハタンさんも\n肩当てと腰回りくらいでしたね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0107",
+  "offset": 22440,
+  "ptr": [
+   17256
+  ],
+  "jp": "もともと体が固くて重いから\nがっちり着込むと満足に動けなくなっちまう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0108",
+  "offset": 22509,
+  "ptr": [
+   17260
+  ],
+  "jp": "でもだからって、寒さを防ぐ鎧を\n肩と腰にだけ着けたって意味ないだろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0109",
+  "offset": 22576,
+  "ptr": [
+   17264
+  ],
+  "jp": "ああ、まったくだー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0110",
+  "offset": 22596,
+  "ptr": [
+   17268
+  ],
+  "jp": "それで、スケイルホードの鎧を加工するのは\nあきらめたんだわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0111",
+  "offset": 22655,
+  "ptr": [
+   17272
+  ],
+  "jp": "けど、やり方はほとんどできてたんで\nただ忘れるのももったいない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0112",
+  "offset": 22718,
+  "ptr": [
+   17276
+  ],
+  "jp": "で、人間の鎧の防寒加工を始めたら\nなんか評判になっちまったんだわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0113",
+  "offset": 22785,
+  "ptr": [
+   17280
+  ],
+  "jp": "なるほど！\nためになるお話だー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0114",
+  "offset": 22816,
+  "ptr": [
+   17284
+  ],
+  "jp": "そ、そうかな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0115",
+  "offset": 22834,
+  "ptr": [
+   17288
+  ],
+  "jp": "大先輩！　その防寒加工のやり方、\nオイラにも教えてほしいんだー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0116",
+  "offset": 22897,
+  "ptr": [
+   17292
+  ],
+  "jp": "今は無理だわよ。\n加工に使う材料を切らしてる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0117",
+  "offset": 22942,
+  "ptr": [
+   17296
+  ],
+  "jp": "採って来てくれれば教えてやれるけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0118",
+  "offset": 22978,
+  "ptr": [
+   17300
+  ],
+  "jp": "その材料って何です？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0119",
+  "offset": 22998,
+  "ptr": [
+   17304
+  ],
+  "jp": "氷結石って石だわよ。\n近所の洞窟の奥で採れるのだわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0120",
+  "offset": 23049,
+  "ptr": [
+   17308
+  ],
+  "jp": "じゃあ、採って来るんだー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0121",
+  "offset": 23075,
+  "ptr": [
+   17312
+  ],
+  "jp": "そうですね、行って来ます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0122",
+  "offset": 23101,
+  "ptr": [
+   17316
+  ],
+  "jp": "ほお・・・こりゃ大した工房だね。\nまさに鎧職人の仕事場だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0123",
+  "offset": 23158,
+  "ptr": [
+   17320
+  ],
+  "jp": "おや、あんたも鎧職人かね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0124",
+  "offset": 23184,
+  "ptr": [
+   17324
+  ],
+  "jp": "ああ、そうさ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0125",
+  "offset": 23198,
+  "ptr": [
+   17328
+  ],
+  "jp": "あたしはユディエラ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0126",
+  "offset": 23218,
+  "ptr": [
+   17332
+  ],
+  "jp": "で、あんた。\n人間の鎧をいじってるんだって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0127",
+  "offset": 23261,
+  "ptr": [
+   17336
+  ],
+  "jp": "ああ、まあ、結果はそうだわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0128",
+  "offset": 23291,
+  "ptr": [
+   17340
+  ],
+  "jp": "結果？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0129",
+  "offset": 23297,
+  "ptr": [
+   17344
+  ],
+  "jp": "ふん・・・そりゃあそうだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0130",
+  "offset": 23323,
+  "ptr": [
+   17348
+  ],
+  "jp": "な、なるほど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0131",
+  "offset": 23341,
+  "ptr": [
+   17352
+  ],
+  "jp": "最初から無理があったような気もするけどね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0132",
+  "offset": 23387,
+  "ptr": [
+   17356
+  ],
+  "jp": "まあ、人間の鎧に使える加工技術なら問題ない。\nあんた、その防寒加工を\nあたしに教えておくれでないかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0133",
+  "offset": 23487,
+  "ptr": [
+   17360
+  ],
+  "jp": "ふう・・・しょうがないね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0134",
+  "offset": 23513,
+  "ptr": [
+   17364
+  ],
+  "jp": "ええ。\n採って来ましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0135",
+  "offset": 23538,
+  "ptr": [
+   17368
+  ],
+  "jp": "氷結石は？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0136",
+  "offset": 23548,
+  "ptr": [
+   17372
+  ],
+  "jp": "あれがないと防寒加工はできないし\n教えてもやれないだわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0137",
+  "offset": 23605,
+  "ptr": [
+   17376
+  ],
+  "jp": "大先輩！\n材料、採って来たんだー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0138",
+  "offset": 23638,
+  "ptr": [
+   17380
+  ],
+  "jp": "そんな大声出さんでも聞こえてるだわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0139",
+  "offset": 23676,
+  "ptr": [
+   17384
+  ],
+  "jp": "じゃあ、見せてやるとするだわ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0140",
+  "offset": 23710,
+  "ptr": [
+   17388
+  ],
+  "jp": "なんだわよ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0141",
+  "offset": 23722,
+  "ptr": [
+   17392
+  ],
+  "jp": "おー・・・\nこれが大先輩の技術かー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0142",
+  "offset": 23757,
+  "ptr": [
+   17396
+  ],
+  "jp": "さすがー、すごいんだー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0143",
+  "offset": 23781,
+  "ptr": [
+   17400
+  ],
+  "jp": "教える前に・・・\n全部伝わっちまった・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0144",
+  "offset": 23824,
+  "ptr": [
+   17404
+  ],
+  "jp": "さっぱりわけがわからんだわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0145",
+  "offset": 23854,
+  "ptr": [
+   17408
+  ],
+  "jp": "でも、ちゃんと伝わってるってことは\nどういうわけだか信じられるのだわ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0146",
+  "offset": 23927,
+  "ptr": [
+   17412
+  ],
+  "jp": "ダグズマさんも宿星なんですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0147",
+  "offset": 23957,
+  "ptr": [
+   17416
+  ],
+  "jp": "宿星・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0148",
+  "offset": 23969,
+  "ptr": [
+   17420
+  ],
+  "jp": "聞いたことがあるような気もするけど・・・\nよくわからんだわよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0149",
+  "offset": 24034,
+  "ptr": [
+   17424
+  ],
+  "jp": "大先輩、ありがとうー！\nこの技、どんどん使わせてもらうんだー！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0150",
+  "offset": 24095,
+  "ptr": [
+   17428
+  ],
+  "jp": "ああ、それはもうあんたの技なのだわ。\n好きに使えばいいのだわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0151",
+  "offset": 24158,
+  "ptr": [
+   17432
+  ],
+  "jp": "『ダグズマ』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0152",
+  "offset": 24186,
+  "ptr": [
+   17436
+  ],
+  "jp": "ダグズマさん！\n材料、採って来ました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0153",
+  "offset": 24223,
+  "ptr": [
+   17440
+  ],
+  "jp": "これであんたの加工技術、\n教えてくれる約束だろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0154",
+  "offset": 24270,
+  "ptr": [
+   17444
+  ],
+  "jp": "ああ、ご苦労さん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0155",
+  "offset": 24288,
+  "ptr": [
+   17448
+  ],
+  "jp": "約束はきちんと守るのだわ。\nさっそく見せてやるとするだわ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0156",
+  "offset": 24349,
+  "ptr": [
+   17452
+  ],
+  "jp": "ああ、あんたの技術が・・・わかった！\n全部、わかったよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0157",
+  "offset": 24404,
+  "ptr": [
+   17456
+  ],
+  "jp": "ぼくたちも何度か同じ経験をしてます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0158",
+  "offset": 24440,
+  "ptr": [
+   17460
+  ],
+  "jp": "不思議だけど、\nこういうことはあるんだって思って下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0159",
+  "offset": 24495,
+  "ptr": [
+   17464
+  ],
+  "jp": "まあ・・・考えてもわからんことは\nそう思うしかないのだわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0160",
+  "offset": 24554,
+  "ptr": [
+   17468
+  ],
+  "jp": "あたしも、こんなお手軽でいいのかと\n思わんでもないが・・・技術は技術だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0161",
+  "offset": 24625,
+  "ptr": [
+   17472
+  ],
+  "jp": "せっかくだから遠慮なく使わせてもらうよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0162",
+  "offset": 24665,
+  "ptr": [
+   17476
+  ],
+  "jp": "あ、ああ、それはもうあんたの技なのだわ。\n好きに使えばいいのだわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0163",
+  "offset": 24732,
+  "ptr": [
+   17480
+  ],
+  "jp": "ああ、あんたたち。\n仲間に指輪職人はいるかね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0164",
+  "offset": 24777,
+  "ptr": [
+   17484
+  ],
+  "jp": "はい。\nちょっと待っててください。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0165",
+  "offset": 24810,
+  "ptr": [
+   17488
+  ],
+  "jp": "連れてきました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0166",
+  "offset": 24826,
+  "ptr": [
+   17492
+  ],
+  "jp": "あんたがそうかね。\nじゃあ、これを見てほしいだわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0167",
+  "offset": 24877,
+  "ptr": [
+   17496
+  ],
+  "jp": "これは・・・指輪を鍛える技術の総覧・・・？\nこれをどこで？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0168",
+  "offset": 24934,
+  "ptr": [
+   17500
+  ],
+  "jp": "知らない間にウチにあったんだわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0169",
+  "offset": 24968,
+  "ptr": [
+   17504
+  ],
+  "jp": "昔、ここは指輪職人の工房だったって聞いたけど、\nあたしが引っ越して来た時には\nこんなのなかったのだわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0170",
+  "offset": 25068,
+  "ptr": [
+   17508
+  ],
+  "jp": "１回、キレイに掃除したから確かなのだわよ。\nどこから湧いて出たのやら・・・不思議なのだわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0171",
+  "offset": 25157,
+  "ptr": [
+   17512
+  ],
+  "jp": "これにもネイサさんの署名があります。\nあの研究が完成したんですね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0172",
+  "offset": 25226,
+  "ptr": [
+   17516
+  ],
+  "jp": "うわ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0173",
+  "offset": 25232,
+  "ptr": [
+   17520
+  ],
+  "jp": "ああ・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0174",
+  "offset": 25244,
+  "ptr": [
+   17524
+  ],
+  "jp": "い、今の、前にもあっただわよ！\nこんな紙切れでも起きるのかね!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0175",
+  "offset": 25305,
+  "ptr": [
+   17528
+  ],
+  "jp": "ええ・・・そうみたいです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0176",
+  "offset": 25331,
+  "ptr": [
+   17532
+  ],
+  "jp": "あの時、覚え書きに書いてあった問題点は\n見事に解決されていますよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0177",
+  "offset": 25396,
+  "ptr": [
+   17536
+  ],
+  "jp": "私たちが置いて行った指輪が\n役に立ったのならいいですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0178",
+  "offset": 25451,
+  "ptr": [
+   17540
+  ],
+  "jp": "ええ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0179",
+  "offset": 25457,
+  "ptr": [
+   17544
+  ],
+  "jp": "『ネイサ』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0180",
+  "offset": 25483,
+  "ptr": [
+   17548
+  ],
+  "jp": "これは・・・指輪の技術の総覧・・・？\nどうして鎧職人のダグズマさんが？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0181",
+  "offset": 25552,
+  "ptr": [
+   17552
+  ],
+  "jp": "ここにネイサさんの名前がありますよ。\nあの研究、ちゃんと進んだんだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0182",
+  "offset": 25623,
+  "ptr": [
+   17556
+  ],
+  "jp": "あら・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0183",
+  "offset": 25635,
+  "ptr": [
+   17560
+  ],
+  "jp": "あの時の紙に書いてあった課題、\nほとんど解決しちゃったみたいですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0184",
+  "offset": 25702,
+  "ptr": [
+   17564
+  ],
+  "jp": "わたしたちが置いてった指輪、\n役に立ったのかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0185",
+  "offset": 25749,
+  "ptr": [
+   17568
+  ],
+  "jp": "だといいですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0186",
+  "offset": 25765,
+  "ptr": [
+   17572
+  ],
+  "jp": "あれ？　誰もいない。\n職人の工房には間違いないみたいだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0187",
+  "offset": 25828,
+  "ptr": [
+   17576
+  ],
+  "jp": "うちの指輪職人だったら、\n何かわかることがあるかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0188",
+  "offset": 25879,
+  "ptr": [
+   17580
+  ],
+  "jp": "誰を連れてこよう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0189",
+  "offset": 25897,
+  "ptr": [
+   17584
+  ],
+  "jp": "◆ナジン",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0190",
+  "offset": 25905,
+  "ptr": [
+   17588
+  ],
+  "jp": "◆リスティル",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0191",
+  "offset": 25917,
+  "ptr": [
+   17592
+  ],
+  "jp": "指輪職人の工房には間違いないと思いますが・・・\nずいぶん散らかっていますね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0192",
+  "offset": 25992,
+  "ptr": [
+   17596
+  ],
+  "jp": "おや、この紙は？\nネイサ、と署名がありますが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0193",
+  "offset": 26041,
+  "ptr": [
+   17600
+  ],
+  "jp": "・・・ああ、新しく思いついた技術についての\n覚え書きのようです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0194",
+  "offset": 26104,
+  "ptr": [
+   17604
+  ],
+  "jp": "でも、問題点がいくつも書いてある・・・\nうまく行ってないみたいですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0195",
+  "offset": 26173,
+  "ptr": [
+   17608
+  ],
+  "jp": "そうですか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0196",
+  "offset": 26189,
+  "ptr": [
+   17612
+  ],
+  "jp": "@PLYER@PLYERさん。\nうちで鍛えた指輪を置いて行こうと思います。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0197",
+  "offset": 26250,
+  "ptr": [
+   17616
+  ],
+  "jp": "余計なお世話かもしれませんが、\n何かの参考くらいにはなるでしょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0198",
+  "offset": 26315,
+  "ptr": [
+   17620
+  ],
+  "jp": "うん、そうだね。\n何かの助けになるかもしれないし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0199",
+  "offset": 26364,
+  "ptr": [
+   17624
+  ],
+  "jp": "では、これを置いて行きましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0200",
+  "offset": 26396,
+  "ptr": [
+   17628
+  ],
+  "jp": "指輪職人の工房っぽいですけど、\nなんだか散らかってますね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0201",
+  "offset": 26453,
+  "ptr": [
+   17632
+  ],
+  "jp": "あ～あ、床にもこんなに紙を・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0202",
+  "offset": 26485,
+  "ptr": [
+   17636
+  ],
+  "jp": "あ！\nこれ、研究中の技術の覚え書きみたい。\nネイサって署名もあります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0203",
+  "offset": 26553,
+  "ptr": [
+   17640
+  ],
+  "jp": "う～ん・・・でも、前途多難って感じ。\n課題ばっかり書き連ねてある・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0204",
+  "offset": 26622,
+  "ptr": [
+   17644
+  ],
+  "jp": "うまく行ってなさそうですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0205",
+  "offset": 26650,
+  "ptr": [
+   17648
+  ],
+  "jp": "ね、うちで鍛えた指輪、置いてっちゃダメですか？\nちょっとは参考になると思うんですけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0206",
+  "offset": 26735,
+  "ptr": [
+   17652
+  ],
+  "jp": "じゃあ、これ置いて行きますね。\nネイサって人、喜んでくれるかな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0207",
+  "offset": 26798,
+  "ptr": [
+   17656
+  ],
+  "jp": "やっぱり誰もいないな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0208",
+  "offset": 26820,
+  "ptr": [
+   17660
+  ],
+  "jp": "おや？　まだ何かあるんかね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0209",
+  "offset": 26848,
+  "ptr": [
+   17664
+  ],
+  "jp": "用がないなら帰った帰った。\nこう見えてもあたしは忙しいのだわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0210",
+  "offset": 26911,
+  "ptr": [
+   17668
+  ],
+  "jp": "start event!!\nダミー210!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0211",
+  "offset": 26936,
+  "ptr": [
+   17672
+  ],
+  "jp": "start event!!\nダミー211!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0212",
+  "offset": 26961,
+  "ptr": [
+   17676
+  ],
+  "jp": "start event!!\nダミー212!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0213",
+  "offset": 26986,
+  "ptr": [
+   17680
+  ],
+  "jp": "start event!!\nダミー213!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0214",
+  "offset": 27011,
+  "ptr": [
+   17684
+  ],
+  "jp": "start event!!\nダミー214!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0215",
+  "offset": 27036,
+  "ptr": [
+   17688
+  ],
+  "jp": "start event!!\nダミー215!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0216",
+  "offset": 27061,
+  "ptr": [
+   17692
+  ],
+  "jp": "start event!!\nダミー216!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0217",
+  "offset": 27086,
+  "ptr": [
+   17696
+  ],
+  "jp": "start event!!\nダミー217!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0218",
+  "offset": 27111,
+  "ptr": [
+   17700
+  ],
+  "jp": "start event!!\nダミー218!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s35_0219",
+  "offset": 27136,
+  "ptr": [
+   17704
+  ],
+  "jp": "start event!!\nダミー219!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

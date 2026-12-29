@@ -1,0 +1,1550 @@
+[
+ {
+  "id": "e248a30",
+  "offset": 2394672,
+  "ptr": [
+   2396936
+  ],
+  "jp": "なし",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248a38",
+  "offset": 2394680,
+  "ptr": [
+   2396940
+  ],
+  "jp": "100年前",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248a40",
+  "offset": 2394688,
+  "ptr": [
+   2396944
+  ],
+  "jp": "砦",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248a44",
+  "offset": 2394692,
+  "ptr": [
+   2396948
+  ],
+  "jp": "鍛冶",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248a4c",
+  "offset": 2394700,
+  "ptr": [
+   2396952
+  ],
+  "jp": "生産",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248a54",
+  "offset": 2394708,
+  "ptr": [
+   2396956
+  ],
+  "jp": "ワールドマップ",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248a64",
+  "offset": 2394724,
+  "ptr": [
+   2396960
+  ],
+  "jp": "約束の石板",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248a70",
+  "offset": 2394736,
+  "ptr": [
+   2396964
+  ],
+  "jp": "人物図鑑",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248a7c",
+  "offset": 2394748,
+  "ptr": [
+   2396968
+  ],
+  "jp": "魔物図鑑",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248a88",
+  "offset": 2394760,
+  "ptr": [
+   2396972
+  ],
+  "jp": "音図鑑",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248a90",
+  "offset": 2394768,
+  "ptr": [
+   2396976
+  ],
+  "jp": "ムービー鑑賞",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248aa0",
+  "offset": 2394784,
+  "ptr": [
+   2396980
+  ],
+  "jp": "伝承技：",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248aac",
+  "offset": 2394796,
+  "ptr": [
+   2396984
+  ],
+  "jp": "生産報告",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248ab8",
+  "offset": 2394808,
+  "ptr": [
+   2396988
+  ],
+  "jp": "予定なし",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248ac4",
+  "offset": 2394820,
+  "ptr": [
+   2396992
+  ],
+  "jp": "パーティメンバーと",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248ad8",
+  "offset": 2394840,
+  "ptr": [
+   2396996
+  ],
+  "jp": "仲の良いみんなと",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248aec",
+  "offset": 2394860,
+  "ptr": [
+   2397000
+  ],
+  "jp": "普段話さない人たちと",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248b04",
+  "offset": 2394884,
+  "ptr": [
+   2397004
+  ],
+  "jp": "お気に入りのメンバーと",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248b1c",
+  "offset": 2394908,
+  "ptr": [
+   2397008
+  ],
+  "jp": "お気に入りの編集",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248b30",
+  "offset": 2394928,
+  "ptr": [
+   2397012
+  ],
+  "jp": "食事開始",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248b3c",
+  "offset": 2394940,
+  "ptr": [
+   2397016
+  ],
+  "jp": "地の迷宮",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248b48",
+  "offset": 2394952,
+  "ptr": [
+   2397020
+  ],
+  "jp": "氷の迷宮",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248b54",
+  "offset": 2394964,
+  "ptr": [
+   2397024
+  ],
+  "jp": "炎の迷宮",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248b60",
+  "offset": 2394976,
+  "ptr": [
+   2397028
+  ],
+  "jp": "作成依頼",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248b6c",
+  "offset": 2394988,
+  "ptr": [
+   2397032
+  ],
+  "jp": "入手可能品",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248b78",
+  "offset": 2395000,
+  "ptr": [
+   2397036
+  ],
+  "jp": "討伐リスト",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248b84",
+  "offset": 2395012,
+  "ptr": [
+   2397040
+  ],
+  "jp": "ヘルプ",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248b8c",
+  "offset": 2395020,
+  "ptr": [
+   2397044
+  ],
+  "jp": "モンスター誘引率",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248ba0",
+  "offset": 2395040,
+  "ptr": [
+   2397048
+  ],
+  "jp": "モンスター討伐率",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248bb4",
+  "offset": 2395060,
+  "ptr": [
+   2397052
+  ],
+  "jp": "アイテム入手率",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248bc4",
+  "offset": 2395076,
+  "ptr": [
+   2397056
+  ],
+  "jp": "作成依頼中",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248bd0",
+  "offset": 2395088,
+  "ptr": [
+   2397060
+  ],
+  "jp": "魔力のある素材",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248be0",
+  "offset": 2395104,
+  "ptr": [
+   2397064
+  ],
+  "jp": "硬い素材",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248bec",
+  "offset": 2395116,
+  "ptr": [
+   2397068
+  ],
+  "jp": "獣の素材",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248bf8",
+  "offset": 2395128,
+  "ptr": [
+   2397072
+  ],
+  "jp": "植物の素材",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248c04",
+  "offset": 2395140,
+  "ptr": [
+   2397076
+  ],
+  "jp": "危険な素材",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248c10",
+  "offset": 2395152,
+  "ptr": [
+   2397080
+  ],
+  "jp": "獣の肉",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248c18",
+  "offset": 2395160,
+  "ptr": [
+   2397084
+  ],
+  "jp": "干からびた肉",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248c28",
+  "offset": 2395176,
+  "ptr": [
+   2397088
+  ],
+  "jp": "ぼろい武器",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248c34",
+  "offset": 2395188,
+  "ptr": [
+   2397092
+  ],
+  "jp": "ふつうの武器",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248c44",
+  "offset": 2395204,
+  "ptr": [
+   2397096
+  ],
+  "jp": "なかなかの武器",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248c54",
+  "offset": 2395220,
+  "ptr": [
+   2397100
+  ],
+  "jp": "ふつうの指輪",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248c64",
+  "offset": 2395236,
+  "ptr": [
+   2397104
+  ],
+  "jp": "きれいな指輪",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248c74",
+  "offset": 2395252,
+  "ptr": [
+   2397108
+  ],
+  "jp": "【討伐数】",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248c80",
+  "offset": 2395264,
+  "ptr": [
+   2397112
+  ],
+  "jp": "【解析率】",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248c8c",
+  "offset": 2395276,
+  "ptr": [
+   2397116
+  ],
+  "jp": "【入手品】",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248c98",
+  "offset": 2395288,
+  "ptr": [
+   2397120
+  ],
+  "jp": "【入手金】",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248ca4",
+  "offset": 2395300,
+  "ptr": [
+   2397124
+  ],
+  "jp": "成果報告",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248cb0",
+  "offset": 2395312,
+  "ptr": [
+   2397128
+  ],
+  "jp": "【%s】に移動しますか？",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248cc8",
+  "offset": 2395336,
+  "ptr": [
+   2397132
+  ],
+  "jp": "鍛冶を行いますか？",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248cdc",
+  "offset": 2395356,
+  "ptr": [
+   2397136
+  ],
+  "jp": "細工を行いますか？",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248cf0",
+  "offset": 2395376,
+  "ptr": [
+   2397140
+  ],
+  "jp": "【%s】を予約しますか？",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248d08",
+  "offset": 2395400,
+  "ptr": [
+   2397144
+  ],
+  "jp": "現在、素材が足りませんが\n【%s】を予約しますか？",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248d38",
+  "offset": 2395448,
+  "ptr": [
+   2397148
+  ],
+  "jp": "食事を行い、１日を終了します。\nよろしいですか？",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248d68",
+  "offset": 2395496,
+  "ptr": [
+   2397152
+  ],
+  "jp": "迷宮の作成を依頼します。\nよろしいですか？",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248d94",
+  "offset": 2395540,
+  "ptr": [
+   2397156
+  ],
+  "jp": "【%s】に\n移動できなくなりました。　@BB",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248dbc",
+  "offset": 2395580,
+  "ptr": [
+   2397160
+  ],
+  "jp": "【%s】に\n移動できるようになりました。　@BB",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248de8",
+  "offset": 2395624,
+  "ptr": [
+   2397164
+  ],
+  "jp": "上限に達しています。　@BB",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248e04",
+  "offset": 2395652,
+  "ptr": [
+   2397168
+  ],
+  "jp": "素材が足りません　@BB",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248e1c",
+  "offset": 2395676,
+  "ptr": [
+   2397172
+  ],
+  "jp": "【%s】には\n鍛冶ができません。　@BB",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248e40",
+  "offset": 2395712,
+  "ptr": [
+   2397176
+  ],
+  "jp": "【%s】には\n細工ができません。　@BB",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248e64",
+  "offset": 2395748,
+  "ptr": [
+   2397180
+  ],
+  "jp": "すでに選択されています。　@BB",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248e84",
+  "offset": 2395780,
+  "ptr": [
+   2397184
+  ],
+  "jp": "所持金が足りません。　@BB",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248ea0",
+  "offset": 2395808,
+  "ptr": [
+   2397188
+  ],
+  "jp": "生産予約していた品が届きました",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248ec0",
+  "offset": 2395840,
+  "ptr": [
+   2397192
+  ],
+  "jp": "@DEで再生・停止、@BUでお気に入りの追加・削除を行います",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248ef8",
+  "offset": 2395896,
+  "ptr": [
+   2397196
+  ],
+  "jp": "曲選択モードに切り替えます",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248f14",
+  "offset": 2395924,
+  "ptr": [
+   2397200
+  ],
+  "jp": "曲を再生します",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248f24",
+  "offset": 2395940,
+  "ptr": [
+   2397204
+  ],
+  "jp": "曲を一時停止します",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248f38",
+  "offset": 2395960,
+  "ptr": [
+   2397208
+  ],
+  "jp": "前の曲を選択します",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248f4c",
+  "offset": 2395980,
+  "ptr": [
+   2397212
+  ],
+  "jp": "次の曲を選択します",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248f60",
+  "offset": 2396000,
+  "ptr": [
+   2397216
+  ],
+  "jp": "１曲を繰り返し再生します",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248f7c",
+  "offset": 2396028,
+  "ptr": [
+   2397220
+  ],
+  "jp": "全曲を繰り返し再生します",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248f98",
+  "offset": 2396056,
+  "ptr": [
+   2397224
+  ],
+  "jp": "曲をランダム再生します",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248fb0",
+  "offset": 2396080,
+  "ptr": [
+   2397228
+  ],
+  "jp": "音図鑑を終了します",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248fc4",
+  "offset": 2396100,
+  "ptr": [
+   2397232
+  ],
+  "jp": "鍛冶するアイテムを選択してください",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e248fe8",
+  "offset": 2396136,
+  "ptr": [
+   2397236
+  ],
+  "jp": "細工するアイテムを選択してください",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e24900c",
+  "offset": 2396172,
+  "ptr": [
+   2397240
+  ],
+  "jp": "付加する効果を選択してください",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e24902c",
+  "offset": 2396204,
+  "ptr": [
+   2397244
+  ],
+  "jp": "付加の持続回数を決めてください",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e24904c",
+  "offset": 2396236,
+  "ptr": [
+   2397248
+  ],
+  "jp": "生産するアイテムを選択してください",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249070",
+  "offset": 2396272,
+  "ptr": [
+   2397252
+  ],
+  "jp": "生産ラインを選択してください",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249090",
+  "offset": 2396304,
+  "ptr": [
+   2397256
+  ],
+  "jp": "料理を選択してください",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2490a8",
+  "offset": 2396328,
+  "ptr": [
+   2397260,
+   2397264
+  ],
+  "jp": "食事をするメンバーを選択してください",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2490d0",
+  "offset": 2396368,
+  "ptr": [
+   2397268
+  ],
+  "jp": "作成を依頼する迷宮の属性を選択してください",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2490fc",
+  "offset": 2396412,
+  "ptr": [
+   2397272
+  ],
+  "jp": "追加する資金を指定して、迷宮の作成を依頼します",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e24912c",
+  "offset": 2396460,
+  "ptr": [
+   2397276
+  ],
+  "jp": "入手可能品を表示します",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249144",
+  "offset": 2396484,
+  "ptr": [
+   2397280
+  ],
+  "jp": "討伐した魔物のリストを表示します",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249168",
+  "offset": 2396520,
+  "ptr": [
+   2397284
+  ],
+  "jp": "ヘルプを表示します",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e24917c",
+  "offset": 2396540,
+  "ptr": [
+   2397288
+  ],
+  "jp": "追加する資金の額を設定してください",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2491a0",
+  "offset": 2396576,
+  "ptr": [
+   2397292
+  ],
+  "jp": "ダンジョンの成果を表示します",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2491c0",
+  "offset": 2396608,
+  "ptr": [
+   2397296
+  ],
+  "jp": "@BLクリア",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2491cc",
+  "offset": 2396620,
+  "ptr": [
+   2397300
+  ],
+  "jp": "@BLお気に入り",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2491dc",
+  "offset": 2396636,
+  "ptr": [
+   2397304
+  ],
+  "jp": "@BL生産解除",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2491e8",
+  "offset": 2396648,
+  "ptr": [
+   2397308
+  ],
+  "jp": "@BL通路削除",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2491f4",
+  "offset": 2396660,
+  "ptr": [
+   2397312
+  ],
+  "jp": "@BLワナ削除",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249200",
+  "offset": 2396672,
+  "ptr": [
+   2397316
+  ],
+  "jp": "@BU情報切替",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e24920c",
+  "offset": 2396684,
+  "ptr": [
+   2397320
+  ],
+  "jp": "@BU稼動一覧",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249218",
+  "offset": 2396696,
+  "ptr": [
+   2397324
+  ],
+  "jp": "@BUメニュー",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249224",
+  "offset": 2396708,
+  "ptr": [
+   2397328
+  ],
+  "jp": "@BU支払い一覧",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249234",
+  "offset": 2396724,
+  "ptr": [
+   2397332
+  ],
+  "jp": "@BU施設一覧",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249240",
+  "offset": 2396736,
+  "ptr": [
+   2397336
+  ],
+  "jp": "@BU全体表示",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e24924c",
+  "offset": 2396748,
+  "ptr": [
+   2397340
+  ],
+  "jp": "@DE情報",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249254",
+  "offset": 2396756,
+  "ptr": [
+   2397344
+  ],
+  "jp": "@DE解除",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e24925c",
+  "offset": 2396764,
+  "ptr": [
+   2397348
+  ],
+  "jp": "@DE進める",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249268",
+  "offset": 2396776,
+  "ptr": [
+   2397352
+  ],
+  "jp": "@DE再生",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249270",
+  "offset": 2396784,
+  "ptr": [
+   2397356
+  ],
+  "jp": "@DE停止",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249278",
+  "offset": 2396792,
+  "ptr": [
+   2397360
+  ],
+  "jp": "@DE通路配置",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249284",
+  "offset": 2396804,
+  "ptr": [
+   2397364
+  ],
+  "jp": "@DEワナ配置",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249290",
+  "offset": 2396816,
+  "ptr": [
+   2397368
+  ],
+  "jp": "@CA設計終了",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e24929c",
+  "offset": 2396828,
+  "ptr": [
+   2397372
+  ],
+  "jp": "@CA一覧",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2492a4",
+  "offset": 2396836,
+  "ptr": [
+   2397376
+  ],
+  "jp": "@CA帰還",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2492ac",
+  "offset": 2396844,
+  "ptr": [
+   2397380
+  ],
+  "jp": "@LL前へ",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2492b4",
+  "offset": 2396852,
+  "ptr": [
+   2397384
+  ],
+  "jp": "@RR次へ",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2492bc",
+  "offset": 2396860,
+  "ptr": [
+   2397388
+  ],
+  "jp": "@LL@RR切替",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2492c8",
+  "offset": 2396872,
+  "ptr": [
+   2397392
+  ],
+  "jp": "@LL@RR魔物切替",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2492d8",
+  "offset": 2396888,
+  "ptr": [
+   2397396
+  ],
+  "jp": "@BSメニュー",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2492e4",
+  "offset": 2396900,
+  "ptr": [
+   2397400
+  ],
+  "jp": "@BS停止",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2492ec",
+  "offset": 2396908,
+  "ptr": [
+   2397404
+  ],
+  "jp": "@APカメラ",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e2492f8",
+  "offset": 2396920,
+  "ptr": [
+   2397408
+  ],
+  "jp": "@AP@+A移動",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "e249304",
+  "offset": 2396932,
+  "ptr": [
+   2397412
+  ],
+  "jp": "%s",
+  "en": "",
+  "max": null,
+  "box": "help",
+  "status": "keep",
+  "notes": "ASCII label or format"
+ }
+]

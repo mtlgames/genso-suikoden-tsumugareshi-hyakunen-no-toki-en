@@ -1,0 +1,132 @@
+[
+ {
+  "id": "s72_0000",
+  "offset": 1916,
+  "ptr": [
+   1872
+  ],
+  "jp": "start event!!\nダミー550!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s72_0001",
+  "offset": 1941,
+  "ptr": [
+   1876
+  ],
+  "jp": "start event!!\nダミー551!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s72_0002",
+  "offset": 1966,
+  "ptr": [
+   1880
+  ],
+  "jp": "start event!!\nダミー552!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s72_0003",
+  "offset": 1991,
+  "ptr": [
+   1884
+  ],
+  "jp": "start event!!\nダミー553!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s72_0004",
+  "offset": 2016,
+  "ptr": [
+   1888
+  ],
+  "jp": "start event!!\nダミー554!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s72_0005",
+  "offset": 2041,
+  "ptr": [
+   1892
+  ],
+  "jp": "start event!!\nダミー555!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s72_0006",
+  "offset": 2066,
+  "ptr": [
+   1896
+  ],
+  "jp": "start event!!\nダミー556!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s72_0007",
+  "offset": 2091,
+  "ptr": [
+   1900
+  ],
+  "jp": "start event!!\nダミー557!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s72_0008",
+  "offset": 2116,
+  "ptr": [
+   1904
+  ],
+  "jp": "start event!!\nダミー558!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s72_0009",
+  "offset": 2141,
+  "ptr": [
+   1908
+  ],
+  "jp": "start event!!\nダミー559!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

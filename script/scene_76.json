@@ -1,0 +1,405 @@
+[
+ {
+  "id": "s76_0000",
+  "offset": 3804,
+  "ptr": [
+   3676
+  ],
+  "jp": "気持ちい～なあっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0001",
+  "offset": 3822,
+  "ptr": [
+   3680
+  ],
+  "jp": "おーい、ムーイーーー！\n早く来いよー!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0002",
+  "offset": 3859,
+  "ptr": [
+   3684
+  ],
+  "jp": "ま、ま、待って下さいよお！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0003",
+  "offset": 3885,
+  "ptr": [
+   3688
+  ],
+  "jp": "あははははははは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0004",
+  "offset": 3903,
+  "ptr": [
+   3692
+  ],
+  "jp": "何をそんなに急いでるんだか。\n目的地が決まってるわけでもないのに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0005",
+  "offset": 3968,
+  "ptr": [
+   3696
+  ],
+  "jp": "嬉しくてじっとしていられないんだろう。\n俺もそうだからな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0006",
+  "offset": 4025,
+  "ptr": [
+   3700
+  ],
+  "jp": "ぼくだって同じだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0007",
+  "offset": 4045,
+  "ptr": [
+   3704
+  ],
+  "jp": "結界の中にいた時は感じなかったけど\nこうして外の風に吹かれてみるとわかるよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0008",
+  "offset": 4120,
+  "ptr": [
+   3708
+  ],
+  "jp": "あそこは空気が淀んでたんだってね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0009",
+  "offset": 4154,
+  "ptr": [
+   3712
+  ],
+  "jp": "空気だけじゃない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0010",
+  "offset": 4172,
+  "ptr": [
+   3716
+  ],
+  "jp": "ずっと閉じていた世界だ。\nいろんなものが淀んでいた。\n人の心もな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0011",
+  "offset": 4236,
+  "ptr": [
+   3720
+  ],
+  "jp": "その淀みを吹き払えたのも\n@PLYER@PLYER君たちのおかげ、か。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0012",
+  "offset": 4293,
+  "ptr": [
+   3724
+  ],
+  "jp": "考えてみれば不思議なものだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0013",
+  "offset": 4323,
+  "ptr": [
+   3728
+  ],
+  "jp": "ひとつの歴史だったはずの世界が枝分かれして\nそれぞれ別の未来へ向かい始めた。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0014",
+  "offset": 4398,
+  "ptr": [
+   3732
+  ],
+  "jp": "だからたぶん、アストリッドさんの世界の未来に\nぼくたちは生まれないし、この世界の未来にも\n@PLYER@PLYER君たちは生まれない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0015",
+  "offset": 4518,
+  "ptr": [
+   3736
+  ],
+  "jp": "それでも、ぼくたちは彼等と出会い\n助けたり助けられたりして、最後は共に戦った。\nその事実は変わらないんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0016",
+  "offset": 4622,
+  "ptr": [
+   3740
+  ],
+  "jp": "・・・いや、\n変わっちゃったことになるのかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0017",
+  "offset": 4667,
+  "ptr": [
+   3744
+  ],
+  "jp": "変わらないさ。\n俺たちにとってはな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0018",
+  "offset": 4702,
+  "ptr": [
+   3748
+  ],
+  "jp": "それでいいじゃないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0019",
+  "offset": 4724,
+  "ptr": [
+   3752
+  ],
+  "jp": "トルワド・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0020",
+  "offset": 4738,
+  "ptr": [
+   3756
+  ],
+  "jp": "なあ、@PLYER@PLYER。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0021",
+  "offset": 4758,
+  "ptr": [
+   3760
+  ],
+  "jp": "start event!!\nダミー590!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0022",
+  "offset": 4783,
+  "ptr": [
+   3764
+  ],
+  "jp": "start event!!\nダミー591!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0023",
+  "offset": 4808,
+  "ptr": [
+   3768
+  ],
+  "jp": "start event!!\nダミー592!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0024",
+  "offset": 4833,
+  "ptr": [
+   3772
+  ],
+  "jp": "start event!!\nダミー593!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0025",
+  "offset": 4858,
+  "ptr": [
+   3776
+  ],
+  "jp": "start event!!\nダミー594!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0026",
+  "offset": 4883,
+  "ptr": [
+   3780
+  ],
+  "jp": "start event!!\nダミー595!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0027",
+  "offset": 4908,
+  "ptr": [
+   3784
+  ],
+  "jp": "start event!!\nダミー596!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0028",
+  "offset": 4933,
+  "ptr": [
+   3788
+  ],
+  "jp": "start event!!\nダミー597!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0029",
+  "offset": 4958,
+  "ptr": [
+   3792
+  ],
+  "jp": "start event!!\nダミー598!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s76_0030",
+  "offset": 4983,
+  "ptr": [
+   3796
+  ],
+  "jp": "start event!!\nダミー599!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

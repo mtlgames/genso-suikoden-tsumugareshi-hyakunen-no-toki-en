@@ -1,0 +1,548 @@
+[
+ {
+  "id": "s67_0000",
+  "offset": 7396,
+  "ptr": [
+   7224
+  ],
+  "jp": "おお・・・\nムチャクチャしやがる・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0001",
+  "offset": 7433,
+  "ptr": [
+   7228
+  ],
+  "jp": "あ、アーロン様！\nこれでは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0002",
+  "offset": 7464,
+  "ptr": [
+   7232
+  ],
+  "jp": "くく・・・橋を落として我等の進攻を阻むとは\n小賢しいがなかなか有効な策だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0003",
+  "offset": 7537,
+  "ptr": [
+   7236
+  ],
+  "jp": "さすがは300年にわたり\n民の血を吸い生い茂ってきた毒樹。\nそうたやすくは倒れんか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0004",
+  "offset": 7616,
+  "ptr": [
+   7240
+  ],
+  "jp": "だが、これは手始めに過ぎん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0005",
+  "offset": 7644,
+  "ptr": [
+   7244
+  ],
+  "jp": "我等は北からも、西からも\nアイオニアに斧を打ち込み続け！\n必ずや斬り倒してみせよう!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0006",
+  "offset": 7726,
+  "ptr": [
+   7248
+  ],
+  "jp": "てめえ！　逃げるかっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0007",
+  "offset": 7748,
+  "ptr": [
+   7252
+  ],
+  "jp": "アーロンさんっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0008",
+  "offset": 7764,
+  "ptr": [
+   7256
+  ],
+  "jp": "うおっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0009",
+  "offset": 7772,
+  "ptr": [
+   7260
+  ],
+  "jp": "くっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0010",
+  "offset": 7778,
+  "ptr": [
+   7264
+  ],
+  "jp": "我等の同志になると言うなら歓迎しよう。\nいつでも私のもとへ来るがいい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0011",
+  "offset": 7847,
+  "ptr": [
+   7268
+  ],
+  "jp": "お父様！\n待って下さい!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0012",
+  "offset": 7870,
+  "ptr": [
+   7272
+  ],
+  "jp": "お父様あーーーーーっっ!!!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0013",
+  "offset": 7896,
+  "ptr": [
+   7276
+  ],
+  "jp": "きたぞー!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0014",
+  "offset": 7906,
+  "ptr": [
+   7280
+  ],
+  "jp": "とうとう動き出したか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0015",
+  "offset": 7932,
+  "ptr": [
+   7284
+  ],
+  "jp": "やつら、ここにも攻め込むつもりじゃ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0016",
+  "offset": 7972,
+  "ptr": [
+   7288
+  ],
+  "jp": "おそらくはな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0017",
+  "offset": 7986,
+  "ptr": [
+   7292
+  ],
+  "jp": "くそっ、今来られたらひとたまりもないぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0018",
+  "offset": 8026,
+  "ptr": [
+   7296
+  ],
+  "jp": "グワイニー殿も悪い時に来られましたな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0019",
+  "offset": 8064,
+  "ptr": [
+   7300
+  ],
+  "jp": "い、いや本当に困りましたなあ・・・\nどうすればいいんでしょうなあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0020",
+  "offset": 8133,
+  "ptr": [
+   7304
+  ],
+  "jp": "まったく、どうしたものか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0021",
+  "offset": 8163,
+  "ptr": [
+   7308
+  ],
+  "jp": "むっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0022",
+  "offset": 8169,
+  "ptr": [
+   7312
+  ],
+  "jp": "やったーーー!!\nやったぞ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0023",
+  "offset": 8194,
+  "ptr": [
+   7316
+  ],
+  "jp": "@MYGROUP@MYGROUPが！　@PLYER@PLYERが\nやってくれたぞっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0024",
+  "offset": 8249,
+  "ptr": [
+   7320
+  ],
+  "jp": "あの浮城を追い返しちまった！\nすげえ!!　なんてすげえんだ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0025",
+  "offset": 8306,
+  "ptr": [
+   7324
+  ],
+  "jp": "ああ・・・助かった！\n嬉しすぎて困ったなあ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0026",
+  "offset": 8349,
+  "ptr": [
+   7328
+  ],
+  "jp": "@PLYER@PLYER・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0027",
+  "offset": 8367,
+  "ptr": [
+   7332
+  ],
+  "jp": "頭領、遅くなってごめん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0028",
+  "offset": 8391,
+  "ptr": [
+   7336
+  ],
+  "jp": "なにがごめんだ！\nこれほどのことを成し遂げておいて！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0029",
+  "offset": 8442,
+  "ptr": [
+   7340
+  ],
+  "jp": "わずかな間に見違えるほど成長したな。\nその姿、シグニイに見せてやりたかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0030",
+  "offset": 8517,
+  "ptr": [
+   7344
+  ],
+  "jp": "頭領・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0031",
+  "offset": 8527,
+  "ptr": [
+   7348
+  ],
+  "jp": "城が・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0032",
+  "offset": 8537,
+  "ptr": [
+   7352
+  ],
+  "jp": "start event!!\nダミー500!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0033",
+  "offset": 8562,
+  "ptr": [
+   7356
+  ],
+  "jp": "start event!!\nダミー501!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0034",
+  "offset": 8587,
+  "ptr": [
+   7360
+  ],
+  "jp": "start event!!\nダミー502!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0035",
+  "offset": 8612,
+  "ptr": [
+   7364
+  ],
+  "jp": "start event!!\nダミー503!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0036",
+  "offset": 8637,
+  "ptr": [
+   7368
+  ],
+  "jp": "start event!!\nダミー504!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0037",
+  "offset": 8662,
+  "ptr": [
+   7372
+  ],
+  "jp": "start event!!\nダミー505!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0038",
+  "offset": 8687,
+  "ptr": [
+   7376
+  ],
+  "jp": "start event!!\nダミー506!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0039",
+  "offset": 8712,
+  "ptr": [
+   7380
+  ],
+  "jp": "start event!!\nダミー507!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0040",
+  "offset": 8737,
+  "ptr": [
+   7384
+  ],
+  "jp": "start event!!\nダミー508!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s67_0041",
+  "offset": 8762,
+  "ptr": [
+   7388
+  ],
+  "jp": "start event!!\nダミー509!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,1354 @@
+[
+ {
+  "id": "s28_0000",
+  "offset": 13468,
+  "ptr": [
+   13048
+  ],
+  "jp": "あ～～～、疲れた。\nどこまで連れて行くって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0001",
+  "offset": 13511,
+  "ptr": [
+   13052
+  ],
+  "jp": "この橋を渡ったずっと先だ。\n@22聖都タクシス@20まで来てもらう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0002",
+  "offset": 13572,
+  "ptr": [
+   13056
+  ],
+  "jp": "えっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0003",
+  "offset": 13578,
+  "ptr": [
+   13060
+  ],
+  "jp": "聖皇@21レネフェリアス13世@20陛下が\n直々におまえらの話をお聞きになるそうだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0004",
+  "offset": 13653,
+  "ptr": [
+   13064
+  ],
+  "jp": "まあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0005",
+  "offset": 13663,
+  "ptr": [
+   13068
+  ],
+  "jp": "いきなり聖皇に会うのか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0006",
+  "offset": 13687,
+  "ptr": [
+   13072
+  ],
+  "jp": "100年目の怪物が出たってのは\nそれだけドえらいことなんだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0007",
+  "offset": 13745,
+  "ptr": [
+   13076
+  ],
+  "jp": "しかしおまえら、\nよくおとなしくついて来る気になったな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0008",
+  "offset": 13800,
+  "ptr": [
+   13080
+  ],
+  "jp": "今から逃げてもいいんだけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0009",
+  "offset": 13828,
+  "ptr": [
+   13084
+  ],
+  "jp": "ここまで来れば少しくらい暴れても\n関係ない人を巻き込む心配はないし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0010",
+  "offset": 13895,
+  "ptr": [
+   13088
+  ],
+  "jp": "ぼくは行った方がいいと思う。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0011",
+  "offset": 13923,
+  "ptr": [
+   13092
+  ],
+  "jp": "えっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0012",
+  "offset": 13929,
+  "ptr": [
+   13096
+  ],
+  "jp": "もともと、シュラートだけじゃなくて\n他の町や村にも伝えなきゃいけなかったんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0013",
+  "offset": 14006,
+  "ptr": [
+   13100
+  ],
+  "jp": "もちろんアイオニアにもね。\nそれで、みんなで立ち向かわないと\n100年目の怪物には勝てない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0014",
+  "offset": 14093,
+  "ptr": [
+   13104
+  ],
+  "jp": "@PLYER@PLYER・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0015",
+  "offset": 14111,
+  "ptr": [
+   13108
+  ],
+  "jp": "でも、イリアまで来ることはなかったのに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0016",
+  "offset": 14151,
+  "ptr": [
+   13112
+  ],
+  "jp": "デューカスさんたちが捜してたのは\nぼくとミュラだけなんだから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0017",
+  "offset": 14212,
+  "ptr": [
+   13116
+  ],
+  "jp": "わたしだけ残れるわけないじゃないですか。\nわたしが一番お姉さんなんですよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0018",
+  "offset": 14285,
+  "ptr": [
+   13120
+  ],
+  "jp": "ふたりを無事に里へ連れて帰らないと\n頭領に怒られちゃいます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0019",
+  "offset": 14344,
+  "ptr": [
+   13124
+  ],
+  "jp": "残って里に知らせてくれた方が\n良かったような気もするんだけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0020",
+  "offset": 14405,
+  "ptr": [
+   13128
+  ],
+  "jp": "それは父がやってくれますよ。\n大丈夫です。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0021",
+  "offset": 14446,
+  "ptr": [
+   13132
+  ],
+  "jp": "では隊長さん、早く行きましょう。\nそれで、早く解放して下さいね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0022",
+  "offset": 14509,
+  "ptr": [
+   13136
+  ],
+  "jp": "ん？　ああ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0023",
+  "offset": 14521,
+  "ptr": [
+   13140
+  ],
+  "jp": "隊長！\nこいつら我々をナメているのでは!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0024",
+  "offset": 14560,
+  "ptr": [
+   13144
+  ],
+  "jp": "肝が据わってんだよ。\nさすがはテルベの里の連中だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0025",
+  "offset": 14609,
+  "ptr": [
+   13148
+  ],
+  "jp": "そんじゃ、急ぐとするか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0026",
+  "offset": 14633,
+  "ptr": [
+   13152
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0027",
+  "offset": 14639,
+  "ptr": [
+   13156
+  ],
+  "jp": "あ！　向こうに何か・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0028",
+  "offset": 14663,
+  "ptr": [
+   13160
+  ],
+  "jp": "お城みたいですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0029",
+  "offset": 14681,
+  "ptr": [
+   13164
+  ],
+  "jp": "あれが聖都タクシスか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0030",
+  "offset": 14703,
+  "ptr": [
+   13168
+  ],
+  "jp": "いや、聖都はもっと南の方だ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0031",
+  "offset": 14731,
+  "ptr": [
+   13172
+  ],
+  "jp": "あれは@22トルギアの城@20だよ。\nアイオニアの東の出城ってとこだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0032",
+  "offset": 14796,
+  "ptr": [
+   13176
+  ],
+  "jp": "さて、橋を渡りきったらアイオニア本土だ。\nおとなしくついて来てくれよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0033",
+  "offset": 14865,
+  "ptr": [
+   13180
+  ],
+  "jp": "ずっとおとなしくしてるだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0034",
+  "offset": 14893,
+  "ptr": [
+   13184
+  ],
+  "jp": "まあな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0035",
+  "offset": 14901,
+  "ptr": [
+   13188
+  ],
+  "jp": "こ、こんな・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0036",
+  "offset": 14919,
+  "ptr": [
+   13192
+  ],
+  "jp": "なんだよ、これは!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0037",
+  "offset": 14937,
+  "ptr": [
+   13196
+  ],
+  "jp": "本当に・・・テラスファルマが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0038",
+  "offset": 14971,
+  "ptr": [
+   13200
+  ],
+  "jp": "ひ、ひるむな！\n怪物をアイオニアの地に入れてはならん!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0039",
+  "offset": 15024,
+  "ptr": [
+   13204
+  ],
+  "jp": "うわあああっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0040",
+  "offset": 15038,
+  "ptr": [
+   13208
+  ],
+  "jp": "ひ、ひいいい!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0041",
+  "offset": 15052,
+  "ptr": [
+   13212
+  ],
+  "jp": "来るぞ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0042",
+  "offset": 15060,
+  "ptr": [
+   13216
+  ],
+  "jp": "あ、ああ・・・こんな・・・\nシュラートは・・・？　お父様は・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0043",
+  "offset": 15123,
+  "ptr": [
+   13220
+  ],
+  "jp": "イリア！　しっかりして！\nシュラートへ行くんだ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0044",
+  "offset": 15170,
+  "ptr": [
+   13224
+  ],
+  "jp": "え・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0045",
+  "offset": 15180,
+  "ptr": [
+   13228
+  ],
+  "jp": "そ、そうですね！\n行きましょう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0046",
+  "offset": 15211,
+  "ptr": [
+   13232
+  ],
+  "jp": "@PLYER@PLYERはこういう時、強いよな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0047",
+  "offset": 15247,
+  "ptr": [
+   13236
+  ],
+  "jp": "はあ、はあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0048",
+  "offset": 15263,
+  "ptr": [
+   13240
+  ],
+  "jp": "あれは・・・\nデューカスさん!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0049",
+  "offset": 15292,
+  "ptr": [
+   13244
+  ],
+  "jp": "馬鹿野郎!!\nなんで来た!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0050",
+  "offset": 15315,
+  "ptr": [
+   13248
+  ],
+  "jp": "来るな!!\nこいつらやべえ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0051",
+  "offset": 15340,
+  "ptr": [
+   13252
+  ],
+  "jp": "なんなんだよ、そいつら!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0052",
+  "offset": 15364,
+  "ptr": [
+   13256
+  ],
+  "jp": "わからねえ・・・\nわからねえんだが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0053",
+  "offset": 15403,
+  "ptr": [
+   13260
+  ],
+  "jp": "バケモノはこいつらが呼び出してやがる!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0054",
+  "offset": 15441,
+  "ptr": [
+   13264
+  ],
+  "jp": "なんだって!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0055",
+  "offset": 15453,
+  "ptr": [
+   13268
+  ],
+  "jp": "まさか、そんな・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0056",
+  "offset": 15475,
+  "ptr": [
+   13272
+  ],
+  "jp": "まさかもクソも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0057",
+  "offset": 15495,
+  "ptr": [
+   13276
+  ],
+  "jp": "来るぞ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0058",
+  "offset": 15503,
+  "ptr": [
+   13280
+  ],
+  "jp": "なっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0059",
+  "offset": 15509,
+  "ptr": [
+   13284
+  ],
+  "jp": "はあ、はあ・・・バカな・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0060",
+  "offset": 15539,
+  "ptr": [
+   13288
+  ],
+  "jp": "人間がテラスファルマを・・・使ってるのか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0061",
+  "offset": 15581,
+  "ptr": [
+   13292
+  ],
+  "jp": "ど、どうして・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0062",
+  "offset": 15599,
+  "ptr": [
+   13296
+  ],
+  "jp": "それはな、\nこれこそが我等の斧だからだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0063",
+  "offset": 15640,
+  "ptr": [
+   13300
+  ],
+  "jp": "誰だ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0064",
+  "offset": 15646,
+  "ptr": [
+   13304
+  ],
+  "jp": "こ、この声は・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0065",
+  "offset": 15666,
+  "ptr": [
+   13308
+  ],
+  "jp": "アーロン町長・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0066",
+  "offset": 15686,
+  "ptr": [
+   13312
+  ],
+  "jp": "お帰り、イリア。\nアイオニアが君たちを無事に帰すとはな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0067",
+  "offset": 15741,
+  "ptr": [
+   13316
+  ],
+  "jp": "喜ぶべきことではあるが\nこの場で出会ってしまったのは\nいささか巡り合わせが悪い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0068",
+  "offset": 15819,
+  "ptr": [
+   13320
+  ],
+  "jp": "ホントに町長なのか・・・？\nまるで別人じゃないか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0069",
+  "offset": 15868,
+  "ptr": [
+   13324
+  ],
+  "jp": "お、お父様・・・ロシェルさん・・・\nこれは・・・どういうことです!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0070",
+  "offset": 15933,
+  "ptr": [
+   13328
+  ],
+  "jp": "ふふふ・・・\nお可哀想なお嬢様。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0071",
+  "offset": 15964,
+  "ptr": [
+   13332
+  ],
+  "jp": "イリア、君に隠していたのは悪かったがね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0072",
+  "offset": 16004,
+  "ptr": [
+   13336
+  ],
+  "jp": "マルティリオンが私や君の家族とともに\n炎の底に沈んでから20年。\n私はこの時を・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0073",
+  "offset": 16084,
+  "ptr": [
+   13340
+  ],
+  "jp": "テラスファルマが最も活性化する\n100年目のこの日を待っていたのだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0074",
+  "offset": 16150,
+  "ptr": [
+   13344
+  ],
+  "jp": "アイオニアの根本に打ち込む斧を\nこの手に握る日を!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0075",
+  "offset": 16199,
+  "ptr": [
+   13348
+  ],
+  "jp": "斧、だとお!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0076",
+  "offset": 16211,
+  "ptr": [
+   13352
+  ],
+  "jp": "そう！　我等は@23朱キ斧@20!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0077",
+  "offset": 16239,
+  "ptr": [
+   13356
+  ],
+  "jp": "たとえこの手が同胞の血にまみれようとも\n悪しき毒樹アイオニアを斬り倒すと誓い！\n今、ここに起った!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0078",
+  "offset": 16335,
+  "ptr": [
+   13360
+  ],
+  "jp": "あ・・・朱キ斧・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0079",
+  "offset": 16357,
+  "ptr": [
+   13364
+  ],
+  "jp": "な・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0080",
+  "offset": 16365,
+  "ptr": [
+   13368
+  ],
+  "jp": "何を言っているんです!?　お父様!!\n今さら復讐をしようと言うんですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0081",
+  "offset": 16432,
+  "ptr": [
+   13372
+  ],
+  "jp": "憎しみに囚われるのではなく\n人として幸せになることを考えろと\n教えてくれたのはお父様じゃありませんか!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0082",
+  "offset": 16532,
+  "ptr": [
+   13376
+  ],
+  "jp": "いかにも。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0083",
+  "offset": 16542,
+  "ptr": [
+   13380
+  ],
+  "jp": "私を動かしているのは憎しみではないし\n我等の行動も復讐ではない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0084",
+  "offset": 16605,
+  "ptr": [
+   13384
+  ],
+  "jp": "アイオニアがどれほどの非道を繰り返して来たか\n君たちもよく知っているはずだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0085",
+  "offset": 16680,
+  "ptr": [
+   13388
+  ],
+  "jp": "アイオニアがある限り我々に幸福はない！\nゆえに我等は起ったのだ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0086",
+  "offset": 16743,
+  "ptr": [
+   13392
+  ],
+  "jp": "だからって！\nこんな怪物を使うなんて!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0087",
+  "offset": 16780,
+  "ptr": [
+   13396
+  ],
+  "jp": "その怪物に備えるためとの名目で\nアイオニアは幾万もの民を殺して来た！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0088",
+  "offset": 16847,
+  "ptr": [
+   13400
+  ],
+  "jp": "アイオニアこそが真の怪物！\n葬り去るべき怪物なのだ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0089",
+  "offset": 16898,
+  "ptr": [
+   13404
+  ],
+  "jp": "へっ！\n好き勝手言ってくれるじゃねえか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0090",
+  "offset": 16937,
+  "ptr": [
+   13408
+  ],
+  "jp": "だがな！\nどんなご立派なゴタクを並べたところで\nてめえらのやってることは人殺しだ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0091",
+  "offset": 17017,
+  "ptr": [
+   13412
+  ],
+  "jp": "アイオニアが怪物なら\nてめえらも立派な怪物なんだよ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0092",
+  "offset": 17068,
+  "ptr": [
+   13416
+  ],
+  "jp": "くくく・・・愚かな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0093",
+  "offset": 17088,
+  "ptr": [
+   13420
+  ],
+  "jp": "言ったはずだ！\n同胞の血にまみれようとも\nアイオニアを斬り倒すと!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0094",
+  "offset": 17152,
+  "ptr": [
+   13424
+  ],
+  "jp": "start event!!\nダミー140!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0095",
+  "offset": 17177,
+  "ptr": [
+   13428
+  ],
+  "jp": "start event!!\nダミー141!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0096",
+  "offset": 17202,
+  "ptr": [
+   13432
+  ],
+  "jp": "start event!!\nダミー142!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0097",
+  "offset": 17227,
+  "ptr": [
+   13436
+  ],
+  "jp": "start event!!\nダミー143!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0098",
+  "offset": 17252,
+  "ptr": [
+   13440
+  ],
+  "jp": "start event!!\nダミー144!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0099",
+  "offset": 17277,
+  "ptr": [
+   13444
+  ],
+  "jp": "start event!!\nダミー145!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0100",
+  "offset": 17302,
+  "ptr": [
+   13448
+  ],
+  "jp": "start event!!\nダミー146!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0101",
+  "offset": 17327,
+  "ptr": [
+   13452
+  ],
+  "jp": "start event!!\nダミー147!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0102",
+  "offset": 17352,
+  "ptr": [
+   13456
+  ],
+  "jp": "start event!!\nダミー148!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s28_0103",
+  "offset": 17377,
+  "ptr": [
+   13460
+  ],
+  "jp": "start event!!\nダミー149!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

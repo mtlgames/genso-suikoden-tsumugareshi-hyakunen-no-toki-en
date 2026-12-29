@@ -1,0 +1,4175 @@
+[
+ {
+  "id": "s51_0000",
+  "offset": 22784,
+  "ptr": [
+   21496
+  ],
+  "jp": "岩場が深く切れ込んでいるところ、か。\nたぶんここのことだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0001",
+  "offset": 22843,
+  "ptr": [
+   21500
+  ],
+  "jp": "この地形・・・まるで船を入れるために\n掘られたようにも見えますね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0002",
+  "offset": 22908,
+  "ptr": [
+   21504
+  ],
+  "jp": "えっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0003",
+  "offset": 22914,
+  "ptr": [
+   21508
+  ],
+  "jp": "200年前、\n船はここにあったのではないでしょうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0004",
+  "offset": 22962,
+  "ptr": [
+   21512
+  ],
+  "jp": "だからサウ・ジン氏がこのあたりに時代樹を植え、\nネルヴァン氏が延長してくれたのでは。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0005",
+  "offset": 23045,
+  "ptr": [
+   21516
+  ],
+  "jp": "同じ場所で100年前と\n200年前に時代樹を植えると、\nひとつにつながるのでしょう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0006",
+  "offset": 23121,
+  "ptr": [
+   21520
+  ],
+  "jp": "そうか・・・\nうん、そうかもしれない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0007",
+  "offset": 23158,
+  "ptr": [
+   21524
+  ],
+  "jp": "じゃあ、早くその時代樹を探そう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0008",
+  "offset": 23190,
+  "ptr": [
+   21528
+  ],
+  "jp": "あった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0009",
+  "offset": 23198,
+  "ptr": [
+   21532
+  ],
+  "jp": "時代樹の苗木を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0010",
+  "offset": 23222,
+  "ptr": [
+   21536
+  ],
+  "jp": "見た目では判断できませんが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0011",
+  "offset": 23254,
+  "ptr": [
+   21540
+  ],
+  "jp": "サウ・ジン氏とネルヴァン氏が両方とも\nすでに苗木を植えているとすれば\n一気に200年前まで遡れるのですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0012",
+  "offset": 23355,
+  "ptr": [
+   21544
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0013",
+  "offset": 23369,
+  "ptr": [
+   21548
+  ],
+  "jp": "◆うん、すぐに行こう！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0014",
+  "offset": 23391,
+  "ptr": [
+   21552
+  ],
+  "jp": "◆ネルヴァンさんの所へ…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0015",
+  "offset": 23415,
+  "ptr": [
+   21556
+  ],
+  "jp": "時代樹が200年前までつながった時は\nここと100年前に苗木が出るみたいだし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0016",
+  "offset": 23486,
+  "ptr": [
+   21560
+  ],
+  "jp": "そうですね。\nでは100年前に立ち寄りましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0017",
+  "offset": 23530,
+  "ptr": [
+   21564
+  ],
+  "jp": "しかし、時代樹が200年前までつながった場合、\n100年前にも苗木が現れるのでは？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0018",
+  "offset": 23605,
+  "ptr": [
+   21568
+  ],
+  "jp": "次にいつ使うかわかりません。\n苗木は確実に収集しておくべきだと思いますが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0019",
+  "offset": 23678,
+  "ptr": [
+   21572
+  ],
+  "jp": "あ、そうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0020",
+  "offset": 23690,
+  "ptr": [
+   21576
+  ],
+  "jp": "じゃあ、いったん100年前に行かないと\nダメだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0021",
+  "offset": 23736,
+  "ptr": [
+   21580
+  ],
+  "jp": "ようやく来たか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0022",
+  "offset": 23752,
+  "ptr": [
+   21584
+  ],
+  "jp": "ネルヴァンさん！\nありがとうございます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0023",
+  "offset": 23791,
+  "ptr": [
+   21588
+  ],
+  "jp": "礼などはいい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0024",
+  "offset": 23805,
+  "ptr": [
+   21592
+  ],
+  "jp": "それよりも約束どおり苗木を植えてやったのだ。\n船を見せろ。\n今すぐ見せろ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0025",
+  "offset": 23877,
+  "ptr": [
+   21596
+  ],
+  "jp": "あの・・・船を残すために\n今から200年前に行くとこなんですが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0026",
+  "offset": 23941,
+  "ptr": [
+   21600
+  ],
+  "jp": "ならば行け！\n早く行くのだっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0027",
+  "offset": 23970,
+  "ptr": [
+   21604
+  ],
+  "jp": "・・・はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0028",
+  "offset": 23982,
+  "ptr": [
+   21608
+  ],
+  "jp": "えぇと、その前に忘れずに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0029",
+  "offset": 24012,
+  "ptr": [
+   21612
+  ],
+  "jp": "おっ、来たね！\nはっはっは、待ってたよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0030",
+  "offset": 24051,
+  "ptr": [
+   21616
+  ],
+  "jp": "サウ・ジンさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0031",
+  "offset": 24067,
+  "ptr": [
+   21620
+  ],
+  "jp": "船はこっちだ！\n早くおいで！　はっはっは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0032",
+  "offset": 24108,
+  "ptr": [
+   21624
+  ],
+  "jp": "あ、待って下さい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0033",
+  "offset": 24126,
+  "ptr": [
+   21628
+  ],
+  "jp": "あっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0034",
+  "offset": 24132,
+  "ptr": [
+   21632
+  ],
+  "jp": "す、すごい・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0035",
+  "offset": 24148,
+  "ptr": [
+   21636
+  ],
+  "jp": "ほおお・・・！\nこいつが船ってヤツか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0036",
+  "offset": 24185,
+  "ptr": [
+   21640
+  ],
+  "jp": "そうだよ！　はっはっは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0037",
+  "offset": 24209,
+  "ptr": [
+   21644
+  ],
+  "jp": "それもタダの船じゃねえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0038",
+  "offset": 24233,
+  "ptr": [
+   21648
+  ],
+  "jp": "100年以上前に造られた極上品よ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0039",
+  "offset": 24264,
+  "ptr": [
+   21652
+  ],
+  "jp": "ああ、彼は私の職人仲間でね。\nずっとこの船の手入れをやってるんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0040",
+  "offset": 24329,
+  "ptr": [
+   21656
+  ],
+  "jp": "君たちのことは話してあるから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0041",
+  "offset": 24359,
+  "ptr": [
+   21660
+  ],
+  "jp": "100年以上前に造られたと言うと、\n結界で囲まれる前ですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0042",
+  "offset": 24415,
+  "ptr": [
+   21664
+  ],
+  "jp": "おう、そうともよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0043",
+  "offset": 24433,
+  "ptr": [
+   21668
+  ],
+  "jp": "世界がこんなふうになっちまう前は\n今よりずっと技術が進んでたらしいんだがな！\nこいつはそのころの技術で造られたんだぜ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0044",
+  "offset": 24549,
+  "ptr": [
+   21672
+  ],
+  "jp": "だから見てみな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0045",
+  "offset": 24565,
+  "ptr": [
+   21676
+  ],
+  "jp": "100年以上経ってんのにまるで新品だろ？\n大事にすりゃ1000年だってもつに違いねえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0046",
+  "offset": 24643,
+  "ptr": [
+   21680
+  ],
+  "jp": "1000年・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0047",
+  "offset": 24657,
+  "ptr": [
+   21684
+  ],
+  "jp": "・・・だってのによう。\nこいつをバラして沈めなきゃならねえとはよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0048",
+  "offset": 24726,
+  "ptr": [
+   21688
+  ],
+  "jp": "森羅宮の方針なんだよ。\n船の建造・保有・運用は一切まかりならん、ってね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0049",
+  "offset": 24797,
+  "ptr": [
+   21692
+  ],
+  "jp": "やはりそうでしたか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0050",
+  "offset": 24817,
+  "ptr": [
+   21696
+  ],
+  "jp": "どうしてなんです？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0051",
+  "offset": 24835,
+  "ptr": [
+   21700
+  ],
+  "jp": "船は危ねえんだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0052",
+  "offset": 24853,
+  "ptr": [
+   21704
+  ],
+  "jp": "この100年、出たまま戻って来ねえ船は\n両手両足の指でも足りねえらしい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0053",
+  "offset": 24921,
+  "ptr": [
+   21708
+  ],
+  "jp": "戻って来ないって・・・\nまさか、結界の外へ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0054",
+  "offset": 24964,
+  "ptr": [
+   21712
+  ],
+  "jp": "いやいやいや、それはないよ。\nここの東の沖にも結界はちゃんとある。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0055",
+  "offset": 25029,
+  "ptr": [
+   21716
+  ],
+  "jp": "ただね、船でそこまで行ってしまうと\n戻れなくなるらしいんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0056",
+  "offset": 25088,
+  "ptr": [
+   21720
+  ],
+  "jp": "戻れなくなる？\nどういうこった？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0057",
+  "offset": 25119,
+  "ptr": [
+   21724
+  ],
+  "jp": "陸地なら、結界の端まで行くと\n同じ道がずっと続いてるみたいになるだろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0058",
+  "offset": 25188,
+  "ptr": [
+   21728
+  ],
+  "jp": "でも来た道を引き返せば戻れる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0059",
+  "offset": 25218,
+  "ptr": [
+   21732
+  ],
+  "jp": "それが、海の上だとどっちから来たか\nわからなくなっちまうんだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0060",
+  "offset": 25281,
+  "ptr": [
+   21736
+  ],
+  "jp": "そうか・・・\n四方八方みんな海だから・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0061",
+  "offset": 25322,
+  "ptr": [
+   21740
+  ],
+  "jp": "しかし、太陽や星の位置で\n方角はわかりそうなものですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0062",
+  "offset": 25377,
+  "ptr": [
+   21744
+  ],
+  "jp": "結界の端に引っかかっちまうと、\nそいつもアテにならねえらしいぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0063",
+  "offset": 25440,
+  "ptr": [
+   21748
+  ],
+  "jp": "たまたま戻れたヤツがいて、\nそう言ってたんだとよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0064",
+  "offset": 25489,
+  "ptr": [
+   21752
+  ],
+  "jp": "はぁあ・・・\nそんなことがあんのか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0065",
+  "offset": 25524,
+  "ptr": [
+   21756
+  ],
+  "jp": "それで、船は危険だから処分しろと\n森羅宮が命じて来たわけですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0066",
+  "offset": 25587,
+  "ptr": [
+   21760
+  ],
+  "jp": "まあ、どうせ船なんかあったって\nどこへも行けないしねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0067",
+  "offset": 25642,
+  "ptr": [
+   21764
+  ],
+  "jp": "けどなあ・・・\nやっぱもったいねえよなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0068",
+  "offset": 25683,
+  "ptr": [
+   21768
+  ],
+  "jp": "俺もつれえんだ。\n100年経ってもキレイなまんまのコイツを\nこの手で壊さなきゃならねえのはよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0069",
+  "offset": 25772,
+  "ptr": [
+   21772
+  ],
+  "jp": "・・・だったら、壊すのはやめにしませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0070",
+  "offset": 25814,
+  "ptr": [
+   21776
+  ],
+  "jp": "なんだって!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0071",
+  "offset": 25826,
+  "ptr": [
+   21780
+  ],
+  "jp": "たぶん、今から何年かの間に\nこの世界には船が１隻もなくなります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0072",
+  "offset": 25889,
+  "ptr": [
+   21784
+  ],
+  "jp": "その後は、船があればできることも\n船があれば助けられる人も\nあきらめるしかなくなった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0073",
+  "offset": 25973,
+  "ptr": [
+   21788
+  ],
+  "jp": "200年後のぼくたちも、\nちょうどそんな立場に置かれています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0074",
+  "offset": 26031,
+  "ptr": [
+   21792
+  ],
+  "jp": "このままだと、ぼくたちの後だって\n何百年もその状態が続くかもしれない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0075",
+  "offset": 26100,
+  "ptr": [
+   21796
+  ],
+  "jp": "でも、ぼくたちはあきらめたくないんです。\n船があればできることをやり遂げたい！\n船があれば助けられる人を助けたいんです！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0076",
+  "offset": 26218,
+  "ptr": [
+   21800
+  ],
+  "jp": "未来のぼくたちに可能性を残して下さい！\nお願いします！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0077",
+  "offset": 26271,
+  "ptr": [
+   21804
+  ],
+  "jp": "お、おめえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0078",
+  "offset": 26287,
+  "ptr": [
+   21808
+  ],
+  "jp": "あなたも、それを考えていたのではありませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0079",
+  "offset": 26333,
+  "ptr": [
+   21812
+  ],
+  "jp": "なに!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0080",
+  "offset": 26339,
+  "ptr": [
+   21816
+  ],
+  "jp": "普通なら、船はナヴァレの町の桟橋に\n着けておくはずです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0081",
+  "offset": 26394,
+  "ptr": [
+   21820
+  ],
+  "jp": "こんな、岩場を掘り込んだようなところに\n泊めてあるのは、ここなら隠しておけるかも\nしれないと考えたからでしょう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0082",
+  "offset": 26504,
+  "ptr": [
+   21824
+  ],
+  "jp": "・・・へっ、かなわねえな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0083",
+  "offset": 26530,
+  "ptr": [
+   21828
+  ],
+  "jp": "やっぱムリだろうなって\nあきらめてたとこだったのによ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0084",
+  "offset": 26583,
+  "ptr": [
+   21832
+  ],
+  "jp": "そこまで言われて断っちゃ\n俺が腰抜けみてえじゃねえか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0085",
+  "offset": 26636,
+  "ptr": [
+   21836
+  ],
+  "jp": "それじゃ・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0086",
+  "offset": 26652,
+  "ptr": [
+   21840
+  ],
+  "jp": "おっと、約束はできねえぞ？\n俺は200年も生きられねえからな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0087",
+  "offset": 26710,
+  "ptr": [
+   21844
+  ],
+  "jp": "俺の弟子、その弟子、そのまた弟子、って\n何代も引き継がなきゃならねえ仕事だ。\n途中で途切れねえ保証はねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0088",
+  "offset": 26814,
+  "ptr": [
+   21848
+  ],
+  "jp": "その間にバレる可能性だってあるしよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0089",
+  "offset": 26850,
+  "ptr": [
+   21852
+  ],
+  "jp": "まあ、そのへんは私らもできるだけ\n手伝おうじゃないか、はっはっは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0090",
+  "offset": 26915,
+  "ptr": [
+   21856
+  ],
+  "jp": "サウ・ジンさん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0091",
+  "offset": 26935,
+  "ptr": [
+   21860
+  ],
+  "jp": "ふたりとも、ありがとうございます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0092",
+  "offset": 26969,
+  "ptr": [
+   21864
+  ],
+  "jp": "はっはっは、なあに！\n職人の本分は技術を極めることだからね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0093",
+  "offset": 27028,
+  "ptr": [
+   21868
+  ],
+  "jp": "その技術を葬り去るなんて、\n本当はイヤでイヤで仕方がなかったんだよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0094",
+  "offset": 27095,
+  "ptr": [
+   21872
+  ],
+  "jp": "ああ、まったく！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0095",
+  "offset": 27111,
+  "ptr": [
+   21876
+  ],
+  "jp": "職人のクズに成り下がるところを\n踏みとどまらせてくれたんだ。\nこっちが礼を言ってもいいくらいだぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0096",
+  "offset": 27207,
+  "ptr": [
+   21880
+  ],
+  "jp": "おめえ、名前は？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0097",
+  "offset": 27223,
+  "ptr": [
+   21884
+  ],
+  "jp": "@MYGROUP@MYGROUPの@PLYER@PLYERです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0098",
+  "offset": 27259,
+  "ptr": [
+   21888
+  ],
+  "jp": "@PLYER@PLYERか。\nよし、わかった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0099",
+  "offset": 27292,
+  "ptr": [
+   21892
+  ],
+  "jp": "弟子どもに代々伝えさせねえとな！\n200年後、@MYGROUP@MYGROUPの@PLYER@PLYERって\n剣士が来たら船を引き渡せ、ってよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0100",
+  "offset": 27403,
+  "ptr": [
+   21896
+  ],
+  "jp": "はい！\nよろしくお願いします！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0101",
+  "offset": 27432,
+  "ptr": [
+   21900
+  ],
+  "jp": "ああ、諸君。\n戻ったか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0102",
+  "offset": 27455,
+  "ptr": [
+   21904
+  ],
+  "jp": "ネルヴァンさん・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0103",
+  "offset": 27477,
+  "ptr": [
+   21908
+  ],
+  "jp": "嬉しそうじゃないですね・・・\n船は・・・失敗したのか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0104",
+  "offset": 27534,
+  "ptr": [
+   21912
+  ],
+  "jp": "いや、船ならちゃんとあるぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0105",
+  "offset": 27562,
+  "ptr": [
+   21916
+  ],
+  "jp": "あれを見るがいい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0106",
+  "offset": 27580,
+  "ptr": [
+   21920
+  ],
+  "jp": "・・・何だあ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0107",
+  "offset": 27594,
+  "ptr": [
+   21924
+  ],
+  "jp": "ここに船が・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0108",
+  "offset": 27612,
+  "ptr": [
+   21928
+  ],
+  "jp": "あの船職人やサウ・ジン氏が\n偽装を施して船を隠したのですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0109",
+  "offset": 27671,
+  "ptr": [
+   21932
+  ],
+  "jp": "そうだ。\nこの向こうに船は今も保存されている。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0110",
+  "offset": 27716,
+  "ptr": [
+   21936
+  ],
+  "jp": "諸君の策は成功したのだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0111",
+  "offset": 27742,
+  "ptr": [
+   21940
+  ],
+  "jp": "良かった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0112",
+  "offset": 27752,
+  "ptr": [
+   21944
+  ],
+  "jp": "でも、それじゃあネルヴァンさんは\nどうして嬉しそうじゃないんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0113",
+  "offset": 27819,
+  "ptr": [
+   21948
+  ],
+  "jp": "あんなに船を見たがってたから\n喜んでくれてると思ったのに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0114",
+  "offset": 27876,
+  "ptr": [
+   21952
+  ],
+  "jp": "仕方があるまい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0115",
+  "offset": 27892,
+  "ptr": [
+   21956
+  ],
+  "jp": "ここには100年前から船があったのだという記憶が\n私の頭の中に勝手に湧いて出たのだ。\nおかげで初めて船を見た感動など失せてしまった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0116",
+  "offset": 28019,
+  "ptr": [
+   21960
+  ],
+  "jp": "あ、そうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0117",
+  "offset": 28035,
+  "ptr": [
+   21964
+  ],
+  "jp": "で、どっから入るんだ？\n船、見せてくれよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0118",
+  "offset": 28076,
+  "ptr": [
+   21968
+  ],
+  "jp": "ここで見なくても\n諸君の時代に戻って見ればいいではないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0119",
+  "offset": 28133,
+  "ptr": [
+   21972
+  ],
+  "jp": "◆それもそうですね。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0120",
+  "offset": 28153,
+  "ptr": [
+   21976
+  ],
+  "jp": "◆見せて下さいよ。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0121",
+  "offset": 28171,
+  "ptr": [
+   21980
+  ],
+  "jp": "この私が船はあると言っているのに\n信用できんと言うのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0122",
+  "offset": 28226,
+  "ptr": [
+   21984
+  ],
+  "jp": "いえ、そういうわけでは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0123",
+  "offset": 28254,
+  "ptr": [
+   21988
+  ],
+  "jp": "だいたい、いま船があっても\n諸君の時代になければ意味がないのだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0124",
+  "offset": 28321,
+  "ptr": [
+   21992
+  ],
+  "jp": "ならば早く自分の時代に戻って\n確認するべきではないのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0125",
+  "offset": 28376,
+  "ptr": [
+   21996
+  ],
+  "jp": "はい・・・そうします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0126",
+  "offset": 28398,
+  "ptr": [
+   22000
+  ],
+  "jp": "さあ、うまく行ってればいいんだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0127",
+  "offset": 28438,
+  "ptr": [
+   22004
+  ],
+  "jp": "偽装はそのまま残っていますね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0128",
+  "offset": 28468,
+  "ptr": [
+   22008
+  ],
+  "jp": "けど、これじゃどっから入るんだか\nわかんねえままじゃねえか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0129",
+  "offset": 28527,
+  "ptr": [
+   22012
+  ],
+  "jp": "入口はどこだろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0130",
+  "offset": 28545,
+  "ptr": [
+   22016
+  ],
+  "jp": "この曲は!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0131",
+  "offset": 28555,
+  "ptr": [
+   22020
+  ],
+  "jp": "おお海よ～♪　果てなき海よ～～～♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0132",
+  "offset": 28589,
+  "ptr": [
+   22024
+  ],
+  "jp": "やっぱり。\nナヴァレにいた音楽家の・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0133",
+  "offset": 28628,
+  "ptr": [
+   22028
+  ],
+  "jp": "ふう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0134",
+  "offset": 28638,
+  "ptr": [
+   22032
+  ],
+  "jp": "やあ、君はあの時の！\n海色の服の若者ではないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0135",
+  "offset": 28685,
+  "ptr": [
+   22036
+  ],
+  "jp": "こんな何もないところでどうしたのかね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0136",
+  "offset": 28723,
+  "ptr": [
+   22040
+  ],
+  "jp": "てめえこそ何やってんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0137",
+  "offset": 28747,
+  "ptr": [
+   22044
+  ],
+  "jp": "てめえとは失礼な！\n私は海に魂の旋律を捧げているのだっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0138",
+  "offset": 28802,
+  "ptr": [
+   22048
+  ],
+  "jp": "はあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0139",
+  "offset": 28812,
+  "ptr": [
+   22052
+  ],
+  "jp": "@PLYER@PLYER。\nもしかしたらこの人が・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0140",
+  "offset": 28853,
+  "ptr": [
+   22056
+  ],
+  "jp": "@PLYER@PLYER!?\nいま@PLYER@PLYERと言ったかね!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0141",
+  "offset": 28898,
+  "ptr": [
+   22060
+  ],
+  "jp": "まさか君が\n@MYGROUP@MYGROUPの@PLYER@PLYERなのかっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0142",
+  "offset": 28949,
+  "ptr": [
+   22064
+  ],
+  "jp": "は、はい。\nそうですけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0143",
+  "offset": 28978,
+  "ptr": [
+   22068
+  ],
+  "jp": "おお・・・ではついに！\nついに来たのだな!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0144",
+  "offset": 29019,
+  "ptr": [
+   22072
+  ],
+  "jp": "我が使命を果たす時がっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0145",
+  "offset": 29043,
+  "ptr": [
+   22076
+  ],
+  "jp": "使命!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0146",
+  "offset": 29049,
+  "ptr": [
+   22080
+  ],
+  "jp": "我が名は@21ヤンセン@20！\n見てのとおり海をこよなく愛する音楽家だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0147",
+  "offset": 29114,
+  "ptr": [
+   22084
+  ],
+  "jp": "しかし！　それは世を忍ぶ仮の姿！\n私の真の役目、それはっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0148",
+  "offset": 29171,
+  "ptr": [
+   22088
+  ],
+  "jp": "200年に及ぶ使命を引き継ぐ継承者！\nこの地に隠されて来た秘宝の守り人なのだ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0149",
+  "offset": 29245,
+  "ptr": [
+   22092
+  ],
+  "jp": "それじゃあ、あなたが船を!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0150",
+  "offset": 29271,
+  "ptr": [
+   22096
+  ],
+  "jp": "歴史が変わって\nそういうことになったのですか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0151",
+  "offset": 29320,
+  "ptr": [
+   22100
+  ],
+  "jp": "秘宝は@MYGROUP@MYGROUPの@PLYER@PLYERに\n引き渡せと伝えられている！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0152",
+  "offset": 29385,
+  "ptr": [
+   22104
+  ],
+  "jp": "さあ、来たまえ！\nこっちだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0153",
+  "offset": 29412,
+  "ptr": [
+   22108
+  ],
+  "jp": "うわ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0154",
+  "offset": 29418,
+  "ptr": [
+   22112
+  ],
+  "jp": "ど、どういう仕掛けだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0155",
+  "offset": 29440,
+  "ptr": [
+   22116
+  ],
+  "jp": "我々も行きましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0156",
+  "offset": 29460,
+  "ptr": [
+   22120
+  ],
+  "jp": "船が・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0157",
+  "offset": 29472,
+  "ptr": [
+   22124
+  ],
+  "jp": "良かった・・・！\n本当にうまく行ったんだ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0158",
+  "offset": 29513,
+  "ptr": [
+   22128
+  ],
+  "jp": "あいかわらず新品みてえじゃねえか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0159",
+  "offset": 29547,
+  "ptr": [
+   22132
+  ],
+  "jp": "さあ、乗りたまえ！\nすぐにでも船を出そう!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0160",
+  "offset": 29588,
+  "ptr": [
+   22136
+  ],
+  "jp": "ああ・・・私もこの日を待ち焦がれていたのだ！\n我が愛する海に乗り出すこの日を!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0161",
+  "offset": 29665,
+  "ptr": [
+   22140
+  ],
+  "jp": "え？\nヤンセンさんも来るんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0162",
+  "offset": 29698,
+  "ptr": [
+   22144
+  ],
+  "jp": "当然だろう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0163",
+  "offset": 29710,
+  "ptr": [
+   22148
+  ],
+  "jp": "私は先代から船の操り方も伝授されている！\nこの船は私がいて初めて動くのだ！\n言わば私と船は一心同体！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0164",
+  "offset": 29808,
+  "ptr": [
+   22152
+  ],
+  "jp": "船を@MYGROUP@MYGROUPに引き渡すということは\n私も@MYGROUP@MYGROUPに入るということなのだっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0165",
+  "offset": 29897,
+  "ptr": [
+   22156
+  ],
+  "jp": "◆でも…危ないですよ？",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0166",
+  "offset": 29919,
+  "ptr": [
+   22160
+  ],
+  "jp": "◆わかりました。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0167",
+  "offset": 29935,
+  "ptr": [
+   22164
+  ],
+  "jp": "危険が何だと言うのだねっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0168",
+  "offset": 29961,
+  "ptr": [
+   22168
+  ],
+  "jp": "私にとっては船から引き離される方が\nよほど耐え難い苦難だ！\n失意のあまり死んでしまうかもしれんっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0169",
+  "offset": 30057,
+  "ptr": [
+   22172
+  ],
+  "jp": "そ、そうですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0170",
+  "offset": 30073,
+  "ptr": [
+   22176
+  ],
+  "jp": "じゃあ、一緒に行きましょう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0171",
+  "offset": 30101,
+  "ptr": [
+   22180
+  ],
+  "jp": "うむっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0172",
+  "offset": 30109,
+  "ptr": [
+   22184
+  ],
+  "jp": "さあ、早く！\n早く乗りたまえっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0173",
+  "offset": 30140,
+  "ptr": [
+   22188
+  ],
+  "jp": "もう一瞬たりともガマンできん！\n今すぐ乗らないなら私ひとりで行くぞっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0174",
+  "offset": 30209,
+  "ptr": [
+   22192
+  ],
+  "jp": "は、はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0175",
+  "offset": 30219,
+  "ptr": [
+   22196
+  ],
+  "jp": "ああ・・・船が残ることになって\n本当に良かったわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0176",
+  "offset": 30268,
+  "ptr": [
+   22200
+  ],
+  "jp": "でも、森羅宮に内緒で隠すんだからね。\nこれからが大変だよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0177",
+  "offset": 30325,
+  "ptr": [
+   22204
+  ],
+  "jp": "きっと大丈夫よ。\nあなたも助けてくれるんでしょう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0178",
+  "offset": 30374,
+  "ptr": [
+   22208
+  ],
+  "jp": "もちろんさ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0179",
+  "offset": 30386,
+  "ptr": [
+   22212
+  ],
+  "jp": "君のお願いも聞いてあげられないようじゃ\n夫だなんて言えやしないからね！\nぼくの可愛い奥さん@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0180",
+  "offset": 30477,
+  "ptr": [
+   22216
+  ],
+  "jp": "まあ、あなたったら・・・恥ずかしいわ。\nでも、嬉しい@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0181",
+  "offset": 30531,
+  "ptr": [
+   22220
+  ],
+  "jp": "あの・・・すみません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0182",
+  "offset": 30553,
+  "ptr": [
+   22224
+  ],
+  "jp": "はっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0183",
+  "offset": 30559,
+  "ptr": [
+   22228
+  ],
+  "jp": "あ、あら・・・どちら様かしら？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0184",
+  "offset": 30589,
+  "ptr": [
+   22232
+  ],
+  "jp": "まずい@21ミリエル@20！\n今の話を聞かれたかもしれない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0185",
+  "offset": 30642,
+  "ptr": [
+   22236
+  ],
+  "jp": "えっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0186",
+  "offset": 30648,
+  "ptr": [
+   22240
+  ],
+  "jp": "森羅宮に内緒で船を隠す、って話だよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0187",
+  "offset": 30684,
+  "ptr": [
+   22244
+  ],
+  "jp": "ま、まあ・・・そう言えば・・・\nど、どうしましょう!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0188",
+  "offset": 30735,
+  "ptr": [
+   22248
+  ],
+  "jp": "ああ、ご心配なく。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0189",
+  "offset": 30753,
+  "ptr": [
+   22252
+  ],
+  "jp": "ぼくたち、船を残して下さいって\nお願いした張本人ですから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0190",
+  "offset": 30810,
+  "ptr": [
+   22256
+  ],
+  "jp": "なんだって!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0191",
+  "offset": 30822,
+  "ptr": [
+   22260
+  ],
+  "jp": "じゃあ、あなたが・・・\n@MYGROUP@MYGROUPの@PLYER@PLYER君？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0192",
+  "offset": 30879,
+  "ptr": [
+   22264
+  ],
+  "jp": "はい。\nはじめまして。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0193",
+  "offset": 30900,
+  "ptr": [
+   22268
+  ],
+  "jp": "まあ！　そうだったの!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0194",
+  "offset": 30922,
+  "ptr": [
+   22272
+  ],
+  "jp": "ありがとう！\nあなたのおかげよ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0195",
+  "offset": 30953,
+  "ptr": [
+   22276
+  ],
+  "jp": "はあ・・・？\nな、何がですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0196",
+  "offset": 30982,
+  "ptr": [
+   22280
+  ],
+  "jp": "妻のミリエルは料理人でね。\n魚料理を最も得意としている。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0197",
+  "offset": 31037,
+  "ptr": [
+   22284
+  ],
+  "jp": "船がなくなると\n岸で釣れる魚しか食べられなくなるから\nとても残念がっていたんだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0198",
+  "offset": 31117,
+  "ptr": [
+   22288
+  ],
+  "jp": "ああ、すまない。\n自己紹介が遅くなったね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0199",
+  "offset": 31158,
+  "ptr": [
+   22292
+  ],
+  "jp": "ぼくは@21アモリー@20。\nナヴァレの町で薬使いをしている。\nこっちは妻のミリエルだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0200",
+  "offset": 31238,
+  "ptr": [
+   22296
+  ],
+  "jp": "まだ新婚ひと月なの@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0201",
+  "offset": 31259,
+  "ptr": [
+   22300
+  ],
+  "jp": "ひと月？\nじゃあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0202",
+  "offset": 31280,
+  "ptr": [
+   22304
+  ],
+  "jp": "そう、テラスファルマとの戦いが終わってすぐ\n結婚したんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0203",
+  "offset": 31337,
+  "ptr": [
+   22308
+  ],
+  "jp": "そうですか！\nおめでとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0204",
+  "offset": 31372,
+  "ptr": [
+   22312
+  ],
+  "jp": "ありがとう@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0205",
+  "offset": 31385,
+  "ptr": [
+   22316
+  ],
+  "jp": "でも、さっきの話ですけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0206",
+  "offset": 31415,
+  "ptr": [
+   22320
+  ],
+  "jp": "ここの船はもう隠してしまうんですから\n魚を獲るのには使えませんよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0207",
+  "offset": 31480,
+  "ptr": [
+   22324
+  ],
+  "jp": "ううん、それはいいの。\nわたしたちだけのことじゃないのよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0208",
+  "offset": 31537,
+  "ptr": [
+   22328
+  ],
+  "jp": "船がなくなっちゃったら、\nわたしたちの子供も、孫も、ひ孫も、玄孫も、\nずっとず～っと沖の魚を食べられないわ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0209",
+  "offset": 31643,
+  "ptr": [
+   22332
+  ],
+  "jp": "もしテラスファルマがいなくなって、\n結界を解いても大丈夫な時が来てもね。\nそんなのって、ひどいと思わない？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0210",
+  "offset": 31747,
+  "ptr": [
+   22336
+  ],
+  "jp": "もちろん、結界がなくなれば\nまた誰かが船を造ろうとするだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0211",
+  "offset": 31808,
+  "ptr": [
+   22340
+  ],
+  "jp": "けれど、そのころには\n船を造る技術も知識も失われている。\n最初から試行錯誤しなければならない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0212",
+  "offset": 31900,
+  "ptr": [
+   22344
+  ],
+  "jp": "その時のために\n１隻でもいいから船を残すべきだと\nミリエルは考えたんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0213",
+  "offset": 31970,
+  "ptr": [
+   22348
+  ],
+  "jp": "遠い未来の子孫まで思いやるミリエルの優しさ！\nぼくは感動したよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0214",
+  "offset": 32033,
+  "ptr": [
+   22352
+  ],
+  "jp": "まあ、あなたったら・・・恥ずかしいわ@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0215",
+  "offset": 32072,
+  "ptr": [
+   22356
+  ],
+  "jp": "だって・・・ねえ。\n川の魚も浜の魚も美味しいけれど、\n沖の魚には沖の魚の美味しさがあるんだもの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0216",
+  "offset": 32166,
+  "ptr": [
+   22360
+  ],
+  "jp": "わたしたちの子孫が\nそれを知ることもできなくなるなんて不幸よ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0217",
+  "offset": 32227,
+  "ptr": [
+   22364
+  ],
+  "jp": "だから、あなたたちには感謝しているの。\n職人さんたちを説得してくれてありがとう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0218",
+  "offset": 32306,
+  "ptr": [
+   22368
+  ],
+  "jp": "ぼくからもお礼を言わせてほしい。\n君たちは妻の悩みを解決してくれたんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0219",
+  "offset": 32377,
+  "ptr": [
+   22372
+  ],
+  "jp": "いえ、ぼくたちも船が必要だっただけですから・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0220",
+  "offset": 32425,
+  "ptr": [
+   22376
+  ],
+  "jp": "ぼくは薬使いをしているんだけど、\n手伝えることがあったら言ってくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0221",
+  "offset": 32492,
+  "ptr": [
+   22380
+  ],
+  "jp": "わたしも料理に関してだけは\nちょっと自信があるから、",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0222",
+  "offset": 32543,
+  "ptr": [
+   22384
+  ],
+  "jp": "美味しい料理を作るコツぐらいだったら、\n教えられるわよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0223",
+  "offset": 32598,
+  "ptr": [
+   22388
+  ],
+  "jp": "ありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0224",
+  "offset": 32620,
+  "ptr": [
+   22392
+  ],
+  "jp": "はじめまして、イリアと申します。\n@MYGROUP@MYGROUPで薬使いをしております。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0225",
+  "offset": 32693,
+  "ptr": [
+   22396
+  ],
+  "jp": "な・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0226",
+  "offset": 32703,
+  "ptr": [
+   22400
+  ],
+  "jp": "宿星のことはご存知かと思いますが、\nよろしければ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0227",
+  "offset": 32756,
+  "ptr": [
+   22404
+  ],
+  "jp": "も、申しわけありませんが・・・\nお引き取りいただけませんか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0228",
+  "offset": 32815,
+  "ptr": [
+   22408
+  ],
+  "jp": "・・・はい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0229",
+  "offset": 32827,
+  "ptr": [
+   22412
+  ],
+  "jp": "ぼ、ぼくは妻を愛しています！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0230",
+  "offset": 32855,
+  "ptr": [
+   22416
+  ],
+  "jp": "あなたのような美しい女性には\n必要以上に近づかないと誓っているのです！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0231",
+  "offset": 32924,
+  "ptr": [
+   22420
+  ],
+  "jp": "あの・・・近づくも何も・・・\n薬術を教えていただくだけなんですけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0232",
+  "offset": 32991,
+  "ptr": [
+   22424
+  ],
+  "jp": "それでもです！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0233",
+  "offset": 33005,
+  "ptr": [
+   22428
+  ],
+  "jp": "宿星どうしの間では\n人智を越えた何かが交わされると聞いています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0234",
+  "offset": 33068,
+  "ptr": [
+   22432
+  ],
+  "jp": "妻以外の、それも魅力的な女性と\nそういうことをするのは抵抗がありますので！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0235",
+  "offset": 33141,
+  "ptr": [
+   22436
+  ],
+  "jp": "は、はあ・・・\n魅力的と言って下さるのは光栄ですけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0236",
+  "offset": 33198,
+  "ptr": [
+   22440
+  ],
+  "jp": "ご立派なんだか自意識過剰なんだか\nわからない方ですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0237",
+  "offset": 33251,
+  "ptr": [
+   22444
+  ],
+  "jp": "しょうがない、\nモーディさんを連れてこよう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0238",
+  "offset": 33294,
+  "ptr": [
+   22448
+  ],
+  "jp": "申しわけありませんが\nお引き取りいただけませんか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0239",
+  "offset": 33343,
+  "ptr": [
+   22452
+  ],
+  "jp": "あんたも薬使いだそうじゃな。\nわしも@MYGROUP@MYGROUPの薬使い、モーディじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0240",
+  "offset": 33418,
+  "ptr": [
+   22456
+  ],
+  "jp": "モーディさんですか。\nはじめまして。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0241",
+  "offset": 33453,
+  "ptr": [
+   22460
+  ],
+  "jp": "誰がモーじいさんじゃっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0242",
+  "offset": 33477,
+  "ptr": [
+   22464
+  ],
+  "jp": "そ、そんなこと言ってないですよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0243",
+  "offset": 33513,
+  "ptr": [
+   22468
+  ],
+  "jp": "ふん、まあええ。\nあんた、宿星の話は聞いとるかの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0244",
+  "offset": 33562,
+  "ptr": [
+   22472
+  ],
+  "jp": "はい、サウ・ジンさんがこちらに来た時に。\n不思議なこともあるものだと思いましたが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0245",
+  "offset": 33643,
+  "ptr": [
+   22476
+  ],
+  "jp": "なら話は早い。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0246",
+  "offset": 33657,
+  "ptr": [
+   22480
+  ],
+  "jp": "もしわしの知らん薬術を持っとるなら\n教えてもらえんかのう。\nあんたも宿星じゃったら一瞬じゃろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0247",
+  "offset": 33751,
+  "ptr": [
+   22484
+  ],
+  "jp": "ありがたみのない話じゃとわしも思うとるが\n200年後はそんなこと言うておれん状況でな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0248",
+  "offset": 33833,
+  "ptr": [
+   22488
+  ],
+  "jp": "ええ、構いませんよ。\n皆さんは妻の願いをかなえて下さいましたし。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0249",
+  "offset": 33896,
+  "ptr": [
+   22492
+  ],
+  "jp": "ぼくにできることでしたら何なりと\nご協力させていただきます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0250",
+  "offset": 33955,
+  "ptr": [
+   22496
+  ],
+  "jp": "もっとも、ぼくがモーディさんの知らない薬術を\n知っているかどうかも、ぼくが宿星かどうかも\nまだわかりませんが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0251",
+  "offset": 34067,
+  "ptr": [
+   22500
+  ],
+  "jp": "あ・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0252",
+  "offset": 34077,
+  "ptr": [
+   22504
+  ],
+  "jp": "あんたは宿星で、わしの知らん薬術を\n持っとったようじゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0253",
+  "offset": 34134,
+  "ptr": [
+   22508
+  ],
+  "jp": "これが・・・宿星の間で起きるという・・・\n話には聞いていましたが、驚きました・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0254",
+  "offset": 34215,
+  "ptr": [
+   22512
+  ],
+  "jp": "ふむ・・・あんたの術は\nなかなか使い勝手が良さそうじゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0255",
+  "offset": 34272,
+  "ptr": [
+   22516
+  ],
+  "jp": "これは助かる。\nありがとうさん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0256",
+  "offset": 34303,
+  "ptr": [
+   22520
+  ],
+  "jp": "ああ、いえ。\nどういたしまして。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0257",
+  "offset": 34334,
+  "ptr": [
+   22524
+  ],
+  "jp": "それより、200年後の状況は厳しいんでしょう？\nモーディさんもお気をつけて。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0258",
+  "offset": 34406,
+  "ptr": [
+   22528
+  ],
+  "jp": "・・・だから、言ってないですよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0259",
+  "offset": 34442,
+  "ptr": [
+   22532
+  ],
+  "jp": "『アモリー』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0260",
+  "offset": 34470,
+  "ptr": [
+   22536
+  ],
+  "jp": "なに？\nさっそく料理のコツを教わりにきたの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0261",
+  "offset": 34513,
+  "ptr": [
+   22540
+  ],
+  "jp": "はい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0262",
+  "offset": 34519,
+  "ptr": [
+   22544
+  ],
+  "jp": "今料理人を連れてくるので、\nちょっと待っててくださいね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0263",
+  "offset": 34574,
+  "ptr": [
+   22548
+  ],
+  "jp": "誰を連れてこようか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0264",
+  "offset": 34594,
+  "ptr": [
+   22552
+  ],
+  "jp": "◆ビョルン",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0265",
+  "offset": 34604,
+  "ptr": [
+   22556
+  ],
+  "jp": "◆ヌミストロ",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0266",
+  "offset": 34616,
+  "ptr": [
+   22560
+  ],
+  "jp": "なあ、若奥さん！\nあんた、魚料理が専門なんだって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0267",
+  "offset": 34665,
+  "ptr": [
+   22564
+  ],
+  "jp": "あら、やだ・・・若奥さんなんて@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0268",
+  "offset": 34698,
+  "ptr": [
+   22568
+  ],
+  "jp": "・・・おーーーい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0269",
+  "offset": 34716,
+  "ptr": [
+   22572
+  ],
+  "jp": "あ、あら、ごめんなさい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0270",
+  "offset": 34740,
+  "ptr": [
+   22576
+  ],
+  "jp": "魚料理は一番得意だけど、専門ってわけじゃないわ。\n肉料理だって自信あるのよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0271",
+  "offset": 34815,
+  "ptr": [
+   22580
+  ],
+  "jp": "なら大丈夫か！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0272",
+  "offset": 34829,
+  "ptr": [
+   22584
+  ],
+  "jp": "俺はビョルン！\n@MYGROUP@MYGROUPの料理人だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0273",
+  "offset": 34872,
+  "ptr": [
+   22588
+  ],
+  "jp": "で、早速で悪いんだが\nあんたの得意な肉料理、教えちゃくれねえか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0274",
+  "offset": 34935,
+  "ptr": [
+   22592
+  ],
+  "jp": "あ、もしかして宿星がどうとかって方法で？\nわたしにできるのかしら・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0275",
+  "offset": 35004,
+  "ptr": [
+   22596
+  ],
+  "jp": "なぁに、できなきゃ\n普通に教えてくれりゃすむことだって！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0276",
+  "offset": 35059,
+  "ptr": [
+   22600
+  ],
+  "jp": "そうね。\nそれじゃ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0277",
+  "offset": 35082,
+  "ptr": [
+   22604
+  ],
+  "jp": "・・・あ、あらあら。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0278",
+  "offset": 35102,
+  "ptr": [
+   22608
+  ],
+  "jp": "心配いらなかったみてえだな！\nちゃんと伝わったぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0279",
+  "offset": 35151,
+  "ptr": [
+   22612
+  ],
+  "jp": "へえ・・・こいつが若奥さんの肉料理か。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0280",
+  "offset": 35189,
+  "ptr": [
+   22616
+  ],
+  "jp": "魚料理が一番って言うから\n肉はイマイチなんじゃねえかと心配してたけどよ。\nなかなかたいしたもんだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0281",
+  "offset": 35285,
+  "ptr": [
+   22620
+  ],
+  "jp": "夫が好きな料理だから\nいっぱい研究したもの@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0282",
+  "offset": 35329,
+  "ptr": [
+   22624
+  ],
+  "jp": "はははっ！\n熱いねえ、まったく！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0283",
+  "offset": 35360,
+  "ptr": [
+   22628
+  ],
+  "jp": "じゃ、ありがとうよ、若奥さん！\n幸せにな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0284",
+  "offset": 35401,
+  "ptr": [
+   22632
+  ],
+  "jp": "ええ@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0285",
+  "offset": 35408,
+  "ptr": [
+   22636
+  ],
+  "jp": "『ミリエル』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0286",
+  "offset": 35436,
+  "ptr": [
+   22640
+  ],
+  "jp": "お初にお目にかかります！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0287",
+  "offset": 35460,
+  "ptr": [
+   22644
+  ],
+  "jp": "わたくし、@MYGROUP@MYGROUPの料理人\nヌミストロと申します！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0288",
+  "offset": 35517,
+  "ptr": [
+   22648
+  ],
+  "jp": "ミリエル様のことは存じております。\nお会いできてまことに光栄でございます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0289",
+  "offset": 35590,
+  "ptr": [
+   22652
+  ],
+  "jp": "え、ええっ？\nわたし、200年後にも名前が残ってるの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0290",
+  "offset": 35640,
+  "ptr": [
+   22656
+  ],
+  "jp": "それはもう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0291",
+  "offset": 35652,
+  "ptr": [
+   22660
+  ],
+  "jp": "ナヴァレ随一の魚料理の大家として\nアイオニアの料理人の間では\n代々語り伝えられておりますよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0292",
+  "offset": 35742,
+  "ptr": [
+   22664
+  ],
+  "jp": "そ、そうなの・・・恥ずかしい・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0293",
+  "offset": 35776,
+  "ptr": [
+   22668
+  ],
+  "jp": "別に有名になんてならなくていいのに。\n夫やお客さんが喜んでくれる料理を\nずっと作っていられれば、それで充分。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0294",
+  "offset": 35882,
+  "ptr": [
+   22672
+  ],
+  "jp": "素晴らしいお心がけでございます！\nさすがはミリエル様！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0295",
+  "offset": 35935,
+  "ptr": [
+   22676
+  ],
+  "jp": "せっかくこうしてお会いできたのですから\n何かご教授いただければと思うのですが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0296",
+  "offset": 36016,
+  "ptr": [
+   22680
+  ],
+  "jp": "残念ながらわたくし、\n魚料理は専門外でございまして。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0297",
+  "offset": 36067,
+  "ptr": [
+   22684
+  ],
+  "jp": "あら、一番得意なのが魚料理ってだけで\n肉料理も自信あるのよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0298",
+  "offset": 36126,
+  "ptr": [
+   22688
+  ],
+  "jp": "あなたに教えられることがあるかどうかは\nわからないけれど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0299",
+  "offset": 36187,
+  "ptr": [
+   22692
+  ],
+  "jp": "・・・あ、あらあら。\n今の・・・宿星がどうとかっていう・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0300",
+  "offset": 36248,
+  "ptr": [
+   22696
+  ],
+  "jp": "そのようでございますな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0301",
+  "offset": 36272,
+  "ptr": [
+   22700
+  ],
+  "jp": "ミリエル様のお得意な肉料理が\nわたくしの頭に入って参りました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0302",
+  "offset": 36333,
+  "ptr": [
+   22704
+  ],
+  "jp": "これはまた素晴らしい！\nミリエル様を魚料理の大家と限定することに\nためらいを感じます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0303",
+  "offset": 36417,
+  "ptr": [
+   22708
+  ],
+  "jp": "ただ料理の大家とお呼びするべきではないかと！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0304",
+  "offset": 36461,
+  "ptr": [
+   22712
+  ],
+  "jp": "だ、だから・・・\n恥ずかしいって言ってるのに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0305",
+  "offset": 36510,
+  "ptr": [
+   22716
+  ],
+  "jp": "モーディさんのような年長者も\n君を団長と認めてついて来ているんだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0306",
+  "offset": 36577,
+  "ptr": [
+   22720
+  ],
+  "jp": "若いのに優秀だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0307",
+  "offset": 36595,
+  "ptr": [
+   22724
+  ],
+  "jp": "何か手伝えることがあったら言ってほしい。\n妻の願いをかなえてくれたお礼がしたいんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0308",
+  "offset": 36678,
+  "ptr": [
+   22728
+  ],
+  "jp": "薬使いだから荒事は苦手だけどね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0309",
+  "offset": 36710,
+  "ptr": [
+   22732
+  ],
+  "jp": "もし船で漁ができるようになったらまた来てね。\n今度は魚料理を教えてあげるわ@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0310",
+  "offset": 36786,
+  "ptr": [
+   22736
+  ],
+  "jp": "ま、やれるだけのことはやってみらあ！\nダメでも恨むなよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0311",
+  "offset": 36841,
+  "ptr": [
+   22740
+  ],
+  "jp": "ここから移動する事はできません",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0312",
+  "offset": 36871,
+  "ptr": [
+   22744
+  ],
+  "jp": "これより我々は、船でトルギアの浮城を目指します。\n準備はよろしいですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0313",
+  "offset": 36942,
+  "ptr": [
+   22748
+  ],
+  "jp": "◆一旦戻る。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0314",
+  "offset": 36954,
+  "ptr": [
+   22752
+  ],
+  "jp": "◆船に乗り込む。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0315",
+  "offset": 36970,
+  "ptr": [
+   22756
+  ],
+  "jp": "start event!!\nダミー364!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0316",
+  "offset": 36995,
+  "ptr": [
+   22760
+  ],
+  "jp": "start event!!\nダミー365!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0317",
+  "offset": 37020,
+  "ptr": [
+   22764
+  ],
+  "jp": "start event!!\nダミー366!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0318",
+  "offset": 37045,
+  "ptr": [
+   22768
+  ],
+  "jp": "start event!!\nダミー367!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0319",
+  "offset": 37070,
+  "ptr": [
+   22772
+  ],
+  "jp": "start event!!\nダミー368!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51_0320",
+  "offset": 37095,
+  "ptr": [
+   22776
+  ],
+  "jp": "start event!!\nダミー369!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

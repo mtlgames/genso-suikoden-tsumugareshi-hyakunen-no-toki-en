@@ -1,0 +1,6957 @@
+[
+ {
+  "id": "s34_0000",
+  "offset": 50516,
+  "ptr": [
+   48372
+  ],
+  "jp": "これは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0001",
+  "offset": 50528,
+  "ptr": [
+   48376
+  ],
+  "jp": "聞いてた以上の廃墟だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0002",
+  "offset": 50552,
+  "ptr": [
+   48380
+  ],
+  "jp": "ひどいよー。\nボロボロだよー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0003",
+  "offset": 50581,
+  "ptr": [
+   48384
+  ],
+  "jp": "ここが・・・\nフェアピークで聞いたヒオニ村、か。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0004",
+  "offset": 50628,
+  "ptr": [
+   48388
+  ],
+  "jp": "ええ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0005",
+  "offset": 50638,
+  "ptr": [
+   48392
+  ],
+  "jp": "むう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0006",
+  "offset": 50644,
+  "ptr": [
+   48396
+  ],
+  "jp": "私も朱キ斧はここに来ているのではないかと\n考えていたのだが！\nこの様子だとそれはなさそうだなっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0007",
+  "offset": 50738,
+  "ptr": [
+   48400
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0008",
+  "offset": 50752,
+  "ptr": [
+   48404
+  ],
+  "jp": "◆そうですね。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0009",
+  "offset": 50766,
+  "ptr": [
+   48408
+  ],
+  "jp": "◆いや、もしかしたら…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0010",
+  "offset": 50788,
+  "ptr": [
+   48412
+  ],
+  "jp": "でもでもー、人間さんのニオイがするよー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0011",
+  "offset": 50828,
+  "ptr": [
+   48416
+  ],
+  "jp": "そうなんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0012",
+  "offset": 50844,
+  "ptr": [
+   48420
+  ],
+  "jp": "うんー。\nほんのちょっとだけどー。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0013",
+  "offset": 50877,
+  "ptr": [
+   48424
+  ],
+  "jp": "@PLYER@PLYER。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0014",
+  "offset": 50891,
+  "ptr": [
+   48428
+  ],
+  "jp": "ああ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0015",
+  "offset": 50897,
+  "ptr": [
+   48432
+  ],
+  "jp": "一応、調べてみよう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0016",
+  "offset": 50917,
+  "ptr": [
+   48436
+  ],
+  "jp": "ここから移動する事はできません",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0017",
+  "offset": 50947,
+  "ptr": [
+   48440
+  ],
+  "jp": "うわっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0018",
+  "offset": 50955,
+  "ptr": [
+   48444
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0019",
+  "offset": 50973,
+  "ptr": [
+   48448
+  ],
+  "jp": "な、何だおまえ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0020",
+  "offset": 50989,
+  "ptr": [
+   48452
+  ],
+  "jp": "そっちこそ何者？\nアイオニアの兵隊が交じってるみたいだけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0021",
+  "offset": 51048,
+  "ptr": [
+   48456
+  ],
+  "jp": "またオヤジのせいか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0022",
+  "offset": 51068,
+  "ptr": [
+   48460
+  ],
+  "jp": "またはねえだろ、または。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0023",
+  "offset": 51092,
+  "ptr": [
+   48464
+  ],
+  "jp": "話すと長くなるんだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0024",
+  "offset": 51120,
+  "ptr": [
+   48468
+  ],
+  "jp": "ぼくたちは東から朱キ斧を追って来たんだ。\n彼は協力してくれてるだけで、\nアイオニア軍とは別口だよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0025",
+  "offset": 51216,
+  "ptr": [
+   48472
+  ],
+  "jp": "・・・そう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0026",
+  "offset": 51228,
+  "ptr": [
+   48476
+  ],
+  "jp": "朱キ斧なら、ここにはいない。\n帰って。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0027",
+  "offset": 51265,
+  "ptr": [
+   48480
+  ],
+  "jp": "えっと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0028",
+  "offset": 51277,
+  "ptr": [
+   48484
+  ],
+  "jp": "ぼくは@PLYER@PLYER。\n名前、聞いてもいいかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0029",
+  "offset": 51322,
+  "ptr": [
+   48488
+  ],
+  "jp": "@21リュセリ@20。\n狩人よ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0030",
+  "offset": 51347,
+  "ptr": [
+   48492
+  ],
+  "jp": "ああ、だから気配を隠すのがうまいんだね。\n全然わからなかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0031",
+  "offset": 51408,
+  "ptr": [
+   48496
+  ],
+  "jp": "それで？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0032",
+  "offset": 51416,
+  "ptr": [
+   48500
+  ],
+  "jp": "・・・うん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0033",
+  "offset": 51428,
+  "ptr": [
+   48504
+  ],
+  "jp": "リュセリ、この山で怪しい連中を見かけなかった？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0034",
+  "offset": 51474,
+  "ptr": [
+   48508
+  ],
+  "jp": "どうしてそんなことを\nあなたに教えなくちゃいけないの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0035",
+  "offset": 51527,
+  "ptr": [
+   48512
+  ],
+  "jp": "さっきも言ったとおり、ぼくたちは\n朱キ斧を止めるためにここまで来たんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0036",
+  "offset": 51598,
+  "ptr": [
+   48516
+  ],
+  "jp": "もし何か知ってるなら教えてほしい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0037",
+  "offset": 51632,
+  "ptr": [
+   48520
+  ],
+  "jp": "この村、どうしてこうなったか知ってる？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0038",
+  "offset": 51670,
+  "ptr": [
+   48524
+  ],
+  "jp": "・・・ああ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0039",
+  "offset": 51682,
+  "ptr": [
+   48528
+  ],
+  "jp": "そう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0040",
+  "offset": 51688,
+  "ptr": [
+   48532
+  ],
+  "jp": "わたしの先祖はこの村の生き残りだったんだって。\nだから、見に来たの。\nこんなにひどいとは思わなかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0041",
+  "offset": 51788,
+  "ptr": [
+   48536
+  ],
+  "jp": "朱キ斧がアイオニアを倒すって言うなら\n好きにさせればいい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0042",
+  "offset": 51845,
+  "ptr": [
+   48540
+  ],
+  "jp": "おい!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0043",
+  "offset": 51851,
+  "ptr": [
+   48544
+  ],
+  "jp": "それは、何か知ってるけど教えないって意味？\nアイオニアが憎いから？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0044",
+  "offset": 51916,
+  "ptr": [
+   48548
+  ],
+  "jp": "憎い、っていうのとは少し違うかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0045",
+  "offset": 51950,
+  "ptr": [
+   48552
+  ],
+  "jp": "だって、わたしが生まれる何十年も前のことだもの。\nわたしの家族や友達が殺されたわけじゃないし\nわたしの家が壊されたわけでもない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0046",
+  "offset": 52076,
+  "ptr": [
+   48556
+  ],
+  "jp": "ただ、こんなひどいことする国を\n助ける気にならないだけ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0047",
+  "offset": 52131,
+  "ptr": [
+   48560
+  ],
+  "jp": "でも、朱キ斧は100年目の怪物を使って\nアイオニアとは無関係の人もたくさん殺してるんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0048",
+  "offset": 52215,
+  "ptr": [
+   48564
+  ],
+  "jp": "早くやめさせないと、\n苦しむ人がもっともっと増える。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0049",
+  "offset": 52266,
+  "ptr": [
+   48568
+  ],
+  "jp": "見境なくおおぜい殺すのはアイオニアも同じよ。\n違う？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0050",
+  "offset": 52317,
+  "ptr": [
+   48572
+  ],
+  "jp": "えらい言われようだな。\nこっちにはこっちの言い分があるんだが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0051",
+  "offset": 52378,
+  "ptr": [
+   48576
+  ],
+  "jp": "きっと朱キ斧もそう言う。\nわたしにとってはどうでもいいことだけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0052",
+  "offset": 52443,
+  "ptr": [
+   48580
+  ],
+  "jp": "わたしは・・・自分の先祖がどんなところで\nどんな風に暮らしていたか知りたかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0053",
+  "offset": 52522,
+  "ptr": [
+   48584
+  ],
+  "jp": "でも、こんな残骸を見たって何もわからない。\nわかるのは、アイオニアがひどいことを\nしたっていうことだけ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0054",
+  "offset": 52624,
+  "ptr": [
+   48588
+  ],
+  "jp": "だからわたしは\nアイオニアに協力はしない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0055",
+  "offset": 52665,
+  "ptr": [
+   48592
+  ],
+  "jp": "・・・じゃあ、例えばさ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0056",
+  "offset": 52689,
+  "ptr": [
+   48596
+  ],
+  "jp": "アイオニアにつぶされる前の村を見せてやったら\n知ってることしゃべってくれるか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0057",
+  "offset": 52766,
+  "ptr": [
+   48600
+  ],
+  "jp": "ミュラ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0058",
+  "offset": 52774,
+  "ptr": [
+   48604
+  ],
+  "jp": "・・・何を言ってるの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0059",
+  "offset": 52796,
+  "ptr": [
+   48608
+  ],
+  "jp": "どうなんだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0060",
+  "offset": 52808,
+  "ptr": [
+   48612
+  ],
+  "jp": "そ、それは・・・\n本当に見られるなら話してもいいけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0061",
+  "offset": 52865,
+  "ptr": [
+   48616
+  ],
+  "jp": "でも、そんなことできるわけない！\nからかわないで！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0062",
+  "offset": 52914,
+  "ptr": [
+   48620
+  ],
+  "jp": "よし。\n今のセリフ、忘れるなよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0063",
+  "offset": 52945,
+  "ptr": [
+   48624
+  ],
+  "jp": "@PLYER@PLYER、行こう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0064",
+  "offset": 52967,
+  "ptr": [
+   48628
+  ],
+  "jp": "ムチャクチャだよ、ミュラ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0065",
+  "offset": 52997,
+  "ptr": [
+   48632
+  ],
+  "jp": "ごめんリュセリ、ちょっと待ってて。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0066",
+  "offset": 53031,
+  "ptr": [
+   48636
+  ],
+  "jp": "・・・・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0067",
+  "offset": 53045,
+  "ptr": [
+   48640
+  ],
+  "jp": "何なの？\nあなたたち・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0068",
+  "offset": 53070,
+  "ptr": [
+   48644
+  ],
+  "jp": "時代樹はちゃんと植えてもらえたみたいだ。\nあとはリュセリを連れて来ないと。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0069",
+  "offset": 53143,
+  "ptr": [
+   48648
+  ],
+  "jp": "・・・今度はなに？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0070",
+  "offset": 53161,
+  "ptr": [
+   48652
+  ],
+  "jp": "リュセリ、一緒に来てくれ。\nヒオニ村の昔の姿を見せてあげる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0071",
+  "offset": 53220,
+  "ptr": [
+   48656
+  ],
+  "jp": "本気で言ってるの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0072",
+  "offset": 53238,
+  "ptr": [
+   48660
+  ],
+  "jp": "・・・わかった。\nそこまで言うなら行ってあげる。\nどうせ無理だと思うけど。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0073",
+  "offset": 53310,
+  "ptr": [
+   48664
+  ],
+  "jp": "じゃ、俺は湖の砦に戻ってるぜ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0074",
+  "offset": 53340,
+  "ptr": [
+   48668
+  ],
+  "jp": "デューカス!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0075",
+  "offset": 53352,
+  "ptr": [
+   48672
+  ],
+  "jp": "向こうでアイオニアとモメてるとしたら\n俺が一緒じゃ面倒なことになるだろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0076",
+  "offset": 53423,
+  "ptr": [
+   48676
+  ],
+  "jp": "そ、それは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0077",
+  "offset": 53439,
+  "ptr": [
+   48680
+  ],
+  "jp": "まあ、しっかりやって来いや！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0078",
+  "offset": 53467,
+  "ptr": [
+   48684
+  ],
+  "jp": "時代樹の苗木を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0079",
+  "offset": 53491,
+  "ptr": [
+   48688
+  ],
+  "jp": "な、なに？　今の光・・・\n何があったの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0080",
+  "offset": 53530,
+  "ptr": [
+   48692
+  ],
+  "jp": "すぐわかるよ。\nヒオニ村に行こう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0081",
+  "offset": 53563,
+  "ptr": [
+   48696
+  ],
+  "jp": "えっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0082",
+  "offset": 53569,
+  "ptr": [
+   48700
+  ],
+  "jp": "廃墟じゃ、ない・・・\nちゃんと、村が、ある・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0083",
+  "offset": 53616,
+  "ptr": [
+   48704
+  ],
+  "jp": "これが、\nアイオニアにやられる前のヒオニ村だよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0084",
+  "offset": 53663,
+  "ptr": [
+   48708
+  ],
+  "jp": "まさか、そんな!?\nいったいどうして・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0085",
+  "offset": 53702,
+  "ptr": [
+   48712
+  ],
+  "jp": "信じられないと思うけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0086",
+  "offset": 53730,
+  "ptr": [
+   48716
+  ],
+  "jp": "ぼくたちは100年前に来てるんだ。\nさっきの木の力でね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0087",
+  "offset": 53782,
+  "ptr": [
+   48720
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0088",
+  "offset": 53800,
+  "ptr": [
+   48724
+  ],
+  "jp": "信じられない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0089",
+  "offset": 53814,
+  "ptr": [
+   48728
+  ],
+  "jp": "やっぱり？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0090",
+  "offset": 53824,
+  "ptr": [
+   48732
+  ],
+  "jp": "・・・もっとよく見せて。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0091",
+  "offset": 53848,
+  "ptr": [
+   48736
+  ],
+  "jp": "あなたの言っていることが本当なのか、\nそれともこれは何かのインチキなのか\nきっとわかる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0092",
+  "offset": 53934,
+  "ptr": [
+   48740
+  ],
+  "jp": "いいよ。\n行こう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0093",
+  "offset": 53951,
+  "ptr": [
+   48744
+  ],
+  "jp": "おや、こんな時に旅のお方かの？\n早うここを離れた方がええ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0094",
+  "offset": 54008,
+  "ptr": [
+   48748
+  ],
+  "jp": "この村にはもうじきアイオニア軍が\n攻めて来るやもしれんでの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0095",
+  "offset": 54067,
+  "ptr": [
+   48752
+  ],
+  "jp": "ほんのひと月前まで、\n100年目の怪物からわしらを守ってくれとったのに\n今度はわしらを討つなどとは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0096",
+  "offset": 54166,
+  "ptr": [
+   48756
+  ],
+  "jp": "アイオニアは何を考えておるのか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0097",
+  "offset": 54202,
+  "ptr": [
+   48760
+  ],
+  "jp": "この村にはもうじきアイオニア軍が攻めて来る。\n早う立ち去りなされ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0098",
+  "offset": 54267,
+  "ptr": [
+   48764
+  ],
+  "jp": "なんぼヘイドレクさんが強いと言うても\nたったひとりではのう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0099",
+  "offset": 54330,
+  "ptr": [
+   48768
+  ],
+  "jp": "ヘイドレクさんとあんたがたのおかげじゃ！\nありがたやありがたや・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0100",
+  "offset": 54399,
+  "ptr": [
+   48772
+  ],
+  "jp": "あんたがた、また来てくれたのかい？\nゆっくりして行っておくれ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0101",
+  "offset": 54460,
+  "ptr": [
+   48776
+  ],
+  "jp": "アイオニアの奴等、この村がご禁制の書物を\n隠し持ってるって決めつけてるんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0102",
+  "offset": 54535,
+  "ptr": [
+   48780
+  ],
+  "jp": "それを今すぐ差し出せ、\nさもないと軍隊で村を根こそぎにしてでも\n探し出す、なんて言って来て・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0103",
+  "offset": 54629,
+  "ptr": [
+   48784
+  ],
+  "jp": "この村にそんな書物はないって\nいくら言っても信じてくれないんだよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0104",
+  "offset": 54698,
+  "ptr": [
+   48788
+  ],
+  "jp": "せっかく100年目の怪物をやり過ごしたのに・・・\nこのままじゃ村は終わりだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0105",
+  "offset": 54774,
+  "ptr": [
+   48792
+  ],
+  "jp": "ヘイドレクさんは村の人間じゃないのに\nこんなに良くしてくれて・・・頭が上がらないよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0106",
+  "offset": 54857,
+  "ptr": [
+   48796
+  ],
+  "jp": "あんたたち、若いのに強いな！\nさすがヘイドレクさんの知り合いだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0107",
+  "offset": 54920,
+  "ptr": [
+   48800
+  ],
+  "jp": "えっ!?\nご禁制の書物を山に隠してある!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0108",
+  "offset": 54957,
+  "ptr": [
+   48804
+  ],
+  "jp": "し、知らない！\nそんなの知らないぞ!!\n本当だって！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0109",
+  "offset": 55005,
+  "ptr": [
+   48808
+  ],
+  "jp": "そりゃあ、何十年も前のことだったら\nわからないけど・・・\n少なくとも俺たちは知らないよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0110",
+  "offset": 55091,
+  "ptr": [
+   48812
+  ],
+  "jp": "だいたい、ご禁制の書物って何なの!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0111",
+  "offset": 55125,
+  "ptr": [
+   48816
+  ],
+  "jp": "こんな山奥の小さな村に\nアイオニアが欲しがるような書物なんか\nあるわけないでしょ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0112",
+  "offset": 55205,
+  "ptr": [
+   48820
+  ],
+  "jp": "ご禁制の書物って何なのよ・・・\nあるならとっくに差し出してるわよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0113",
+  "offset": 55274,
+  "ptr": [
+   48824
+  ],
+  "jp": "あなたたち、ヘイドレクさんの知り合いでしょ？\nだったら・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0114",
+  "offset": 55333,
+  "ptr": [
+   48828
+  ],
+  "jp": "・・・ううん、やっぱりやめとく。\n図々しいものね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0115",
+  "offset": 55386,
+  "ptr": [
+   48832
+  ],
+  "jp": "ごめんなさい・・・\n聞かなかったことにして。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0116",
+  "offset": 55429,
+  "ptr": [
+   48836
+  ],
+  "jp": "アイオニアの兵隊のブザマなこと！\nスーーーっとしたわ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0117",
+  "offset": 55482,
+  "ptr": [
+   48840
+  ],
+  "jp": "100年後にはまたみんなで力を合わせて\n怪物と戦わなきゃいけないのに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0118",
+  "offset": 55552,
+  "ptr": [
+   48844
+  ],
+  "jp": "こんなんじゃ誰もアイオニアとなんか\n協力しなくなっちゃうわ。\nどうするつもりかしら。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0119",
+  "offset": 55634,
+  "ptr": [
+   48848
+  ],
+  "jp": "おい、みんな！\n@21ヘイドレク@20さんが戻って来たぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0120",
+  "offset": 55685,
+  "ptr": [
+   48852
+  ],
+  "jp": "おお！\nありがたいことじゃ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0121",
+  "offset": 55712,
+  "ptr": [
+   48856
+  ],
+  "jp": "ヘイドレクって・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0122",
+  "offset": 55734,
+  "ptr": [
+   48860
+  ],
+  "jp": "ヘイドレクさん、どうだった!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0123",
+  "offset": 55762,
+  "ptr": [
+   48864
+  ],
+  "jp": "うむ・・・アイオニアめ、\n思った以上に動きが早いんじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0124",
+  "offset": 55817,
+  "ptr": [
+   48868
+  ],
+  "jp": "もう山のふもとに兵を集めとる。\nわしの仲間に助っ人を頼むつもりじゃったが\n間に合いそうにないわい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0125",
+  "offset": 55913,
+  "ptr": [
+   48872
+  ],
+  "jp": "そ、そんな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0126",
+  "offset": 55929,
+  "ptr": [
+   48876
+  ],
+  "jp": "いよいよ覚悟を決めねばならんようじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0127",
+  "offset": 55967,
+  "ptr": [
+   48880
+  ],
+  "jp": "わしもがんばってはみるが、\nあの人数が相手ではなかなか厳しいのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0128",
+  "offset": 56032,
+  "ptr": [
+   48884
+  ],
+  "jp": "いや、ヘイドレクさん、もう充分だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0129",
+  "offset": 56066,
+  "ptr": [
+   48888
+  ],
+  "jp": "あんたほどの人が\nこんな村と心中することはない！\n今のうちに逃げてくれ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0130",
+  "offset": 56136,
+  "ptr": [
+   48892
+  ],
+  "jp": "はっはっは！　気にせんでええよ。\nわしは勝手にやっとるんじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0131",
+  "offset": 56197,
+  "ptr": [
+   48896
+  ],
+  "jp": "いかにアイオニアじゃろうと、\n気に食わんことは見過ごせん。\nそういう性分なんじゃよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0132",
+  "offset": 56279,
+  "ptr": [
+   48900
+  ],
+  "jp": "ヘイドレクさん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0133",
+  "offset": 56299,
+  "ptr": [
+   48904
+  ],
+  "jp": "ぼくたち、ちょうどヒオニ村が\n滅ぼされる直前に来ちゃったのか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0134",
+  "offset": 56364,
+  "ptr": [
+   48908
+  ],
+  "jp": "・・・まさか・・・そんな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0135",
+  "offset": 56394,
+  "ptr": [
+   48912
+  ],
+  "jp": "リュセリ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0136",
+  "offset": 56404,
+  "ptr": [
+   48916
+  ],
+  "jp": "ヘイドレクって・・・\nわたし、知ってる・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0137",
+  "offset": 56447,
+  "ptr": [
+   48920
+  ],
+  "jp": "英雄トルワドと一緒に\n100年目の怪物と戦った勇士で・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0138",
+  "offset": 56501,
+  "ptr": [
+   48924
+  ],
+  "jp": "そのあと・・・ヒオニ村を守るために\nアイオニア軍と戦って・・・\nい、命を、落とした、って・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0139",
+  "offset": 56593,
+  "ptr": [
+   48928
+  ],
+  "jp": "なんだって!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0140",
+  "offset": 56605,
+  "ptr": [
+   48932
+  ],
+  "jp": "おや、見かけん顔だのう。\nおまえさんらは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0141",
+  "offset": 56650,
+  "ptr": [
+   48936
+  ],
+  "jp": "おお、そうか！\nバダムハタンが言うておった若者らじゃな!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0142",
+  "offset": 56705,
+  "ptr": [
+   48940
+  ],
+  "jp": "苗木を渡された時は半信半疑じゃったが\n本当じゃったんじゃなあ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0143",
+  "offset": 56766,
+  "ptr": [
+   48944
+  ],
+  "jp": "は、はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0144",
+  "offset": 56776,
+  "ptr": [
+   48948
+  ],
+  "jp": "うむうむ、よう来た！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0145",
+  "offset": 56796,
+  "ptr": [
+   48952
+  ],
+  "jp": "・・・と言いたいところじゃが、\nちと時期が悪かったのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0146",
+  "offset": 56851,
+  "ptr": [
+   48956
+  ],
+  "jp": "もう知っとるかもしれんが、\nこの村にはじきにアイオニア軍がやって来る。\n穏やかでない用件でな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0147",
+  "offset": 56943,
+  "ptr": [
+   48960
+  ],
+  "jp": "巻き込まれんうちに帰った方がええ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0148",
+  "offset": 56977,
+  "ptr": [
+   48964
+  ],
+  "jp": "いやよ！\nわたしも戦う！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0149",
+  "offset": 57000,
+  "ptr": [
+   48968
+  ],
+  "jp": "なんと!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0150",
+  "offset": 57008,
+  "ptr": [
+   48972
+  ],
+  "jp": "リュセリ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0151",
+  "offset": 57018,
+  "ptr": [
+   48976
+  ],
+  "jp": "@PLYER@PLYER、\n連れて来てくれてありがとう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0152",
+  "offset": 57061,
+  "ptr": [
+   48980
+  ],
+  "jp": "ここが100年前の、ホンモノのヒオニ村だって\nわたし、信じる。\nだから、ここで戦う！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0153",
+  "offset": 57140,
+  "ptr": [
+   48984
+  ],
+  "jp": "あなたたちは帰って。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0154",
+  "offset": 57160,
+  "ptr": [
+   48988
+  ],
+  "jp": "帰って、って・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0155",
+  "offset": 57178,
+  "ptr": [
+   48992
+  ],
+  "jp": "勝手なこと言わないでほしいな。\n帰れるわけないじゃないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0156",
+  "offset": 57235,
+  "ptr": [
+   48996
+  ],
+  "jp": "え？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0157",
+  "offset": 57239,
+  "ptr": [
+   49000
+  ],
+  "jp": "ヘイドレクさん。\nぼくたちにもお手伝いさせて下さい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0158",
+  "offset": 57290,
+  "ptr": [
+   49004
+  ],
+  "jp": "お、おまえさんらもか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0159",
+  "offset": 57312,
+  "ptr": [
+   49008
+  ],
+  "jp": "むう・・・\nバダムハタンから、おまえさんらは\nなかなかの戦士じゃと聞いとるしな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0160",
+  "offset": 57390,
+  "ptr": [
+   49012
+  ],
+  "jp": "助太刀してもらえるなら\n涙が出るほどありがたいんじゃが・・・\n本当にええんかの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0161",
+  "offset": 57468,
+  "ptr": [
+   49016
+  ],
+  "jp": "◆でも少し待って下さい。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0162",
+  "offset": 57492,
+  "ptr": [
+   49020
+  ],
+  "jp": "◆はい、今すぐにでも！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0163",
+  "offset": 57514,
+  "ptr": [
+   49024
+  ],
+  "jp": "なに？\nやっぱり帰るの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0164",
+  "offset": 57537,
+  "ptr": [
+   49028
+  ],
+  "jp": "違うよ。\n少し準備したいんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0165",
+  "offset": 57566,
+  "ptr": [
+   49032
+  ],
+  "jp": "連中が動き出すまで、もういくらもなかろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0166",
+  "offset": 57608,
+  "ptr": [
+   49036
+  ],
+  "jp": "いくさの支度にせよ、帰るにせよ、\n急いだ方がええじゃろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0167",
+  "offset": 57665,
+  "ptr": [
+   49040
+  ],
+  "jp": "そうか！\nでは、始めるとするかの！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0168",
+  "offset": 57698,
+  "ptr": [
+   49044
+  ],
+  "jp": "おいおい。俺が過去のヒオニ山に\n行ったらまずいんじゃないのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0169",
+  "offset": 57759,
+  "ptr": [
+   49048
+  ],
+  "jp": "どうじゃ？\nそろそろ支度はすんだかの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0170",
+  "offset": 57796,
+  "ptr": [
+   49052
+  ],
+  "jp": "◆もう少し待って下さい。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0171",
+  "offset": 57820,
+  "ptr": [
+   49056
+  ],
+  "jp": "◆はい、行きましょう！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0172",
+  "offset": 57842,
+  "ptr": [
+   49060
+  ],
+  "jp": "ううむ・・・ちと急いでくれんかのう。\n連中もそう長くは待ってくれんじゃろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0173",
+  "offset": 57917,
+  "ptr": [
+   49064
+  ],
+  "jp": "良いかの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0174",
+  "offset": 57927,
+  "ptr": [
+   49068
+  ],
+  "jp": "村の守りは村の者に任せるが、\nこれはあくまで念のため。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0175",
+  "offset": 57980,
+  "ptr": [
+   49072
+  ],
+  "jp": "わしらは山を降りながら\n登って来るアイオニアの兵隊を\n片っ端から蹴散らすんじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0176",
+  "offset": 58058,
+  "ptr": [
+   49076
+  ],
+  "jp": "そして、大将をブチのめす！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0177",
+  "offset": 58084,
+  "ptr": [
+   49080
+  ],
+  "jp": "わかってる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0178",
+  "offset": 58096,
+  "ptr": [
+   49084
+  ],
+  "jp": "村までひとりも登らせなければ\nいいんですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0179",
+  "offset": 58139,
+  "ptr": [
+   49088
+  ],
+  "jp": "うむ。\n向こうが動いたらこっちも行動開始じゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0180",
+  "offset": 58184,
+  "ptr": [
+   49092
+  ],
+  "jp": "そう言えば、ヘイドレクさん。\nご禁制の書物って何なんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0181",
+  "offset": 58243,
+  "ptr": [
+   49096
+  ],
+  "jp": "うむ、それなんじゃが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0182",
+  "offset": 58269,
+  "ptr": [
+   49100
+  ],
+  "jp": "どうも、古い書物なら何でもかんでも\nご禁制らしいんじゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0183",
+  "offset": 58324,
+  "ptr": [
+   49104
+  ],
+  "jp": "どういうこと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0184",
+  "offset": 58338,
+  "ptr": [
+   49108
+  ],
+  "jp": "理由はようわからんのじゃが、アイオニアは昔から\n古い書物を見境なくかき集めておってな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0185",
+  "offset": 58423,
+  "ptr": [
+   49112
+  ],
+  "jp": "そういう本があるとわかれば\nアイオニアの中じゃろうと外じゃろうと\n兵隊が押しかけて行って、力ずくでも奪い取る。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0186",
+  "offset": 58531,
+  "ptr": [
+   49116
+  ],
+  "jp": "そう言えば・・・里にあった中で一番古いのは\nトルワドさんたちのことを書いた本だったな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0187",
+  "offset": 58616,
+  "ptr": [
+   49120
+  ],
+  "jp": "わたしが知ってる本も、そのくらい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0188",
+  "offset": 58650,
+  "ptr": [
+   49124
+  ],
+  "jp": "今までぜんぜん気にもしなかったけど\nそれより古い本がないのは\n全部アイオニアが持って行ったからだったのね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0189",
+  "offset": 58754,
+  "ptr": [
+   49128
+  ],
+  "jp": "アイオニアは・・・どうしてそんなことを？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0190",
+  "offset": 58794,
+  "ptr": [
+   49132
+  ],
+  "jp": "さてのう・・・わしにもわからん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0191",
+  "offset": 58826,
+  "ptr": [
+   49136
+  ],
+  "jp": "そうまでして独占したいんか、\nそれともアイオニアに不都合なことでも\n書いてあるんか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0192",
+  "offset": 58912,
+  "ptr": [
+   49140
+  ],
+  "jp": "そのご禁制の書物が\nヒオニ村にあるんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0193",
+  "offset": 58955,
+  "ptr": [
+   49144
+  ],
+  "jp": "アイオニア軍はそう思い込んどるようじゃな。\nそんなもん、ありゃせんのじゃが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0194",
+  "offset": 59034,
+  "ptr": [
+   49148
+  ],
+  "jp": "たかが本のために・・・それも、誤解なのに・・・\nヒオニ村はつぶされるって言うの!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0195",
+  "offset": 59113,
+  "ptr": [
+   49152
+  ],
+  "jp": "冗談じゃない!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0196",
+  "offset": 59127,
+  "ptr": [
+   49156
+  ],
+  "jp": "まったくじゃなあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0197",
+  "offset": 59149,
+  "ptr": [
+   49160
+  ],
+  "jp": "むっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0198",
+  "offset": 59155,
+  "ptr": [
+   49164
+  ],
+  "jp": "ヘイドレクさん！\nアイオニアの兵隊ども、動き出した！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0199",
+  "offset": 59206,
+  "ptr": [
+   49168
+  ],
+  "jp": "もうじきここまで登って来る！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0200",
+  "offset": 59234,
+  "ptr": [
+   49172
+  ],
+  "jp": "うむ、ご苦労！\nおまえさんは村に戻るんじゃ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0201",
+  "offset": 59277,
+  "ptr": [
+   49176
+  ],
+  "jp": "わかった！\nこっちは頼む！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0202",
+  "offset": 59302,
+  "ptr": [
+   49180
+  ],
+  "jp": "では行くとするか、お若いの！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0203",
+  "offset": 59330,
+  "ptr": [
+   49184
+  ],
+  "jp": "はい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0204",
+  "offset": 59336,
+  "ptr": [
+   49188
+  ],
+  "jp": "この先へはひとりも行かせない!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0205",
+  "offset": 59366,
+  "ptr": [
+   49192
+  ],
+  "jp": "『リュセリ』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0206",
+  "offset": 59394,
+  "ptr": [
+   49196
+  ],
+  "jp": "アイオニア軍はそっちじゃない！\nまさか逃げる気!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0207",
+  "offset": 59441,
+  "ptr": [
+   49200
+  ],
+  "jp": "むっ!?　貴様らヒオニ村の者か!?\n抵抗するなら容赦はせんっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0208",
+  "offset": 59498,
+  "ptr": [
+   49204
+  ],
+  "jp": "待って下さい！\n村にはご禁制の書物なんか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0209",
+  "offset": 59543,
+  "ptr": [
+   49208
+  ],
+  "jp": "ええい、うるさい！\nかかれっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0210",
+  "offset": 59572,
+  "ptr": [
+   49212
+  ],
+  "jp": "このっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0211",
+  "offset": 59580,
+  "ptr": [
+   49216
+  ],
+  "jp": "ほほう！\nおまえさんら、思うた以上にやるのう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0212",
+  "offset": 59625,
+  "ptr": [
+   49220
+  ],
+  "jp": "いえ、まだまだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0213",
+  "offset": 59641,
+  "ptr": [
+   49224
+  ],
+  "jp": "敵もまだまだいる！\nこれからよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0214",
+  "offset": 59672,
+  "ptr": [
+   49228
+  ],
+  "jp": "そうじゃな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0215",
+  "offset": 59684,
+  "ptr": [
+   49232
+  ],
+  "jp": "あれが敵の親玉!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0216",
+  "offset": 59700,
+  "ptr": [
+   49236
+  ],
+  "jp": "みたいだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0217",
+  "offset": 59712,
+  "ptr": [
+   49240
+  ],
+  "jp": "貴様ら！\nずいぶん好き放題やってくれたようだが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0218",
+  "offset": 59759,
+  "ptr": [
+   49244
+  ],
+  "jp": "アイオニア軍にこのような無法をはたらいて\nタダですむと思っているのかっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0219",
+  "offset": 59830,
+  "ptr": [
+   49248
+  ],
+  "jp": "こっちは話を聞いてもらいたかっただけじゃ。\nそっちが突っかかって来たんじゃろうが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0220",
+  "offset": 59911,
+  "ptr": [
+   49252
+  ],
+  "jp": "何をカン違いしとるのか知らんが\nヒオニ村にはご禁制の書物なんぞありゃせん。\nとっとと帰るんじゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0221",
+  "offset": 60007,
+  "ptr": [
+   49256
+  ],
+  "jp": "ふっ、何を言うかと思えば！\nトボけてもムダだぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0222",
+  "offset": 60054,
+  "ptr": [
+   49260
+  ],
+  "jp": "１ヶ月前、テラスファルマ討伐のため\nヒオニ村に駐留した我が軍の兵が\n村の者から禁書のウワサを聞いているのだっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0223",
+  "offset": 60162,
+  "ptr": [
+   49264
+  ],
+  "jp": "ウワサ!?\nウワサで村ひとつつぶすって言うの!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0224",
+  "offset": 60205,
+  "ptr": [
+   49268
+  ],
+  "jp": "それが我が隊の任務だ！\n妨害するならば全力で排除するまで！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0225",
+  "offset": 60262,
+  "ptr": [
+   49272
+  ],
+  "jp": "じゃあこっちも止めるだけだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0226",
+  "offset": 60290,
+  "ptr": [
+   49276
+  ],
+  "jp": "ぐぬうっ・・・こ、こんなバカな・・・\nわ、我等、栄えある鋼の枝が、敗れるなど・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0227",
+  "offset": 60373,
+  "ptr": [
+   49280
+  ],
+  "jp": "命までは取らないでおいてあげる。\n部下を連れて引きあげなさい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0228",
+  "offset": 60434,
+  "ptr": [
+   49284
+  ],
+  "jp": "ダメだよ、リュセリ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0229",
+  "offset": 60454,
+  "ptr": [
+   49288
+  ],
+  "jp": "このまま帰したら、また来るに決まってる。\nもっとたくさんの兵隊を連れてね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0230",
+  "offset": 60527,
+  "ptr": [
+   49292
+  ],
+  "jp": "まあ、そうじゃろうなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0231",
+  "offset": 60551,
+  "ptr": [
+   49296
+  ],
+  "jp": "二度と来ないようにしなくちゃ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0232",
+  "offset": 60581,
+  "ptr": [
+   49300
+  ],
+  "jp": "ま、待て、貴様・・・！\nどうするつもりだ・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0233",
+  "offset": 60628,
+  "ptr": [
+   49304
+  ],
+  "jp": "ま、まさか・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0234",
+  "offset": 60646,
+  "ptr": [
+   49308
+  ],
+  "jp": "調べ終わったようじゃな。\nどうじゃった？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0235",
+  "offset": 60685,
+  "ptr": [
+   49312
+  ],
+  "jp": "うむ・・・\n禁書らしき書物は確かに見当たらん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0236",
+  "offset": 60730,
+  "ptr": [
+   49316
+  ],
+  "jp": "隊長殿！\nこちらの家にもありませんでした！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0237",
+  "offset": 60771,
+  "ptr": [
+   49320
+  ],
+  "jp": "そうか！　ご苦労！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0238",
+  "offset": 60789,
+  "ptr": [
+   49324
+  ],
+  "jp": "どうやら・・・\n我々の情報が間違っていたようだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0239",
+  "offset": 60838,
+  "ptr": [
+   49328
+  ],
+  "jp": "最初からそう言ってたのに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0240",
+  "offset": 60864,
+  "ptr": [
+   49332
+  ],
+  "jp": "それで、どうします？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0241",
+  "offset": 60884,
+  "ptr": [
+   49336
+  ],
+  "jp": "どうするも何もない。\n戻って捜索結果を第３枝団本営に報告する。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0242",
+  "offset": 60945,
+  "ptr": [
+   49340
+  ],
+  "jp": "ヒオニ村に禁書は存在せずということで\n決着がつくだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0243",
+  "offset": 61000,
+  "ptr": [
+   49344
+  ],
+  "jp": "それは良かった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0244",
+  "offset": 61016,
+  "ptr": [
+   49348
+  ],
+  "jp": "ふん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0245",
+  "offset": 61026,
+  "ptr": [
+   49352
+  ],
+  "jp": "撤収するぞ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0246",
+  "offset": 61038,
+  "ptr": [
+   49356
+  ],
+  "jp": "はっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0247",
+  "offset": 61044,
+  "ptr": [
+   49360
+  ],
+  "jp": "た、助かった！\n助かったんだ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0248",
+  "offset": 61073,
+  "ptr": [
+   49364
+  ],
+  "jp": "あんたがたのおかげじゃ！\nありがたやありがたや！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0249",
+  "offset": 61120,
+  "ptr": [
+   49368
+  ],
+  "jp": "いやいや、わしひとりでは\nどうにもならんかったじゃろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0250",
+  "offset": 61175,
+  "ptr": [
+   49372
+  ],
+  "jp": "礼ならこの若者らに言うてくれ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0251",
+  "offset": 61205,
+  "ptr": [
+   49376
+  ],
+  "jp": "いえ、そんな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0252",
+  "offset": 61223,
+  "ptr": [
+   49380
+  ],
+  "jp": "@PLYER@PLYER、わたしからも言わせて。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0253",
+  "offset": 61259,
+  "ptr": [
+   49384
+  ],
+  "jp": "ここに連れて来てくれて・・・\n一緒に戦ってくれて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0254",
+  "offset": 61312,
+  "ptr": [
+   49388
+  ],
+  "jp": "ありがとう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0255",
+  "offset": 61324,
+  "ptr": [
+   49392
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0256",
+  "offset": 61342,
+  "ptr": [
+   49396
+  ],
+  "jp": "そんな顔もするんだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0257",
+  "offset": 61364,
+  "ptr": [
+   49400
+  ],
+  "jp": "えっ？\nわたし変な顔してた・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0258",
+  "offset": 61397,
+  "ptr": [
+   49404
+  ],
+  "jp": "ううん、そんなことないよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0259",
+  "offset": 61423,
+  "ptr": [
+   49408
+  ],
+  "jp": "・・・そ、そんな嬉しそうに見ないで・・・\n恥ずかしい・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0260",
+  "offset": 61480,
+  "ptr": [
+   49412
+  ],
+  "jp": "こ、これで村も守れたし、\nもう帰ろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0261",
+  "offset": 61517,
+  "ptr": [
+   49416
+  ],
+  "jp": "うん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0262",
+  "offset": 61523,
+  "ptr": [
+   49420
+  ],
+  "jp": "それじゃヘイドレクさん、\nぼくたちはこれで。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0263",
+  "offset": 61566,
+  "ptr": [
+   49424
+  ],
+  "jp": "いやいや、世話になったのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0264",
+  "offset": 61594,
+  "ptr": [
+   49428
+  ],
+  "jp": "こちらこそ。\nおかげでわたしは先祖の村を守れた。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0265",
+  "offset": 61641,
+  "ptr": [
+   49432
+  ],
+  "jp": "ふむ・・・やはりか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0266",
+  "offset": 61661,
+  "ptr": [
+   49436
+  ],
+  "jp": "今まであえて聞かなんだが・・・\nおまえさんらがおった未来では、この村は\nアイオニアに滅ぼされたことになっとるんじゃろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0267",
+  "offset": 61777,
+  "ptr": [
+   49440
+  ],
+  "jp": "わしも、村を守りきれずに死んだ。\nそうじゃな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0268",
+  "offset": 61822,
+  "ptr": [
+   49444
+  ],
+  "jp": "・・・はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0269",
+  "offset": 61834,
+  "ptr": [
+   49448
+  ],
+  "jp": "むう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0270",
+  "offset": 61844,
+  "ptr": [
+   49452
+  ],
+  "jp": "助けてもろうたのはありがたいが・・・\nそれではおまえさんらは\n歴史を変えてしもうたことにならんかの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0271",
+  "offset": 61942,
+  "ptr": [
+   49456
+  ],
+  "jp": "◆…そうかもしれません。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0272",
+  "offset": 61966,
+  "ptr": [
+   49460
+  ],
+  "jp": "◆いえ、いいんです。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0273",
+  "offset": 61986,
+  "ptr": [
+   49464
+  ],
+  "jp": "でも、これから何が起きるか知ってるのに\n放っておくことはできませんでした。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0274",
+  "offset": 62059,
+  "ptr": [
+   49468
+  ],
+  "jp": "うむ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0275",
+  "offset": 62069,
+  "ptr": [
+   49472
+  ],
+  "jp": "ある人が言ってました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0276",
+  "offset": 62091,
+  "ptr": [
+   49476
+  ],
+  "jp": "過去を変えても、歴史の新しい流れを作るだけで\n変える前の歴史も別に残るんだって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0277",
+  "offset": 62170,
+  "ptr": [
+   49480
+  ],
+  "jp": "そう考えないと\n原因と結果の関係がおかしなことになる、って。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0278",
+  "offset": 62229,
+  "ptr": [
+   49484
+  ],
+  "jp": "・・・100年後もヒオニ村が無事なら、\nわたしたちはここに来ない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0279",
+  "offset": 62291,
+  "ptr": [
+   49488
+  ],
+  "jp": "でも、来ないと村はアイオニアにつぶされる・・・\nそういうこと？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0280",
+  "offset": 62352,
+  "ptr": [
+   49492
+  ],
+  "jp": "ううむ・・・ようわからんのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0281",
+  "offset": 62382,
+  "ptr": [
+   49496
+  ],
+  "jp": "しかしまあ、ここで考えておっても\nどうにもならん、か。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0282",
+  "offset": 62435,
+  "ptr": [
+   49500
+  ],
+  "jp": "100年後に戻って、\nなんぞ困ったことがあればまた来るがええ。\nわしにできる限り力を貸そう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0283",
+  "offset": 62522,
+  "ptr": [
+   49504
+  ],
+  "jp": "ありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0284",
+  "offset": 62544,
+  "ptr": [
+   49508
+  ],
+  "jp": "では、達者でな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0285",
+  "offset": 62560,
+  "ptr": [
+   49512
+  ],
+  "jp": "辺りの様子が一変してる・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0286",
+  "offset": 62590,
+  "ptr": [
+   49516
+  ],
+  "jp": "でも・・・なんだか様子がおかしい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0287",
+  "offset": 62624,
+  "ptr": [
+   49520
+  ],
+  "jp": "えっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0288",
+  "offset": 62630,
+  "ptr": [
+   49524
+  ],
+  "jp": "行ってみよう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0289",
+  "offset": 62644,
+  "ptr": [
+   49528
+  ],
+  "jp": "くそっ！　まだズキズキする！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0290",
+  "offset": 62672,
+  "ptr": [
+   49532
+  ],
+  "jp": "大丈夫かい？\nまったく、ひどいことするねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0291",
+  "offset": 62719,
+  "ptr": [
+   49536
+  ],
+  "jp": "俺なんかまだマシな方だよ。\nトリグのヤツは腕を折られたんだぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0292",
+  "offset": 62780,
+  "ptr": [
+   49540
+  ],
+  "jp": "村の蓄えも奪われて・・・\nこれからどうしたものやら・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0293",
+  "offset": 62835,
+  "ptr": [
+   49544
+  ],
+  "jp": "どうかしたんですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0294",
+  "offset": 62855,
+  "ptr": [
+   49548
+  ],
+  "jp": "あんたがたは・・・違うようじゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0295",
+  "offset": 62889,
+  "ptr": [
+   49552
+  ],
+  "jp": "・・・違う？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0296",
+  "offset": 62901,
+  "ptr": [
+   49556
+  ],
+  "jp": "昨日、妙な連中がいきなり押しかけて来てね。\n村の食料やら何やら、根こそぎ持って行っちまった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0297",
+  "offset": 62992,
+  "ptr": [
+   49560
+  ],
+  "jp": "俺たち、やめさせようとしたんだけどよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0298",
+  "offset": 63034,
+  "ptr": [
+   49564
+  ],
+  "jp": "奴等、人数も多いしケンカ慣れしてやがって\nボコボコにされちまったよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0299",
+  "offset": 63101,
+  "ptr": [
+   49568
+  ],
+  "jp": "それでも、化け物を持ち出されんかっただけ\n良かったと思わにゃならんのかもしれんが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0300",
+  "offset": 63182,
+  "ptr": [
+   49572
+  ],
+  "jp": "化け物!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0301",
+  "offset": 63190,
+  "ptr": [
+   49576
+  ],
+  "jp": "まさか・・・襲って来たのは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0302",
+  "offset": 63222,
+  "ptr": [
+   49580
+  ],
+  "jp": "うむ、あれじゃ。\n今ウワサになっとる・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0303",
+  "offset": 63263,
+  "ptr": [
+   49584
+  ],
+  "jp": "朱キ斧、とか言うたか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0304",
+  "offset": 63285,
+  "ptr": [
+   49588
+  ],
+  "jp": "やっぱり・・・\nそれで、奴等はどこへ行きました？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0305",
+  "offset": 63332,
+  "ptr": [
+   49592
+  ],
+  "jp": "山を登って行ったけど・・・その先はわからないよ。\n追って来たら殺すって脅されてねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0306",
+  "offset": 63419,
+  "ptr": [
+   49596
+  ],
+  "jp": "くそっ！\n朱キ斧の奴等！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0307",
+  "offset": 63442,
+  "ptr": [
+   49600
+  ],
+  "jp": "アイオニアを倒すとか大きなこと言ってるクセに\nやってることは山賊と一緒じゃないか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0308",
+  "offset": 63523,
+  "ptr": [
+   49604
+  ],
+  "jp": "くそっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0309",
+  "offset": 63531,
+  "ptr": [
+   49608
+  ],
+  "jp": "この村を襲ったのはアイオニア軍をおびき出して\n罠にハメるためだったって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0310",
+  "offset": 63602,
+  "ptr": [
+   49612
+  ],
+  "jp": "くそっ！　ふざけやがって!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0311",
+  "offset": 63628,
+  "ptr": [
+   49616
+  ],
+  "jp": "朱キ斧もアイオニアもこんな小さな村なんか\nどうでもいいと思ってやがるんだな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0312",
+  "offset": 63707,
+  "ptr": [
+   49620
+  ],
+  "jp": "朱キ斧とアイオニア軍が共倒れになればいいんだ！\nあんたらもそう思わないか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0313",
+  "offset": 63780,
+  "ptr": [
+   49624
+  ],
+  "jp": "村が襲われたことはアイオニア軍も\n知ってるはずなんだけどねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0314",
+  "offset": 63845,
+  "ptr": [
+   49628
+  ],
+  "jp": "どうして助けに来てくれないのかねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0315",
+  "offset": 63885,
+  "ptr": [
+   49632
+  ],
+  "jp": "山から朱キ斧を追い払ってくれたんだね？\nありがとう！　ありがとうよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0316",
+  "offset": 63952,
+  "ptr": [
+   49636
+  ],
+  "jp": "こんな村のことを気にかけてくれるのは\nあんたたちだけだよ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0317",
+  "offset": 64013,
+  "ptr": [
+   49640
+  ],
+  "jp": "あたしらはあんたたちを応援するよ！\nがんばっておくれ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0318",
+  "offset": 64066,
+  "ptr": [
+   49644
+  ],
+  "jp": "100年前はアイオニア軍に襲われ、\n今度は朱キ斧・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0319",
+  "offset": 64116,
+  "ptr": [
+   49648
+  ],
+  "jp": "この村は何かに呪われとるんじゃろうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0320",
+  "offset": 64158,
+  "ptr": [
+   49652
+  ],
+  "jp": "朱キ斧の連中、山奥の洞窟に\n100年目の怪物を隠しておったと!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0321",
+  "offset": 64216,
+  "ptr": [
+   49656
+  ],
+  "jp": "なんということじゃ・・・\n恐ろしや、恐ろしや・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0322",
+  "offset": 64265,
+  "ptr": [
+   49660
+  ],
+  "jp": "100年目の怪物が暴れておったら\nこの村もおしまいじゃったろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0323",
+  "offset": 64325,
+  "ptr": [
+   49664
+  ],
+  "jp": "あんたがたは村の恩人じゃよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0324",
+  "offset": 64353,
+  "ptr": [
+   49668
+  ],
+  "jp": "おや、あんたがた。\n今日はどうなさったかね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0325",
+  "offset": 64396,
+  "ptr": [
+   49672
+  ],
+  "jp": "考えが足りなかったな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0326",
+  "offset": 64422,
+  "ptr": [
+   49676
+  ],
+  "jp": "朱キ斧がこの山に入ったのは知ってたんだから、\nヒオニ村が襲われることになるかもしれないって\n予想はついたはずなのに・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0327",
+  "offset": 64540,
+  "ptr": [
+   49680
+  ],
+  "jp": "まさか、100年前のヒオニ村を助けたから\nこうなったって後悔してるんじゃないよね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0328",
+  "offset": 64618,
+  "ptr": [
+   49684
+  ],
+  "jp": "こんなの、村がなくなってるのに比べたら\nぜんぜんマシよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0329",
+  "offset": 64673,
+  "ptr": [
+   49688
+  ],
+  "jp": "リュセリ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0330",
+  "offset": 64687,
+  "ptr": [
+   49692
+  ],
+  "jp": "それより、わたし、やっとわかった。\nあなたたちが朱キ斧を止めようとする理由。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0331",
+  "offset": 64762,
+  "ptr": [
+   49696
+  ],
+  "jp": "100年目の怪物を使うような連中でも、\nアイオニアを倒してくれるならいいかも、って\nちょっと思ってた。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0332",
+  "offset": 64859,
+  "ptr": [
+   49700
+  ],
+  "jp": "でも、こんな小さな村を平気で踏みつぶすなら\n朱キ斧もアイオニアと何も違わない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0333",
+  "offset": 64936,
+  "ptr": [
+   49704
+  ],
+  "jp": "@PLYER@PLYER、一緒に来て。\n朱キ斧がどこに隠れたか、教えてあげる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0334",
+  "offset": 65001,
+  "ptr": [
+   49708
+  ],
+  "jp": "！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0335",
+  "offset": 65003,
+  "ptr": [
+   49712
+  ],
+  "jp": "最初からそういう約束だったけど、\nもう約束なんか関係ない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0336",
+  "offset": 65060,
+  "ptr": [
+   49716
+  ],
+  "jp": "わたしがそうしたいの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0337",
+  "offset": 65082,
+  "ptr": [
+   49720
+  ],
+  "jp": "わかった。\n頼むよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0338",
+  "offset": 65101,
+  "ptr": [
+   49724
+  ],
+  "jp": "うん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0339",
+  "offset": 65107,
+  "ptr": [
+   49728
+  ],
+  "jp": "まずは、ずっと北へ向かって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0340",
+  "offset": 65135,
+  "ptr": [
+   49732
+  ],
+  "jp": "ここよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0341",
+  "offset": 65143,
+  "ptr": [
+   49736
+  ],
+  "jp": "ここって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0342",
+  "offset": 65153,
+  "ptr": [
+   49740
+  ],
+  "jp": "行き止まりだよー？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0343",
+  "offset": 65171,
+  "ptr": [
+   49744
+  ],
+  "jp": "この先に洞窟があるの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0344",
+  "offset": 65193,
+  "ptr": [
+   49748
+  ],
+  "jp": "奴等、ここを通った後、\n魔術で氷の壁を作って道をふさいで行った。\nわたしが見てたのも知らないで。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0345",
+  "offset": 65287,
+  "ptr": [
+   49752
+  ],
+  "jp": "そうだったのか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0346",
+  "offset": 65307,
+  "ptr": [
+   49756
+  ],
+  "jp": "ならば私の出番だなっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0347",
+  "offset": 65329,
+  "ptr": [
+   49760
+  ],
+  "jp": "・・・どうするつもり？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0348",
+  "offset": 65351,
+  "ptr": [
+   49764
+  ],
+  "jp": "ふっ、この程度の氷などっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0349",
+  "offset": 65377,
+  "ptr": [
+   49768
+  ],
+  "jp": "ほおおおおおおおっっ!!!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0350",
+  "offset": 65401,
+  "ptr": [
+   49772
+  ],
+  "jp": "おお、本当だ！\n道があるぞっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0351",
+  "offset": 65430,
+  "ptr": [
+   49776
+  ],
+  "jp": "すごいすごいー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0352",
+  "offset": 65446,
+  "ptr": [
+   49780
+  ],
+  "jp": "・・・あ、うん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0353",
+  "offset": 65462,
+  "ptr": [
+   49784
+  ],
+  "jp": "じゃあ、ついて来て。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0354",
+  "offset": 65482,
+  "ptr": [
+   49788
+  ],
+  "jp": "◆いや、ここまででいい。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0355",
+  "offset": 65506,
+  "ptr": [
+   49792
+  ],
+  "jp": "◆よしわかった。行こう。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0356",
+  "offset": 65530,
+  "ptr": [
+   49796
+  ],
+  "jp": "約束は\n朱キ斧の行き先を教えてくれることまでだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0357",
+  "offset": 65577,
+  "ptr": [
+   49800
+  ],
+  "jp": "リュセリがこれ以上の危険に\nつき合うことはないよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0358",
+  "offset": 65626,
+  "ptr": [
+   49804
+  ],
+  "jp": "もう約束なんか関係ないって言ったはずよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0359",
+  "offset": 65666,
+  "ptr": [
+   49808
+  ],
+  "jp": "あなたが帰れって言うなら、\nわたしは勝手に朱キ斧を追う。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0360",
+  "offset": 65721,
+  "ptr": [
+   49812
+  ],
+  "jp": "君はそう言うと思ったんだけどね。\n約束は約束だから、一応タテマエを言ってみたんだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0361",
+  "offset": 65802,
+  "ptr": [
+   49816
+  ],
+  "jp": "本当は、一緒に来てくれて嬉しい。\nこれからもよろしく、リュセリ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0362",
+  "offset": 65865,
+  "ptr": [
+   49820
+  ],
+  "jp": "あらためてよろしく、リュセリ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0363",
+  "offset": 65895,
+  "ptr": [
+   49824
+  ],
+  "jp": "おお、おまえさんらか。\n今日はどうしたんじゃ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0364",
+  "offset": 65940,
+  "ptr": [
+   49828
+  ],
+  "jp": "あ、すみません・・・\n時代樹の苗木を持ってまた来ます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0365",
+  "offset": 65993,
+  "ptr": [
+   49832
+  ],
+  "jp": "はい、それが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0366",
+  "offset": 66011,
+  "ptr": [
+   49836
+  ],
+  "jp": "なんと・・・ホドス村がのう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0367",
+  "offset": 66043,
+  "ptr": [
+   49840
+  ],
+  "jp": "うむ、わかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0368",
+  "offset": 66059,
+  "ptr": [
+   49844
+  ],
+  "jp": "あそこには知り合いもおるでな、\nわしも何とかしてやりたい。\nあの村に時代樹の苗木を植えればええんじゃろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0369",
+  "offset": 66163,
+  "ptr": [
+   49848
+  ],
+  "jp": "すみません。\nよろしくお願いします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0370",
+  "offset": 66198,
+  "ptr": [
+   49852
+  ],
+  "jp": "時代樹の苗木を渡した！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0371",
+  "offset": 66220,
+  "ptr": [
+   49856
+  ],
+  "jp": "『ヘイドレク』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0372",
+  "offset": 66250,
+  "ptr": [
+   49860
+  ],
+  "jp": "おおおっ!!\n力が、みなぎるっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0373",
+  "offset": 66279,
+  "ptr": [
+   49864
+  ],
+  "jp": "ほほお・・・！\nこれでわしの技が受け継がれたわけかの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0374",
+  "offset": 66332,
+  "ptr": [
+   49868
+  ],
+  "jp": "不思議なこともあるもんじゃのう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0375",
+  "offset": 66368,
+  "ptr": [
+   49872
+  ],
+  "jp": "おや、拳法家を連れておるな。\nわしの技を教えてやろうかの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0376",
+  "offset": 66425,
+  "ptr": [
+   49876
+  ],
+  "jp": "◆はい、ぜひ！",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0377",
+  "offset": 66439,
+  "ptr": [
+   49880
+  ],
+  "jp": "◆今は遠慮しておきます。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0378",
+  "offset": 66463,
+  "ptr": [
+   49884
+  ],
+  "jp": "おお、そうかそうか！\nでは少々、手本を見せてやるとするかの！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0379",
+  "offset": 66522,
+  "ptr": [
+   49888
+  ],
+  "jp": "ご老人、よろしくお願いするっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0380",
+  "offset": 66552,
+  "ptr": [
+   49892
+  ],
+  "jp": "なんじゃ、欲がないのう。\n仲間の拳法家を鍛えたいならいつでも来るがええ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0381",
+  "offset": 66623,
+  "ptr": [
+   49896
+  ],
+  "jp": "ん？\nわしらと一緒に戦ったフェザートライブの狩人？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0382",
+  "offset": 66672,
+  "ptr": [
+   49900
+  ],
+  "jp": "ああ、@21ビーアーガ@20のことじゃろう。\n獲物の急所を狙い撃ちするのが得意でなあ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0383",
+  "offset": 66751,
+  "ptr": [
+   49904
+  ],
+  "jp": "その技で100年目の怪物を何匹倒してくれたことか！\nフェザートライブの英雄じゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0384",
+  "offset": 66829,
+  "ptr": [
+   49908
+  ],
+  "jp": "その人、今どこにいるか知りませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0385",
+  "offset": 66865,
+  "ptr": [
+   49912
+  ],
+  "jp": "このヒオニ山の西におるはずじゃ。\n戦いが終わってから引きこもってしもうてのう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0386",
+  "offset": 66942,
+  "ptr": [
+   49916
+  ],
+  "jp": "引きこもった？\nどうしてです？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0387",
+  "offset": 66971,
+  "ptr": [
+   49920
+  ],
+  "jp": "そいつは本人に聞くがええ。\n会いに行くつもりじゃったんじゃろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0388",
+  "offset": 67032,
+  "ptr": [
+   49924
+  ],
+  "jp": "時代樹の苗木があるなら植えて来てやるが\nどうする？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0389",
+  "offset": 67081,
+  "ptr": [
+   49928
+  ],
+  "jp": "◆お願いできますか？",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0390",
+  "offset": 67101,
+  "ptr": [
+   49932
+  ],
+  "jp": "◆ちょっと待って下さい。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0391",
+  "offset": 67125,
+  "ptr": [
+   49936
+  ],
+  "jp": "おお、来たか。\nビーアーガに会いに行くかの？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0392",
+  "offset": 67168,
+  "ptr": [
+   49940
+  ],
+  "jp": "◆いえ、今はちょっと。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0393",
+  "offset": 67190,
+  "ptr": [
+   49944
+  ],
+  "jp": "うむ、引き受けよう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0394",
+  "offset": 67210,
+  "ptr": [
+   49948
+  ],
+  "jp": "時代樹の苗木を渡した",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0395",
+  "offset": 67230,
+  "ptr": [
+   49952
+  ],
+  "jp": "では、山の西に行くとするかの。\nおまえさんらもすぐ来るんじゃぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0396",
+  "offset": 67293,
+  "ptr": [
+   49956
+  ],
+  "jp": "ええ、お願いします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0397",
+  "offset": 67313,
+  "ptr": [
+   49960
+  ],
+  "jp": "苗木がないぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0398",
+  "offset": 67327,
+  "ptr": [
+   49964
+  ],
+  "jp": "なんじゃ、まだ行かんのか。\n行く気になった時にまた来るがええ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0399",
+  "offset": 67388,
+  "ptr": [
+   49968
+  ],
+  "jp": "なんじゃ？　帰るんか？\n修行は途中じゃぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0400",
+  "offset": 67429,
+  "ptr": [
+   49972
+  ],
+  "jp": "◆いえ、違います。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0401",
+  "offset": 67447,
+  "ptr": [
+   49976
+  ],
+  "jp": "◆はい、すみません。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0402",
+  "offset": 67467,
+  "ptr": [
+   49980
+  ],
+  "jp": "ならええ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0403",
+  "offset": 67477,
+  "ptr": [
+   49984
+  ],
+  "jp": "まあ、おぬしらも忙しいじゃろうからやむを得んな。\n次は余裕のある時に来るがええ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0404",
+  "offset": 67556,
+  "ptr": [
+   49988
+  ],
+  "jp": "うん？　私に何か用かね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0405",
+  "offset": 67580,
+  "ptr": [
+   49992
+  ],
+  "jp": "はあ？　200年後から来た？\n何を言っとるのかね!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0406",
+  "offset": 67626,
+  "ptr": [
+   49996
+  ],
+  "jp": "バカバカしい！\nこのホルテンシウス、子供の空想につきあうほど\nヒマではないのだっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0407",
+  "offset": 67706,
+  "ptr": [
+   50000
+  ],
+  "jp": "とりつくしまも無いな・・・\nこうなったらウチの料理人から説得してもらうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0408",
+  "offset": 67779,
+  "ptr": [
+   50004
+  ],
+  "jp": "誰がいいかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0409",
+  "offset": 67793,
+  "ptr": [
+   50008
+  ],
+  "jp": "◆ビョルン",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0410",
+  "offset": 67803,
+  "ptr": [
+   50012
+  ],
+  "jp": "◆ヌミストロ",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0411",
+  "offset": 67815,
+  "ptr": [
+   50016
+  ],
+  "jp": "よっ！　こんちわ！\nあんた、肉料理の帝王って呼ばれてんだって？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0412",
+  "offset": 67876,
+  "ptr": [
+   50020
+  ],
+  "jp": "む？\n君も肉料理人かね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0413",
+  "offset": 67899,
+  "ptr": [
+   50024
+  ],
+  "jp": "まさか君も未来から来たなどと\n言い出すのではあるまいなっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0414",
+  "offset": 67956,
+  "ptr": [
+   50028
+  ],
+  "jp": "いや、まあそれは置いといて。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0415",
+  "offset": 67984,
+  "ptr": [
+   50032
+  ],
+  "jp": "せっかく大先輩に会えたんだ！\n何かひとつ、ご自慢の肉料理を\n披露してもらえねえかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0416",
+  "offset": 68066,
+  "ptr": [
+   50036
+  ],
+  "jp": "なっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0417",
+  "offset": 68072,
+  "ptr": [
+   50040
+  ],
+  "jp": "ななな、なぜ私が見ず知らずの君に\nそんなことをしなければならんのかねっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0418",
+  "offset": 68143,
+  "ptr": [
+   50044
+  ],
+  "jp": "別にいいじゃねえか。\n料理人は料理作って客に食わせるのが仕事だろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0419",
+  "offset": 68208,
+  "ptr": [
+   50048
+  ],
+  "jp": "客としてちゃんと金は払うからよ！\nあんたの肉料理、食わしてくれよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0420",
+  "offset": 68273,
+  "ptr": [
+   50052
+  ],
+  "jp": "あ、調理してるとこも見せてくれたら\nもっとありがたいな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0421",
+  "offset": 68328,
+  "ptr": [
+   50056
+  ],
+  "jp": "ちょ、調理・・・\n肉を・・・調理・・・っ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0422",
+  "offset": 68369,
+  "ptr": [
+   50060
+  ],
+  "jp": "あん？　どうかしたか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0423",
+  "offset": 68391,
+  "ptr": [
+   50064
+  ],
+  "jp": "な、な、なんでもな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0424",
+  "offset": 68415,
+  "ptr": [
+   50068
+  ],
+  "jp": "うおえーーーっぷ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0425",
+  "offset": 68433,
+  "ptr": [
+   50072
+  ],
+  "jp": "うわあっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0426",
+  "offset": 68443,
+  "ptr": [
+   50076
+  ],
+  "jp": "どうしたんだ!?\nあんた、具合でも悪いのか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0427",
+  "offset": 68484,
+  "ptr": [
+   50080
+  ],
+  "jp": "だから、な、何でもない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0428",
+  "offset": 68508,
+  "ptr": [
+   50084
+  ],
+  "jp": "こ、このホルテンシウスともあろう者が\n肉の調理を想像しただけで吐き気がするなど！\nそのようなことは決してありえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0429",
+  "offset": 68622,
+  "ptr": [
+   50088
+  ],
+  "jp": "うおおええーーーーーっっぷ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0430",
+  "offset": 68650,
+  "ptr": [
+   50092
+  ],
+  "jp": "うわあああっ!!　ま、また!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0431",
+  "offset": 68676,
+  "ptr": [
+   50096
+  ],
+  "jp": "なんだってんだよ、いったい。\nあんた、有名な肉料理人じゃなかったのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0432",
+  "offset": 68745,
+  "ptr": [
+   50100
+  ],
+  "jp": "う・・・うむ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0433",
+  "offset": 68763,
+  "ptr": [
+   50104
+  ],
+  "jp": "確かに私は・・・聖都では知らぬ者がないほど\n名の通った料理人であった・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0434",
+  "offset": 68836,
+  "ptr": [
+   50108
+  ],
+  "jp": "し、しかし・・・あの戦いの時・・・\n勇敢なる兵士たちに私の料理を振る舞おうと\n最前線の砦に出てな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0435",
+  "offset": 68936,
+  "ptr": [
+   50112
+  ],
+  "jp": "そこで・・・見てしまったのだ・・・\nあのおぞましきテラスファルマを・・・\nブヨブヨと蠢く奇怪な肉のカタマリを！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0436",
+  "offset": 69044,
+  "ptr": [
+   50116
+  ],
+  "jp": "あれが暴虐の限りを尽くして暴れ回った後、\n鋼の枝の兵士たちに倒されるさまは\n正視に耐えぬほど無惨で醜悪極まりなく・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0437",
+  "offset": 69160,
+  "ptr": [
+   50120
+  ],
+  "jp": "こうして思い出すだけでも・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0438",
+  "offset": 69190,
+  "ptr": [
+   50124
+  ],
+  "jp": "うあおういええーーーーーっっぷ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0439",
+  "offset": 69222,
+  "ptr": [
+   50128
+  ],
+  "jp": "またかよっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0440",
+  "offset": 69234,
+  "ptr": [
+   50132
+  ],
+  "jp": "・・・要するに、\nその気色悪いテラスファルマを見てから\n肉料理が作れなくなっちまったんだな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0441",
+  "offset": 69324,
+  "ptr": [
+   50136
+  ],
+  "jp": "は、恥ずかしながら・・・な。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0442",
+  "offset": 69352,
+  "ptr": [
+   50140
+  ],
+  "jp": "食材の肉を見ただけで・・・\nそれが動き出して襲って来そうだと感じてしまう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0443",
+  "offset": 69425,
+  "ptr": [
+   50144
+  ],
+  "jp": "このヒオニ村に来たのも・・・\nガチガチに凍った肉なら平気ではないかと・・・\nそこから慣らして行こうと考えてのことなのだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0444",
+  "offset": 69543,
+  "ptr": [
+   50148
+  ],
+  "jp": "なるほどねえ。\n名案のような、そうでもねえような・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0445",
+  "offset": 69596,
+  "ptr": [
+   50152
+  ],
+  "jp": "しかし、この村では肉は貴重な食料だ。\n私が練習台に使ってしまうわけにはいかん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0446",
+  "offset": 69673,
+  "ptr": [
+   50156
+  ],
+  "jp": "かと言って、狩人でもない私が\n自力で調達するのも無理な話でな・・・\nどうしたものかと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0447",
+  "offset": 69761,
+  "ptr": [
+   50160
+  ],
+  "jp": "どのくらい必要なんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0448",
+  "offset": 69787,
+  "ptr": [
+   50164
+  ],
+  "jp": "そ、そうだな・・・何とも言えんが・・・\n食材となる肉が、獣10頭分もあれば・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0449",
+  "offset": 69864,
+  "ptr": [
+   50168
+  ],
+  "jp": "10頭分かあ。\nけっこうな量だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0450",
+  "offset": 69895,
+  "ptr": [
+   50172
+  ],
+  "jp": "そうですね・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0451",
+  "offset": 69911,
+  "ptr": [
+   50176
+  ],
+  "jp": "黒モモ肉、まだらバラ肉、紅ムネ肉\n１つずつで獣１頭分となります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0452",
+  "offset": 69974,
+  "ptr": [
+   50180
+  ],
+  "jp": "お、おおっ！　あなた様は！\nかのホルテンシウス様でございますね!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0453",
+  "offset": 70037,
+  "ptr": [
+   50184
+  ],
+  "jp": "いかにも私はホルテンシウスだが\nなんだね君は？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0454",
+  "offset": 70082,
+  "ptr": [
+   50188
+  ],
+  "jp": "はい、私も肉料理人のはしくれでは\nございますが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0455",
+  "offset": 70129,
+  "ptr": [
+   50192
+  ],
+  "jp": "アイオニア風肉料理の始祖とも呼ぶべき\nホルテンシウス様には\n常々崇敬の念を抱いておりました！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0456",
+  "offset": 70219,
+  "ptr": [
+   50196
+  ],
+  "jp": "そ、そうかね。\n嬉しいことを言うじゃないか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0457",
+  "offset": 70262,
+  "ptr": [
+   50200
+  ],
+  "jp": "ここでお会いできたのも何かのご縁！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0458",
+  "offset": 70296,
+  "ptr": [
+   50204
+  ],
+  "jp": "この私めに肉料理の何たるかを\nご指南いただけませんでしょうか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0459",
+  "offset": 70357,
+  "ptr": [
+   50208
+  ],
+  "jp": "なっ!?\nとと、突然なにを言うのかねっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0460",
+  "offset": 70394,
+  "ptr": [
+   50212
+  ],
+  "jp": "いえ、肉料理の真髄をお教え下さいなどと\n厚かましいことは申しません！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0461",
+  "offset": 70461,
+  "ptr": [
+   50216
+  ],
+  "jp": "ホルテンシウス様の調理を\n一度見学させていただければ\n満足でございますっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0462",
+  "offset": 70533,
+  "ptr": [
+   50220
+  ],
+  "jp": "・・・ホルテンシウス様？\nどこかお加減でも？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0463",
+  "offset": 70576,
+  "ptr": [
+   50224
+  ],
+  "jp": "うわあっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0464",
+  "offset": 70586,
+  "ptr": [
+   50228
+  ],
+  "jp": "だ、大丈夫ですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0465",
+  "offset": 70604,
+  "ptr": [
+   50232
+  ],
+  "jp": "うわああっ!?\nお、お気を確かに！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0466",
+  "offset": 70635,
+  "ptr": [
+   50236
+  ],
+  "jp": "はあ、はあ・・・\nやはり・・・ダメだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0467",
+  "offset": 70676,
+  "ptr": [
+   50240
+  ],
+  "jp": "どうなさったのですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0468",
+  "offset": 70698,
+  "ptr": [
+   50244
+  ],
+  "jp": "偉大なるホルテンシウス様ともあろうお方が\n肉の調理を想像しただけで\n吐き気をもよおされるなどと・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0469",
+  "offset": 70796,
+  "ptr": [
+   50248
+  ],
+  "jp": "う・・・うむ・・・\nこの醜態は・・・あの戦いのせいなのだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0470",
+  "offset": 70857,
+  "ptr": [
+   50252
+  ],
+  "jp": "勇敢なる兵士たちに私の料理を振る舞おうと\n最前線の砦に出てな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0471",
+  "offset": 70922,
+  "ptr": [
+   50256
+  ],
+  "jp": "ああ・・・おいたわしい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0472",
+  "offset": 70946,
+  "ptr": [
+   50260
+  ],
+  "jp": "では・・・その奇怪なテラスファルマを見て以来、\n肉料理を作れなくなったのですね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0473",
+  "offset": 71025,
+  "ptr": [
+   50264
+  ],
+  "jp": "おお、なるほど！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0474",
+  "offset": 71041,
+  "ptr": [
+   50268
+  ],
+  "jp": "10頭分・・・でございますか。\nけっこうな量ですな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0475",
+  "offset": 71090,
+  "ptr": [
+   50272
+  ],
+  "jp": "肉の調理を想像するだけで吐き気がするのを治すには\n大量の肉が必要だ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0476",
+  "offset": 71161,
+  "ptr": [
+   50276
+  ],
+  "jp": "獣10頭分もあればいいのだが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0477",
+  "offset": 71193,
+  "ptr": [
+   50280
+  ],
+  "jp": "ホルテンシウスさん！\n肉10頭分、持って来ましたよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0478",
+  "offset": 71242,
+  "ptr": [
+   50284
+  ],
+  "jp": "な、なにっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0479",
+  "offset": 71254,
+  "ptr": [
+   50288
+  ],
+  "jp": "バカな！\n君たちには関係ないことだろう!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0480",
+  "offset": 71293,
+  "ptr": [
+   50292
+  ],
+  "jp": "あんな話、聞いちゃったら\n放っておけませんよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0481",
+  "offset": 71338,
+  "ptr": [
+   50296
+  ],
+  "jp": "肉、どこに置いておけばいいですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0482",
+  "offset": 71372,
+  "ptr": [
+   50300
+  ],
+  "jp": "い、いや待て！\nそのままもらってはまた吐いてしまうっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0483",
+  "offset": 71425,
+  "ptr": [
+   50304
+  ],
+  "jp": "村はずれの雪の下にでも埋めておいてくれ。\n凍ったころに掘り出して使おう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0484",
+  "offset": 71496,
+  "ptr": [
+   50308
+  ],
+  "jp": "わかりました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0485",
+  "offset": 71510,
+  "ptr": [
+   50312
+  ],
+  "jp": "埋めて来ましたよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0486",
+  "offset": 71528,
+  "ptr": [
+   50316
+  ],
+  "jp": "う、うむ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0487",
+  "offset": 71542,
+  "ptr": [
+   50320
+  ],
+  "jp": "何やらなしくずしに\n受け取ることになってしまったが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0488",
+  "offset": 71597,
+  "ptr": [
+   50324
+  ],
+  "jp": "今さら断るのも不粋な話！\nこうなったからには遠慮なく使わせてもらおう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0489",
+  "offset": 71666,
+  "ptr": [
+   50328
+  ],
+  "jp": "見ているがいい！\nこのホルテンシウス、こんなことで終わりはせん!!\n必ずや肉恐怖症を克服してやろうっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0490",
+  "offset": 71764,
+  "ptr": [
+   50332
+  ],
+  "jp": "その意気です！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0491",
+  "offset": 71778,
+  "ptr": [
+   50336
+  ],
+  "jp": "このホルテンシウス、こんなことで終わりはせん!!\n必ずや肉恐怖症を克服してやろうっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0492",
+  "offset": 71859,
+  "ptr": [
+   50340
+  ],
+  "jp": "おお、君かね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0493",
+  "offset": 71873,
+  "ptr": [
+   50344
+  ],
+  "jp": "やったぞ！\n以前のように肉を調理できるようになったぞっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0494",
+  "offset": 71928,
+  "ptr": [
+   50348
+  ],
+  "jp": "本当ですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0495",
+  "offset": 71940,
+  "ptr": [
+   50352
+  ],
+  "jp": "ああ、本当だとも！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0496",
+  "offset": 71958,
+  "ptr": [
+   50356
+  ],
+  "jp": "ガチガチに凍った肉を調理することから始めて、\n少しずつナマに近づけていったのだが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0497",
+  "offset": 72043,
+  "ptr": [
+   50360
+  ],
+  "jp": "昨日、ついに完全なナマ肉でも\n吐き気がしなくなったのだっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0498",
+  "offset": 72100,
+  "ptr": [
+   50364
+  ],
+  "jp": "おめでとうございます！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0499",
+  "offset": 72122,
+  "ptr": [
+   50368
+  ],
+  "jp": "いや、ありがとうありがとう！\nこれも君たちが肉を用意してくれたおかげだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0500",
+  "offset": 72193,
+  "ptr": [
+   50372
+  ],
+  "jp": "心から感謝するっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0501",
+  "offset": 72211,
+  "ptr": [
+   50376
+  ],
+  "jp": "ついては、あの時の料理人を連れて来てくれないか。\n最初に私の話を聞いてくれた、あの男だ。\n彼にも礼がしたいのでな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0502",
+  "offset": 72323,
+  "ptr": [
+   50380
+  ],
+  "jp": "分かりました\nちょっと待っててください。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0503",
+  "offset": 72362,
+  "ptr": [
+   50384
+  ],
+  "jp": "よお、あんた治ったんだって？\n良かったじゃねえか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0504",
+  "offset": 72411,
+  "ptr": [
+   50388
+  ],
+  "jp": "おお、君かね！\nおかげさまでな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0505",
+  "offset": 72442,
+  "ptr": [
+   50392
+  ],
+  "jp": "そこで君にも礼をしようと思うのだ！\n私の得意料理をひとつ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0506",
+  "offset": 72503,
+  "ptr": [
+   50396
+  ],
+  "jp": "ななっ!?\nなんだ今の光はっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0507",
+  "offset": 72530,
+  "ptr": [
+   50400
+  ],
+  "jp": "へええ・・・こいつがあんたの得意料理か！\nこりゃあすげえ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0508",
+  "offset": 72587,
+  "ptr": [
+   50404
+  ],
+  "jp": "なにっ!?\nわかるのか!?　私が教えようとした料理が！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0509",
+  "offset": 72636,
+  "ptr": [
+   50408
+  ],
+  "jp": "おう！\n細かい作り方までバッチリな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0510",
+  "offset": 72671,
+  "ptr": [
+   50412
+  ],
+  "jp": "そ、そんなバカな・・・!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0511",
+  "offset": 72695,
+  "ptr": [
+   50416
+  ],
+  "jp": "い、いや待て・・・\n少し前に来た呪石職人の女が\n確かこんな話をしていたような・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0512",
+  "offset": 72775,
+  "ptr": [
+   50420
+  ],
+  "jp": "あまりに荒唐無稽なので忘れていたが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0513",
+  "offset": 72815,
+  "ptr": [
+   50424
+  ],
+  "jp": "あの話は全て事実なのか!?\n君たちは本当に未来からの来訪者で、\n宿星とかいうよくわからないモノなのか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0514",
+  "offset": 72913,
+  "ptr": [
+   50428
+  ],
+  "jp": "・・・いやいや、まさかな！\nそんなことがあるわけがない！\n私もヤキが回ったものだ、はははははは！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0515",
+  "offset": 73007,
+  "ptr": [
+   50432
+  ],
+  "jp": "『ホルテンシウス』の技を受け継いだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0516",
+  "offset": 73041,
+  "ptr": [
+   50436
+  ],
+  "jp": "ホルテンシウス様！\nついに肉に対する恐怖を克服されたのですねっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0517",
+  "offset": 73104,
+  "ptr": [
+   50440
+  ],
+  "jp": "おお、君かね！\nおかげさまでなっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0518",
+  "offset": 73137,
+  "ptr": [
+   50444
+  ],
+  "jp": "おおお・・・こ、これがホルテンシウス様の！\nなんという大胆さ！　なんという繊細さ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0519",
+  "offset": 73218,
+  "ptr": [
+   50448
+  ],
+  "jp": "はいっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0520",
+  "offset": 73226,
+  "ptr": [
+   50452
+  ],
+  "jp": "ホルテンシウス様から直々に\n料理を伝授していただけるなど\n私、感激しておりますっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0521",
+  "offset": 73306,
+  "ptr": [
+   50456
+  ],
+  "jp": "ご老人！　あなたの技、確かにお受けしたっ!!\n篤くお礼を申し上げるっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0522",
+  "offset": 73373,
+  "ptr": [
+   50460
+  ],
+  "jp": "そんな大したモンでもないがの。\n便利に使うてくれればええ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0523",
+  "offset": 73430,
+  "ptr": [
+   50464
+  ],
+  "jp": "村を守れたんはおまえさんらのおかげじゃ。\n感謝しとるぞ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0524",
+  "offset": 73485,
+  "ptr": [
+   50468
+  ],
+  "jp": "早くタクシスに戻って店を再開したいのだが\n店の厨房に立てるかどうかは少々心もとない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0525",
+  "offset": 73568,
+  "ptr": [
+   50472
+  ],
+  "jp": "もうしばらくここで慣らしを続けるとしよう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0526",
+  "offset": 73610,
+  "ptr": [
+   50476
+  ],
+  "jp": "start event!!\nダミー201!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0527",
+  "offset": 73635,
+  "ptr": [
+   50480
+  ],
+  "jp": "start event!!\nダミー202!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0528",
+  "offset": 73660,
+  "ptr": [
+   50484
+  ],
+  "jp": "start event!!\nダミー203!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0529",
+  "offset": 73685,
+  "ptr": [
+   50488
+  ],
+  "jp": "start event!!\nダミー204!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0530",
+  "offset": 73710,
+  "ptr": [
+   50492
+  ],
+  "jp": "start event!!\nダミー205!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0531",
+  "offset": 73735,
+  "ptr": [
+   50496
+  ],
+  "jp": "start event!!\nダミー206!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0532",
+  "offset": 73760,
+  "ptr": [
+   50500
+  ],
+  "jp": "start event!!\nダミー207!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0533",
+  "offset": 73785,
+  "ptr": [
+   50504
+  ],
+  "jp": "start event!!\nダミー208!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s34_0534",
+  "offset": 73810,
+  "ptr": [
+   50508
+  ],
+  "jp": "start event!!\nダミー209!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

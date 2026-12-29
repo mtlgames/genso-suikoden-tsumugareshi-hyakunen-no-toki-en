@@ -1,0 +1,1393 @@
+[
+ {
+  "id": "s62_0000",
+  "offset": 11688,
+  "ptr": [
+   11256
+  ],
+  "jp": "これが・・・ゾーエの塔・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0001",
+  "offset": 11716,
+  "ptr": [
+   11260
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0002",
+  "offset": 11722,
+  "ptr": [
+   11264
+  ],
+  "jp": "アイオニア建国以前の遺跡のようですが\n岩の根が厳重に管理し\n誰も近づけないようにしていました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0003",
+  "offset": 11814,
+  "ptr": [
+   11268
+  ],
+  "jp": "条件は叡智の館と同じ・・・だね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0004",
+  "offset": 11846,
+  "ptr": [
+   11272
+  ],
+  "jp": "@PLYER@PLYER！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0005",
+  "offset": 11860,
+  "ptr": [
+   11276
+  ],
+  "jp": "あっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0006",
+  "offset": 11866,
+  "ptr": [
+   11280
+  ],
+  "jp": "やはりテラスファルマの出どころは\nここで間違いないようですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0007",
+  "offset": 11927,
+  "ptr": [
+   11284
+  ],
+  "jp": "早く止めないと！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0008",
+  "offset": 11943,
+  "ptr": [
+   11288
+  ],
+  "jp": "ここは？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0009",
+  "offset": 11951,
+  "ptr": [
+   11292
+  ],
+  "jp": "資料室か研究室のようですが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0010",
+  "offset": 11983,
+  "ptr": [
+   11296
+  ],
+  "jp": "我々の前に誰かが来て\n何かを探していたのでしょうか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0011",
+  "offset": 12034,
+  "ptr": [
+   11300
+  ],
+  "jp": "これは・・・っ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0012",
+  "offset": 12050,
+  "ptr": [
+   11304
+  ],
+  "jp": "どうしたの!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0013",
+  "offset": 12062,
+  "ptr": [
+   11308
+  ],
+  "jp": "し・・・信じがたいことが\n書いてあります・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0014",
+  "offset": 12107,
+  "ptr": [
+   11312
+  ],
+  "jp": "テラスファルマの衰退時期が\n徐々に過去に遡っている・・・と。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0015",
+  "offset": 12166,
+  "ptr": [
+   11316
+  ],
+  "jp": "遡ってる!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0016",
+  "offset": 12176,
+  "ptr": [
+   11320
+  ],
+  "jp": "はい・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0017",
+  "offset": 12186,
+  "ptr": [
+   11324
+  ],
+  "jp": "当初、結界外のテラスファルマは\n聖皇暦250年前後から減少しはじめ\n298年時点においてもなお少数が残存していた。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0018",
+  "offset": 12292,
+  "ptr": [
+   11328
+  ],
+  "jp": "しかしその後、過去が改変され\n170年にはほぼ絶滅していたことになっている。\n衰退時期はさらに遡りつつあると推定される・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0019",
+  "offset": 12411,
+  "ptr": [
+   11332
+  ],
+  "jp": "170年って・・・\nトルワドさんの時代より前じゃないか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0020",
+  "offset": 12463,
+  "ptr": [
+   11336
+  ],
+  "jp": "どういうことなんだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0021",
+  "offset": 12483,
+  "ptr": [
+   11340
+  ],
+  "jp": "・・・待って下さい。\nこちらの資料に続きが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0022",
+  "offset": 12530,
+  "ptr": [
+   11344
+  ],
+  "jp": "・・・減少したテラスファルマを補うべく\n本施設にて増殖させた個体を外部に放出するも\n効果は極めて限定的・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0023",
+  "offset": 12638,
+  "ptr": [
+   11348
+  ],
+  "jp": "放出!?\nここで増やしたテラスファルマを!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0024",
+  "offset": 12677,
+  "ptr": [
+   11352
+  ],
+  "jp": "ええ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0025",
+  "offset": 12687,
+  "ptr": [
+   11356
+  ],
+  "jp": "100年前、200年前に戻って\n何度も繰り返した、とあります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0026",
+  "offset": 12742,
+  "ptr": [
+   11360
+  ],
+  "jp": "あ、ああ・・・あ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0027",
+  "offset": 12764,
+  "ptr": [
+   11364
+  ],
+  "jp": "それじゃ・・・100年前に行って\n外のテラスファルマを見た時・・・\nゼフォンが、何か変だって言ってたのは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0028",
+  "offset": 12869,
+  "ptr": [
+   11368
+  ],
+  "jp": "元から外にいたテラスファルマじゃ\nなかったから・・・なのか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0029",
+  "offset": 12928,
+  "ptr": [
+   11372
+  ],
+  "jp": "それに・・・ヨフールさんが見た箱って・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0030",
+  "offset": 12972,
+  "ptr": [
+   11376
+  ],
+  "jp": "朱キ斧が使っていたのと同様の、\nテラスファルマを格納する容器。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0031",
+  "offset": 13033,
+  "ptr": [
+   11380
+  ],
+  "jp": "それを運んでいたのは地蟲で、\n結界の外に放出しに行くところだった。\n・・・そう考えると辻褄が合います。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0032",
+  "offset": 13133,
+  "ptr": [
+   11384
+  ],
+  "jp": "どうして・・・そんなことを・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0033",
+  "offset": 13167,
+  "ptr": [
+   11388
+  ],
+  "jp": "結界を維持し続けることを正当化するためと\n思われますが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0034",
+  "offset": 13226,
+  "ptr": [
+   11392
+  ],
+  "jp": "それよりも、テラスファルマの絶滅が\n早まるなどという現象がなぜ起きるのか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0035",
+  "offset": 13303,
+  "ptr": [
+   11396
+  ],
+  "jp": "これは・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0036",
+  "offset": 13317,
+  "ptr": [
+   11400
+  ],
+  "jp": "テラスファルマ衰退時期が\n過去に遡行する原因に関する考察・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0037",
+  "offset": 13378,
+  "ptr": [
+   11404
+  ],
+  "jp": "時代樹の多用により\n@23真の時代樹@20が活性化したためと\n推定される・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0038",
+  "offset": 13450,
+  "ptr": [
+   11408
+  ],
+  "jp": "真の・・・時代樹!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0039",
+  "offset": 13468,
+  "ptr": [
+   11412
+  ],
+  "jp": "時代樹を多用って・・・？\nどういうこと!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0040",
+  "offset": 13507,
+  "ptr": [
+   11416
+  ],
+  "jp": "・・・ダメです。\n他に資料が見当たりません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0041",
+  "offset": 13550,
+  "ptr": [
+   11420
+  ],
+  "jp": "腰を据えて探せば\n出て来るかもしれませんが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0042",
+  "offset": 13597,
+  "ptr": [
+   11424
+  ],
+  "jp": "まずここのテラスファルマを\n止めるのが先決、か。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0043",
+  "offset": 13644,
+  "ptr": [
+   11428
+  ],
+  "jp": "やはりここが叡智の館の\n代わりになっていたのですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0044",
+  "offset": 13695,
+  "ptr": [
+   11432
+  ],
+  "jp": "レギウス！\n人がいる！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0045",
+  "offset": 13716,
+  "ptr": [
+   11436
+  ],
+  "jp": "ああっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0046",
+  "offset": 13724,
+  "ptr": [
+   11440
+  ],
+  "jp": "これは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0047",
+  "offset": 13736,
+  "ptr": [
+   11444
+  ],
+  "jp": "あ、アーロンと・・・ロシェル・・・？\nそんな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0048",
+  "offset": 13785,
+  "ptr": [
+   11448
+  ],
+  "jp": "どちらも・・・息絶えているようです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0049",
+  "offset": 13821,
+  "ptr": [
+   11452
+  ],
+  "jp": "ど、どうして・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0050",
+  "offset": 13841,
+  "ptr": [
+   11456
+  ],
+  "jp": "ふたりとも叡智の館で死んだはず、か？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0051",
+  "offset": 13877,
+  "ptr": [
+   11460
+  ],
+  "jp": "誰だ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0052",
+  "offset": 13883,
+  "ptr": [
+   11464
+  ],
+  "jp": "ルガト・ルガム・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0053",
+  "offset": 13903,
+  "ptr": [
+   11468
+  ],
+  "jp": "ふむ・・・\n諸君とはよくよく縁があると見えるな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0054",
+  "offset": 13950,
+  "ptr": [
+   11472
+  ],
+  "jp": "わしもここからテラスファルマがあふれるのを\n止めに来たのだが\nまた諸君に先を越されたか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0055",
+  "offset": 14036,
+  "ptr": [
+   11476
+  ],
+  "jp": "こ、これはいったい・・・\nどういうことだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0056",
+  "offset": 14077,
+  "ptr": [
+   11480
+  ],
+  "jp": "はて、これとはどれのことやら\nいっこうに要領を得ぬが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0057",
+  "offset": 14134,
+  "ptr": [
+   11484
+  ],
+  "jp": "そこで死んでおるふたりのことなら簡単な話よ。\n歴史が変わり、叡智の館はただの空き家になったゆえ\nそやつらもここでは死ななんだことになった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0058",
+  "offset": 14270,
+  "ptr": [
+   11488
+  ],
+  "jp": "が、アーロンはテラスファルマの秘密を\n探り続けたのであろうな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0059",
+  "offset": 14331,
+  "ptr": [
+   11492
+  ],
+  "jp": "ここにたどり着き、叡智の館でもやったように\nテラスファルマを解放して\n全てを白日の下にさらそうとした。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0060",
+  "offset": 14431,
+  "ptr": [
+   11496
+  ],
+  "jp": "そして、止めに入ったロシェルと刺し違えた。\nそういうことよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0061",
+  "offset": 14490,
+  "ptr": [
+   11500
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0062",
+  "offset": 14508,
+  "ptr": [
+   11504
+  ],
+  "jp": "その事情を平然と語れる・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0063",
+  "offset": 14536,
+  "ptr": [
+   11508
+  ],
+  "jp": "やはり、過去に干渉しているのは\nあなたなのですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0064",
+  "offset": 14585,
+  "ptr": [
+   11512
+  ],
+  "jp": "ははは、何を今さら。\nそう確信しておったろうに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0065",
+  "offset": 14632,
+  "ptr": [
+   11516
+  ],
+  "jp": "それじゃあ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0066",
+  "offset": 14648,
+  "ptr": [
+   11520
+  ],
+  "jp": "100年前や200年前に戻って\n結界の外にテラスファルマを放してるのも\nあなたなのか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0067",
+  "offset": 14726,
+  "ptr": [
+   11524
+  ],
+  "jp": "ふむ・・・\nやはり知ってしまったか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0068",
+  "offset": 14761,
+  "ptr": [
+   11528
+  ],
+  "jp": "では、残念だが\nここで永久に沈黙してもらわねばならんな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0069",
+  "offset": 14816,
+  "ptr": [
+   11532
+  ],
+  "jp": "っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0070",
+  "offset": 14820,
+  "ptr": [
+   11536
+  ],
+  "jp": "諸君はわしらの期待と想像を\n遙かに超えてしまった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0071",
+  "offset": 14869,
+  "ptr": [
+   11540
+  ],
+  "jp": "ある意味では実に惜しいが\nこの世界の秩序を維持する上で\n優秀すぎる人材はかえって有害と言わざるを得ぬ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0072",
+  "offset": 14969,
+  "ptr": [
+   11544
+  ],
+  "jp": "ネオス！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0073",
+  "offset": 14977,
+  "ptr": [
+   11548
+  ],
+  "jp": "く、くく・・・ふ・・・\nな、なんという・・・力・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0074",
+  "offset": 15028,
+  "ptr": [
+   11552
+  ],
+  "jp": "それが・・・宿星、の技・・・か・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0075",
+  "offset": 15064,
+  "ptr": [
+   11556
+  ],
+  "jp": "なに!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0076",
+  "offset": 15070,
+  "ptr": [
+   11560
+  ],
+  "jp": "は、波乱の、星が・・・そろわぬように・・・\n時代樹を作った・・・というの、に・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0077",
+  "offset": 15151,
+  "ptr": [
+   11564
+  ],
+  "jp": "幾重、にも・・・\nう、裏目に・・・出た、な・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0078",
+  "offset": 15198,
+  "ptr": [
+   11568
+  ],
+  "jp": "な・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0079",
+  "offset": 15206,
+  "ptr": [
+   11572
+  ],
+  "jp": "何を言ってる!?\nどういう意味なんだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0080",
+  "offset": 15241,
+  "ptr": [
+   11576
+  ],
+  "jp": "だ、だが・・・結界は・・・結界は！\n守られねば・・・ならんのだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0081",
+  "offset": 15308,
+  "ptr": [
+   11580
+  ],
+  "jp": "人、を・・・再び・・・世界に・・・\n解き、放っては・・・な、ら・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0082",
+  "offset": 15375,
+  "ptr": [
+   11584
+  ],
+  "jp": "ルガト!?\nおいっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0083",
+  "offset": 15392,
+  "ptr": [
+   11588
+  ],
+  "jp": "・・・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0084",
+  "offset": 15410,
+  "ptr": [
+   11592
+  ],
+  "jp": "・・・@PLYER@PLYER。\nもう・・・息をしていません。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0085",
+  "offset": 15459,
+  "ptr": [
+   11596
+  ],
+  "jp": "あ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0086",
+  "offset": 15467,
+  "ptr": [
+   11600
+  ],
+  "jp": "くっ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0087",
+  "offset": 15477,
+  "ptr": [
+   11604
+  ],
+  "jp": "なんだ・・・なんなんだ・・・!?\n何も・・・わからない・・・\n全然わからないよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0088",
+  "offset": 15553,
+  "ptr": [
+   11608
+  ],
+  "jp": "・・・テラスファルマを止めるという目的は\n達成しました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0089",
+  "offset": 15608,
+  "ptr": [
+   11612
+  ],
+  "jp": "いったん撤収しましょう。\n考えるのはそれからでいいのではありませんか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0090",
+  "offset": 15677,
+  "ptr": [
+   11616
+  ],
+  "jp": "・・・ああ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0091",
+  "offset": 15693,
+  "ptr": [
+   11620
+  ],
+  "jp": "何だろうこれ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0092",
+  "offset": 15711,
+  "ptr": [
+   11624
+  ],
+  "jp": "台座に何かのかけらが\nはめこまれてる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0093",
+  "offset": 15748,
+  "ptr": [
+   11628
+  ],
+  "jp": "まだ入れる場所があるから\n他にも似たものが近くに\nあるかもしれないな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0094",
+  "offset": 15816,
+  "ptr": [
+   11632
+  ],
+  "jp": "石板のかけらを置いた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0095",
+  "offset": 15836,
+  "ptr": [
+   11636
+  ],
+  "jp": "かけらがどこかにあるはずだ。\n探してみよう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0096",
+  "offset": 15879,
+  "ptr": [
+   11640
+  ],
+  "jp": "もう１個どこかにありそうだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0097",
+  "offset": 15909,
+  "ptr": [
+   11644
+  ],
+  "jp": "start event!!\nダミー460!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0098",
+  "offset": 15934,
+  "ptr": [
+   11648
+  ],
+  "jp": "start event!!\nダミー461!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0099",
+  "offset": 15959,
+  "ptr": [
+   11652
+  ],
+  "jp": "start event!!\nダミー462!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0100",
+  "offset": 15984,
+  "ptr": [
+   11656
+  ],
+  "jp": "start event!!\nダミー463!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0101",
+  "offset": 16009,
+  "ptr": [
+   11660
+  ],
+  "jp": "start event!!\nダミー464!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0102",
+  "offset": 16034,
+  "ptr": [
+   11664
+  ],
+  "jp": "start event!!\nダミー465!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0103",
+  "offset": 16059,
+  "ptr": [
+   11668
+  ],
+  "jp": "start event!!\nダミー466!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0104",
+  "offset": 16084,
+  "ptr": [
+   11672
+  ],
+  "jp": "start event!!\nダミー467!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0105",
+  "offset": 16109,
+  "ptr": [
+   11676
+  ],
+  "jp": "start event!!\nダミー468!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s62_0106",
+  "offset": 16134,
+  "ptr": [
+   11680
+  ],
+  "jp": "start event!!\nダミー469!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

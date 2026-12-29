@@ -1,0 +1,2576 @@
+[
+ {
+  "id": "s32_0000",
+  "offset": 17000,
+  "ptr": [
+   16204
+  ],
+  "jp": "あいや、待ちたまえっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0001",
+  "offset": 17022,
+  "ptr": [
+   16208
+  ],
+  "jp": "朱キ斧が向かったのは西だ！\nそっちではないっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0002",
+  "offset": 17067,
+  "ptr": [
+   16212
+  ],
+  "jp": "これは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0003",
+  "offset": 17079,
+  "ptr": [
+   16216
+  ],
+  "jp": "道がふさがってますね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0004",
+  "offset": 17101,
+  "ptr": [
+   16220
+  ],
+  "jp": "ううむ・・・やはりこのままか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0005",
+  "offset": 17131,
+  "ptr": [
+   16224
+  ],
+  "jp": "やはり？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0006",
+  "offset": 17139,
+  "ptr": [
+   16228
+  ],
+  "jp": "このすぐ向こうにエパト橋がある！\nアイオニア本国へ行くにはその橋を渡らねばならん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0007",
+  "offset": 17220,
+  "ptr": [
+   16232
+  ],
+  "jp": "だが、ここは３ヶ月ほど前から\nこのありさまなのだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0008",
+  "offset": 17269,
+  "ptr": [
+   16236
+  ],
+  "jp": "朱キ斧の奴等がそれを知らなかったとすれば\nここで追いつけると思ったのだが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0009",
+  "offset": 17342,
+  "ptr": [
+   16240
+  ],
+  "jp": "影も形も見当たらないな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0010",
+  "offset": 17366,
+  "ptr": [
+   16244
+  ],
+  "jp": "むうっ！　朱キ斧め!!\nどこへ消えたっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0011",
+  "offset": 17403,
+  "ptr": [
+   16248
+  ],
+  "jp": "ボールドンさん、\n３ヶ月前に何があったんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0012",
+  "offset": 17450,
+  "ptr": [
+   16252
+  ],
+  "jp": "ああ、その岩かね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0013",
+  "offset": 17468,
+  "ptr": [
+   16256
+  ],
+  "jp": "ここから北の山腹に\n恐ろしく巨大なワイバーンが住んでいる！\nそやつの仕業だっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0014",
+  "offset": 17544,
+  "ptr": [
+   16260
+  ],
+  "jp": "ワイバーン？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0015",
+  "offset": 17556,
+  "ptr": [
+   16264
+  ],
+  "jp": "うむっ！　時々暴れる凶暴なヤツでな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0016",
+  "offset": 17592,
+  "ptr": [
+   16268
+  ],
+  "jp": "３ヶ月前もこのあたりで暴れて\n横の岩壁をバラバラに砕きおった！\nそのせいでこのありさまだっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0017",
+  "offset": 17682,
+  "ptr": [
+   16272
+  ],
+  "jp": "迷惑な話だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0018",
+  "offset": 17696,
+  "ptr": [
+   16276
+  ],
+  "jp": "もちろん我々も迷惑したのでなっ！\nオロスク村の者で復旧しようとしていたのだが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0019",
+  "offset": 17773,
+  "ptr": [
+   16280
+  ],
+  "jp": "朱キ斧が来たせいで\nそれどころではなくなったのだよ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0020",
+  "offset": 17824,
+  "ptr": [
+   16284
+  ],
+  "jp": "ますます迷惑な話だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0021",
+  "offset": 17846,
+  "ptr": [
+   16288
+  ],
+  "jp": "でも、ここを通らなかったとしたら\n朱キ斧はどこへ行ったんでしょう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0022",
+  "offset": 17911,
+  "ptr": [
+   16292
+  ],
+  "jp": "・・・・・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0023",
+  "offset": 17925,
+  "ptr": [
+   16296
+  ],
+  "jp": "◆他に道は？",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0024",
+  "offset": 17937,
+  "ptr": [
+   16300
+  ],
+  "jp": "◆近くに隠れてたり…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0025",
+  "offset": 17957,
+  "ptr": [
+   16304
+  ],
+  "jp": "いや、橋があるのはここだけだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0026",
+  "offset": 17987,
+  "ptr": [
+   16308
+  ],
+  "jp": "そうですか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0027",
+  "offset": 18003,
+  "ptr": [
+   16312
+  ],
+  "jp": "どこに？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0028",
+  "offset": 18011,
+  "ptr": [
+   16316
+  ],
+  "jp": "いや・・・ごめん。\n言ってみただけだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0029",
+  "offset": 18050,
+  "ptr": [
+   16320
+  ],
+  "jp": "ひとりふたりならともかく、\nあんな大人数じゃな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0030",
+  "offset": 18097,
+  "ptr": [
+   16324
+  ],
+  "jp": "少しまわりを捜してみよう。\n何か手がかりがあるかもしれない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0031",
+  "offset": 18156,
+  "ptr": [
+   16328
+  ],
+  "jp": "うむっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0032",
+  "offset": 18164,
+  "ptr": [
+   16332
+  ],
+  "jp": "あ、人がいる・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0033",
+  "offset": 18182,
+  "ptr": [
+   16336
+  ],
+  "jp": "おおっ！　@21ユディエラ@20！\nユディエラではないかっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0034",
+  "offset": 18235,
+  "ptr": [
+   16340
+  ],
+  "jp": "ああ、村長かい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0035",
+  "offset": 18251,
+  "ptr": [
+   16344
+  ],
+  "jp": "そうか！　無事だったか!!\nうむうむっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0036",
+  "offset": 18288,
+  "ptr": [
+   16348
+  ],
+  "jp": "ユディエラはウチの村の鎧職人だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0037",
+  "offset": 18320,
+  "ptr": [
+   16352
+  ],
+  "jp": "朱キ斧が現れてから姿が見えなかったので\n心配していたのだが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0038",
+  "offset": 18379,
+  "ptr": [
+   16356
+  ],
+  "jp": "このあたりに避難していたのだな！\nいや良かった良かった!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0039",
+  "offset": 18434,
+  "ptr": [
+   16360
+  ],
+  "jp": "まあ、そういうことさ。\n騒がしいのは苦手なんでね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0040",
+  "offset": 18483,
+  "ptr": [
+   16364
+  ],
+  "jp": "ユディエラ！\nもう村に戻っても大丈夫だぞっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0041",
+  "offset": 18526,
+  "ptr": [
+   16368
+  ],
+  "jp": "この若者たちの協力で\n朱キ斧の奴等は追い払ったからなっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0042",
+  "offset": 18581,
+  "ptr": [
+   16372
+  ],
+  "jp": "知ってるともさ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0043",
+  "offset": 18597,
+  "ptr": [
+   16376
+  ],
+  "jp": "連中が川を渡ってくのを\nあたしはこの目で見てたんだからね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0044",
+  "offset": 18654,
+  "ptr": [
+   16380
+  ],
+  "jp": "なにっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0045",
+  "offset": 18662,
+  "ptr": [
+   16384
+  ],
+  "jp": "川を・・・渡った!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0046",
+  "offset": 18680,
+  "ptr": [
+   16388
+  ],
+  "jp": "ああ、渡ったとも。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0047",
+  "offset": 18698,
+  "ptr": [
+   16392
+  ],
+  "jp": "どうやって!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0048",
+  "offset": 18710,
+  "ptr": [
+   16396
+  ],
+  "jp": "妙な話さ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0049",
+  "offset": 18720,
+  "ptr": [
+   16400
+  ],
+  "jp": "あたしが村から逃げて来た時にはもう、\nそこの川に細長い風呂桶みたいなのが\nいくつも浮かべてあってね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0050",
+  "offset": 18818,
+  "ptr": [
+   16404
+  ],
+  "jp": "ありゃ何だろうと思ってたんだが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0051",
+  "offset": 18854,
+  "ptr": [
+   16408
+  ],
+  "jp": "昨日、連中がゾロゾロやって来て、\nそいつに荷物乗せて、自分たちも乗って、\nそのまますーっと向こう岸まで渡っちまった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0052",
+  "offset": 18968,
+  "ptr": [
+   16412
+  ],
+  "jp": "細長い風呂桶、だあ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0053",
+  "offset": 18988,
+  "ptr": [
+   16416
+  ],
+  "jp": "ああ。\n連中、フネとか呼んでたっけね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0054",
+  "offset": 19025,
+  "ptr": [
+   16420
+  ],
+  "jp": "フネ・・・ねえ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0055",
+  "offset": 19041,
+  "ptr": [
+   16424
+  ],
+  "jp": "その顔は信じてないね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0056",
+  "offset": 19063,
+  "ptr": [
+   16428
+  ],
+  "jp": "えっ？　まさかあ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0057",
+  "offset": 19081,
+  "ptr": [
+   16432
+  ],
+  "jp": "そんなことありませんよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0058",
+  "offset": 19105,
+  "ptr": [
+   16436
+  ],
+  "jp": "現に朱キ斧の奴等は見当たらんのだ！\n信じざるを得まい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0059",
+  "offset": 19158,
+  "ptr": [
+   16440
+  ],
+  "jp": "橋を渡れないのを知ってて、フネ、とかいうのを\n先に用意しといた・・・ってことかな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0060",
+  "offset": 19239,
+  "ptr": [
+   16444
+  ],
+  "jp": "100年目の怪物を入れる箱に\n水の上を渡れる風呂桶か。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0061",
+  "offset": 19289,
+  "ptr": [
+   16448
+  ],
+  "jp": "朱キ斧の奴等、妙なモンばっかり\n次から次へと持ち出しやがって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0062",
+  "offset": 19350,
+  "ptr": [
+   16452
+  ],
+  "jp": "まずいな。\nこれじゃ追いつけない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0063",
+  "offset": 19383,
+  "ptr": [
+   16456
+  ],
+  "jp": "追う？\nあの妙な連中をかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0064",
+  "offset": 19410,
+  "ptr": [
+   16460
+  ],
+  "jp": "うむっ！\nあやつらは危険極まる不逞の輩なのでなっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0065",
+  "offset": 19459,
+  "ptr": [
+   16464
+  ],
+  "jp": "私もこの若者たちと共に追いかけて\n奴等の悪行をやめさせるつもりなのだっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0066",
+  "offset": 19530,
+  "ptr": [
+   16468
+  ],
+  "jp": "ほう・・・この連中がねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0067",
+  "offset": 19560,
+  "ptr": [
+   16472
+  ],
+  "jp": "@PLYER@PLYER、どうする？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0068",
+  "offset": 19584,
+  "ptr": [
+   16476
+  ],
+  "jp": "◆作れないかな？",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0069",
+  "offset": 19600,
+  "ptr": [
+   16480
+  ],
+  "jp": "◆橋を渡れるように…",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0070",
+  "offset": 19620,
+  "ptr": [
+   16484
+  ],
+  "jp": "村の職人を総動員すりゃ\nできんことはないだろうよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0071",
+  "offset": 19669,
+  "ptr": [
+   16488
+  ],
+  "jp": "ただ、人が乗れて水に浮くモノなんざ\n今まで誰も作ったことがないんだ。\nひと月かかるか、ふた月かかるか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0072",
+  "offset": 19773,
+  "ptr": [
+   16492
+  ],
+  "jp": "そんなに!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0073",
+  "offset": 19783,
+  "ptr": [
+   16496
+  ],
+  "jp": "おそらく、橋の手前の道を\nなんとかする方が早いであろう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0074",
+  "offset": 19838,
+  "ptr": [
+   16500
+  ],
+  "jp": "それでも半月かそれ以上は\n見込んでもらわねばならんが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0075",
+  "offset": 19891,
+  "ptr": [
+   16504
+  ],
+  "jp": "ううむ、それは村が落ち着けば\nやるつもりではあったが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0076",
+  "offset": 19944,
+  "ptr": [
+   16508
+  ],
+  "jp": "うかつに手を出せばさらに土砂崩れが起きて\n橋まで壊してしまう危険がある！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0077",
+  "offset": 20015,
+  "ptr": [
+   16512
+  ],
+  "jp": "慎重に作業を進めねばならんから\nはたして何日かかるかわからんっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0078",
+  "offset": 20078,
+  "ptr": [
+   16516
+  ],
+  "jp": "先に言っとくが、あのフネってのを\nマネて作るとしたら、もっとかかるだろうよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0079",
+  "offset": 20153,
+  "ptr": [
+   16520
+  ],
+  "jp": "人が乗れて水に浮くモノなんざ\n今まで誰も作ったことがないんだからね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0080",
+  "offset": 20220,
+  "ptr": [
+   16524
+  ],
+  "jp": "そんなに時間がかかったら\n朱キ斧が次の行動を起こしてしまいます・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0081",
+  "offset": 20287,
+  "ptr": [
+   16528
+  ],
+  "jp": "と言っても、\n他に手がねえんじゃどうしようもねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0082",
+  "offset": 20336,
+  "ptr": [
+   16532
+  ],
+  "jp": "橋を渡れるようにするしかないね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0083",
+  "offset": 20368,
+  "ptr": [
+   16536
+  ],
+  "jp": "村の者を呼んで来て手伝わせよう！\n村としても、やらねばならんことだからなっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0084",
+  "offset": 20443,
+  "ptr": [
+   16540
+  ],
+  "jp": "ユディエラ！\n君はどうするかねっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0085",
+  "offset": 20476,
+  "ptr": [
+   16544
+  ],
+  "jp": "このか弱い年寄りに土木工事を手伝えとお言いかい？\nやれやれ、嘆かわしいねえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0086",
+  "offset": 20551,
+  "ptr": [
+   16548
+  ],
+  "jp": "・・・いや、そんなことは言ってないが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0087",
+  "offset": 20589,
+  "ptr": [
+   16552
+  ],
+  "jp": "気難しい婆さんだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0088",
+  "offset": 20609,
+  "ptr": [
+   16556
+  ],
+  "jp": "そんなこと言っちゃダメだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0089",
+  "offset": 20637,
+  "ptr": [
+   16560
+  ],
+  "jp": "では、どうする？\n村に戻らんのかね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0090",
+  "offset": 20672,
+  "ptr": [
+   16564
+  ],
+  "jp": "そうさねえ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0091",
+  "offset": 20688,
+  "ptr": [
+   16568
+  ],
+  "jp": "この子の手伝いでもするとしようかね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0092",
+  "offset": 20724,
+  "ptr": [
+   16572
+  ],
+  "jp": "えっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0093",
+  "offset": 20730,
+  "ptr": [
+   16576
+  ],
+  "jp": "なんと！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0094",
+  "offset": 20738,
+  "ptr": [
+   16580
+  ],
+  "jp": "なんだい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0095",
+  "offset": 20748,
+  "ptr": [
+   16584
+  ],
+  "jp": "こんな年寄りの手助けなんぞいらんとお言いかい？\nそれとも、村を助けてもらった礼もできん恩知らずと\nあたしを笑いものにするつもりかい？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0096",
+  "offset": 20878,
+  "ptr": [
+   16588
+  ],
+  "jp": "い、いえ、そんな・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0097",
+  "offset": 20902,
+  "ptr": [
+   16592
+  ],
+  "jp": "@PLYER@PLYER君、受けたまえ！\nそれがユディエラの好意なのだっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0098",
+  "offset": 20963,
+  "ptr": [
+   16596
+  ],
+  "jp": "余計なことをお言いでないよ。\n頭の中まで筋肉が詰まっとるくせに。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0099",
+  "offset": 21026,
+  "ptr": [
+   16600
+  ],
+  "jp": "あの、ユディエラさん。\nよろしくお願いします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0100",
+  "offset": 21071,
+  "ptr": [
+   16604
+  ],
+  "jp": "ふん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0101",
+  "offset": 21077,
+  "ptr": [
+   16608
+  ],
+  "jp": "『ユディエラ』が仲間になった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0102",
+  "offset": 21107,
+  "ptr": [
+   16612
+  ],
+  "jp": "えっと・・・どこへ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0103",
+  "offset": 21127,
+  "ptr": [
+   16616
+  ],
+  "jp": "あたしは鎧職人だよ。\n一緒について行ったって何の役にも立ちゃしない。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0104",
+  "offset": 21194,
+  "ptr": [
+   16620
+  ],
+  "jp": "あんたたちの根城に行って\n鎧をいじらせてもらうさ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0105",
+  "offset": 21243,
+  "ptr": [
+   16624
+  ],
+  "jp": "ならばテルベの里の手前にある湖の砦だ！\nそこへ行きたまえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0106",
+  "offset": 21300,
+  "ptr": [
+   16628
+  ],
+  "jp": "偏屈な婆さんだな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0107",
+  "offset": 21318,
+  "ptr": [
+   16632
+  ],
+  "jp": "だから、そんなこと言っちゃダメだって。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0108",
+  "offset": 21356,
+  "ptr": [
+   16636
+  ],
+  "jp": "まあ、変わってはいるが悪い人ではない！\n鎧職人としてのウデも私が保証しよう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0109",
+  "offset": 21431,
+  "ptr": [
+   16640
+  ],
+  "jp": "さて！\nでは我々も行くか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0110",
+  "offset": 21456,
+  "ptr": [
+   16644
+  ],
+  "jp": "早く橋を渡れるようにしないと。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0111",
+  "offset": 21486,
+  "ptr": [
+   16648
+  ],
+  "jp": "ですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0112",
+  "offset": 21494,
+  "ptr": [
+   16652
+  ],
+  "jp": "ボールドンさん。\nこの道はどこへ通じてるんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0113",
+  "offset": 21543,
+  "ptr": [
+   16656
+  ],
+  "jp": "ああ、これかね！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0114",
+  "offset": 21559,
+  "ptr": [
+   16660
+  ],
+  "jp": "昔は山頂のあたりまで通じていたらしいが\n今は途中で行き止まりだ！\nワイバーンが巣を作ってしまったからなっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0115",
+  "offset": 21663,
+  "ptr": [
+   16664
+  ],
+  "jp": "橋を渡れなくしてくれた元凶か。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0116",
+  "offset": 21693,
+  "ptr": [
+   16668
+  ],
+  "jp": "ヤツを退治することも\n歴代村長の宿願のひとつだったのだが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0117",
+  "offset": 21750,
+  "ptr": [
+   16672
+  ],
+  "jp": "手をこまねいているうちに\nこんなことになってしまった！\n残念だっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0118",
+  "offset": 21814,
+  "ptr": [
+   16676
+  ],
+  "jp": "あんたほどの男が手を出せんほど強いのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0119",
+  "offset": 21854,
+  "ptr": [
+   16680
+  ],
+  "jp": "うむっ！\nあれは強い！　べらぼうに強いぞっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0120",
+  "offset": 21897,
+  "ptr": [
+   16684
+  ],
+  "jp": "百聞は一見に如かずとも言う！\n行ってみるかね!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0121",
+  "offset": 21942,
+  "ptr": [
+   16688
+  ],
+  "jp": "◆・・・なぜです？",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0122",
+  "offset": 21960,
+  "ptr": [
+   16692
+  ],
+  "jp": "◆はい、行きましょう。",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0123",
+  "offset": 21982,
+  "ptr": [
+   16696
+  ],
+  "jp": "うむ、実を言うとだな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0124",
+  "offset": 22004,
+  "ptr": [
+   16700
+  ],
+  "jp": "道の復旧作業をはじめる前に\nヤツを倒しておくべきではないかと思っている！\nヤツに邪魔されることもあり得るからなっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0125",
+  "offset": 22116,
+  "ptr": [
+   16704
+  ],
+  "jp": "ええ？\n見に行ってどうするんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0126",
+  "offset": 22147,
+  "ptr": [
+   16708
+  ],
+  "jp": "あんまり気は進まないんだけど・・・\n倒せるなら、倒しておいた方がいいと思って。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0127",
+  "offset": 22224,
+  "ptr": [
+   16712
+  ],
+  "jp": "そう・・・ですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0128",
+  "offset": 22242,
+  "ptr": [
+   16716
+  ],
+  "jp": "村の人がおおぜい集まって働いてる時に\nワイバーンが来て暴れたりしたら\n大変なことになります。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0129",
+  "offset": 22332,
+  "ptr": [
+   16720
+  ],
+  "jp": "その前に手を打っとくのが常道だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0130",
+  "offset": 22366,
+  "ptr": [
+   16724
+  ],
+  "jp": "うむ、そういうことだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0131",
+  "offset": 22388,
+  "ptr": [
+   16728
+  ],
+  "jp": "行くしかない・・・か。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0132",
+  "offset": 22410,
+  "ptr": [
+   16732
+  ],
+  "jp": "ムーイーさん、ちゃんと植えてくれたんですね@HT",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0133",
+  "offset": 22455,
+  "ptr": [
+   16736
+  ],
+  "jp": "うん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0134",
+  "offset": 22461,
+  "ptr": [
+   16740
+  ],
+  "jp": "あ、あった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0135",
+  "offset": 22473,
+  "ptr": [
+   16744
+  ],
+  "jp": "時代樹の苗木を手に入れた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0136",
+  "offset": 22497,
+  "ptr": [
+   16748
+  ],
+  "jp": "それじゃ、行くよ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0137",
+  "offset": 22515,
+  "ptr": [
+   16752
+  ],
+  "jp": "ああ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0138",
+  "offset": 22521,
+  "ptr": [
+   16756
+  ],
+  "jp": "さて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0139",
+  "offset": 22531,
+  "ptr": [
+   16760
+  ],
+  "jp": "ムーイーさんの言ってた人が\nこのへんで待ってくれてるはずだよね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0140",
+  "offset": 22594,
+  "ptr": [
+   16764
+  ],
+  "jp": "ムーイーさんのお仲間を捜すんじゃないんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0141",
+  "offset": 22640,
+  "ptr": [
+   16768
+  ],
+  "jp": "あ、橋だ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0142",
+  "offset": 22650,
+  "ptr": [
+   16772
+  ],
+  "jp": "橋があるって知ってはいましたけど\n実際に見るのは初めてですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0143",
+  "offset": 22711,
+  "ptr": [
+   16776
+  ],
+  "jp": "私も３ヶ月ぶりに目にするぞ！\n岩のせいで全く見えなかったからなっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0144",
+  "offset": 22776,
+  "ptr": [
+   16780
+  ],
+  "jp": "あ、あそこに誰かいる！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0145",
+  "offset": 22798,
+  "ptr": [
+   16784
+  ],
+  "jp": "むっ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0146",
+  "offset": 22804,
+  "ptr": [
+   16788
+  ],
+  "jp": "わー♪\nウロコの人だー♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0147",
+  "offset": 22827,
+  "ptr": [
+   16792
+  ],
+  "jp": "スケイルホードか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0148",
+  "offset": 22845,
+  "ptr": [
+   16796
+  ],
+  "jp": "おお！　よくぞ来られた！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0149",
+  "offset": 22869,
+  "ptr": [
+   16800
+  ],
+  "jp": "貴殿らが100年後からおいでの方々でござるな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0150",
+  "offset": 22912,
+  "ptr": [
+   16804
+  ],
+  "jp": "ムーイー殿から話は聞き申した！\n拙者のワイバーン退治を手伝って下さるとか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0151",
+  "offset": 22985,
+  "ptr": [
+   16808
+  ],
+  "jp": "え？　あ、あの・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0152",
+  "offset": 23007,
+  "ptr": [
+   16812
+  ],
+  "jp": "おお、これは失礼つかまつった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0153",
+  "offset": 23037,
+  "ptr": [
+   16816
+  ],
+  "jp": "拙者、@21バダムハタン@20と申す。\nテラスファルマ襲来のおり、\nトルワド殿のもとに参じた槍使いにござる。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0154",
+  "offset": 23137,
+  "ptr": [
+   16820
+  ],
+  "jp": "あ、ぼくたちは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0155",
+  "offset": 23157,
+  "ptr": [
+   16824
+  ],
+  "jp": "いや、存じており申す。\nトルワド殿のご子孫とお仲間でござろう？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0156",
+  "offset": 23218,
+  "ptr": [
+   16828
+  ],
+  "jp": "100年後からの客人などと初めに聞いた時には\nムーイー殿らしからぬタワゴトと感じもしたが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0157",
+  "offset": 23304,
+  "ptr": [
+   16832
+  ],
+  "jp": "貴殿らの姿を目にするやいなや\nすっかり得心がいった心持ちになり申した。\n不思議なものでござるな！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0158",
+  "offset": 23398,
+  "ptr": [
+   16836
+  ],
+  "jp": "そ、そうですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0159",
+  "offset": 23414,
+  "ptr": [
+   16840
+  ],
+  "jp": "信じて下さってありがとうございます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0160",
+  "offset": 23450,
+  "ptr": [
+   16844
+  ],
+  "jp": "いやいや。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0161",
+  "offset": 23460,
+  "ptr": [
+   16848
+  ],
+  "jp": "で、貴殿らもゆえあって\nかのワイバーンめを討ち果たしに来られたとか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0162",
+  "offset": 23527,
+  "ptr": [
+   16852
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0163",
+  "offset": 23533,
+  "ptr": [
+   16856
+  ],
+  "jp": "実は、拙者もワイバーン討伐の志を抱き\nこの地まで参ったのでござるが・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0164",
+  "offset": 23604,
+  "ptr": [
+   16860
+  ],
+  "jp": "かのワイバーンめは精強無比にして\n恥ずかしながら拙者ひとりの手には余る様子。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0165",
+  "offset": 23679,
+  "ptr": [
+   16864
+  ],
+  "jp": "トルワド殿やロルフ殿の助力を\n仰がねばならぬかと考えておったところ、\n貴殿らの来訪を知った次第。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0166",
+  "offset": 23773,
+  "ptr": [
+   16868
+  ],
+  "jp": "まさに百万の味方を得た心持ちにござる！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0167",
+  "offset": 23811,
+  "ptr": [
+   16872
+  ],
+  "jp": "い、いえ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0168",
+  "offset": 23821,
+  "ptr": [
+   16876
+  ],
+  "jp": "ぼくたちの方こそ、力を貸してもらえないか\nお願いに来たんですが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0169",
+  "offset": 23884,
+  "ptr": [
+   16880
+  ],
+  "jp": "ならばお互い様ということで\n良いではござらんか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0170",
+  "offset": 23931,
+  "ptr": [
+   16884
+  ],
+  "jp": "では、いざ共に参らん!!\nかのワイバーンめを討ち取らんがためっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0171",
+  "offset": 23992,
+  "ptr": [
+   16888
+  ],
+  "jp": "あ、待って下さい！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0172",
+  "offset": 24010,
+  "ptr": [
+   16892
+  ],
+  "jp": "む？　なんでござるか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0173",
+  "offset": 24032,
+  "ptr": [
+   16896
+  ],
+  "jp": "ぼくたちは時代樹からあまり遠くに行けないんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0174",
+  "offset": 24080,
+  "ptr": [
+   16900
+  ],
+  "jp": "ですから、ワイバーンの巣の近くに\nこの苗木を植えてもらえませんか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0175",
+  "offset": 24145,
+  "ptr": [
+   16904
+  ],
+  "jp": "お！　おうおう、そうでござった！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0176",
+  "offset": 24177,
+  "ptr": [
+   16908
+  ],
+  "jp": "ムーイー殿に聞いておったのだが\nすっかり失念しておった。\nいや、申しわけござらん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0177",
+  "offset": 24257,
+  "ptr": [
+   16912
+  ],
+  "jp": "これをお願いします。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0178",
+  "offset": 24277,
+  "ptr": [
+   16916
+  ],
+  "jp": "時代樹の苗木を渡した！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0179",
+  "offset": 24299,
+  "ptr": [
+   16920
+  ],
+  "jp": "うむ、確かに預かり申した！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0180",
+  "offset": 24325,
+  "ptr": [
+   16924
+  ],
+  "jp": "では拙者、行って参る！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0181",
+  "offset": 24347,
+  "ptr": [
+   16928
+  ],
+  "jp": "はい。\nぼくたちも後から行きます。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0182",
+  "offset": 24380,
+  "ptr": [
+   16932
+  ],
+  "jp": "おおっ！　橋だっ!!\n橋が見えるっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0183",
+  "offset": 24413,
+  "ptr": [
+   16936
+  ],
+  "jp": "うまく行ったみたいですね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0184",
+  "offset": 24439,
+  "ptr": [
+   16940
+  ],
+  "jp": "わーーーい♪♪♪",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0185",
+  "offset": 24455,
+  "ptr": [
+   16944
+  ],
+  "jp": "ま、こんだけ手間かけたんだ。\n当然ってとこだろう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0186",
+  "offset": 24504,
+  "ptr": [
+   16948
+  ],
+  "jp": "これでやっと朱キ斧を追いかけられるな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0187",
+  "offset": 24542,
+  "ptr": [
+   16952
+  ],
+  "jp": "ああ。\n早く行こう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0188",
+  "offset": 24561,
+  "ptr": [
+   16956
+  ],
+  "jp": "start event!!\nダミー180!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0189",
+  "offset": 24586,
+  "ptr": [
+   16960
+  ],
+  "jp": "start event!!\nダミー181!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0190",
+  "offset": 24611,
+  "ptr": [
+   16964
+  ],
+  "jp": "start event!!\nダミー182!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0191",
+  "offset": 24636,
+  "ptr": [
+   16968
+  ],
+  "jp": "start event!!\nダミー183!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0192",
+  "offset": 24661,
+  "ptr": [
+   16972
+  ],
+  "jp": "start event!!\nダミー184!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0193",
+  "offset": 24686,
+  "ptr": [
+   16976
+  ],
+  "jp": "start event!!\nダミー185!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0194",
+  "offset": 24711,
+  "ptr": [
+   16980
+  ],
+  "jp": "start event!!\nダミー186!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0195",
+  "offset": 24736,
+  "ptr": [
+   16984
+  ],
+  "jp": "start event!!\nダミー187!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0196",
+  "offset": 24761,
+  "ptr": [
+   16988
+  ],
+  "jp": "start event!!\nダミー188!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32_0197",
+  "offset": 24786,
+  "ptr": [
+   16992
+  ],
+  "jp": "start event!!\nダミー189!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

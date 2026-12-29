@@ -1,0 +1,1952 @@
+[
+ {
+  "id": "s55_0000",
+  "offset": 16304,
+  "ptr": [
+   15700
+  ],
+  "jp": "あー、そこの君たちっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0001",
+  "offset": 16326,
+  "ptr": [
+   15704
+  ],
+  "jp": "なんだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0002",
+  "offset": 16334,
+  "ptr": [
+   15708
+  ],
+  "jp": "この洞窟にオロスク村の者が\nお邪魔していると思うのだが！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0003",
+  "offset": 16389,
+  "ptr": [
+   15712
+  ],
+  "jp": "村長が迎えに来たと伝えてくれたまえっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0004",
+  "offset": 16427,
+  "ptr": [
+   15716
+  ],
+  "jp": "な、なんだこいつ!?\n何を知っている!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0005",
+  "offset": 16462,
+  "ptr": [
+   15720
+  ],
+  "jp": "外に知られては面倒だ！\n生かして帰すな!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0006",
+  "offset": 16501,
+  "ptr": [
+   15724
+  ],
+  "jp": "ふん！\nやはりウチの村人はここにいるようだなっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0007",
+  "offset": 16548,
+  "ptr": [
+   15728
+  ],
+  "jp": "それがどうした！\nいたとしても貴様が会うことはもはやない!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0008",
+  "offset": 16605,
+  "ptr": [
+   15732
+  ],
+  "jp": "村長さんっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0009",
+  "offset": 16617,
+  "ptr": [
+   15736
+  ],
+  "jp": "なにっ!?　仲間か!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0010",
+  "offset": 16635,
+  "ptr": [
+   15740
+  ],
+  "jp": "ええい、全員捕らえろ！\n殺しても構わんっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0011",
+  "offset": 16676,
+  "ptr": [
+   15744
+  ],
+  "jp": "村長さん、ひとりで先に飛び込むなんて\n無茶ですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0012",
+  "offset": 16725,
+  "ptr": [
+   15748
+  ],
+  "jp": "問題ないっ!!\nこの程度、私ひとりで蹴散らせたともっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0013",
+  "offset": 16776,
+  "ptr": [
+   15752
+  ],
+  "jp": "そりゃ結果的にはそうだろうけど\n飛び込んだ時は中に何人いるか知らなかっただろ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0014",
+  "offset": 16853,
+  "ptr": [
+   15756
+  ],
+  "jp": "うむっ！　もちろんだ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0015",
+  "offset": 16875,
+  "ptr": [
+   15760
+  ],
+  "jp": "・・・なんだこの人。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0016",
+  "offset": 16895,
+  "ptr": [
+   15764
+  ],
+  "jp": "やっぱりいやがったな、朱キ斧。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0017",
+  "offset": 16925,
+  "ptr": [
+   15768
+  ],
+  "jp": "今の連中、入口を守ってるみたいだったから\n奥にはもっといるってことだよね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0018",
+  "offset": 16998,
+  "ptr": [
+   15772
+  ],
+  "jp": "村の者がここにいるのも間違いなさそうだぞっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0019",
+  "offset": 17042,
+  "ptr": [
+   15776
+  ],
+  "jp": "たぶんテラスファルマもな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0020",
+  "offset": 17068,
+  "ptr": [
+   15780
+  ],
+  "jp": "それに・・・もしかしたら父も。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0021",
+  "offset": 17098,
+  "ptr": [
+   15784
+  ],
+  "jp": "みんな、行こう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0022",
+  "offset": 17114,
+  "ptr": [
+   15788
+  ],
+  "jp": "むうっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0023",
+  "offset": 17122,
+  "ptr": [
+   15792
+  ],
+  "jp": "君たち！　無事かねっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0024",
+  "offset": 17144,
+  "ptr": [
+   15796
+  ],
+  "jp": "そ、村長っ!?\n来てくれたんですか!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0025",
+  "offset": 17177,
+  "ptr": [
+   15800
+  ],
+  "jp": "さすがボールドンさんだ！\nありがてえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0026",
+  "offset": 17214,
+  "ptr": [
+   15804
+  ],
+  "jp": "けど、ここはあんたでもヤバい！\n早く逃げてくれ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0027",
+  "offset": 17261,
+  "ptr": [
+   15808
+  ],
+  "jp": "まあ待ちたまえ！\n今すぐ出してやろうっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0028",
+  "offset": 17300,
+  "ptr": [
+   15812
+  ],
+  "jp": "その鉄格子、カギがかかってんじゃねえか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0029",
+  "offset": 17340,
+  "ptr": [
+   15816
+  ],
+  "jp": "ふん、こんなチャチなカギなどっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0030",
+  "offset": 17372,
+  "ptr": [
+   15820
+  ],
+  "jp": "・・・素手で壊しちゃいましたね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0031",
+  "offset": 17404,
+  "ptr": [
+   15824
+  ],
+  "jp": "なんかもう驚かなくなって来た。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0032",
+  "offset": 17434,
+  "ptr": [
+   15828
+  ],
+  "jp": "た、助かった！\nありがとう、ボールドンさん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0033",
+  "offset": 17477,
+  "ptr": [
+   15832
+  ],
+  "jp": "いやいや！\n村長が村の者を助けるのは当然っ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0034",
+  "offset": 17520,
+  "ptr": [
+   15836
+  ],
+  "jp": "それより、君たちはなぜ\n朱キ斧に捕まったのだね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0035",
+  "offset": 17567,
+  "ptr": [
+   15840
+  ],
+  "jp": "よくはわからんけど・・・\nあいつらが村に来てから息苦しくなっただろ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0036",
+  "offset": 17634,
+  "ptr": [
+   15844
+  ],
+  "jp": "それで、近所のヤツと世間話してた時に\nアイオニアの兵隊の方がマシだ、って言ったんだ。\nそのせいかもしれん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0037",
+  "offset": 17738,
+  "ptr": [
+   15848
+  ],
+  "jp": "俺もそんな感じだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0038",
+  "offset": 17758,
+  "ptr": [
+   15852
+  ],
+  "jp": "ちょっとでもアイオニアを良く言ったら\n目のカタキにされて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0039",
+  "offset": 17819,
+  "ptr": [
+   15856
+  ],
+  "jp": "あ、あんた・・・アイオニアの!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0040",
+  "offset": 17849,
+  "ptr": [
+   15860
+  ],
+  "jp": "あん？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0041",
+  "offset": 17855,
+  "ptr": [
+   15864
+  ],
+  "jp": "ああ、彼は私に協力してくれているのだ！\n何も怖がることはないぞっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0042",
+  "offset": 17920,
+  "ptr": [
+   15868
+  ],
+  "jp": "い、いや・・・\nそうじゃなくて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0043",
+  "offset": 17955,
+  "ptr": [
+   15872
+  ],
+  "jp": "どうかしたんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0044",
+  "offset": 17975,
+  "ptr": [
+   15876
+  ],
+  "jp": "おい！\nあそこに転がってんのは・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0045",
+  "offset": 18010,
+  "ptr": [
+   15880
+  ],
+  "jp": "アイオニアの鎧、だな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0046",
+  "offset": 18032,
+  "ptr": [
+   15884
+  ],
+  "jp": "どうしてそんなにたくさん・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0047",
+  "offset": 18062,
+  "ptr": [
+   15888
+  ],
+  "jp": "あ、朱キ斧の奴等・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0048",
+  "offset": 18084,
+  "ptr": [
+   15892
+  ],
+  "jp": "村にいたアイオニアの兵隊のなきがらを\nここに運んで来て・・・\nあの怪物に食わせたって・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0049",
+  "offset": 18172,
+  "ptr": [
+   15896
+  ],
+  "jp": "な・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0050",
+  "offset": 18180,
+  "ptr": [
+   15900
+  ],
+  "jp": "なんだとおっ!!!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0051",
+  "offset": 18196,
+  "ptr": [
+   15904
+  ],
+  "jp": "い、いや、見たわけじゃないから\nホントにやったかどうかわからないけど！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0052",
+  "offset": 18265,
+  "ptr": [
+   15908
+  ],
+  "jp": "ウソならなんでそこに鎧だけ転がってんだよ！\n奴等、やりやがった!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0053",
+  "offset": 18328,
+  "ptr": [
+   15912
+  ],
+  "jp": "そんな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0054",
+  "offset": 18340,
+  "ptr": [
+   15916
+  ],
+  "jp": "つ、次は・・・俺たちが食われるんじゃないかって\n思ってたとこだったんだ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0055",
+  "offset": 18415,
+  "ptr": [
+   15920
+  ],
+  "jp": "まさか・・・この人たちを連れて来たのは\nそのため・・・か？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0056",
+  "offset": 18472,
+  "ptr": [
+   15924
+  ],
+  "jp": "わからないけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0057",
+  "offset": 18492,
+  "ptr": [
+   15928
+  ],
+  "jp": "むう・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0058",
+  "offset": 18502,
+  "ptr": [
+   15932
+  ],
+  "jp": "君たちは今すぐ逃げたまえ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0059",
+  "offset": 18528,
+  "ptr": [
+   15936
+  ],
+  "jp": "ただし！　村にはまだ朱キ斧がいるっ！\n森かどこかに隠れるのだっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0060",
+  "offset": 18591,
+  "ptr": [
+   15940
+  ],
+  "jp": "そ、そりゃわかったけど・・・\n村長たちは？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0061",
+  "offset": 18632,
+  "ptr": [
+   15944
+  ],
+  "jp": "我々にはまだやらねばならんことがある！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0062",
+  "offset": 18670,
+  "ptr": [
+   15948
+  ],
+  "jp": "そうだろうっ！\n@PLYER@PLYER君っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0063",
+  "offset": 18703,
+  "ptr": [
+   15952
+  ],
+  "jp": "はい!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0064",
+  "offset": 18709,
+  "ptr": [
+   15956
+  ],
+  "jp": "お父様・・・！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0065",
+  "offset": 18723,
+  "ptr": [
+   15960
+  ],
+  "jp": "我々の同志になるために\n来てくれたのかと期待したのだが。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0066",
+  "offset": 18778,
+  "ptr": [
+   15964
+  ],
+  "jp": "アイオニアの兵士と行動をともにしているところを\n見ると・・・残念な結論に至ったようだね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0067",
+  "offset": 18865,
+  "ptr": [
+   15968
+  ],
+  "jp": "てめえら!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0068",
+  "offset": 18875,
+  "ptr": [
+   15972
+  ],
+  "jp": "ウチの兵隊のなきがらを\nこのバケモノに食わせたってのは本当か!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0069",
+  "offset": 18936,
+  "ptr": [
+   15976
+  ],
+  "jp": "おお、食わせたとも！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0070",
+  "offset": 18956,
+  "ptr": [
+   15980
+  ],
+  "jp": "テラスファルマと言えども\n食わねば飢えて死んでしまうでなあ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0071",
+  "offset": 19015,
+  "ptr": [
+   15984
+  ],
+  "jp": "この・・・外道がっ!!!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0072",
+  "offset": 19037,
+  "ptr": [
+   15988
+  ],
+  "jp": "ひゃはははははは！\n愉快なことをぬかしよるわ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0073",
+  "offset": 19082,
+  "ptr": [
+   15992
+  ],
+  "jp": "死体を怪物に食わせたわしらが外道なら\n生きた人間を何千人も町ごと焼き殺したおのれらは\nいったい何じゃ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0074",
+  "offset": 19182,
+  "ptr": [
+   15996
+  ],
+  "jp": "くっ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0075",
+  "offset": 19192,
+  "ptr": [
+   16000
+  ],
+  "jp": "では！　なぜ私の村の者まで\n食わせようとしたのかねっ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0076",
+  "offset": 19245,
+  "ptr": [
+   16004
+  ],
+  "jp": "奴等はアイオニアとの共存を望んだ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0077",
+  "offset": 19279,
+  "ptr": [
+   16008
+  ],
+  "jp": "毒樹にすり寄り、その威にすがって\n安逸を貪ろうとする者もまた毒！\n我等が斧からは逃れられん！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0078",
+  "offset": 19369,
+  "ptr": [
+   16012
+  ],
+  "jp": "貴様らも同じこと！\n我等の敵だ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0079",
+  "offset": 19400,
+  "ptr": [
+   16016
+  ],
+  "jp": "敵・・・ですか。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0080",
+  "offset": 19416,
+  "ptr": [
+   16020
+  ],
+  "jp": "お父様、わたしはあなたに育てられたから\n今、こちら側に立っています。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0081",
+  "offset": 19483,
+  "ptr": [
+   16024
+  ],
+  "jp": "憎んではいけない、\n人として幸せになることを考えなさいと\nあなたが諭してくれたから・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0082",
+  "offset": 19569,
+  "ptr": [
+   16028
+  ],
+  "jp": "教えて下さい。\nあなたが20年前からこうするつもりだったのなら\nどうしてわたしを引き取り、育てたんですか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0083",
+  "offset": 19671,
+  "ptr": [
+   16032
+  ],
+  "jp": "あら、そのくらいおわかりでしょう？\nお嬢様。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0084",
+  "offset": 19714,
+  "ptr": [
+   16036
+  ],
+  "jp": "密かに朱キ斧を組織し、大きくするためには\nシュラートの町長という地位と権力が必要でした。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0085",
+  "offset": 19801,
+  "ptr": [
+   16040
+  ],
+  "jp": "だからアーロン様は温厚篤実な人格者を演じ\nシュラート住民の支持を集めたのです。\nお嬢様はその小道具だったのですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0086",
+  "offset": 19913,
+  "ptr": [
+   16044
+  ],
+  "jp": "家族を奪われた男が、同じ境遇の少女を\n優しく慈しみ、守り育てるなんて・・・\nいかにも大衆好みの演出ですもの。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0087",
+  "offset": 20019,
+  "ptr": [
+   16048
+  ],
+  "jp": "あなたには聞いていません。\nわたしはお父様と話しているんです。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0088",
+  "offset": 20080,
+  "ptr": [
+   16052
+  ],
+  "jp": "く・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0089",
+  "offset": 20088,
+  "ptr": [
+   16056
+  ],
+  "jp": "イリア。\n愛しい我が娘よ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0090",
+  "offset": 20113,
+  "ptr": [
+   16060
+  ],
+  "jp": "私はこうして血にまみれる道を選んだが、\n君を道連れにしたくはなかった。\n君には幸せになってほしかったのだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0091",
+  "offset": 20219,
+  "ptr": [
+   16064
+  ],
+  "jp": "・・・と、そう答えれば納得してくれるかね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0092",
+  "offset": 20261,
+  "ptr": [
+   16068
+  ],
+  "jp": "その赤い手袋を外してから言って下されば。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0093",
+  "offset": 20301,
+  "ptr": [
+   16072
+  ],
+  "jp": "ふふ・・・それはできんな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0094",
+  "offset": 20327,
+  "ptr": [
+   16076
+  ],
+  "jp": "そうですか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0095",
+  "offset": 20343,
+  "ptr": [
+   16080
+  ],
+  "jp": "わかりました。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0096",
+  "offset": 20357,
+  "ptr": [
+   16084
+  ],
+  "jp": "ぼくにも、わかったよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0097",
+  "offset": 20379,
+  "ptr": [
+   16088
+  ],
+  "jp": "あなたは\n憎しみで動いてるんじゃないと言った。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0098",
+  "offset": 20424,
+  "ptr": [
+   16092
+  ],
+  "jp": "アイオニアがある限り人の幸せはない、\nだから倒すんだとも言った。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0099",
+  "offset": 20487,
+  "ptr": [
+   16096
+  ],
+  "jp": "それがウソだってことが、よくわかった。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0100",
+  "offset": 20525,
+  "ptr": [
+   16100
+  ],
+  "jp": "ほう・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0101",
+  "offset": 20537,
+  "ptr": [
+   16104
+  ],
+  "jp": "あなたたちは、ひとつ間違えば世界を\n滅ぼすかもしれない怪物を武器として使った。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0102",
+  "offset": 20614,
+  "ptr": [
+   16108
+  ],
+  "jp": "戦って死んだ人を侮辱した。\nアイオニアと関係のない人を巻き込んだ。\nイリアや、シュラートの人たちを欺いて、裏切った。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0103",
+  "offset": 20728,
+  "ptr": [
+   16112
+  ],
+  "jp": "だから何だと言うのだ!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0104",
+  "offset": 20750,
+  "ptr": [
+   16116
+  ],
+  "jp": "邪悪なる毒樹アイオニアを斬り倒すには\n手段を選ぶ必要も必然もない！\nそれだけのことだ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0105",
+  "offset": 20834,
+  "ptr": [
+   16120
+  ],
+  "jp": "ちがうね。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0106",
+  "offset": 20844,
+  "ptr": [
+   16124
+  ],
+  "jp": "なに・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0107",
+  "offset": 20856,
+  "ptr": [
+   16128
+  ],
+  "jp": "ぼくも・・・母さんを殺したヤツを見つけて\nこの剣で切り刻んでやりたいと思ったことがある。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0108",
+  "offset": 20943,
+  "ptr": [
+   16132
+  ],
+  "jp": "死体は獣か魚のエサにしてやりたいと思ったし、\n邪魔するヤツはみんな斬り捨てればいいとも思った。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0109",
+  "offset": 21036,
+  "ptr": [
+   16136
+  ],
+  "jp": "@PLYER@PLYER・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0110",
+  "offset": 21054,
+  "ptr": [
+   16140
+  ],
+  "jp": "でも、結局ぼくにはできなかった。\nそれは違う気がしたから。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0111",
+  "offset": 21111,
+  "ptr": [
+   16144
+  ],
+  "jp": "あなたたちがやってるのは、\nあの時ぼくがやらなかったことそのままだよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0112",
+  "offset": 21180,
+  "ptr": [
+   16148
+  ],
+  "jp": "むう・・・？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0113",
+  "offset": 21192,
+  "ptr": [
+   16152
+  ],
+  "jp": "自分が正しい戦いをしてると本気で信じているのなら\nこんなひどいことはできない！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0114",
+  "offset": 21269,
+  "ptr": [
+   16156
+  ],
+  "jp": "できるのは、復讐だからだ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0115",
+  "offset": 21295,
+  "ptr": [
+   16160
+  ],
+  "jp": "この・・・！\n子供がわかったようなことを!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0116",
+  "offset": 21336,
+  "ptr": [
+   16164
+  ],
+  "jp": "まあ待ちたまえ、@21ザヴィド@20。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0117",
+  "offset": 21368,
+  "ptr": [
+   16168
+  ],
+  "jp": "アーロン様!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0118",
+  "offset": 21380,
+  "ptr": [
+   16172
+  ],
+  "jp": "確かに、君の言うとおり\n我々がやっているのは復讐かもしれん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0119",
+  "offset": 21439,
+  "ptr": [
+   16176
+  ],
+  "jp": "だが、それは悪いことかね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0120",
+  "offset": 21465,
+  "ptr": [
+   16180
+  ],
+  "jp": "アイオニアは世界に死と憎悪をまき散らす元凶だ。\nテラスファルマ以上の怪物だという認識が\n間違っているとは思わん。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0121",
+  "offset": 21575,
+  "ptr": [
+   16184
+  ],
+  "jp": "それを取り除こうとする我等を\n動機が復讐だからという理由で断罪するのか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0122",
+  "offset": 21646,
+  "ptr": [
+   16188
+  ],
+  "jp": "怪物を倒すためならもっとひどい怪物に\nなってもいいなんて道理はないよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0123",
+  "offset": 21715,
+  "ptr": [
+   16192
+  ],
+  "jp": "だから、ぼくたちは絶対に\nあなたたちの同志にはならない。\nあなたたちを止める側に回る！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0124",
+  "offset": 21799,
+  "ptr": [
+   16196
+  ],
+  "jp": "ふふ・・・惜しいな。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0125",
+  "offset": 21819,
+  "ptr": [
+   16200
+  ],
+  "jp": "その気迫と志には敬意を表するが\n我等はアイオニアを倒すに足るだけの\n力を蓄えた上で決起したのだ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0126",
+  "offset": 21913,
+  "ptr": [
+   16204
+  ],
+  "jp": "諸君では障害にすらならんよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0127",
+  "offset": 21941,
+  "ptr": [
+   16208
+  ],
+  "jp": "@21ゾシオム@20！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0128",
+  "offset": 21957,
+  "ptr": [
+   16212
+  ],
+  "jp": "ははっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0129",
+  "offset": 21965,
+  "ptr": [
+   16216
+  ],
+  "jp": "奴等、逃げるぞっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0130",
+  "offset": 21983,
+  "ptr": [
+   16220
+  ],
+  "jp": "お父様っ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0131",
+  "offset": 21993,
+  "ptr": [
+   16224
+  ],
+  "jp": "待てっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0132",
+  "offset": 22001,
+  "ptr": [
+   16228
+  ],
+  "jp": "最後にひとつ、\nいいことを教えてあげましょう。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0133",
+  "offset": 22046,
+  "ptr": [
+   16232
+  ],
+  "jp": "あなたのお母様、シグニイ・アルブレクは\n私たちの同志でした。\nだからアイオニアに殺されたのですよ。",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0134",
+  "offset": 22142,
+  "ptr": [
+   16236
+  ],
+  "jp": "な・・・!?",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0135",
+  "offset": 22152,
+  "ptr": [
+   16240
+  ],
+  "jp": "デマカセだ!!\n迷うなっ!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0136",
+  "offset": 22175,
+  "ptr": [
+   16244
+  ],
+  "jp": "ミュラ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0137",
+  "offset": 22187,
+  "ptr": [
+   16248
+  ],
+  "jp": "うん!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0138",
+  "offset": 22193,
+  "ptr": [
+   16252
+  ],
+  "jp": "くそっ！\n逃がしたか！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0139",
+  "offset": 22214,
+  "ptr": [
+   16256
+  ],
+  "jp": "奴等が村に向かえばマズいことになるぞっ！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0140",
+  "offset": 22254,
+  "ptr": [
+   16260
+  ],
+  "jp": "ぼくたちも急いで戻ろう！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0141",
+  "offset": 22278,
+  "ptr": [
+   16264
+  ],
+  "jp": "start event!!\nダミー391!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0142",
+  "offset": 22303,
+  "ptr": [
+   16268
+  ],
+  "jp": "start event!!\nダミー392!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0143",
+  "offset": 22328,
+  "ptr": [
+   16272
+  ],
+  "jp": "start event!!\nダミー393!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0144",
+  "offset": 22353,
+  "ptr": [
+   16276
+  ],
+  "jp": "start event!!\nダミー394!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0145",
+  "offset": 22378,
+  "ptr": [
+   16280
+  ],
+  "jp": "start event!!\nダミー395!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0146",
+  "offset": 22403,
+  "ptr": [
+   16284
+  ],
+  "jp": "start event!!\nダミー396!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0147",
+  "offset": 22428,
+  "ptr": [
+   16288
+  ],
+  "jp": "start event!!\nダミー397!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0148",
+  "offset": 22453,
+  "ptr": [
+   16292
+  ],
+  "jp": "start event!!\nダミー398!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s55_0149",
+  "offset": 22478,
+  "ptr": [
+   16296
+  ],
+  "jp": "start event!!\nダミー399!!",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]
