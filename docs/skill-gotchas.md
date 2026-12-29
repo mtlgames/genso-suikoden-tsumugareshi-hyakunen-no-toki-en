@@ -21,5 +21,7 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/graphics.md` §Parallel redraws — Give each graphics agent its own scratch folder; shared preview names overwrite each other.
 - `assets/batches.py` — If rows with the same Japanese share one English through a leader, the writer must still keep an edit made to one of them, and read every line back after saving. Silent propagation threw away three context fixes that the review records called applied.
 - `references/translation.md` §Review — Bind each story review to a hash of the text it read, and record an outcome per Important finding. Counts of "fixed" lines hid rejected fixes and a report that was recorded before it was complete.
+- `references/translation.md` §Review — Compare a record of what a review flagged with the text it read. Five hashes taken after a later edit let rejected lines back in through a green gate. Keep every review's input, and test the gate by restoring each rejected line.
+- `references/translation.md` §Review — Close an open Minor only from the edit record of the review that rewrote its line. A sweep after each review credited 38 rewrites to one that had changed nothing.
 - `references/translation.md` §Story pass — Script files are not in play order. A table of event ranges in play order, with alternative branches marked, found sequence errors that file order had hidden.
 - `references/graphics.md` §Edit and re-import — Compare the English of labels that are both art and menu text by script: reviewers of either half see only one of the two.

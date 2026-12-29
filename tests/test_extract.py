@@ -23,6 +23,16 @@ def test_all_sources():
     assert max(len(r["ptr"]) for r in banks["eboot_credits"]) == 663
 
 
+@pytest.mark.skipif(not extract.ELF.is_file(), reason="needs the original ELF")
+def test_a_credit_in_latin_letters_can_be_corrected():
+    """Rows that stay as they are ("keep") still take English, reach the build and are linted."""
+    import batches
+    import english
+    assert english.edits()["e235e3c"] == b"Opening Music"
+    entry = batches.index()["e235e3c"]
+    assert entry["jp"] == "Openning Music" and batches.problems(entry, entry["en"], batches.glossary()) == []
+
+
 def test_codec_escapes_and_controls():
     codec = extract.codec()
     raw = b"  @PLYER\n@21%02d@20 [15]\x01\xfa\xb1 " + "　……".encode("cp932")

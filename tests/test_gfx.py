@@ -27,9 +27,16 @@ def test_encode_roundtrip(ref):
 
 def test_survey_rows_are_textures():
     refs = gfx.survey()
-    assert len(refs) == 35
+    assert len(refs) == 34
     assert "6:60840" not in refs  # the logo stays Japanese (docs/decisions.md D14)
+    assert "1805:b500" not in refs  # marks that imitate writing (docs/re/graphics.md, Not text)
     assert all(gfx.original(ref).width for ref in refs)
+
+
+def test_a_group_without_rows_is_no_redraw(tmp_path, monkeypatch):
+    monkeypatch.setattr(gfx, "target", lambda group, ref: tmp_path / "sign.png")
+    gfx.draw("1805:b500", False, [], "dungeon").save(tmp_path / "sign.png")
+    assert gfx.check_one("dungeon", "1805:b500", False, []) == ["dungeon 1805:b500: identical to the original, nothing is redrawn"]
 
 
 def test_shared_terms(monkeypatch):

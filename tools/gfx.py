@@ -342,6 +342,8 @@ def check_one(group, ref, rebuild, rows):
     if image.tobytes() != draw(ref, rebuild, rows, group).tobytes():
         bad.append(f"{group} {ref}: gfx/out is older than the tsv")
     changed = (np.asarray(image) != np.asarray(original(ref))).any(2)
+    if not changed.any():  # an @image without rows, or rows that draw nothing: not a redraw
+        bad.append(f"{group} {ref}: identical to the original, nothing is redrawn")
     for (x, y, w, h), *_ in rows:
         changed[y:y + h, x:x + w] = False
     if changed.any() and not rebuild:

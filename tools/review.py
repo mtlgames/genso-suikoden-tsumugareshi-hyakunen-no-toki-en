@@ -14,8 +14,10 @@ names its assessment and the number of entries read. work/review/<label>.md is t
 
 fix_<label>.tsv, to edit before `apply`: `id<TAB>English` writes a line, `= id<TAB>reason` declines a finding,
 `# ..` is a comment. Every Critical and Important finding needs one of the first two. A Minor without either goes to
-docs/polish.md.
-docs/reviews.tsv: one row per review. docs/review-issues.tsv: one row per Critical or Important finding.
+docs/polish.md. `apply` skips a line edited after the review read it and exits 1: that line needs a new review.
+docs/reviews.tsv: one row per review. docs/review-issues.tsv: one row per Critical or Important finding; `check` compares
+its flagged English with the reviewed text, and that text with the hash in docs/reviews.tsv. The texts of story_NN were
+not kept: they were rebuilt with commit 317ddb9's own tool and script, and match every line quoted in their fix files.
 """
 import argparse
 import hashlib
@@ -230,25 +232,47 @@ def apply(label):
     serious = [(s, *f) for s in ("Critical", "Important") for f in found[s]]
     if left := [f"{s} {eid}" for s, eid, _, _ in serious if eid not in rows and not declined.get(eid, "").strip()]:
         sys.exit(f"{label}: no new line and no reason for {left}")
-    if rows:
-        clean = REVIEWS / f"apply_{label}.tsv"
-        clean.write_text("".join(f"{i}\t{en}\n" for i, en in rows.items()), encoding="utf-8", newline="\n")
-        if subprocess.run([sys.executable, "-X", "utf8", "tools/batches.py", "fix", str(clean), "--since", "none"], cwd=ROOT).returncode:
-            return 1
+    clean = REVIEWS / f"apply_{label}.tsv"
+    skipped = edited_since(rows, was, applied(label) if clean.exists() and clean.stat().st_mtime >= report(label).stat().st_mtime else {})
+    rows = {i: en for i, en in rows.items() if i not in skipped}
+    if skipped:
+        print(f"{label}: {len(skipped)} lines skipped, edited after this review read them; review them again: {' '.join(skipped)}")
+    clean.write_text("".join(f"{i}\t{en}\n" for i, en in rows.items()), encoding="utf-8", newline="\n")
+    # `--since none`: edited_since() has compared every line with the reviewed text, for chapters too
+    if rows and subprocess.run([sys.executable, "-X", "utf8", "tools/batches.py", "fix", str(clean), "--since", "none"], cwd=ROOT).returncode:
+        return 1
     keep = [r for r in table(ISSUES) if r[0] != label]
-    new = [[label, s, eid, "changed" if eid in rows else "kept", batches.digest(was[eid]), declined.get(eid) or english_note(rows[eid], en)]
-           for s, eid, _, en in serious]
+    new = [[label, s, eid, *outcome(eid, en, rows, skipped, declined, batches.digest(was[eid]))] for s, eid, _, en in serious]
     save(ISSUES, ISSUES_HEAD, sorted(keep + new, key=lambda r: (r[0], r[1], r[2])))
     minors = [f for f in found["Minor"] if f[0] not in rows]
     file_minors(label, [(eid, problem, en, declined.get(eid)) for eid, problem, en in minors])
     record(label, [str(len(found[s])) for s in found], len(rows), sha((REVIEWS / f"{label}.txt").read_text(encoding="utf-8")))
-    for older, eid, problem, english in loose_minors():  # an earlier Minor whose line this review rewrote
-        file_minors(older, [(eid, problem, english, f"reworded by {label}")])
-    return 0
+    # a Minor no longer in the script as suggested: closed only when this very review rewrote its line, else open
+    changed = {i for i, en in rows.items() if en != was.get(i)}
+    for older, eid, problem, english in loose_minors():
+        file_minors(older, [(eid, problem, english, f"reworded by {label}" if eid in changed else None)])
+    return 1 if skipped else 0
 
 
-def english_note(saved, suggested):
-    return "as suggested" if saved == suggested else "own wording"
+def applied(label):
+    """{id: English} that `apply` wrote for this review."""
+    path = REVIEWS / f"apply_{label}.tsv"
+    return {r[0]: "\t".join(r[1:]) for r in batches.read_tsv(path)} if path.exists() else {}
+
+
+def edited_since(rows, was, ours):
+    """Ids whose saved English is neither what the review read, nor the new line, nor what this review wrote before."""
+    index = batches.index()
+    return [i for i, en in rows.items() if i in was and i in index and index[i]["en"] not in (was[i], en, ours.get(i))]
+
+
+def outcome(eid, suggested, rows, skipped, declined, flagged):
+    """The last three cells of a finding's row in docs/review-issues.tsv."""
+    if eid in skipped:
+        return ["skipped", flagged, "edited after the review read it"]
+    if eid in rows:
+        return ["changed", flagged, "as suggested" if rows[eid] == suggested else "own wording"]
+    return ["kept", flagged, declined[eid]]
 
 
 def record(label, counts, edits, reviewed):
@@ -313,11 +337,57 @@ def loose_minors():
             if index[f[0]]["en"] != f[2] and f"{f[0]} ({r[0]})" not in filed]
 
 
+def reviewed_text(label, digest):
+    """({id: English} the review read, None), or ({}, why that text can't be trusted)."""
+    path = REVIEWS / f"{label}.txt"
+    if not path.exists():
+        return {}, "the text it read is missing"
+    if sha(path.read_text(encoding="utf-8")) != digest:
+        return {}, "the text it read is not the one recorded"
+    return shown(path), None
+
+
+def wrong_outcome(eid, done, was, current, read):
+    """Why a finding's row in docs/review-issues.tsv does not settle it, or None. was: the English the review read,
+    current: today's, read: the English every review read for this line."""
+    if not done or done[3] not in ("changed", "kept", "skipped") or not done[5].strip():
+        return "has no outcome"
+    if was is None:
+        return "is not in the text that was reviewed"
+    if done[4] != batches.digest(was):
+        return f"is recorded with other flagged English than the review read: {was!r}"
+    if done[3] != "kept" and current == was:
+        return f"still says {current!r}"
+    if done[3] == "skipped" and current not in read:
+        return "was edited after its review and no review has read the new line"
+    return None
+
+
+def wrong_credits(index, texts):
+    """Ticked Minors said to be reworded by a review that did not write the line, or whose line is as it was."""
+    out = []
+    for line in POLISH.read_text(encoding="utf-8").splitlines():
+        if m := re.match(r"- \[x\] (\S+) \((\S+)\) .*\| waived: reworded by (\S+)$", line):
+            eid, label, by = m.groups()
+            if eid not in applied(by):
+                out.append(f"{POLISH.name}: {eid} ({label}): {by} did not reword it")
+            elif index[eid]["en"] == texts.get(label, {}).get(eid):
+                out.append(f"{POLISH.name}: {eid} ({label}): ticked as reworded, still says {index[eid]['en']!r}")
+    return out
+
+
 def problems():
-    """What is wrong with the records, against the reports and the saved script."""
+    """What is wrong with the records, against the reports, the texts they read and the saved script."""
     index, records = batches.index(), {r[0]: r for r in table(RECORD)}
-    outcome = {(r[0], r[2]): r for r in table(ISSUES)}
+    outcomes = {(r[0], r[2]): r for r in table(ISSUES)}
     out = [f"{p.stem}: not reviewed" for p in batches.existing() if p.stem not in records]
+    texts, read = {}, {}
+    for label, row in records.items():
+        texts[label], bad = reviewed_text(label, row[6])
+        if bad:
+            out.append(f"{label}: {bad}")
+        for eid, english in texts[label].items():
+            read.setdefault(eid, set()).add(english)
     for label, row in records.items():
         if not report(label).exists():
             out.append(f"{label}: no report")
@@ -332,12 +402,10 @@ def problems():
             out.append(f"{label}: records {row[2:5]} findings, the report has {[len(v) for v in found.values()]}")
         for severity in ("Critical", "Important"):
             for eid, problem, _ in found[severity]:
-                done = outcome.get((label, eid))
-                if not done or done[3] not in ("changed", "kept") or not done[5].strip():
-                    out.append(f"{label}: {severity} {eid} has no outcome: {problem}")
-                elif done[3] == "changed" and batches.digest(index[eid]["en"]) == done[4]:
-                    out.append(f"{label}: {severity} {eid} still says {index[eid]['en']!r}")
-    out += [f"{label}: Minor {eid} is neither applied nor in {POLISH.name}" for label, eid, *_ in loose_minors()]
+                if bad := wrong_outcome(eid, outcomes.get((label, eid)), texts[label].get(eid), index[eid]["en"], read.get(eid, ())):
+                    out.append(f"{label}: {severity} {eid} {bad} | {problem}")
+    out += wrong_credits(index, texts)
+    out +=[f"{label}: Minor {eid} is neither applied nor in {POLISH.name}" for label, eid, *_ in loose_minors()]
     return out, len(records)
 
 

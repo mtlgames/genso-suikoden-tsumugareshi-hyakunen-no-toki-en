@@ -69,6 +69,3 @@
 @image	818:0
 19,32,226,15	アイコンが左から右になるにつれて	The further right the icon,	help
 19,48,226,15	友好関係が良いという意味です。	the closer the friendship.	help
-
-# wooden signboard: an unreadable brush scrawl, not text; left as it is (no rows)
-@image	1805:b500

@@ -9,7 +9,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `script/*.json`: all 20,824 text rows in English, stored without line breaks (D11). `tools/layout.py` wraps them against `docs/boxes.tsv`; `batches.py lint` finds 0 problems.
     - Codex reviewed all 114 batches, then the story twice. The second time it read the 31 chapters of `docs/story/order.tsv`: events in play order, alternative branches marked.
     - Reworked after the harness's review: `docs/reviews.tsv` ties each review to its text and report, `docs/review-issues.tsv` gives every Critical and Important finding its outcome, and `review.py check` compares both with the saved script (D16).
-    - `gfx/*.tsv` holds the English of the graphics labels, drawn into 35 textures by `tools/gfx.py all`. The title logo stays Japanese (D14). The output `gfx/out/` holds original art, so it is not in git.
+    - Reworked after the harness's second review: `review.py check` compares each outcome with the text the review read, `review.py apply` skips lines edited since, a Minor is closed only by the review that rewrote its line. The two lines changed since the batch reviews came from the harness's review: e180dcc and the credit e235e3c.
+    - `gfx/*.tsv` holds the English of the graphics labels, drawn into 34 textures by `tools/gfx.py all`. The title logo stays Japanese (D14). The output `gfx/out/` holds original art, so it is not in git.
     - A menu term has one English in text and art (D15); `gfx.py --check` compares them.
     - The condensed font (`tools/latin.py`, D10) was checked in the game's dialogue box with ten real lines (`work/qa/pilot2/sheet.png`), the longer menu labels on five screens (`work/qa/labels/sheet.png`, ISO from `tools/debug/pilot.py`).
 - **Next (phase 7):**
@@ -23,6 +24,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
      - Rows of footer hints: a hint may be 108 px wide, but four share x230..474 (`docs/boxes.tsv`, button).
      - The underline label e19ce80; "*Note" in e198630 and e1986d8; the `%s x%d` order in "Obtained %s x%d."; 薬 and 矢, single strings shared by several menus.
      - The riddle in s59_0205-0213 against its room.
+     - `rectcover.py --new` returns 1 on seven redrawn textures (8:1d6980, 1780:70bc0, 1815:1780, 5:12c6c0, 6:0, 5:114a40, 11:0). The harness's reviewer compared the images: neighbouring art or overlapping rectangles, no Japanese left. Look again only if one is redrawn.
 - **Later, from recon:** map and model textures were not surveyed for signs.
 - **Open bugs:** none.
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`). Input through `emu.py` is proven. The redrawn textures have been checked as images only, never in the game.

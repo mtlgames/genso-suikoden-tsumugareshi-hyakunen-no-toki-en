@@ -41,12 +41,15 @@ back to back or at offsets inside one entry. GIM files (68) are standard (`$SKIL
 | 1780:80080 | labyrinth result labels |
 | 1780:84d40 | 終了 button |
 | 1780:98c0 | digit font with 日 |
-| 1805:b500 | wooden signboard, unreadable at this size: check in game |
 | 1815:1780 | place labels 里への道, 里への道（百）, 焼けた農地 |
 
 English only, leave: 5:ff640 NowLoading, 6:202c0 KONAMI, 7:0 (THE END), 7:1a8c0, 8:1a91c0 LEVEL UP!, 8:1b9400, 8:1bd340.
 
 **Kept in Japanese:** 6:60840, the title logo 幻想水滸伝 紡がれし百年の時. The game has no official English logo (D5, D14).
+
+**Not text:** 1805:b500, a 64x32 wooden signboard among the walls, doors and rocks of a map's texture set. Seen at 14x,
+with contrast stretched and as black and white (2026-12-29), its four or five brush marks imitate writing: none is a kana
+or kanji that can be read, and the third is a solid block. It stays as it is, so it is not in the table.
 
 **Movies** (3051-3067, PSMF): voiced anime scenes with no on-screen Japanese seen in the opening; they need English
 subtitles. Not yet watched one by one.
