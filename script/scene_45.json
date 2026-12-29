@@ -2255,7 +2255,7 @@
    94216
   ],
   "jp": "テラスファルマを操り\nアイオニアに牙をむく者が存在するなど！\nそればかりは考えられません！",
-  "en": "But that anyone could command the Teras Pharma and turn against Ionia...! That I cannot believe!",
+  "en": "That anyone could command the Teras Pharma and bare their fangs at Ionia...! That I cannot believe!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3789,7 +3789,7 @@
    94688
   ],
   "jp": "老人たちからの聞き取りや\n禁書狩りを免れた数少ない書物の記述をもとに\n私の推論を交えて組み立てた仮説だ。",
-  "en": "It is a hypothesis, built from the accounts of old men and women and the few writings that escaped the book hunts, with my own deductions added.",
+  "en": "It is a hypothesis I have pieced together from the testimony of the elderly, the few texts that survived the hunt for forbidden books, and my own deductions.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4049,7 +4049,7 @@
    94768
   ],
   "jp": "100年ごとに恐ろしい怪物が現れる、\nということさえわかっていれば対処はできる。",
-  "en": "So long as one knows that terrible monsters appear every 100 years, one can deal with them.",
+  "en": "So long as people know that terrible monsters appear every 100 years, they can deal with them.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4361,7 +4361,7 @@
    94864
   ],
   "jp": "テラスファルマが100年目以外に現れたとか、\nそういう記録を見たことはありませんか？",
-  "en": "Have you ever seen any record of the Teras Pharma appearing at a time other than the hundredth year?",
+  "en": "Have you ever seen any record of the Teras Pharma appearing outside their hundred-year cycle?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4842,7 +4842,7 @@
    95012
   ],
   "jp": "以前、お話ししたかと。",
-  "en": "I believe I have mentioned this before.",
+  "en": "I believe I mentioned him earlier.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5037,7 +5037,7 @@
    95072
   ],
   "jp": "え、叡智の館では・・・\n何も・・・なかったという記憶が！\n勝手に・・・頭の中に・・・！",
-  "en": "I-I remember... We found nothing... at the House of Wisdom! That memory... it just forced its way into my head...!",
+  "en": "I-I remember... Nothing happened... at the House of Wisdom! That memory... it just forced its way into my head...!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5271,7 +5271,7 @@
    95144
   ],
   "jp": "おい！\nさっきから何の話をしている!?",
-  "en": "You there! What have you been talking about all this time!?",
+  "en": "Wait! What have you two been talking about all this time!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6090,7 +6090,7 @@
    95396
   ],
   "jp": "よし、わかった。\n船を残すという企て、必ず成功させるのだぞ！",
-  "en": "Good, understood. This scheme of yours to preserve the ships... You must not fail at it!",
+  "en": "Very well! This scheme of yours to preserve the ships... See to it that you succeed!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -7104,7 +7104,7 @@
    95708
   ],
   "jp": "ふふっ、ごめんなさい。",
-  "en": "Ah, forgive me.",
+  "en": "Heh heh... Forgive me.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -9769,7 +9769,7 @@
    96528
   ],
   "jp": "あいつは放浪癖があって\n今どこにいるんだかわからねえんだよ。",
-  "en": "He's got wandering feet. I've got no damn idea where he is right now.",
+  "en": "The guy never stays put. I've got no damn idea where he is right now.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -10081,7 +10081,7 @@
    96624
   ],
   "jp": "これですか？\nいいですけど・・・",
-  "en": "This? Sure, but...",
+  "en": "This one? Of course, but...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -10458,7 +10458,7 @@
    96740
   ],
   "jp": "だってボク、あの人苦手なんだもん。\n関わりたくないんだよ。",
-  "en": "Well, I'm just no good with her, you know. I'd rather not get involved.",
+  "en": "Well, I never know how to handle her, you know. I'd rather stay out of it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -10679,7 +10679,7 @@
    96808
   ],
   "jp": "その魔術師であるあなたが\n彼の側近だというならなおのこと。",
-  "en": "All the more so if you, that mage, are his right hand.",
+  "en": "All the more so when that mage is you, his right hand.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -13110,7 +13110,7 @@
    97556
   ],
   "jp": "上等だ！\nやってみやがれぇっ!!",
-  "en": "Fine by me! Just you try iiit!!",
+  "en": "Bring it on! Let's see you try!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -13500,7 +13500,7 @@
    97676
   ],
   "jp": "ならば・・・そんな世界を終わらせぬために\n俺の力を役立てるのも悪くはない気がして来たぞ。",
-  "en": "In that case... I begin to feel it would be no bad thing to use my strength to keep such a world from ending.",
+  "en": "Then... perhaps lending my strength to save such a world would be no bad thing after all!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -14839,7 +14839,7 @@
    98088
   ],
   "jp": "はっはっは。\n本当に大丈夫かねえ。",
-  "en": "Ha ha ha! You think we really have nothing to worry about?",
+  "en": "Ha ha ha! Think we can really trust him with it?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -15255,7 +15255,7 @@
    98216
   ],
   "jp": "きっとセウ・ジンさんだな。\n渾身の力作が完成したんだ！",
-  "en": "This must be from Seu Jin-san. The masterpiece is finished!",
+  "en": "This must be from Seu Jin-san. He finally finished that masterpiece he put his heart and soul into!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -15983,7 +15983,7 @@
    98440
   ],
   "jp": "いや、だから・・・",
-  "en": "No, I mean...",
+  "en": "No, please, I was just saying...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -18570,7 +18570,7 @@
    99236
   ],
   "jp": "俺たちは200年前から来たんで知ってる。\n怪物は、もう100年先まで現れねえんだぜ？",
-  "en": "We come from 200 years on, so we know. There won't be any more monsters for another 100 years.",
+  "en": "We're from 200 years in the future, remember? We know those monsters won't be back for another 100 years.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -18648,7 +18648,7 @@
    99260
   ],
   "jp": "そんな気の毒そうな目で見んな。\nオレだって納得が行ったら考える。",
-  "en": "Don't look at me like you're sorry for me. Once I can accept it, I'll give it some thought.",
+  "en": "Quit looking at me like you feel sorry for me. Once I can accept it, I'll figure out what to do next.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -18726,7 +18726,7 @@
    99284
   ],
   "jp": "あたしらは200年先から来たんだ。\nあと100年、怪物は出ねえって知ってる。",
-  "en": "We come from 200 years ahead. We know there won't be any monsters for another 100.",
+  "en": "We're from 200 years in the future. We know damn well those monsters won't be back for another 100 years.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -18934,7 +18934,7 @@
    99348
   ],
   "jp": "人間向けの料理を教えてもらったおかげで\n少し自信がついたよ。",
-  "en": "Thanks to you teaching me to cook for humans, I've gained a little confidence.",
+  "en": "Those lessons in cooking for humans have given me a little more confidence.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

@@ -331,7 +331,7 @@
    17316
   ],
   "jp": "こんなところで死んでいい女では\nなかったのだが・・・",
-  "en": "She was not a woman who should have died in a place like this...",
+  "en": "A woman like her deserved better than to die in a place like this...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -357,7 +357,7 @@
    17324
   ],
   "jp": "なんだ、\n知っていて来たのではないのか？",
-  "en": "What, did you not come here because you knew?",
+  "en": "What? I thought you knew. Is that not why you came?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -513,7 +513,7 @@
    17372
   ],
   "jp": "@PLYER@PLYER、抜け。",
-  "en": "@PLYER@PLYER, draw your sword.",
+  "en": "@PLYER@PLYER, draw!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1306,7 +1306,7 @@
    17616
   ],
   "jp": "・・・そこに、母さんも・・・？",
-  "en": "...And my mother was there, too...?",
+  "en": "...And Mom was there, too...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1410,7 +1410,7 @@
    17648
   ],
   "jp": "それじゃ・・・朱キ斧の連中が\n母さんも同志だったって言ってたのは・・・",
-  "en": "Then... when the Vermilion Axe said that my mother was their comrade, too...",
+  "en": "Then... when the Vermilion Axe said Mom was their comrade, too...",
   "max": null,
   "box": "dialogue",
   "status": "todo",

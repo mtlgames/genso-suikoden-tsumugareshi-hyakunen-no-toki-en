@@ -293,7 +293,7 @@
 272,384,96,24	剣の奇想曲	Sword Caprice	skill
 272,408,112,24	知恵の諧謔曲	Wise Scherzo	skill
 @image	12:29c00
-0,0,48,24	生産	Craft	craft
+0,0,48,24	生産	Production	craft
 48,0,96,24	火炎の魔石	Flame Magicite	craft
 48,24,96,24	氷雪の魔石	Ice Magicite	craft
 48,48,96,24	烈風の魔石	Gale Magicite	craft
@@ -319,7 +319,7 @@
 384,96,104,24	気力充実薬	Spirit Tonic	craft
 384,120,64,24	万能薬	Panacea	craft
 @image	12:32d00
-0,0,48,24	鍛冶	Smith	smith
+0,0,48,24	鍛冶	Smithing	smith
 48,0,112,24	切れ味の冴え	Keen Edge	smith
 48,24,56,24	炎の刃	Fire Edge	smith
 48,48,64,24	氷の刃	Ice Edge	smith

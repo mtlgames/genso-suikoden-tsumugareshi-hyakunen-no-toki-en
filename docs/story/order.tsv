@@ -1,0 +1,562 @@
+# Play order of the script for the story pass (`batches.py chapters`): which lines the player meets, one event after the other.
+# range (scene:first-last id)	branch	event
+# branch: empty = everybody sees it here. `alt GROUP/NAME` = one of several versions of GROUP, a player sees one of them.
+# `side` = optional event, placed where it opens. `chatter` = lines for several stages of the story, in stage order: not one scene.
+# `unused` = debug text and stubs. Order from the quest log (eboot_database e195328-e196b30) and docs/story/scene_NN.md.
+
+## The hunt, the Eastern Road and the first trip back
+54:0-62		present; Hero, Myra and Gino hunt boars in the ruined fortress; the tree that never blooms
+64:0-48		evening at Therbe; Chief Hagar and Ilia leave for Schradt
+16:0-50		Therbe; Thorwad's story, dinner at Lulusa's
+16:51-95		next morning; Gino reports Ionian soldiers on the Eastern Road
+27:0-114		Eastern Road; Ducas and his unit are talked into withdrawing
+14:0-3		map prompts on the way (14:0 and 14:3 belong to the return after the village is attacked)
+26:0-12		on the way home; the first centennial monsters
+26:174-190		same battle; Gino is sent to warn the village
+54:63-134		Hero and Myra trapped in the ruins; the tree blooms; Zephon and the Orb
+54:135-239		100 years ago; they meet Thorwad
+54:240-317		back at the tree with Thorwad; people cannot be brought forward; Hero asks for the Blue Flash Style
+26:13-40		100 years ago, field; the boar hunt with Thorwad
+26:157-161		the skill is inherited in a flash of light
+26:41-92		same moment, afterwards; Zephon is not surprised; back to the fortress
+54:318-349		farewell to Thorwad
+
+## Therbe lost and saved
+75:0-62		present; the fortress was kept in repair; Lulusa is its cook; they break out
+15:0-18		what the player can do there before the breakout: Gino's Magicite, a rest, the prompt to go
+26:93-106		present, field; the horde is beaten; on to the village
+64:49-60		Therbe destroyed; Myra breaks down
+64:61-121		Zephon offers a way: plant a sapling 100 years ago
+75:63-79		at the fortress; the sapling
+54:350-359		100 years ago; they run past Thorwad with the sapling
+15:19-27		too far from the tree: they are pulled back to the present; map prompts
+54:360-415		100 years ago again; Thorwad plants it at Therbe
+64:122-143		present; the village and Gino are alive
+16:96-141		Therbe; everyone is safe; Hero and Myra keep the secret
+16:142-179		Lulusa remembers both histories; Zephon talks her out of it
+64:144-220		by the Era Tree; guilt, the Infinity, a new sapling
+64:221-272		Hagar returns; Ilia joins; off to Schradt
+26:107-156		on the road with Gino, Lulusa and Ilia; Gino's death weighs on Hero and Myra
+16:180-253	chatter	Therbe shops and villagers, first chapter to last
+
+## Schradt, Thaksis and the Great Bridge
+17:0-41		Schradt; arrival with Ilia; the old shopkeeper on Aaron and Martylion
+17:42-77		Nido, in love with Ilia
+17:78-107	chatter	Schradt before the attack; 17:104-107 Aaron is back
+66:0-57		town hall; Aaron and his secretary Rochelle; Ducas bursts in; own up or keep quiet?
+66:58-61	alt witness/own up	Hero owns up at once
+66:62-65	alt witness/keep quiet	Myra owns up
+66:66-78		Ducas takes the witnesses to Ionia
+28:0-34		the bridge; Ducas escorts them; Torgia Castle
+25:0-14		Thaksis; first sight of the Holy City
+25:116-122		at the palace gate, before the audience
+60:0-76		audience with Renefarious XIII; the name Teras Pharma; the bout with Machia
+25:15-67		after the audience; sightseeing
+25:114-115		gate lines while sightseeing
+25:68-91		alarm: Schradt is attacked
+28:35-93		the bridge; Aaron leads the Vermilion Axe
+67:0-12		the bridge is cut; Aaron leaves; Ilia cries out
+17:108-181		Schradt in ruins; an insult to Ilia; Nido defends her
+
+## The Lucil Plains and the Vermilion Axe hunt begins
+66:244-288		town hall; the herbs are needed; Ducas joins the trip
+29:0-34		present, Lucil Plains; no herbs since the rabbits 100 years ago
+54:416-482		100 years ago; Ilia and Ducas travel for the first time; Rolf
+29:35-179		100 years ago; Mui, the tusk rabbits and the seeds
+29:180-221		present; the plain is full of flowers
+17:182-187		the wounded are saved
+29:222-252		a dying soldier: the Vermilion Axe has taken Orosk
+17:188-203		Orosk is taken; the Chief has come
+66:79-181		Hagar gives Hero the hunt, the band and the fortress
+17:204-232		Nido joins
+14:4-4		map prompt; Ducas waits
+30:0-20		Laros Forest; Vermilion Axe fighters attack
+18:0-32		Orosk; the Axe is welcomed as a liberator; Ducas hides
+18:33-117		weapon dealer, shopwoman, the innkeeper Bjorn
+18:118-135		report to Ducas; into Laros Forest
+30:21-92		Meamei and the whistle
+30:93-167		Noderry in hiding; he joins
+14:6-15		at the forest exit; Noderry goes on alone
+
+## The Orosk cave, the Wyvern and Epato Bridge
+14:5-5		map prompt with Boldon
+31:0-40		Mt. Orosk; Boldon joins
+55:0-140		the cave; the villagers, Aaron, Rochelle, Zoxiom and Zaveed
+18:136-180		Orosk; the mayor is home; on to Epato Bridge
+18:181-201	side	Bjorn joins
+18:257-264		Boldon and Ducas wait outside
+32:0-31		the blocked road
+32:32-111		Judiela saw "ships"; she joins
+32:112-131		the path to the Wyvern Nest
+33:0-30		the Wyvern is too strong; kill it 100 years ago
+29:253-288		100 years ago; Mui will ask a Scalehorde warrior
+30:168-186		Meamei joins
+32:132-181		100 years ago, Epato Bridge; Badamhatan
+33:31-88		100 years ago; Yofeurs; the Wyvern dies
+33:89-146		the path that loops back; farewell
+32:182-187		present; the bridge is open
+18:202-256	chatter	Orosk, by chapter
+29:363-366	chatter	Mui cheers them on
+33:241-256	chatter	Badamhatan, by chapter
+33:299-315	chatter	Badamhatan and idle lines, by chapter
+
+## Fairpeak and Hioni Village
+19:0-25		Fairpeak; a soldier challenges the party
+19:26-27		choice: hide behind Ducas, or say what they are after
+19:28-34	alt soldier/hide	Ducas speaks for them
+19:35-43	alt soldier/tell	Hero tells the soldier they chase the Vermilion Axe
+19:44-54		Ducas goes to gather information
+19:55-91		Najin and his hatred of Ionia
+19:92-108	chatter	Fairpeak on the first visit
+19:109-141		at the inn; on to Mt. Hioni
+34:0-17		present; Hioni Village in ruins
+34:18-79		Luseri refuses; the challenge to show her the village
+14:16-47		on the map; who can plant a tree on Mt. Hioni?
+33:147-176		100 years ago; Badamhatan passes the sapling on
+34:80-118	chatter	Hioni Village 100 years ago, before and after the battle
+34:119-205		Heidrake defends the village alone; Luseri joins him
+34:206-246		the Ionian officer; the village is saved
+34:247-284		Heidrake guesses that he died in their history
+34:285-308		present; the village stands, robbed by the Vermilion Axe
+34:309-324	chatter	Hioni Village, by chapter
+34:325-338		Luseri decides to help
+34:339-362		north; Boldon breaks the ice wall
+56:0-64		the hideout; a trap meant for the 3rd Branch; Zoxiom
+56:65-69		switch puzzle
+19:142-189		Fairpeak; Commander Dilom
+19:190-237		Najin's shop; the cookbook; he joins
+19:238-280	chatter	Fairpeak, by chapter
+
+## Regius, the council, Sidas Forest and Gugleion
+35:0-63		Melisma Plains; Utze and the forbidden books
+14:48-63		Utze escorted out; he joins
+36:0-97		West Mt. Hioni; the hidden library; Regius joins
+36:98-128	chatter	repeats of these lines and hints on the looping path, for another order of events
+36:476-476		Regius: see the strange place first
+15:28-58		Regius sees the Era Tree
+15:59-162		the council; the army and the fortress are named
+35:64-85		Melisma Plains; Regius let the 3rd Branch walk into the monsters
+14:64-68		are you ready? (yes/no loop)
+37:0-64		Sidas Forest; the stranded 3rd Branch soldiers; Ouya
+20:0-27		Gugleion; the cry overhead
+20:28-96		Guwaini and Bhutruga; Ouya and Bhutruga join
+20:97-155	chatter	Gugleion, by chapter
+
+## Tolmary, Martylion and Hodos Village
+38:0-10		cutaway; an Ionian unit is attacked
+38:11-132		Tolmary; the flying Teras Pharma; Scharff joins as cook
+39:0-7		the burnt plain before Martylion
+39:8-51		Tserendrum and the grave of Syggni
+39:52-65	alt duel/lost	the duel is lost: train and come back
+39:66-117	alt duel/won	the duel is won; Tserendrum joins
+21:0-40		Ruins of Martylion; Dilom's speech
+21:41-108		asking around the camp; the smith; Regius suspects bait
+40:0-55		Hodos, sunk 60 years ago; Regius: change the past
+34:363-370		100 years ago; Heidrake plants a tree at Hodos
+40:56-98		100 years ago; Wafdi, Heidrake and the unbuilt levee
+40:99-117	chatter	Hodos villagers 100 years ago, before and after
+40:118-178		the river monster; the levee will be built
+40:179-355		present; Hodos exists; Moudi, sent to meet his grandfather
+40:356-395		the Vermilion Axe army; its monsters ignore the Era Tree
+40:621-626		Ducas excuses himself
+40:632-640	chatter	Hodos 100 years ago, later visits
+
+## The Underground Ruins, Perie Forest and Tios Fortress
+57:0-12		Zoxiom breeds Teras Pharma here
+57:13-30	alt Zoxiom/Ilia present	the truth of the Martylion Tragedy
+57:31-36	alt Zoxiom/Ilia absent	the same, without her
+57:37-76		Hero rejects revenge; Zoxiom dies
+57:77-89		puzzle inscriptions
+21:109-127		cutaway; the Axe marches on Martylion
+14:69-87		Moudi: the villagers are safe; he joins
+21:128-165		the 3rd Branch is destroyed; Cadmus joins
+21:166-170	chatter	ruined shops
+21:171-189		Regius: go to Tios Fortress
+21:190-196	chatter	shop greetings
+41:0-96		Perie Forest; Ermione; revenge and its logic; she joins
+40:396-411		100 years ago; Wafdi plants a tree at Tios
+42:0-62		present, Tios; Zephon takes back the Orb
+42:63-132		100 years ago; Berenique and Warrg
+42:902-904		Warrg's skill is inherited
+42:133-187		the document on the Stars of Destiny
+42:188-302		Rujin's gift box; Forne joins
+15:163-167		Lake Fortress; Regius on the next step
+14:88-92		the same talk on the map, if the player did not go home
+
+## The Apiro Desert and Behemoth's Bones
+43:0-54		Apiro Hills; Zaveed's ambush; Jagwan
+44:0-1		the desert
+44:2-8	alt Moudi/in the party	Moudi speaks up
+44:9-21	alt Moudi/not in the party	Moudi runs up
+44:22-113		the lost woman is Sunil; she joins
+45:0-39		Jagwan's camp under the bones
+45:40-114		Gonbosren's bone; the skill; he joins
+42:303-340		100 years ago, Tios; Berenique and Warrg on the bone fragment
+45:115-152		100 years ago, the bones; the tree is older than Warrg's
+45:153-219		200 years ago; Astrid, Radnin and Maximus; "What are Teras Pharma?"
+45:220-241	side	Sau Jin and the Kutan
+45:242-264		100 years ago; Warrg again
+44:114-118		the two saplings have become one tree
+44:119-125		200 years ago, desert; Astrid is ready to show them
+44:456-487		she opens the barrier; the world outside is dead
+44:126-146		Zephon joins
+
+## The truth, Bayan Oasis and the Peft Ruins
+15:168-204		Lake Fortress; the council takes in the truth
+54:483-522		100 years ago; Thorwad and Rolf hear it; look for Nelvan
+15:205-216		Regius on the history expert
+45:265-338		100 years ago; Nelvan: people threw the truth away themselves
+45:339-380		present; Guilleriga hunted
+22:0-61		Bayan Oasis; Sunil's home; Guilleriga joins
+22:62-129		Ephil's arrow; she joins
+22:130-156		Aaron's letter
+58:0-14		Peft Ruins; Rochelle
+58:15-50		Aaron asks them to join
+58:51-87		Hero tells him of the barrier; Aaron will take it
+58:88-98		Regius asks about the Mountain Roots; Achlites is in danger
+22:157-174		back at the oasis; Ephil will introduce them to Quinelia
+22:175-206	chatter	Bayan Oasis, by chapter
+
+## Achlites and the Great Wall
+47:0-11		the gate of the Great Wall; Ephil talks the guard round
+23:0-65		Achlites; Ristil and Laskaris
+23:66-147		Quinelia asks for help
+47:12-109		the Vermilion Axe attacks; Zaveed is beaten
+47:110-114		Aaron never came; Zaveed faints
+23:148-168		the morning after
+23:169-192		Zaveed the prisoner
+23:193-217		Machia brings the Holy Emperor's thanks
+23:218-230		Regius doubts it is over
+23:231-253		Laskaris and Ristil join
+15:217-225		Lake Fortress; the Era Tree at Therbe is gone
+64:273-320		Therbe; everyone has two sets of memories; somebody else changed the past
+15:226-251		Guilleriga has found Aaron's trail; Ilia insists on coming
+23:381-385		Achlites; Quinelia: Zaveed has escaped
+47:115-126		Regius: Aaron went north, to a secret facility
+47:127-161		Zaveed wants to ask Aaron why; he joins
+47:162-174		they decide not to tell Quinelia
+47:175-184	chatter	the guard, by chapter
+
+## Riolta Plains, Mt. Plegate and the House of Wisdom
+49:0-41		Grubs in ambush; Regius was one of them
+49:42-75		Jagwan joins and holds them off
+50:0-22		Mt. Plegate; Aaron fought his way through
+50:23-31		Rochelle passes the Grubs (lines doubled: with Guilleriga 23, 26, 30; without him 25, 31)
+50:32-35		towards the House of Wisdom
+69:0-15		outside the House of Wisdom; Zaveed's fallen men; the presence that sickens Jagwan
+59:200-223		key, orb and riddle texts
+59:0-83		the breeding tanks; Aaron learns who made the Vermilion Axe
+59:84-99		Aaron frees the monsters and dies
+59:100-137		Rochelle stays; she killed Syggni
+59:138-139		choice, a small difference only
+59:140-153		Rochelle's end
+69:16-28		outside; Quinelia arrives as the house collapses
+50:36-81		Quinelia learns the plot; Jagwan and Zaveed pledge themselves
+50:82-93		Regius: everyone wait beside an Era Tree
+45:381-415		Behemoth's Bones; the past is changed around them
+74:0-3		the House of Wisdom stands again
+59:154-199		inside; dusty and unused; Lugat and Neos
+74:4-50		outside again; Regius names Lugat; nobody would believe them
+23:254-312		Achlites; the group is declared an Axe splinter; Numistro joins
+23:344-380	chatter	Achlites, by chapter
+
+## Ships
+14:93-125		on the map; the Floating Fortress, and the idea to ask about ships 200 years ago
+45:416-441		200 years ago; Sau Jin and the ships
+45:442-468		100 years ago; Nelvan is won over
+48:0-29		Southern Road; Machia and the Radiant Leaf Knights
+24:0-39		Navarre; a town that has forgotten what a port is
+51:0-20		present, the cove; the tree of Sau Jin and Nelvan
+51:21-28		100 years ago; Nelvan demands to see the ship
+51:29-100		200 years ago; the last ship is hidden
+51:101-125		100 years ago; Nelvan sulks
+51:126-174		present; Jansen and the ship
+51:311-314		departure
+71:0-22		aboard
+61:0-65		the Floating Fortress; one engine destroyed
+61:116-127		switch puzzle
+67:13-31		Schradt watches it withdraw
+66:182-243		town hall; Hagar hears the truth; Guwaini joins; Syggni's creed
+17:233-257		Schradt; Regius fears an attack on the past
+24:40-70	chatter	Navarre, by chapter
+17:258-287	chatter	Schradt, by chapter
+
+## The cage, the Tower of Zoe
+15:252-273		Lake Fortress; Zephon on using the Era Tree
+54:523-550		100 years ago; warn Thorwad
+54:551-552	alt report/Beaga known	news of an Ionian force
+54:553-554	alt report/Beaga not known	the same news from a stranger
+54:555-567		an Ionian unit is coming
+27:115-152		100 years ago, Eastern Road; the ambush
+27:153-153		sapling notice
+54:568-580		repelled
+15:274-310		Zephon is asked to open the barrier; before and after the trip
+33:177-179		Wyvern Nest, present; Zephon opens the barrier
+33:316-343		outside: a paradise
+33:180-191		100 years ago; outside: hell
+33:192-211		Yofeurs saw men with boxes
+15:311-353		council; the barrier is a cage; Scrilo Marsh next
+53:0-7		the marsh; a dying member of the Axe
+53:8-12	side	optional strong enemy
+62:91-96		slab-piece puzzle
+62:0-43		Tower of Zoe; the records
+62:44-72		Aaron and Rochelle lie dead; Lugat
+62:73-90		Lugat dies
+15:354-434		council on the papers; the True Era Tree
+15:435-445		go and tell Thorwad's group
+54:581-594		100 years ago; the Palace restocks the past
+54:595-613		what are the Stars of Destiny?
+54:614-618	alt Stars/author met	Hero already knows the document's author
+54:619-646	alt Stars/author not met	Rolf explains
+15:446-462		Quinelia and the 2nd Branch have rebelled
+
+## The proof, Torgia and the last council
+15:463-523		the monsters of the past were bred by the Palace
+45:469-507		200 years ago; Astrid is told
+45:508-537		Satiyaka and Fridika report the Grubs' boxes
+15:524-534	side	Zephon felt strong monsters 200 years ago
+15:535-554		the sortie against the Floating Fortress
+61:66-84		two engines left
+61:85-110		Damdin's conviction and death
+61:111-115		Damdin and Jagwan's sister
+15:555-598		the vote for the final march; the war cry
+45:538-576		200 years ago; Astrid on Renefarious, "kill me?"
+45:949-991	side	Fridika tails the party; Regius and ninjutsu
+54:647-659		100 years ago; farewell; Thorwad and Rolf plan their own strike
+54:775-835	chatter	Thorwad, Rolf, Gerel and Ingolf, by chapter: it recaps the story
+15:823-830	chatter	cooks and Lulusa on her double memory
+
+## Thaksis, the Yggdrasilian Palace and the epilogue
+25:92-113		Thaksis, evacuated
+60:77-83		into the Palace
+60:297-300		lock texts
+60:84-105		Machia dies for the Emperor
+60:106-114		the First Era Tree
+60:115-166		300 years ago; the truth
+60:167-201		present; why he keeps the barrier
+60:202-219		he merges with the tree; the last battle
+60:220-239		200 years ago; Astrid strikes
+60:240-254		100 years ago; Thorwad strikes
+60:255-262		all three eras together
+60:263-278		200 years ago; Astrid spares him
+60:279-281		100 years ago; Thorwad spares him
+60:282-296		200 years ago, epilogue; Astrid is regent
+76:0-20		100 years ago, epilogue; beyond the barrier
+75:80-111		present, epilogue; the friends set out
+77:0-21		outside time; Hero, Thorwad and Astrid; Zephon can sleep
+
+## Lake Fortress: crafters, books and the stone of names
+15:599-600	side	the cookbook from Fairpeak; who should read it?
+15:601-641	side	Bjorn or Numistro reads it (two versions, interleaved by reader)
+15:642-693	side	Sunil's notes by Ketil, read by Judiela or Gonbosren
+15:694-716	side	Gino finds the stone with their names
+15:717-756	chatter	crafters move in, one line or two each, with debug stubs
+15:757-785	side	Utze's shop; Gino's dungeon commissions
+15:786-822	side	Luseri's hunting challenge
+15:831-848	chatter	Utze's shop, cooks and locks
+15:849-868	side	Enhebat's spear, shown to Noderry or Cadmus
+45:1090-1101	side	Behemoth's Bones; the Scalehorde hand over the spear
+
+## Lake Fortress: lessons at the table
+15:1195-1283	side	the hints: somebody thinks of asking for a lesson at the next meal
+15:869-1194	side	"X learns Y from Z", one meal event per pair, each on its own
+
+## Lake Fortress: dinner talks, first half
+15:1284-1548	side	optional talks after dinner, each on its own
+
+## Lake Fortress: dinner talks, second half
+15:1549-1853	side	optional talks after dinner, each on its own
+15:1854-1909	chatter	one remark per fighter after a meal
+
+## Masters 100 years ago: Laros, Orosk, the Wyvern Nest, Hioni, Rolf and Gerel
+54:660-717	side	Rolf trains Myra; his grieving uncle Ingolf
+29:289-332	side	Rolf's and Mui's skills; Mui plants for Pollock
+26:162-173	side	Rolf's skill, the same event at another place
+29:333-362	side	Ingolf mourns his son; Gino pushes him
+30:187-255	side	Ingolf teaches Gino
+31:41-106	side	Pollock and Nido
+54:718-737	side	Gerel, the giant cook
+54:738-758	alt Gerel/Lulusa	his skill goes to Lulusa
+54:759-774	alt Gerel/Scharff	his skill goes to Scharff
+33:212-240	side	Badamhatan teaches Ducas
+33:257-262	side	Yofeurs looks for a pupil
+33:263-286	alt Yofeurs/Noderry	his skill goes to Noderry
+33:287-298	alt Yofeurs/Cadmus	his skill goes to Cadmus
+34:371-380	side	Heidrake's skill passes to Boldon; the training goes on
+34:399-403	side	the training goes on
+34:521-523	side	the skill is inherited
+34:381-398	side	Heidrake on Beaga; he plants a tree
+56:70-95	side	present; Kookaburra's sheet music; Meamei
+
+## Masters of Mt. Hioni and the Melisma Plains
+34:404-410	side	200 years ago; Hortensius cannot cook meat
+34:411-451	alt Hortensius/Bjorn	Bjorn helps (some lines shared with the other version)
+34:452-476	alt Hortensius/Numistro	Numistro helps
+34:477-520	side	the meat in the snow; the recipe
+34:524-525	side	Hortensius afterwards
+35:86-162	side	100 years ago; Dagzuma, with Judiela or Gonbosren (two versions, interleaved)
+56:96-97	side	the Frost Stone
+35:186-190	side	200 years ago; Neisa's empty workshop
+35:191-199	alt Neisa's notes/Najin	Najin reads them
+35:200-206	alt Neisa's notes/Ristil	Ristil reads them
+35:207-207	chatter	the workshop, later
+35:163-166	side	100 years ago; Neisa's manual has appeared
+35:167-179	alt Neisa's manual/Najin	Najin inherits the skill
+35:180-185	alt Neisa's manual/Ristil	Ristil inherits the skill
+35:208-209	chatter	Dagzuma
+36:129-177		cutscene, 200 years ago; Bazarte and Empress Astrid
+36:178-227	side	100 years ago; Beaga teaches Luseri
+36:470-472	side	Beaga, afterwards
+36:228-257	side	Beaga plants trees for Mudogara and Olmar
+36:258-290	side	200 years ago; Satiyaka's ninjutsu
+36:461-466	alt Satiyaka/Regius	Regius inherits the skill
+36:467-469	alt Satiyaka/Guilleriga	Guilleriga inherits the skill
+36:291-332	side	200 years ago; Narishuya and Domitia doubt them
+36:333-367	alt Narishuya/Zaveed	Zaveed proves himself
+36:368-385	alt Narishuya/Bhutruga	Bhutruga proves himself
+36:386-391	side	Domitia wants five kinds of Malicite
+36:392-444	side	Utze (392-400, 410-431) or Guwaini (401-409, 432-444) brings them
+36:445-460	side	Domitia plants a tree at Hioni
+36:473-475	side	Domitia, afterwards
+
+## Masters of Sidas, Tolmary, the plain and Hodos
+37:65-119	side	200 years ago; Rodric and Seu Jin's arrows
+37:120-150	side	Rodric plants trees
+37:151-155	side	Rodric, afterwards
+37:201-229	side	Rodric's skill; the apology
+37:156-168	side	100 years ago; Olmar has died
+37:169-174	side	present; the crystal at the grave
+37:175-189	alt Olmar/Najin	Najin inherits
+37:190-200	alt Olmar/Ristil	Ristil inherits
+38:133-149	side	100 years ago; Mudogara the "simple farmer"
+38:150-178	side	Mudogara plants a tree for Chikura
+38:179-218	side	Regius against Mudogara
+38:282-283	chatter	Mudogara
+38:219-281	side	200 years ago; Diriri and Meamei
+38:284-284	chatter	Diriri
+39:118-152	side	100 years ago; Chikura and the soul of Yuga
+39:153-171	alt Chikura/Utze	Utze learns
+39:172-183	alt Chikura/Guwaini	Guwaini learns
+39:184-207	side	Chikura plants a tree for Irin
+39:223-224	chatter	Chikura
+39:208-222	side	200 years ago; Yowinn has run away
+39:225-229	side	optional strong enemy
+40:412-449	side	100 years ago and present; Mezwar's manual; Moudi
+40:450-508	side	200 years ago; Ufred, with Boldon or Jagwan (two versions, interleaved)
+40:607-620	side	Ufred's skill
+40:509-515	side	100 years ago; Wafdi looks for a pupil
+40:516-548	alt Wafdi/Ouya	Ouya learns
+40:549-568	alt Wafdi/Ephil	Ephil learns; he is smitten
+40:569-606	side	Yowinn's arrow in the storehouse; Ouya or Ephil
+40:627-631	side	optional strong enemy
+57:90-90	side	a slab with hexers' writing
+57:91-100	alt Kauriya/Bhutruga	the slab by Kauriya
+57:101-106	alt Kauriya/Zaveed	the same slab
+
+## Masters of Perie Forest
+41:97-167	side	100 years ago; Mazarika and Nima
+41:264-271	side	Mazarika again
+41:437-448	side	Mazarika's skill
+41:470-470	chatter	Mazarika
+41:473-474	chatter	Mazarika and Nima
+41:272-279	side	Nima's recipe
+41:280-304	alt Nima/Bjorn	Bjorn learns
+41:305-319	alt Nima/Numistro	Numistro learns
+41:168-219	side	200 years ago; Lethe and Nikumba; the Refiants
+41:220-248	side	Lethe finds Zephon familiar
+41:449-469	side	her magic passes to Zephon; she collapses asleep
+41:249-263	side	Lethe and Nikumba alone afterwards; Nikumba knows and does not say
+41:471-472	chatter	Lethe
+41:320-331	side	Nikumba's Malicite
+41:332-347	alt Nikumba/Utze	Utze learns
+41:348-365	alt Nikumba/Guwaini	Guwaini learns
+41:475-475	chatter	Nikumba
+41:366-407	side	the Yuga's homeland; Nikumba plants a tree
+41:408-436	side	200 years ago; Laquila apologises to Lethe
+58:99-109	alt Kersius/Regius	Peft Ruins; the ninja tools of Kersius
+58:110-118	alt Kersius/Guilleriga	the same tools
+
+## Masters of Tios Fortress
+42:341-389	side	100 years ago; Berenique, the Zaphir family, Warrg on Gose
+42:390-453	side	200 years ago; Yuyudraya on the Stars
+42:896-897	side	Yuyudraya, repeat
+42:454-480	alt Yuyudraya/Zaveed	Zaveed trains
+42:880-880	side	the skill is inherited
+42:881-888	alt Yuyudraya/Zaveed	Zaveed thanks her
+42:889-892	alt Yuyudraya/Bhutruga	Bhutruga thanks her
+42:893-895	chatter	Warrg: Gose has not come back yet
+42:898-899	chatter	Rujin; Chamjin
+42:481-554	side	100 years ago; Rujin's skill, to Najin or Ristil; the musician Sorab
+42:555-716	side	Chamjin and Suomjin: Nido or Sunil learns from her, Noderry or Cadmus from him (two versions each, interleaved)
+42:717-750	side	present; Gose's recipe on the wall, Lulusa's or Scharff's version
+42:751-879	side	200 years ago; Odo, with Nido or Sunil
+42:900-901	chatter	Odo
+42:905-907	side	"no Magicite?" helper
+
+## Masters of the Apiro Hills and the desert
+43:55-196	side	100 years ago; Beltha and Sorab
+43:371-387	side	Beltha trains Boldon or Jagwan
+43:274-315	side	200 years ago; Laquila and Cleion
+43:197-262	side	Cleion, the music, and Zephon's twin manner of speech
+43:263-273	side	Cleion, afterwards
+43:316-370	side	Laquila recovered; her skill to Gino or Forne
+43:388-392	chatter	repeats
+43:393-397	side	optional strong enemy
+44:147-206	side	100 years ago; Yaguas and Laskaris
+44:422-429	side	Yaguas's skill
+44:449-449	chatter	Yaguas
+44:207-239	side	200 years ago; Maximus's secret art
+44:240-368	side	200 years ago; Hugues and Siu Jin, their pupils
+44:430-448	side	Ermione's doubts about revenge
+44:369-421	side	Seu Jin after Rodric's apology
+44:450-455	chatter	repeats
+
+## Masters of Zephtelos Fortress
+45:577-677	side	200 years ago; Kiaro teaches Ilia or Moudi
+45:678-771	side	Peljid, with Ducas or Ermione; Enhebat
+45:1421-1440	side	Peljid's skill
+45:772-795	side	Astrid recognises the dagger
+45:796-948	side	Astrid tests Myra; 911-924 she fails, 925-948 she wins
+45:992-1047	side	Radnin and Jagwan
+45:1048-1052	side	Maximus's summons
+45:1053-1089	side	100 years ago; Forne meets Nelvan
+
+## The Jin craftsmen and the last masters of the fortress
+45:1102-1200	side	200 years ago; Sau, Seu and Sou Jin agree to leave their research
+45:1201-1276	side	100 years ago; the stone tablets are read
+45:1277-1368	side	200 years ago; Jandak the cook, with Lulusa or Scharff
+45:1369-1420	side	Suu Jin's lost hammer
+45:1441-1445	chatter	Kiaro, Peljid, Astrid
+45:1447-1458	chatter	repeats
+
+## Masters of the Southern Road, Riolta and Navarre
+48:30-89	side	100 years ago; Wan and Irin
+48:169-171	chatter	Wan and Irin
+48:211-223	side	their skills
+48:224-227	chatter	Wan and Irin
+48:90-168	side	200 years ago; Numa and the lost bow
+48:172-179	side	Numa's thanks: a recipe
+48:180-196	alt Numa/Lulusa	Lulusa learns
+48:197-210	alt Numa/Scharff	Scharff learns
+48:228-231	side	Numa leaves
+23:313-343	side	present, Achlites; Moslomas's bow is a family heirloom
+49:76-168	side	200 years ago; Syldis and Nolbanos
+49:271-299	side	Syldis's skill
+49:236-270	side	Nolbanos and pretty girls; Forne
+49:169-203	side	100 years ago; Suomjin and Mephitis
+49:228-235	side	the poison water
+49:204-207	side	Mephitis looks for a pupil
+49:208-217	alt Mephitis/Ouya	Ouya learns
+49:218-227	alt Mephitis/Ephil	Ephil learns
+51:175-223	side	200 years ago; the newlyweds Myriel and Amory
+51:224-238	side	Amory refuses Ilia
+51:239-259	side	Moudi inherits Amory's skill
+51:260-265	side	Myriel's recipe
+51:266-285	alt Myriel/Bjorn	Bjorn learns
+51:286-304	alt Myriel/Numistro	Numistro learns
+51:305-310	chatter	Myriel and Amory
+
+## Unused lines, stubs and debug menus
+54:843-890	unused	debug menu: portrait viewer
+60:311-344	unused	debug menu: movies, levels, names
+rest	unused	event slots the game never uses

@@ -851,7 +851,7 @@
    32572
   ],
   "jp": "すぐ答えを出せとは言いません。\nでも、本当にそれでいいのか考えて下さい。",
-  "en": "I'm not asking you to answer right away. But please think about whether this is really what you want.",
+  "en": "I'm not asking you to answer right away. But please think about whether that's really the right thing to do.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2762,7 +2762,7 @@
    33160
   ],
   "jp": "魔術を使えば命が尽きるとわかっている者に\n魔石を与え続けた。\n即ち、間接的に殺したも同じ・・・と。",
-  "en": "Your Magicite crafter kept supplying them, knowing that casting would cost them their lives. That was as good as killing them, if indirectly... or so your crafter believes.",
+  "en": "Your crafter kept giving the Refiants Magicite, knowing that casting spells would cost them their lives. That was as good as killing them, if indirectly... or so your crafter believes.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3334,7 +3334,7 @@
    33336
   ],
   "jp": "それに、わたしの魔術を\n引き受けられそうな子がいたものだから。",
-  "en": "And besides, there was someone who looked able to take on my magic.",
+  "en": "And besides, there was a boy who seemed quite capable of taking on my magic.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3347,7 +3347,7 @@
    33340
   ],
   "jp": "あの得体の知れぬ御仁でございますか。",
-  "en": "You mean that unfathomable personage?",
+  "en": "You mean that odd fellow whose nature I cannot fathom?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3360,7 +3360,7 @@
    33344
   ],
   "jp": "まあ。\n得体が知れないなんて、老師らしくない言い方。",
-  "en": "My. \"Unfathomable\"? That doesn't sound like you, Master.",
+  "en": "My. An \"odd fellow\"? That doesn't sound like you, Master.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3399,7 +3399,7 @@
    33356
   ],
   "jp": "やもしれませぬが。\n得体が知れぬことに違いはございませぬよ。",
-  "en": "That may well be. Yet unfathomable he remains.",
+  "en": "That may well be. Yet he remains an odd fellow whose nature I cannot fathom.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3581,7 +3581,7 @@
    33412
   ],
   "jp": "それじゃあ、\nうちの料理人と話が合うかもしれませんね。",
-  "en": "Then you might get along with our cook.",
+  "en": "Then I think you'd get along with our cooks.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4985,7 +4985,7 @@
    33844
   ],
   "jp": "が、皆様方のお話をうかがっておりますと\nどうやらその試みは\nうまく行かぬようでございますな。",
-  "en": "Yet from what you have told me, it would seem that their endeavor is not to succeed.",
+  "en": "Yet from what you have told me, it would seem that his endeavor is not to succeed.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

@@ -500,7 +500,7 @@
    37644
   ],
   "jp": "うむ・・・\n家族をアイオニアに殺されたんじゃ・・・",
-  "en": "Aye... She's lost family to Ionia too...",
+  "en": "Aye... Ionia killed someone dear to her, too...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -734,7 +734,7 @@
    37716
   ],
   "jp": "この砂漠は危険だそうですよ。\n迷って遭難する人が多いって聞きました。",
-  "en": "They say this desert is dangerous. I've heard a lot of people get lost out here and need rescuing.",
+  "en": "They say this desert is dangerous. I've heard a lot of people get lost out here and never make it back.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2151,7 +2151,7 @@
    38152
   ],
   "jp": "ですから、あの・・・",
-  "en": "Like I said, um...",
+  "en": "But what I'm trying to say is...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2749,7 +2749,7 @@
    38336
   ],
   "jp": "汝が魔術師か。\nでは、さっそく結界を開いてもらおう。",
-  "en": "You are the mage. Then open the barrier, and be quick about it.",
+  "en": "You are the mage. Open the barrier at once.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2996,7 +2996,7 @@
    38412
   ],
   "jp": "ゼフォン、頼む。",
-  "en": "Zephon, if you would.",
+  "en": "Zephon, I'm counting on you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5570,7 +5570,7 @@
    39204
   ],
   "jp": "うむ！\nその技でリウイス家の名に恥じぬ戦いをするのだぞ！",
-  "en": "Good! Now use that skill to fight in a manner worthy of House Liuis!",
+  "en": "Good! Now use that skill to fight in a manner worthy of the House of Liuis!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

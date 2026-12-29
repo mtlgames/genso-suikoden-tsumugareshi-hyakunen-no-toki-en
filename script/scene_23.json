@@ -84,7 +84,7 @@
    22128
   ],
   "jp": "やっぱり、エフィル姉さん！",
-  "en": "I knew it! Ephil! It is you, Sister!",
+  "en": "I knew it was you, Sister Ephil!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1137,7 +1137,7 @@
    22452
   ],
   "jp": "そうですか？\nあれがご子息なりの胆力だと思いますよ。",
-  "en": "You think so? I'd say he has plenty of nerve, in his own way.",
+  "en": "You think so? I'd say that's how your son shows his courage.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1436,7 +1436,7 @@
    22544
   ],
   "jp": "むしろ第２枝団長ともあろう方が\n譲歩しすぎではないかとすら考えますが。",
-  "en": "If anything, I wonder whether a Branch Commander, and of the 2nd Branch no less, is not conceding too much.",
+  "en": "If anything, I wonder whether a Branch Commander of your standing is not conceding too much.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2515,7 +2515,7 @@
    22876
   ],
   "jp": "さて、あとはこちらの用件だが。",
-  "en": "Now then, that leaves the business on our side.",
+  "en": "Now then, there's one more matter I'd like to bring up.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3997,7 +3997,7 @@
    23332
   ],
   "jp": "そんな大げさな・・・",
-  "en": "Oh, that's really overdoing it...",
+  "en": "Oh, you give us far too much credit...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4426,7 +4426,7 @@
    23464
   ],
   "jp": "ふふ・・・いい顔をするようになった。\nおまえをそちらに預けたのは正解だったな。",
-  "en": "Heh heh... I like that look of determination in your eyes. I was right to leave you in their care.",
+  "en": "Heh heh... You never used to look so sure of yourself. I was right to leave you in their care.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

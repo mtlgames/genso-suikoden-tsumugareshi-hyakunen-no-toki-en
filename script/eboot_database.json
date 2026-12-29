@@ -2733,7 +2733,7 @@
    2460048
   ],
   "jp": "キアロに似たおじさん",
-  "en": "Man Who Looks Like Kiaro",
+  "en": "Older Kiaro Lookalike",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -4020,7 +4020,7 @@
    2460496
   ],
   "jp": "聖皇国出身の鎧職人。\nテラスファルマ迎撃戦では\nティオス砦でウォーグらを支援。\n戦後タクシスに戻っていたが、\n巨獣の群れがアピロ砂漠の\nゼフテロス砦を全壊させたと\n聞き、現地を訪問。死骸の骨で\n鎧を作る技術を完成させる。",
-  "en": "An armorer from the Holy Empire who supported Warrg and others at Tios Fortress in the war against the Teras Pharma. He'd returned to Thaksis, but on hearing that giant beasts had destroyed Zephtelos Fortress in the Apiro Desert, he went there and perfected the art of making armor from their bones.",
+  "en": "An armorer from the Holy Empire who supported Warrg and others at Tios Fortress in the war against the Teras Pharma. He'd returned to Thaksis, but on hearing that a herd of giant beasts had razed Zephtelos Fortress in the Apiro Desert, he went there and perfected the art of making armor from their bones.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -4241,7 +4241,7 @@
    2460564
   ],
   "jp": "鎧職人。マルティリオン出身の\n職人たちの重鎮。\n配下に多くの弟子を抱え、\n聖皇国軍の鎧の大量強化を\n請け負って来た。\nその過程で聖皇国一元支配の\n限界を感じ取り、戦後は聖皇国\nから離れている。",
-  "en": "An armorer, and a leading light among the artisans of Martylion. With many apprentices, took on the mass enhancement of the Holy Imperial Army's armor, but came to sense the limits of the Holy Empire's sole rule, and parted ways with it after the war.",
+  "en": "An armorer, and a leading figure among the artisans of Martylion. With many apprentices, he took on the mass enhancement of the Holy Imperial Army's armor, but came to sense the limits of the Holy Empire's sole rule, and parted ways with it after the war.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -5397,7 +5397,7 @@
    2461424
   ],
   "jp": "ユガの忍術からアイオニア人には難しい要素を\n切り捨て、アイオニア流忍術を創始した。\nペフトの廃墟に訓練施設を作り忍者の養成にも尽力。",
-  "en": "Founded the Ionian school of ninjutsu by cutting the parts of the Yuga art too difficult for Ionians, and built a training ground in the Peft Ruins to raise new ninja.",
+  "en": "Founded the Ionian school of ninjutsu, leaving out the parts of the Yuga art too difficult for Ionians, and built a training ground in the Peft Ruins to train new ninja.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -5908,7 +5908,7 @@
    2461580
   ],
   "jp": "数年後、姉ペルジドから@PLYER@PLYERの話を聞き\n己の技術の全てをつぎ込んだ槍を作成。\n代々伝えるようにと子に託す。",
-  "en": "Heard about @PLYER@PLYER from his sister Peljid a few years later, put every skill he had into a spear, and gave it to his child to be handed down the generations.",
+  "en": "Heard about @PLYER@PLYER from his older sister Peljid a few years later. He put all his skill into a spear and gave it to his child to be handed down the generations.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -5947,7 +5947,7 @@
    2461592
   ],
   "jp": "鎧の加工技術を研究する傍ら、\n船の存在を隠し通すため職人団を総動員して\nありとあらゆる隠蔽工作を行った。",
-  "en": "Researched the working of armor, and, to keep the ship's existence hidden, mobilized the whole band of craftsmen in every kind of cover-up imaginable.",
+  "en": "Studied armor-making techniques while mobilizing every craftsman at his disposal to keep the ship's existence a secret by every means imaginable.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6013,7 +6013,7 @@
    2461612
   ],
   "jp": "魚料理の名人として全国的に有名になっても\n決してナヴァレを離れなかった。\nそれは夫のためであり、船のためでもあった。",
-  "en": "Never left Navarre, even after she became famous nationwide as a master of fish cuisine. It was for her husband's sake, and for the ship's, too.",
+  "en": "Never left Navarre, even after she became famous throughout the land for her fish dishes. She stayed for her husband's sake, and for the ship's, too.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6091,7 +6091,7 @@
    2461636
   ],
   "jp": "留守の間に工房に置かれていた指輪を研究。\n行き詰まりを打破して新技術の開発に成功し、\n総覧にまとめて工房内に遺した。",
-  "en": "Studied a ring that had been left in her workshop while she was away. It broke the deadlock, and she left the new technique there in a complete manual.",
+  "en": "Studied a ring left in her workshop while she was away. It gave her the breakthrough she needed, and she left a handbook of the new technique there.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6104,7 +6104,7 @@
    2461640
   ],
   "jp": "タクシスに戻り、店を再開。\n良い意味での野趣が加わり、料理の幅が広がったと\nさらに大評判となる。",
-  "en": "Returned to Thaksis and reopened his restaurant. With a touch of the wild, in the good sense, his cooking gained new range and won even higher praise.",
+  "en": "Returned to Thaksis and reopened his restaurant. A newfound rustic charm gave his cooking greater variety and earned him even higher praise.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6117,7 +6117,7 @@
    2461644
   ],
   "jp": "岩の根を退職し、個人的にユガの理解者として\n活動を続けた。\n後にナリシュヤと結ばれている。",
-  "en": "Left the Mountain Roots and carried on by herself as one who understood the Yuga. She later married Narishuya.",
+  "en": "Left the Mountain Roots and continued to champion the Yuga as a private citizen. She later married Narishuya.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6143,7 +6143,7 @@
    2461652
   ],
   "jp": "アストリッドの護衛を継続する傍ら、\nある剣士と協力して蒼閃流剣術を完成させる。",
-  "en": "Continued to guard Astrid, and in the meantime worked with a certain sword fighter to perfect the swordsmanship of the Blue Flash Style.",
+  "en": "Continued to guard Astrid while working with a certain sword fighter to perfect the Blue Flash Style.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6156,7 +6156,7 @@
    2461656
   ],
   "jp": "毒物を安全に扱う技術をさらに極める。\n娘とも和解したらしい。",
-  "en": "Further mastered the art of handling poisons safely. He made up with his daughter, too, it seems.",
+  "en": "Further refined his techniques for handling poisons safely. It seems he made up with his daughter, too.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6221,7 +6221,7 @@
    2461676
   ],
   "jp": "@PLYER@PLYERと共に新大陸へ。\n疲労で体調を崩す者やケガ人が絶えない移民団では\n彼女はなくてはならない存在だった。",
-  "en": "Went to the new continent with @PLYER@PLYER. Among settlers forever getting hurt or falling ill from exhaustion, she was someone they could not do without.",
+  "en": "Went to the new continent with @PLYER@PLYER. With so many settlers suffering injuries or falling ill from exhaustion, she proved indispensable.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6299,7 +6299,7 @@
    2461724
   ],
   "jp": "アイオニア執政府臨時代表となった母を補佐。\n持ち前の明るさと熱意で移民の奨励策を推し進めた。",
-  "en": "Assisted his mother, now provisional head of the Ionian government. He pushed migration forward with all his natural cheer and passion.",
+  "en": "Assisted his mother, now provisional head of the Ionian government. With his natural cheer and enthusiasm, he championed policies encouraging migration.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6390,7 +6390,7 @@
    2461804
   ],
   "jp": "アイオニア臨時執政府の食堂の料理長に就任。\n日々忙しく働くクイネリアやラスカリスたちのため\n得意の腕をふるい続けた。",
-  "en": "Became head chef of the provisional Ionian government's dining hall, and went on cooking his best for Quinelia, Laskaris and the others, hard at work every day.",
+  "en": "Became head chef of the provisional Ionian government's dining hall. Day after day, he put his culinary talents to work for the ever-busy Quinelia, Laskaris and their colleagues.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6429,7 +6429,7 @@
    2461816
   ],
   "jp": "トルワドと共に東方へと旅立つ。\nその後もトルワドの参謀的な立場は変わらなかった。",
-  "en": "Set out for the east with Thorwad, and remained something of a tactician to him ever after.",
+  "en": "Set out for the east with Thorwad and continued to serve as his adviser in all but name.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6520,7 +6520,7 @@
    2461848
   ],
   "jp": "光葉騎士団を動員して聖皇亡き後の混乱を収め\nベレニケらが技術解放と移民奨励を\n円滑に進められるよう手助けした。",
-  "en": "Mobilized the Radiant Leaf Knights to quell the turmoil once the Holy Emperor was gone, and helped Berenique and others share technology and promote migration.",
+  "en": "Mobilized the Radiant Leaf Knights to quell the unrest after the Holy Emperor's death, and helped Berenique and the others share technology and encourage migration.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6533,7 +6533,7 @@
    2461852
   ],
   "jp": "タクシスに戻った後、直ちに岩の根を解体。\n執政権を掌握して技術の解放と移民奨励を\n推し進めた。",
-  "en": "Returned to Thaksis and at once dissolved the Mountain Roots. Taking the reins of government, she opened up its technology and promoted migration.",
+  "en": "Returned to Thaksis and immediately dissolved the Mountain Roots. She took control of the government, made its technology freely available and encouraged migration.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6585,7 +6585,7 @@
    2461868
   ],
   "jp": "行方がわからなくなっていたクーカブラを\n何とか探し出し、ふたりで巡回音楽団を結成。\n移住地を回り、人々の耳を楽しませた。",
-  "en": "Somehow managed to track down Kookaburra, who had gone missing, and formed a traveling band with him. They toured the settlements, delighting people's ears.",
+  "en": "Managed to track down the missing Kookaburra and formed a traveling band with him. They toured the settlements, delighting audiences with their music.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6650,7 +6650,7 @@
    2461888
   ],
   "jp": "父と共に第一陣の移民船団に乗船。\n長い船旅で体調を崩す者も少なくなかったが\n彼等親子のおかげで多くが救われたという。",
-  "en": "Sailed with his father in the first migration fleet. Many fell ill on the long voyage, but they say most were saved, thanks to father and son.",
+  "en": "Sailed with his father in the first migration fleet. Many fell ill on the long voyage, but father and son are said to have saved many lives.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6676,7 +6676,7 @@
    2461896
   ],
   "jp": "臨時の聖皇代理に就任。\n各地に調査隊を派遣するとともに移民政策を\n強力に推進、後に開国の女神と呼ばれる。",
-  "en": "Became acting Holy Empress. She sent out survey parties far and wide, pressed hard for migration, and was later called the goddess who opened the nation.",
+  "en": "Became acting Holy Empress. She sent survey parties far and wide, vigorously encouraged migration, and came to be called the goddess who opened the nation to the world.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6728,7 +6728,7 @@
    2461920
   ],
   "jp": "アストリッドの指示により鋼の枝を掌握。\n兵員の半数以上を移民団とその護衛に振り分け\n次々と出発させた。",
-  "en": "Took command of the Branches of Steel on Astrid's orders. He assigned over half the soldiers to the settlers and their escorts, and sent them off one after another.",
+  "en": "Took command of the Branches of Steel on Astrid's orders. He assigned at least half the soldiers to join or escort the settlers and sent them off in successive groups.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6780,7 +6780,7 @@
    2461940
   ],
   "jp": "今こそ勇気を、と一族を説き伏せ\nフェザートライブの半数以上を率いて\n新天地に旅立った。",
-  "en": "Persuaded her people that now was the time for courage, and set off for a new land at the head of more than half the Featherfolk.",
+  "en": "Convinced her people that now was the time for courage and led at least half the Featherfolk to a new land.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -6858,7 +6858,7 @@
    2461964
   ],
   "jp": "ムーイーを連れてトルワドの移民団に加わる。\nもともと山暮らしの彼は他の人々に\n野外生活の何たるかを教える立場になった。",
-  "en": "Took Mui along and joined Thorwad's settlers. A mountain man from the start, he ended up teaching everyone else what living outdoors is all about.",
+  "en": "Took Mui along and joined Thorwad's settlers. Having long lived in the mountains, he found himself teaching everyone else how to live outdoors.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -7053,7 +7053,7 @@
    2462028
   ],
   "jp": "精力的に働くモズロマスのため\nリウイス家の家政を取り仕切るとともに\n毎日３食、主の好む料理を作り続けた。",
-  "en": "Ran the household of the House of Liuis for the hardworking Moslomas, and went on cooking his master's favorite dishes, 3 meals a day, every day.",
+  "en": "Managed the affairs of the House of Liuis for the hardworking Moslomas and continued to prepare his master's favorite dishes three times a day, every day.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -7079,7 +7079,7 @@
    2462036
   ],
   "jp": "森羅宮や叡智の館の秘密施設を調べ上げ、\n岩の根が秘匿していた旧世界の技術を公表。\n移民船の建造にも大いに活かされた。",
-  "en": "Searched the secret facilities of the Palace and House of Wisdom, and made public the old-world technology the Mountain Roots had hidden. It aided shipbuilding, too.",
+  "en": "Published the old-world technology the Mountain Roots had hidden in the Palace and House of Wisdom's secret facilities. It proved invaluable in building migration ships.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -7092,7 +7092,7 @@
    2462040
   ],
   "jp": "移民団に持たせるための薬の量産を任される。\n彼女の働きで質の良い薬が大量に用意され\n移民団は安心して出発できたという。",
-  "en": "Was entrusted with mass-producing medicine for the settlers. Thanks to her, there was plenty of good medicine, and they could set out with easy minds, they say.",
+  "en": "Was entrusted with producing medicine in bulk for the settlers. Thanks to her, they had ample supplies of fine medicine and could set out with peace of mind.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -7105,7 +7105,7 @@
    2462044
   ],
   "jp": "ナヴァレ造船所の総監督に就任。\n多くの職人を指揮して数多くの調査船や\n移民船を送り出した。",
-  "en": "Became superintendent of the Navarre shipyard. Commanding a great many craftsmen, he sent out survey ships and migration ships in great numbers.",
+  "en": "Became superintendent of the Navarre shipyard. Under his direction, a large team of craftsmen launched numerous survey ships and migration ships.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -7157,7 +7157,7 @@
    2462064
   ],
   "jp": "夫と共に最初の移民船に乗り込み、厨房を預かる。\n毎日違う魚を料理できる幸福を心から堪能、\n陸で店を出すことは考えもしなくなったという。",
-  "en": "Sailed on the first migration ship with her husband and took over the galley. Blissful at cooking a different fish every day, she lost all thought of a restaurant on land.",
+  "en": "Sailed on the first migration ship with her husband and ran the galley. So happy was she cooking a different fish every day that she forgot all about a restaurant on land.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -7235,7 +7235,7 @@
    2462088
   ],
   "jp": "旅先で結界の消滅を知り、そのまま移住。\n結局、200年後の子孫が工房に参考用の指輪を\n置いて行ってくれたことは知らずじまいとなった。",
-  "en": "Learned on her travels that the barrier was gone, and settled out there. She never did find out that a descendant from 200 years later had left a sample ring in her workshop.",
+  "en": "Learned on her travels that the barrier was gone and settled beyond it. She never did find out that a descendant from 200 years later had left a sample ring in her workshop.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -9017,7 +9017,7 @@
    2462704
   ],
   "jp": "地方勢力青年男(雪山用)",
-  "en": "Snow Militia Young Man",
+  "en": "Militia Young Man, Snow",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -9030,7 +9030,7 @@
    2462708
   ],
   "jp": "地方勢力中年女(雪山用)",
-  "en": "Snow Militia Woman",
+  "en": "Militia Woman, Snow",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -9043,7 +9043,7 @@
    2462712
   ],
   "jp": "地方勢力老人女(雪山用)",
-  "en": "Snow Militia Old Woman",
+  "en": "Militia Old Woman, Snow",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -10659,7 +10659,7 @@
    2463596
   ],
   "jp": "(0120)アーロン（座）-debug-",
-  "en": "(0120)Aaron (Seat)-dbg-",
+  "en": "(0120)Aaron (Seated)-debug-",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -10737,7 +10737,7 @@
    2463620
   ],
   "jp": "(0125)アイオニア青年男-debug-",
-  "en": "(0125)Ionian Youth",
+  "en": "(0125)Ionian Young Man-debug-",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -10750,7 +10750,7 @@
    2463624
   ],
   "jp": "(0126)アイオニア青年女-debug-",
-  "en": "(0126)Ionian Girl-dbg-",
+  "en": "(0126)Ionian Young Woman-debug-",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -10802,7 +10802,7 @@
    2463640
   ],
   "jp": "(0131)テルベの里中年男-debug-",
-  "en": "(0131)Therbe Man-dbg-",
+  "en": "(0131)Therbe Village Man-debug-",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -10815,7 +10815,7 @@
    2463644
   ],
   "jp": "(0132)地方勢力青年男-debug-",
-  "en": "(0132)Local Young Man",
+  "en": "(0132)Militia Young Man-debug-",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -10828,7 +10828,7 @@
    2463648
   ],
   "jp": "(0133)地方勢力中年女-debug-",
-  "en": "(0133)Local Woman",
+  "en": "(0133)Militia Woman-debug-",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -10841,7 +10841,7 @@
    2463652
   ],
   "jp": "(0134)地方勢力中年男-debugg-",
-  "en": "(0134)Local Man-dbg-",
+  "en": "(0134)Militia Man-debug-",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -10854,7 +10854,7 @@
    2463656
   ],
   "jp": "(0135)地方勢力老人女-debug-",
-  "en": "(0135)Local Old Woman",
+  "en": "(0135)Militia Old Woman-debug-",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -10867,7 +10867,7 @@
    2463660
   ],
   "jp": "(0136)地方勢力老人男-debug-",
-  "en": "(0136)Local Old Man",
+  "en": "(0136)Militia Old Man-debug-",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -10880,7 +10880,7 @@
    2463664
   ],
   "jp": "(0140)フェザートライブ女-debug-",
-  "en": "(0140)Featherfolk Lady",
+  "en": "(0140)Featherfolk Woman-debug-",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -10906,7 +10906,7 @@
    2463672
   ],
   "jp": "(0150)地方勢力青年男(雪山用)-debug-",
-  "en": "(0150)Snow Young Man",
+  "en": "(0150)Militia Young Man (Snowy Mountain)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -10919,7 +10919,7 @@
    2463676
   ],
   "jp": "(0151)地方勢力中年女(雪山用)-debug-",
-  "en": "(0151)Snow Woman",
+  "en": "(0151)Militia Woman (Snowy Mountain)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -10932,7 +10932,7 @@
    2463680
   ],
   "jp": "(0152)地方勢力老人女(雪山用)-debug-",
-  "en": "(0152)Snow Old Woman",
+  "en": "(0152)Militia Old Woman (Snowy Mountain)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -17552,7 +17552,7 @@
    2465708
   ],
   "jp": "傭兵や聖皇軍の装備が\n闇市に流れたユーズド品。\nたまに掘り出し物もあるが、\n切れ味は総じて低め。",
-  "en": "Used gear from mercenaries and the Holy Imperial Army. A few gems turn up, but most are dull.",
+  "en": "Used gear from mercenaries and the Holy Imperial Army. A few gems turn up, but most blades are dull.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -17591,7 +17591,7 @@
    2465720
   ],
   "jp": "鋼を丹念に鍛えた長剣。\n聖皇軍剣兵の標準装備品。\n切れ味、破壊力ともに\n市井に出回る剣を凌駕する。",
-  "en": "A finely forged steel longsword for Imperial Swordsmen. Far sharper than common swords.",
+  "en": "Finely forged steel longsword for Imperial Swordsmen. Sharper and stronger than common ones.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -19944,7 +19944,7 @@
    2466444
   ],
   "jp": "古代、地上に君臨した「王」\nとだけ呼ばれる伝説の男が\n装備していたとされる指輪。",
-  "en": "A ring said to be that of the legendary man who ruled the earth in ancient times, known only as \"the King\".",
+  "en": "Worn, they say, by the legendary man known only as \"the King\", who ruled the earth in ancient times.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -21417,7 +21417,7 @@
    2466916
   ],
   "jp": "剣",
-  "en": "Blade",
+  "en": "Swordsman",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -21589,7 +21589,7 @@
    2466972
   ],
   "jp": "指",
-  "en": "Rings",
+  "en": "Ring-smith",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -21602,7 +21602,7 @@
    2466976
   ],
   "jp": "石",
-  "en": "Stones",
+  "en": "Stoneworker",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -25470,7 +25470,7 @@
    2468312
   ],
   "jp": "たくさんの魔石を使い\n空中に魔道図形を描く。\n図形の解放により\n比類ない爆発力が出る。",
-  "en": "Traces a figure in the air with many Magicite, then releases it as a matchless explosion.",
+  "en": "Traces a figure in the air with many Magicite, then frees its power in a matchless explosion.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26317,7 +26317,7 @@
    2468844
   ],
   "jp": "・体力回復薬",
-  "en": "- Healing",
+  "en": "Healing Medicine",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26330,7 +26330,7 @@
    2468848
   ],
   "jp": "・解毒剤",
-  "en": "- Antidote",
+  "en": "Antidote",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26343,7 +26343,7 @@
    2468852
   ],
   "jp": "・復活の薬",
-  "en": "- Revival",
+  "en": "Revival Medicine",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26356,7 +26356,7 @@
    2468856
   ],
   "jp": "・気付け薬",
-  "en": "- Smelling Salts",
+  "en": "Smelling Salts",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26369,7 +26369,7 @@
    2468860
   ],
   "jp": "・気力充実薬",
-  "en": "- Spirit Tonic",
+  "en": "Spirit Tonic",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26382,7 +26382,7 @@
    2468864
   ],
   "jp": "・万能薬",
-  "en": "- Panacea",
+  "en": "Panacea",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26395,7 +26395,7 @@
    2468868
   ],
   "jp": "・火炎",
-  "en": "- Flame",
+  "en": "Flame",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26408,7 +26408,7 @@
    2468872
   ],
   "jp": "・氷雪",
-  "en": "- Ice",
+  "en": "Ice",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26421,7 +26421,7 @@
    2468876
   ],
   "jp": "・烈風",
-  "en": "- Gale",
+  "en": "Gale",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26434,7 +26434,7 @@
    2468880
   ],
   "jp": "・光明",
-  "en": "- Light",
+  "en": "Light",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26447,7 +26447,7 @@
    2468884
   ],
   "jp": "・命終",
-  "en": "- Death",
+  "en": "Death",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26460,7 +26460,7 @@
    2468888
   ],
   "jp": "・凶刃",
-  "en": "- Vicious Blade",
+  "en": "Vicious Blade",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26473,7 +26473,7 @@
    2468892
   ],
   "jp": "・蛇蝎",
-  "en": "- Serpent",
+  "en": "Serpent",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26486,7 +26486,7 @@
    2468896
   ],
   "jp": "・鈍重",
-  "en": "- Sluggish",
+  "en": "Sluggish",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26499,7 +26499,7 @@
    2468900
   ],
   "jp": "・辛酸",
-  "en": "- Hardship",
+  "en": "Hardship",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26512,7 +26512,7 @@
    2468904
   ],
   "jp": "・膠着",
-  "en": "- Standstill",
+  "en": "Standstill",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26525,7 +26525,7 @@
    2468908
   ],
   "jp": "・愚者",
-  "en": "- Fool's",
+  "en": "Fool's",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26538,7 +26538,7 @@
    2468912
   ],
   "jp": "・弱者",
-  "en": "- Weakling's",
+  "en": "Weakling's",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26551,7 +26551,7 @@
    2468916
   ],
   "jp": "・鉄",
-  "en": "- Iron",
+  "en": "Iron",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26564,7 +26564,7 @@
    2468920
   ],
   "jp": "・炎",
-  "en": "- Fire",
+  "en": "Fire",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26577,7 +26577,7 @@
    2468924
   ],
   "jp": "・氷",
-  "en": "- Ice",
+  "en": "Ice",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26590,7 +26590,7 @@
    2468928
   ],
   "jp": "・毒",
-  "en": "- Poison",
+  "en": "Poison",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26603,7 +26603,7 @@
    2468932
   ],
   "jp": "・致命",
-  "en": "- Fatal",
+  "en": "Fatal",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26616,7 +26616,7 @@
    2468936
   ],
   "jp": "・光",
-  "en": "- Light",
+  "en": "Light",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26629,7 +26629,7 @@
    2468940
   ],
   "jp": "・木",
-  "en": "- Wooden",
+  "en": "Wooden",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26642,7 +26642,7 @@
    2468944
   ],
   "jp": "・模造",
-  "en": "- Replica",
+  "en": "Replica",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31843,7 +31843,7 @@
    2471052
   ],
   "jp": "現在：テルベの里山門前（時代樹無）",
-  "en": "Therbe Gate (No Era Tree)",
+  "en": "Therbe Gate (Now, No Era Tree)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31882,7 +31882,7 @@
    2471064
   ],
   "jp": "シュラート：町長執務室（壊）",
-  "en": "Schradt Mayor's Office Ruin",
+  "en": "Schradt Mayor's Office (Ruined)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31908,7 +31908,7 @@
    2471072
   ],
   "jp": "結界の外（２００年前）",
-  "en": "Outside the Barrier (Past)",
+  "en": "Outside Barrier 200 Years Ago",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31960,7 +31960,7 @@
    2471088
   ],
   "jp": "森羅宮：300年前：大聖堂",
-  "en": "Palace Cathedral (Past)",
+  "en": "Palace Cathedral, 300 Years Ago",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31986,7 +31986,7 @@
    2471096
   ],
   "jp": "叡智の館入口前（変化後）",
-  "en": "House of Wisdom (After)",
+  "en": "House of Wisdom Front (After)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -32471,7 +32471,7 @@
    2471248
   ],
   "jp": "崩壊した武具屋",
-  "en": "Armory Ruin",
+  "en": "Armory Ruins",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -32510,7 +32510,7 @@
    2471260
   ],
   "jp": "崩壊した民家・東",
-  "en": "East Ruins",
+  "en": "East House Ruins",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -32523,7 +32523,7 @@
    2471264
   ],
   "jp": "崩壊した民家・西",
-  "en": "West Ruins",
+  "en": "West House Ruins",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -32619,7 +32619,7 @@
    2471412
   ],
   "jp": "廃墟化した武具屋",
-  "en": "Armory Ruin",
+  "en": "Armory Ruins",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -32684,7 +32684,7 @@
    2471504
   ],
   "jp": "第２枝団本陣",
-  "en": "Branch HQ",
+  "en": "2nd Branch Headquarters",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -35785,7 +35785,7 @@
    2472924
   ],
   "jp": "@DE使用計画に設定",
-  "en": "@DEActivate Plan",
+  "en": "@DESet Active Plan",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -35980,7 +35980,7 @@
    2472984
   ],
   "jp": "@BU師弟設定",
-  "en": "@BUSet Student",
+  "en": "@BUMaster/Student",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -36123,7 +36123,7 @@
    2473028
   ],
   "jp": "@BE文字の切替（ひらがな・カタカナ・英数）\n",
-  "en": "@BESwitch Characters (Hiragana / Katakana / Alphanumeric)\n",
+  "en": "@BESwitch Character Set (Hiragana / Katakana / Alphanumeric)\n",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -38116,7 +38116,7 @@
    2473648
   ],
   "jp": "本拠地に帰還",
-  "en": "Return to Base",
+  "en": "To Headquarters",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -38262,7 +38262,7 @@
    2473696
   ],
   "jp": "カメラ感度",
-  "en": "Sensitivity",
+  "en": "Camera Speed",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -38275,7 +38275,7 @@
    2473700
   ],
   "jp": "ミニマップ表示",
-  "en": "Minimap",
+  "en": "Show Minimap",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -38838,7 +38838,7 @@
    2474132
   ],
   "jp": "パーティ編成",
-  "en": "Edit Party",
+  "en": "Party Setup",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -40169,7 +40169,7 @@
    2474404
   ],
   "jp": "作成依頼",
-  "en": "Commissioning",
+  "en": "Commission",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -42697,7 +42697,7 @@
    2475224
   ],
   "jp": "サブメンバー",
-  "en": "Support Members",
+  "en": "Reserve Members",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -43699,7 +43699,7 @@
    2475548
   ],
   "jp": "所持金",
-  "en": "Money",
+  "en": "Potch Held",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -43738,7 +43738,7 @@
    2475560
   ],
   "jp": "所持",
-  "en": "Owned",
+  "en": "Held",
   "max": null,
   "box": "database",
   "status": "todo",

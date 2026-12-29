@@ -14,8 +14,9 @@
                                                           script/keep_jp.txt line "id reason" (the one-command check)
     python -X utf8 tools/batches.py pairs bNNN ... --out FILE [--lang2 FIELD]   reviewer pairs file, +-2 context lines;
                                                           --lang2 also lists each entry's FIELD (the existing translation)
-    python -X utf8 tools/batches.py chapters [--synopsis docs/synopsis.md] [--out work/qa/story/chapters]
-                                                          one story-pass file per chapter, in story order
+    python -X utf8 tools/batches.py chapters [--order docs/story/order.tsv] [--out work/qa/story/chapters]
+                                                          one story-pass file per chapter, in play order, with a
+                                                          heading over each event, optional scene and alternative
     python -X utf8 tools/batches.py fit "text" [--box GROUP | --id ID]   width per line against that box's limit;
                                                           --id: that entry's limit and every check, as check runs them
     python -X utf8 tools/batches.py terms                 names and term families in 2+ batches missing from glossary.md
@@ -76,13 +77,14 @@ def docs():
 
 
 def write_doc(path, doc):
-    """A line repeated by the same speaker in one bank always carries the English of its first occurrence."""
+    """Every row keeps its own English. A row without any takes that of its leader, the first time the same speaker
+    says the same words in the bank: the same Japanese answers different questions, so an edit is never replaced."""
     rows, entries = doc
     english = {e["id"]: e["en"] for e in entries}
     leader = {e["id"]: e["leader"] for e in entries}
     for row in rows:
         if row["id"] in english:
-            row["en"] = english[leader[row["id"]]].replace(NEWLINE, "\n")
+            row["en"] = (english[row["id"]] or english[leader[row["id"]]]).replace(NEWLINE, "\n")
     path.write_text(json.dumps(rows, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")  # as extract.py
 
 
@@ -111,21 +113,43 @@ def width_problems(entry, en):
     return layout.problems(entry["id"], en.replace(NEWLINE, "\n"))
 
 
-def story(synopsis):
-    """[(chapter, [entries])]: each `## heading` of the synopsis with a `scripts: scene_NN[:first-last] ..` line."""
-    banks = {path.stem: entries for path, _, entries in docs()}
-    out, heading = [], None
-    for line in synopsis.read_text(encoding="utf-8").splitlines():
+STUB_EVENT = re.compile(r"^start event!!|ダミー\d+!!")  # an event slot the game never uses
+
+
+def story(order):
+    """[(chapter, [(range, branch, event, [entries])])] in play order, from docs/story/order.tsv. Every scene line must
+    be in exactly one row; the `rest` row takes the unused stubs, and only those."""
+    left = {e["id"]: e for path, _, entries in docs() if path.stem.startswith("scene_") for e in entries}
+    out, bad = [], []
+    for line in order.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
-            heading = line[3:].strip()
-        elif heading and line.lower().startswith("scripts:"):
-            part = []
-            for item in line.split(":", 1)[1].split():
-                name, _, span = item.partition(":")
-                a, b = (map(int, span.split("-")) if span else (0, 99999))
-                part += [e for n, e in enumerate(banks[name]) if a <= n <= b]
-            out.append((heading, part))
+            out.append((line[3:].strip(), []))
+        elif line.strip() and not line.startswith("#"):
+            span, branch, event = line.split("\t")
+            if span == "rest":
+                part = [left.pop(i) for i in list(left)]
+                bad += [f"{e['id']}: in no row of {order.name}: {e['jp'][:40]}" for e in part if not STUB_EVENT.search(e["jp"])]
+            else:
+                scene, _, ids = span.partition(":")
+                a, b = map(int, ids.split("-"))
+                want = [f"s{scene}_{n:04d}" for n in range(a, b + 1)]
+                bad += [f"{i}: no such line, or in two rows ({span})" for i in want if i not in left]
+                part = [left.pop(i) for i in want if i in left]
+            out[-1][1].append((span, branch, event, part))
+    if bad:
+        sys.exit("\n".join(bad[:60]) + f"\n{len(bad)} problems in {order}")
     return out
+
+
+def marker(span, branch, event):
+    """The heading of one event in a chapter file: what the reviewer must know before judging the lines as a sequence."""
+    kind, _, name = branch.partition(" ")
+    if kind == "alt":
+        group, _, version = name.partition("/")
+        return f"## ALTERNATIVE [{group}: {version}] {event} ({span}) - a player sees only one version of [{group}]"
+    notes = {"": "", "side": " - optional event", "unused": " - never shown to the player",
+             "chatter": " - separate remarks from several stages of the story, in stage order: not a conversation"}
+    return f"## EVENT {event} ({span}){notes[kind]}"
 
 
 def encodable(char):
@@ -390,17 +414,24 @@ def merge(new, overwrite):
             for e in entries:
                 if entry_key(e) in new and e.get("en") and e["en"] != new[entry_key(e)]:
                     sys.exit(f"{e['id']} would lose {e['en']!r}: pass --overwrite if that is meant")
-    changed = 0
+    changed, echoes = 0, []
     for path, doc, entries in docs():
-        touched = False
+        old = {}
         for e in entries:
             if entry_key(e) in new and e.get("en") != new[entry_key(e)]:
+                old[e["id"]] = e["en"]
                 e["en"] = new[entry_key(e)]
-                touched = True
-                changed += 1
-        if touched:
+        if old:
+            changed += len(old)
             write_doc(path, doc)
-    print(f"merged: {changed} entries changed")
+            family = {e["id"]: e["leader"] for e in entries}
+            echoes += [f"{e['id']} says the same Japanese as {i} and keeps {e['en']!r}" for i in old for e in entries
+                       if e["leader"] == family[i] and e["id"] not in new and e["en"] and e["en"] == old[i]]
+    saved = {k: e["en"] for k, e in index().items() if k in new}
+    if lost := [k for k, en in new.items() if saved.get(k) != en]:
+        sys.exit(f"NOT SAVED: {lost[:20]}")
+    print(f"merged: {changed} entries changed, {len(new)} read back")
+    print("".join(f"  {line}\n" for line in echoes), end="")
 
 
 def check_all(entries, terms, strict):
@@ -485,25 +516,26 @@ def pairs(names, out, lang2=None):
     return 0
 
 
-def chapters(synopsis, out):
-    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
+def chapters(order, out):
+    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in play order, a heading over each event."""
     out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
-    for n, (name, entries) in enumerate(story(synopsis), 1):
+    written = set()
+    for n, (name, events) in enumerate(story(order), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
-        placed |= {entry_key(e) for e in entries}
+        text, count = [f"# {name}\n"], 0
+        for span, branch, event, entries in events:
+            text.append(f"\n{marker(span, branch, event)}\n")
+            text += [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
+            count += len(entries)
+        text = "".join(text) + f"\n## END - {count} entries\n"
+        if not path.exists() or path.read_text(encoding="utf-8") != text:
+            path.write_text(text, encoding="utf-8", newline="\n")
         written.add(path.name)
-    lost = [k for k, e in index().items() if k.startswith("s") and k not in placed]  # the EBOOT banks are no story
-    stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
+    for old in [p for p in out.glob("*.txt") if p.name not in written]:  # a chapter that was renamed or merged
+        old.unlink()
     print(f"{len(written)} chapters in {out}")
-    if stray:
-        print(f"warning: old chapter files not written this run: {stray[:8]}")
-    if lost:
-        print(f"{len(lost)} entries in no chapter (add `scripts:` globs to {synopsis}): {lost[:8]}")
-    return 1 if lost or not written else 0
+    return 0 if written else 1
 
 
 def fit(text, box=None, key=None):
@@ -570,7 +602,7 @@ def main(argv):
         box, key = opt(args, "--box"), opt(args, "--id")
         return fit(" ".join(args), box, key)
     if cmd == "chapters":
-        return chapters(ROOT / opt(args, "--synopsis", "docs/synopsis.md"), ROOT / opt(args, "--out", "work/qa/story/chapters"))
+        return chapters(ROOT / opt(args, "--order", "docs/story/order.tsv"), ROOT / opt(args, "--out", "work/qa/story/chapters"))
     if cmd == "pairs":
         out, lang2 = opt(args, "--out"), opt(args, "--lang2")
         if not out or not args:

@@ -149,7 +149,7 @@
    18800
   ],
   "jp": "その後で上空にテラスファルマが現れ\n森から出られなくなったので\n荒れているのではないかと。",
-  "en": "Teras Pharma then appeared in the skies above, and they could no longer leave the forest. I imagine that is why their tempers are frayed.",
+  "en": "The flying Teras Pharma then appeared overhead, trapping them in the forest. I imagine that is why their tempers are frayed.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1423,7 +1423,7 @@
    19192
   ],
   "jp": "弓兵がいれば頼みたいことがあったんだが\nやめておくか・・・",
-  "en": "I was hoping you'd bring an archer. I had a favor to ask, but... I think I'll pass.",
+  "en": "I had a favor to ask if there was an archer among you, but... I think I'll pass.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2554,7 +2554,7 @@
    19540
   ],
   "jp": "あの人が宿星なんだ！",
-  "en": "That man was a Star of Destiny!",
+  "en": "The man buried here was a Star of Destiny!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

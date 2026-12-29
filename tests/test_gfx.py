@@ -27,5 +27,13 @@ def test_encode_roundtrip(ref):
 
 def test_survey_rows_are_textures():
     refs = gfx.survey()
-    assert len(refs) == 36
+    assert len(refs) == 35
+    assert "6:60840" not in refs  # the logo stays Japanese (docs/decisions.md D14)
     assert all(gfx.original(ref).width for ref in refs)
+
+
+def test_shared_terms(monkeypatch):
+    assert gfx.shared_terms() == []
+    entries = {"e19cd98": {"jp": "サブメンバー", "en": "Support Members"}}
+    monkeypatch.setattr(gfx.batches, "index", lambda: entries)
+    assert any(line.startswith("サブメンバー: Reserve Members | Support Members") for line in gfx.shared_terms())

@@ -8,7 +8,7 @@ Read files over ~4 KB in parts (Read with offset/limit); a whole read of a big f
 
 ## Read first
 1. `docs/style-reference.md` - tone and approved example lines.
-2. `docs/synopsis.md`, down to `## 01` - plot, who is who, what not to give away.
+2. `docs/synopsis.md` - plot, who is who, what not to give away.
 3. Per batch: `build/terms_<batch>.txt` (binding terms with notes, and the voices of its speakers) and, for each script file
    the batch touches, `docs/story/scene_NN.md` (what happens in which id range).
 4. `glossary.md` from `## Fixed lines` to the end: fixed lines, honorifics, running gags.

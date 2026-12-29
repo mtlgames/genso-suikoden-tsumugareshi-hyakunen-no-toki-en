@@ -6,12 +6,11 @@ at 22, `u32 data_offset, palette_offset` at 28. Pixels are PSP-swizzled (16 byte
 back to back or at offsets inside one entry. GIM files (68) are standard (`$SKILL/scripts/gim.py`); none carries words.
 
 ## Graphics-text survey (2026-12-29)
-`id:offset` = data.dat entry and offset in its unpacked bytes. All are redrawn in English (D5).
+`id:offset` = data.dat entry and offset in its unpacked bytes. All are redrawn in English (D5), except what stands below the table.
 
 | id:offset | What |
 |---|---|
 | 6:0 | anti-piracy notice (boot) |
-| 6:60840 | title logo 幻想水滸伝 紡がれし百年の時 |
 | 7:3ab80, 12:0 | 108 star titles (天魁星 ...), 技, 伝承 |
 | 8:1a5c40 | battle result labels (習得中の技で倒す, ノーダメージ, 入手金, ...) |
 | 8:1aa580 | banner 習得度UP! |
@@ -29,7 +28,7 @@ back to back or at offsets inside one entry. GIM files (68) are standard (`$SKIL
 | 5:cd7c0 | hunting UI: クリア済, 未クリア, ハンティング成功! (ALL, clear, new, start, TIME UP are English) |
 | 5:114a40 | production and smithing UI: 生産中, 生産停止中, 生産予約中, 使用ライン数0-4, 素材が不足しています, column headers, 付加 持続回数, smithing names |
 | 5:12c6c0 | party UI: 連携, 師弟, 師匠, 弟子, 覚, 伝, stat labels, HP自動回復, 気力回復量 |
-| 5:135400 | team (連携) names, 35 of them |
+| 5:135400 | team (連携) names, 28 of them (two columns of 14) |
 | 5:13d300 | shop UI: 装備数, buy/sell headers, 鍛冶上限, column headers |
 | 5:14a780 | 習得済, 生産中, 生産予約中, 生産停止中, リーダー |
 | 5:156a40 | equipment and category headers, パーティ編成, サブメンバー, ... |
@@ -46,6 +45,8 @@ back to back or at offsets inside one entry. GIM files (68) are standard (`$SKIL
 | 1815:1780 | place labels 里への道, 里への道（百）, 焼けた農地 |
 
 English only, leave: 5:ff640 NowLoading, 6:202c0 KONAMI, 7:0 (THE END), 7:1a8c0, 8:1a91c0 LEVEL UP!, 8:1b9400, 8:1bd340.
+
+**Kept in Japanese:** 6:60840, the title logo 幻想水滸伝 紡がれし百年の時. The game has no official English logo (D5, D14).
 
 **Movies** (3051-3067, PSMF): voiced anime scenes with no on-screen Japanese seen in the opening; they need English
 subtitles. Not yet watched one by one.

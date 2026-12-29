@@ -80,7 +80,7 @@
 @image	5:15b140
 32,0,32,16	対象	Target	white
 32,16,32,16	威力	Power	white
-0,32,32,16	強さ	Str	white
+0,32,32,16	強さ	Strength	white
 32,32,32,16	回避	Evasion	white
 0,48,32,16	賢さ	Int	white
 32,48,32,16	耐性	Resist	white

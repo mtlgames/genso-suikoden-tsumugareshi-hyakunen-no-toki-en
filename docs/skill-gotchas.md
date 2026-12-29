@@ -19,3 +19,7 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/translation.md` §Review — Reviewers suggest new wording for terms and stage directions one batch at a time. Check each against the glossary, and grep for the old form elsewhere before applying it.
 - `assets/batches.py` — `write_doc` should keep the extractor's JSON indent. A different indent turned 25,000 changed lines into 277,000 in the first diff.
 - `references/graphics.md` §Parallel redraws — Give each graphics agent its own scratch folder; shared preview names overwrite each other.
+- `assets/batches.py` — If rows with the same Japanese share one English through a leader, the writer must still keep an edit made to one of them, and read every line back after saving. Silent propagation threw away three context fixes that the review records called applied.
+- `references/translation.md` §Review — Bind each story review to a hash of the text it read, and record an outcome per Important finding. Counts of "fixed" lines hid rejected fixes and a report that was recorded before it was complete.
+- `references/translation.md` §Story pass — Script files are not in play order. A table of event ranges in play order, with alternative branches marked, found sequence errors that file order had hidden.
+- `references/graphics.md` §Edit and re-import — Compare the English of labels that are both art and menu text by script: reviewers of either half see only one of the two.

@@ -1839,7 +1839,7 @@
    63884
   ],
   "jp": "@23宿星@20は時を越え、過去の宿星から\n光とともに力を受け継ぐことができる・・・って。",
-  "en": "It said that the @23Stars of Destiny@20 can cross time and inherit power from the Stars of Destiny of ages past in a flash of light...",
+  "en": "It said that the @23Stars of Destiny@20 can cross time and, in a flash of light, inherit power from the Stars of Destiny who came before them...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2034,7 +2034,7 @@
    63944
   ],
   "jp": "まさに禁書、というわけですか・・・",
-  "en": "A forbidden text in the truest sense, then...",
+  "en": "A forbidden book in the truest sense, then...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2918,7 +2918,7 @@
    64216
   ],
   "jp": "ありがたくいただけばいいのではありませんか？\nあの様子ではお断りしても無駄でしょう。",
-  "en": "Why not simply accept it with thanks? She seems quite determined to take no for an answer.",
+  "en": "Why not simply accept it with thanks? She seems quite determined not to take no for an answer.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4049,7 +4049,7 @@
    64564
   ],
   "jp": "ふたりとも、削った骨で鎧を強化したりは\nしていなかったわね。",
-  "en": "Neither of them ever strengthened armor with shaved bone, did they?",
+  "en": "Neither of them ever used carved bone to strengthen armor, did they?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4218,7 +4218,7 @@
    64616
   ],
   "jp": "以前、話してあげたでしょう？\n時の聖皇レネフェリアス４世陛下のお妃様、\n@21アストリッド@20皇妃殿下がいらした@22ゼフテロス砦@20よ。",
-  "en": "I told you about it before, didn't I? @22Zephtelos Fortress@20, home to Her Highness Empress @21Astrid@20, wife of the Holy Emperor of the day, His Majesty Renefarious IV.",
+  "en": "Didn't I mention @22Zephtelos Fortress@20 before? That's where Her Highness Empress @21Astrid@20 was stationed, the wife of the Holy Emperor of the day, His Majesty Renefarious IV.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5037,7 +5037,7 @@
    64868
   ],
   "jp": "あいつの野菜料理は絶品だからな。\nおまえたちの仲間に料理人がいるなら、あの料理を\n伝えてやりたいが・・・いつ帰って来るかわからん。",
-  "en": "The man's vegetable dishes are second to none. If you've got a cook in your ranks, I'd like Gose to pass those recipes along... but there's no telling when he'll be back.",
+  "en": "There's this vegetable dish he makes that's second to none. If you've got a cook in your ranks, I'd like Gose to pass that recipe along... but there's no telling when he'll be back.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5050,7 +5050,7 @@
    64872
   ],
   "jp": "まあ、戻って来たら\nどこかに調理法を書き残すように言っておこう。",
-  "en": "Well, when he does come back, I'll tell him to write his recipes down somewhere.",
+  "en": "Well, when he does come back, I'll tell him to write the recipe down somewhere.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5063,7 +5063,7 @@
    64876
   ],
   "jp": "何ヶ月後か、それとも何年後になるかわからんが\n100年後なら読めるだろう！",
-  "en": "Might be months from now, might be years. But 100 years from now, you'll be able to read them!",
+  "en": "Might be months from now, might be years. But 100 years from now, you'll be able to read it!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5336,7 +5336,7 @@
    64960
   ],
   "jp": "どういう意味なのか・・・\nまるでわからなくて・・・",
-  "en": "I just can't make any sense... of what he meant by it...",
+  "en": "What he meant by that... I just can't make sense of it...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -7468,7 +7468,7 @@
    65616
   ],
   "jp": "女神サマみたいな人、とか\n言われてたらしいんだけど・・・\n実はアタシらのご先祖様なんだよ！",
-  "en": "Folks used to say she was like a goddess or something... And get this, she was our ancestor!",
+  "en": "Folks used to say that apothecary was like a goddess or something... And get this, that's our ancestor!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -7481,7 +7481,7 @@
    65620
   ],
   "jp": "で、アタシはガラにもなく\nご先祖様に憧れちゃったりして\nおんなじ調剤師になったわけよ。",
-  "en": "So I went and started looking up to her, which ain't like me at all, and I ended up an apothecary just like she was.",
+  "en": "So I went and decided I wanted to be just like our ancestor. Me, of all people! That's how I wound up an apothecary.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -7572,7 +7572,7 @@
    65648
   ],
   "jp": "とにかくアタシは\nあんな毒ドク大好き親父なんざ認めねえ！",
-  "en": "Anyway, that poison-crazy old man can forget about getting my approval!",
+  "en": "Anyway, far as I'm concerned, that poison-crazy creep's no father of mine!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -8521,7 +8521,7 @@
    65940
   ],
   "jp": "いきなり来やがったな・・・",
-  "en": "That sure came out of nowhere...",
+  "en": "Damn thing came out of nowhere...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -8599,7 +8599,7 @@
    65964
   ],
   "jp": "うふふ、うふふ・・・\nこれは、いい・・・",
-  "en": "Heh heh, heh heh... This is, good...",
+  "en": "Heh heh, heh heh... Good, so good...",
   "max": null,
   "box": "dialogue",
   "status": "todo",

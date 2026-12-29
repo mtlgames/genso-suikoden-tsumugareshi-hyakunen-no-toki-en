@@ -136,7 +136,7 @@
    19420
   ],
   "jp": "逃げて来たヤツの話だと\nここじゃ使わなかったらしいからな。",
-  "en": "Well, the guy who got away said they didn't use 'em here.",
+  "en": "Well, going by what the guy who got away told us, it sounds like they didn't use 'em here.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -708,7 +708,7 @@
    19596
   ],
   "jp": "ウチは肉料理が自慢だ！\nお好みの肉を、お好みの料理にして出すよ！\nどうだい！　肉、食ってかないかい？",
-  "en": "Our meat dishes are our pride and joy! Pick the meat you like, and I'll cook it up any way you like! How about it! Won't you have some meat while you're here?",
+  "en": "Our meat dishes are our pride and joy! Pick your meat and I'll cook it any way you like! How about it? Hungry for some meat?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1397,7 +1397,7 @@
    19808
   ],
   "jp": "朱キ斧の幹部、と言うか指導者のような人は\nこの村に来ましたか？",
-  "en": "Did anyone who seemed like an officer of the Vermilion Axe, or rather, their leader, come to this village?",
+  "en": "Did anyone from the Vermilion Axe come here who seemed to be an officer? Or rather... someone who looked like their leader?",
   "max": null,
   "box": "dialogue",
   "status": "todo",

@@ -1644,7 +1644,7 @@
    22108
   ],
   "jp": "村の北東に@22オロスク山@20って山があってさ。\n朱キ斧の連中がそこに大きな荷物を\nいっぱい運び込んでるのを見たんだ。",
-  "en": "There's a mountain called @22Mt. Orosk@20 northeast of the village. I saw the Vermilion Axe hauling a whole lot of bulky cargo up there.",
+  "en": "There's a mountain called @22Mt. Orosk@20 northeast of the village. I saw the Vermilion Axe hauling a whole lot of big packages up there.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2931,7 +2931,7 @@
    22504
   ],
   "jp": "やっぱあんた、適当にあしらって\nさっさと追い返そうと思ってんだろ!?",
-  "en": "I knew it! You're just fobbing me off so you can get rid of me quick, aren't you!?",
+  "en": "I knew it! You're just pretending to teach me so you can get rid of me quick, aren't you!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2983,7 +2983,7 @@
    22520
   ],
   "jp": "いいからそこに座れ!!\n基礎からみっちり叩き込んでや・・・",
-  "en": "Just sit yourself down!! I'm going to drill this into you from the very basics, and...",
+  "en": "Just sit yourself down!! I'll start with the basics and drill them into that head of yours until you...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3113,7 +3113,7 @@
    22560
   ],
   "jp": "放っておいてほしかったから・・・\n適当にお茶を濁して早く帰ってもらおうと・・・\n私はそればかり考えていた。",
-  "en": "I wanted to be left alone, so... I meant to fob you off with some nonsense and have you go home quickly... That was all I could think about.",
+  "en": "I wanted to be left alone... All I could think of was pretending to teach you so you would go home sooner...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3282,7 +3282,7 @@
    22612
   ],
   "jp": "しばらくは湖の砦にいると思う。\n気が向いたらまた顔を見せに来てくれないか。",
-  "en": "I expect I'll be at the fortress by the lake for a while. If you feel so inclined, won't you come and see me again?",
+  "en": "I expect I'll be at the fortress by the lake for a while. If you feel like it, won't you come and see me again?",
   "max": null,
   "box": "dialogue",
   "status": "todo",

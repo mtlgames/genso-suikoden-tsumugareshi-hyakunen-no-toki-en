@@ -19,7 +19,7 @@
    41864
   ],
   "jp": "これは間違いないと見ていいだろう。\nあなたがたが戦ったのはまさしく100年目の怪物。",
-  "en": "I think we can be certain of it. What you fought was indeed a centennial monster.",
+  "en": "I think we can be quite certain. You did indeed fight the centennial monsters.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -32,7 +32,7 @@
    41868
   ],
   "jp": "@23テラスファルマ@20だ。",
-  "en": "One of the @23Teras Pharma@20.",
+  "en": "The @23Teras Pharma@20.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -84,7 +84,7 @@
    41884
   ],
   "jp": "いずれにせよ、突然あれと出会いながら\n臆さず討ち破るとは実に見事だ。\nあなたがたの武勇は賞賛に値する。",
-  "en": "In any case, to come upon one without warning and defeat it without flinching is truly splendid. Your valor deserves the highest praise.",
+  "en": "In any case, to come upon them without warning and defeat them without flinching is truly splendid. Your valor deserves the highest praise.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1332,7 +1332,7 @@
    42268
   ],
   "jp": "さ、最後まで・・・\nお守・・・り、した・・・かっ・・・",
-  "en": "I w-wanted... to protect you... to the... very end...",
+  "en": "I w-wanted... to protect you... to the very... en...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2268,7 +2268,7 @@
    42556
   ],
   "jp": "秩序のためとか言いながら\nみんなを騙して殺し合わせてる！",
-  "en": "You say it's for the sake of order, and you deceive everyone and make them kill each other!",
+  "en": "You say it's for the sake of order, but you're deceiving everyone and making them kill each other!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3113,7 +3113,7 @@
    42816
   ],
   "jp": "トルワド。\nわたくしの意志、伝わりますね？",
-  "en": "Thorwad. You know what I have in mind, do you not?",
+  "en": "Thorwad. You will understand what I mean by this, will you not?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3607,7 +3607,7 @@
    42968
   ],
   "jp": "私は今後、100年後の宿星たちが\n知っている歴史のとおりに行動するだろう。",
-  "en": "To the Stars of Destiny 100 years from now, my future is history. I shall follow it to the letter.",
+  "en": "To the Stars of Destiny 100 years from now, my future is history. I expect I shall act just as they remember.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3646,7 +3646,7 @@
    42980
   ],
   "jp": "残念だが、決着をつけるのは\n俺たちの役目じゃない。",
-  "en": "I'm sorry to say it, but settling this isn't our job.",
+  "en": "I wish it were otherwise, but it's not for us to settle this.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

@@ -116,7 +116,7 @@ def problems(eid, text):
         if len(lines) > rows:
             out.append(f"{len(lines)} lines, the {views[0][0]} box holds {rows}")
         for group, width, size in views:
-            if group == "credits":  # centred on the open screen: a line may be as wide as its Japanese
+            if group in ("credits", "debug", "place"):  # no frame clips these: a line may be as wide as its Japanese
                 width = max(width, *(widths.pixels(line, size) for line in meta()[eid][3].split("\n")))
             for line in lines:
                 if (n := pixels(line, size)) > width:

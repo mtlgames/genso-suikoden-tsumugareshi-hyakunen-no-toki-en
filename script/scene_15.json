@@ -2021,7 +2021,7 @@
    128676
   ],
   "jp": "そうか、あたしの出番か。",
-  "en": "So it's my turn to shine, huh?",
+  "en": "So I'm up, huh?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2177,7 +2177,7 @@
    128724
   ],
   "jp": "我々も@22アピロ丘陵@20へ向かいましょう。",
-  "en": "I suggest that we head for the @22Apiro Hills@20 as well.",
+  "en": "To pursue them, I suggest we head for the @22Apiro Hills@20.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2333,7 +2333,7 @@
    128772
   ],
   "jp": "アイオニア最上層部はこの件を\n徹底的に隠蔽してきたことになる。\n過去に行われた禁書狩りもその一環でしょう。",
-  "en": "...then Ionia's highest officials have gone to great lengths to keep this secret. The hunts for banned books were likely part of that effort.",
+  "en": "...then Ionia's highest officials have gone to great lengths to keep this secret. The hunt for forbidden books was likely part of that effort.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2463,7 +2463,7 @@
    128812
   ],
   "jp": "けど、100年前にはもうマルティリオンや\nシュラートはアイオニアから独立してた。",
-  "en": "But by 100 years ago, Martylion and Schradt were already independent from Ionia.",
+  "en": "But 100 years ago, Martylion and Schradt were already independent of Ionia.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2476,7 +2476,7 @@
    128816
   ],
   "jp": "200年前から100年前までの間に\n何かがあったというわけだなっ！",
-  "en": "So something must have happened between 200 years ago and 100 years ago!",
+  "en": "So something must have happened in the hundred years between!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4049,7 +4049,7 @@
    129300
   ],
   "jp": "・・・・・・結界の外は地獄どころか\n天国みたいなキレイなところ、か。",
-  "en": "......So outside the barrier it's not hell at all. It's a beautiful place, like some kind of heaven.",
+  "en": "......So it's beautiful outside the barrier. Heaven instead of hell, huh?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6142,7 +6142,7 @@
    129944
   ],
   "jp": "朱キ斧が使っていた例の術は\n森羅宮の技術で増殖させたテラスファルマにしか\n効かないのだ。",
-  "en": "That art the Vermilion Axe was using only works on Teras Pharma that were bred with the Palace's techniques.",
+  "en": "The art the Vermilion Axe used to control Teras Pharma works only on those bred with the Palace's techniques.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6324,7 +6324,7 @@
    130000
   ],
   "jp": "やっぱり・・・100年前のはもう全部\n森羅宮がバラまいたヤツってことか。",
-  "en": "I knew it... So by 100 years ago, every last one of them was there because the Palace turned it loose.",
+  "en": "I knew it... So by 100 years ago, the Palace had turned every last one of them loose.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6441,7 +6441,7 @@
    130036
   ],
   "jp": "いやあ、ボクも本気で驚いたよ。\nこんなことまでするとは思わなかった。",
-  "en": "Wow, even I was seriously surprised. I never thought they'd go this far.",
+  "en": "Well, well... They really did surprise me this time. I never thought they'd go this far.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6493,7 +6493,7 @@
    130052
   ],
   "jp": "俺も必要でなければ貴様のような\n得体の知れん小僧など願い下げだったのだが。",
-  "en": "Had it not been necessary, I too would have gladly done without you. Who knows what you are, brat?",
+  "en": "Had it not been necessary, I too would gladly have done without the company of an inscrutable brat like you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -7039,7 +7039,7 @@
    130220
   ],
   "jp": "こっちの狙いも浮城なんだ。\nわざわざ目の前に出て来てくれて\nありがてえってモンだぜ。",
-  "en": "But the floating fortress is just what we're after. If he's gonna trot it out right under our noses, I say thanks a bunch.",
+  "en": "But that floating fortress is just what we're after! Damn nice of him to bring it right to us!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -8105,7 +8105,7 @@
    130548
   ],
   "jp": "そうですね。",
-  "en": "It sounds great.",
+  "en": "Yes, we are.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -8976,7 +8976,7 @@
    130816
   ],
   "jp": "読まなくてもわかったー！\n助かったー！",
-  "en": "I got it without even reading it! What a relief!",
+  "en": "I got it without even reading it! What a relieeef!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -9015,7 +9015,7 @@
    130828
   ],
   "jp": "あの娘たちが鎧職人じゃなくてよかったー！\nそしたらオイラの商売ガタキに\nなってたもんなー！",
-  "en": "I'm sure glad those girls aren't armorers! If they were, they'd be after all of my customers!",
+  "en": "I'm sooo glad those girls aren't armorers! I'd have to compete with all three of 'em!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -9678,7 +9678,7 @@
    131032
   ],
   "jp": "ま、その方が張り合いはあるってもんだがよ。",
-  "en": "Well, a little competition just makes the job more worth doing.",
+  "en": "Well, at least I've got someone to give me a run for my money.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -10081,7 +10081,7 @@
    131156
   ],
   "jp": "資金を増やせば増やすほど、その分、\nモンスターを倒す確率やアイテムの入手確率なんかを\n増やすことができるぞ。",
-  "en": "The more you put in, the better your chances of beating monsters, getting items and stuff like that!",
+  "en": "The more you put in, the better my chances of beating monsters, finding items and stuff like that!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -10666,7 +10666,7 @@
    131336
   ],
   "jp": "（可愛いドレス・・・\n　私にくれないかなぁ・・・）",
-  "en": "(What a cute dress... I wish I could have it...)",
+  "en": "(What a cute dress... I wonder if they'll let me have it...)",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -13058,7 +13058,7 @@
    132072
   ],
   "jp": "そうでもねえさ。\n素質はあると見たぜ。",
-  "en": "I wouldn't say that. Looks to me like you've got a knack for the spear.",
+  "en": "Not cut out for it, huh? Looks to me like you've got a knack for the spear.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -13799,7 +13799,7 @@
    132300
   ],
   "jp": "ふん、まあそうだろう。",
-  "en": "Hm, yes, I thought as much!",
+  "en": "Hm. Yes, I can well imagine.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -13877,7 +13877,7 @@
    132324
   ],
   "jp": "だがその深さの分、友と笑いあった\nかけがえのない\n思い出があるんじゃないかね？",
-  "en": "But do you not have precious memories of laughing with those friends that run every bit as deep?",
+  "en": "But for all the depth of that pain, do you not have equally precious memories of laughing with your friends?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -14631,7 +14631,7 @@
    132556
   ],
   "jp": "・・・ふん、いかにも筋肉バカの発想だな。",
-  "en": "...Hmph. Just the sort of idea a muscle-brained fool would come up with.",
+  "en": "...Hmph. Spoken like a true musclehead.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -14761,7 +14761,7 @@
    132596
   ],
   "jp": "ふう、ふう、ふう・・・\nふん・・・でかい口をたたくだけはあるな・・・",
-  "en": "Hah, hah, hah... Hmph... I see that big mouth of yours isn't all talk...",
+  "en": "Hah, hah, hah... Hmph... So you can back up that big talk of yours...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -15450,7 +15450,7 @@
    132808
   ],
   "jp": "どうです。誰にとってもそうであるように\nあなたにとってもこれからの戦いは\n絶対に負けられないもの。",
-  "en": "What do you say? For you, as for everyone, the battles to come are ones that absolutely cannot be lost.",
+  "en": "What do you say? You can no more afford to lose the battles ahead than the rest of us can.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -15567,7 +15567,7 @@
    132844
   ],
   "jp": "（今度食事の席で\n　イリアあたりに相談してみるか？）",
-  "en": "(Should I talk it over with Ilia, say, the next time we sit down to a meal?)",
+  "en": "(Perhaps I'll talk it over with Ilia next time we share a meal.)",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -15671,7 +15671,7 @@
    132876
   ],
   "jp": "・・・冷静な判断が必要だ。\n今度、レギウス先生に相談してみよう。",
-  "en": "...This calls for a level-headed assessment. I will consult Regius-sensei about it soon.",
+  "en": "...What I need is an objective assessment. I will consult Regius-sensei about it soon.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -16100,7 +16100,7 @@
    133008
   ],
   "jp": "・・・このすばらしさを知る者は\nそれを理不尽にうばわれることに\n怒りと憎しみを抱かずにはいられないだろう。",
-  "en": "...Those who know how wonderful it is cannot help but feel anger and hatred when it is senselessly torn away from them!",
+  "en": "...Anyone who knows that joy cannot help but feel anger and hatred when it is senselessly torn away.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -16113,7 +16113,7 @@
    133012
   ],
   "jp": "まったく、人の世から\n怒りと憎しみはなくならない。\n特にこんな状況ではな。",
-  "en": "Truly, anger and hatred will never vanish from this world of ours! Least of all in times such as these!",
+  "en": "Truly, anger and hatred will never vanish from this world of ours. Least of all in times such as these.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -16126,7 +16126,7 @@
    133016
   ],
   "jp": "・・・うん。",
-  "en": "...Okay.",
+  "en": "...Yeah.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -16217,7 +16217,7 @@
    133044
   ],
   "jp": "そういえば、たまにどこからか\nかすかにキレイな音楽が聞こえてくるけど\n@PLYER@PLYER、知ってる？",
-  "en": "By the way, sometimes I hear beautiful music, very faintly, coming from somewhere. Do you know what it is, @PLYER@PLYER?",
+  "en": "Sometimes I hear this beautiful music. Just barely. Do you know where it's coming from, @PLYER@PLYER?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -16906,7 +16906,7 @@
    133256
   ],
   "jp": "・・・お礼なんて、\n言われちゃいけないのかも\nしれないけれど・・・",
-  "en": "...Although perhaps I have no right to be thanked...",
+  "en": "...Maybe I don't deserve to be thanked, though...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -17959,7 +17959,7 @@
    133580
   ],
   "jp": "ひとりひとりをつぶさにみて、そして共に歩む！\nうーん、やはりハガルさんは村長の師だ！",
-  "en": "To look closely at each and every person, and then to walk beside them! Ahh, Hagar-san truly is my master in being a village head!",
+  "en": "To look closely at each and every person, and then to walk beside them! Ahh, Hagar-san truly is my master in the art of being a village head!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -18336,7 +18336,7 @@
    133696
   ],
   "jp": "しかし、@PLYER@PLYERは立派なものだ。\nシグニイが生きていたら\nさぞよろこんだだろう。",
-  "en": "You do yourself credit, though, @PLYER@PLYER. If Syggni were alive, how pleased she would be.",
+  "en": "You've done well, though, @PLYER@PLYER. If Syggni were alive, she'd be so proud of you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -18596,7 +18596,7 @@
    133776
   ],
   "jp": "（剣の意味。戦う意味。\n　そんなことを考えてたのかなって\n　思えるようになったのはもちろん最近で）",
-  "en": "(What a sword means. What fighting means. Maybe that's what she was thinking about. Of course, that's only occurred to me lately.)",
+  "en": "(What her sword was for. Why she fought. It's only lately I've started wondering if that's what was on her mind.)",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -18661,7 +18661,7 @@
    133796
   ],
   "jp": "ん。\nなんでもない。\n憧れの人には、まだまだだなって。",
-  "en": "Mm. Nothing. Just thinking you've got a long way to go to catch up to someone I used to look up to.",
+  "en": "Mm. Nothing. Just thinking you've still got a long way to go to measure up to my hero.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19207,7 +19207,7 @@
    133964
   ],
   "jp": "イリア、\nフェザートライブから離れようよ。",
-  "en": "Ilia, let's step away from the Featherfolk.",
+  "en": "Ilia. Give the Featherfolk a rest, will you?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19558,7 +19558,7 @@
    134072
   ],
   "jp": "そうですね・・・\nいつ相手を失うか、いつ相手を残してしまうか。\nそんなことを考えたら、なかなか・・・",
-  "en": "You're right... What if I lose him? What if I'm the one who leaves him behind? Once you start thinking like that, it's hard to...",
+  "en": "You're right... You never know when you might lose the person you love, or when you might leave them behind. Once you start thinking about that, it's hard to...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19792,7 +19792,7 @@
    134144
   ],
   "jp": "・・・おめえにはかなわねえよ。\nまったく。",
-  "en": "...I'm no match for you, kid. Damn.",
+  "en": "...Damn, kid. I just can't win with you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -20052,7 +20052,7 @@
    134224
   ],
   "jp": "でも・・・\n母さんも言っていた。\nこの剣は、みんなで生き残るための剣だって。",
-  "en": "But... my mother used to say it, too. I carry this sword so we can all survive together.",
+  "en": "But... Mom used to say it, too. \"This sword is for keeping us all alive.\"",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -20312,7 +20312,7 @@
    134304
   ],
   "jp": "前回のテラスファルマの襲来をもしりぞけた、\n魔物の中の魔物！\n僕も退治に参加したかった・・・",
-  "en": "The monster among monsters, that drove back even the last Teras Pharma invasion! I wish I could have been there to fight it, too...",
+  "en": "A monster among monsters! It even drove back the last Teras Pharma invasion! I wish I could have been there to fight it, too...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -20676,7 +20676,7 @@
    134416
   ],
   "jp": "形をまず作る。すると不思議なもので、\n人はその形にあわせようと努力をするし、\n形からはみださないよう気をつけたりする。",
-  "en": "First, one sets a standard. Then, strange to say, people strive to live up to it and take care not to fall short.",
+  "en": "First, one gives the rules a definite form. Then, curiously enough, people strive to conform to it and take care never to stray beyond its bounds.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -21287,7 +21287,7 @@
    134604
   ],
   "jp": "禁書の存在が、\n真理の探究を妨げていることは明らかです。",
-  "en": "It is clear that the ban on forbidden books hinders the pursuit of truth.",
+  "en": "It is clear that the very existence of forbidden books hinders the pursuit of truth.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -21300,7 +21300,7 @@
    134608
   ],
   "jp": "ですから、それがなくなったら\n貴重な知識を誰でも閲覧できる\nそういう施設を作りたいですね。",
-  "en": "And so, once the ban is lifted, I should like to build a place where anyone may consult those books and benefit from the knowledge they contain.",
+  "en": "And so, once the ban is lifted, I should like to build a place where such valuable knowledge is available to everyone.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -21989,7 +21989,7 @@
    134820
   ],
   "jp": "そうですね。",
-  "en": "It sounds great.",
+  "en": "They really are.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -23380,7 +23380,7 @@
    135248
   ],
   "jp": "野菜も肉も美味しいよ。",
-  "en": "The vegetables and the meat are both delicious.",
+  "en": "Oh, they're both delicious! The vegetables and the meat.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -23822,7 +23822,7 @@
    135384
   ],
   "jp": "そうですね。\nリスティルの指輪は凄くいいですよ。\n着けていると、とても心強くなれますから！",
-  "en": "That's right! Ristil's rings are amazing. Whenever I wear one, I feel so much braver!",
+  "en": "That's right! Ristil's rings are amazing. I feel so much braver with mine on!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -23900,7 +23900,7 @@
    135408
   ],
   "jp": "ぼくにとってこの指輪は、\n大事なお守りになっているんだから。",
-  "en": "This ring is a precious good-luck charm to me, you know.",
+  "en": "This ring's my good-luck charm. It means a lot to me.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -24459,7 +24459,7 @@
    135580
   ],
   "jp": "（こうして静かに食事ができると、\nついそんなことを考えてしまいます・・・）",
-  "en": "(When I am able to eat in peace like this, I find myself pondering such things...)",
+  "en": "(When I am able to eat in peace like this, I find myself pondering such mysteries...)",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -24498,7 +24498,7 @@
    135592
   ],
   "jp": "グーグレウォンは大丈夫だろうか・・・\nまあ慎重なフェザートライブなら、\n大きな過ちをおかすことはないだろうが・・・",
-  "en": "I wonder if all is well in Gugleion... But the Featherfolk are a prudent people. They shall make no grave mistakes...",
+  "en": "I wonder if all is well in Gugleion... Surely a people as prudent as the Featherfolk would make no grave mistake...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -24537,7 +24537,7 @@
    135604
   ],
   "jp": "その点、\n@MYGROUP@MYGROUPで戦えるのは幸せだな。",
-  "en": "In that respect, I'm fortunate to fight with @MYGROUP@MYGROUP.",
+  "en": "With meals like these, I count myself fortunate to fight alongside @MYGROUP@MYGROUP.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -24576,7 +24576,7 @@
    135616
   ],
   "jp": "ま、こうして毎日戦っていれば\nそんなわけにはいかんが。",
-  "en": "'Course, that doesn't hold when you're out fighting every blessed day.",
+  "en": "'Course, when you're out fighting every blessed day, you'll still need a doctor.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -24602,7 +24602,7 @@
    135624
   ],
   "jp": "・・・自分だけ、こんな幸せでいいのか・・・？",
-  "en": "...I'm the only one left... Do I really deserve to be this happy?",
+  "en": "...Do I have any right to be this happy when they're all gone...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -24706,7 +24706,7 @@
    135656
   ],
   "jp": "ここはいろんな料理があるからいいですよね。\n・・・あっ、これは母さんにはナイショで。",
-  "en": "It's great that there are so many different dishes here. ...Oh, but don't tell my mom I said that!",
+  "en": "It's great having so much more variety here than we do at home. ...Oh, but don't tell Mom I said that!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

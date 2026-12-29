@@ -1,0 +1,404 @@
+# review	severity	id	outcome	flagged English	note
+b002	Important	e1975e8	changed	cb73815947	own wording, or a later review's
+b002	Important	e197650	changed	e30febd1e6	as suggested
+b003	Important	e1977f4	changed	72c6ff0461	as suggested
+b003	Important	e197808	changed	af2eda6aea	as suggested
+b003	Important	e1978b0	changed	b6dd013d82	own wording, or a later review's
+b003	Important	e19cd98	kept	35fe3f43b8	Glossary: サブメンバー is Reserve Members, as on the art; the count beside it now says Standby Members.
+b003	Important	e248a38	changed	357d60055d	as suggested
+b006	Important	e18fcdc	changed	415c9a6cb8	own wording, or a later review's
+b006	Important	e18fd9c	changed	df1f827147	as suggested
+b006	Important	e18fdf8	changed	d62f9e91a3	own wording, or a later review's
+b006	Important	e190308	changed	edcc69c238	as suggested
+b006	Important	e191478	changed	db0597bc48	as suggested
+b007	Important	e192a04	changed	fd5de75de5	as suggested
+b007	Important	e193074	changed	c865e8cc80	as suggested
+b008	Important	e193454	changed	0cf604cb00	as suggested
+b008	Important	e19345c	changed	75b04b88d4	own wording, or a later review's
+b008	Important	e193460	changed	09c28ae8f8	as suggested
+b009	Important	e1940f0	changed	9f34d38d6b	as suggested
+b010	Important	e1946bc	changed	e06dc15e9e	own wording, or a later review's
+b010	Important	e194f94	changed	90c633bc0e	own wording, or a later review's
+b010	Important	e194fb0	changed	e7d8844cdc	own wording, or a later review's
+b012	Important	e195720	changed	71fc673fb9	as suggested
+b012	Important	e195b80	changed	9189be790c	as suggested
+b012	Important	e195c40	changed	ddbded7732	as suggested
+b013	Important	e19850c	changed	dbaa8e589e	as suggested
+b013	Important	e1986fc	changed	c16c78be73	as suggested
+b014	Important	e1987a4	changed	bb866e94d7	as suggested
+b014	Important	e199330	changed	45dd21eb18	as suggested
+b014	Important	e199e68	changed	96d3941c82	own wording, or a later review's
+b015	Important	e19cda8	changed	d73ddd9411	as suggested
+b016	Important	e2492c8	changed	4ba5b49709	as suggested
+b019	Important	e235bac	changed	c18e995856	as suggested
+b021	Important	e18dda0	changed	e7a9d74829	as suggested
+b021	Important	e18ddc0	changed	0c49eea9b4	as suggested
+b021	Important	e18de60	changed	b8dff030e6	own wording, or a later review's
+b021	Important	e18de7c	changed	e81e69c2c1	as suggested
+b021	Important	e18de98	changed	e0de9f1670	as suggested
+b021	Important	e18deb8	changed	9525096fde	own wording, or a later review's
+b021	Important	e18ded4	changed	62439f20df	own wording, or a later review's
+b021	Important	e18df30	changed	becfcb0001	own wording, or a later review's
+b021	Important	e18df54	changed	2628ed4bbb	own wording, or a later review's
+b021	Important	e18df78	changed	abe2e27d09	own wording, or a later review's
+b021	Important	e18e138	changed	8939788dd2	as suggested
+b023	Important	e17f7e4	changed	e637af206a	as suggested
+b023	Important	e1800a4	changed	e589bbe3f1	as suggested
+b024	Important	e1829d0	changed	159fee7bb1	as suggested
+b024	Important	e182a94	changed	c35022078b	as suggested
+b024	Important	e182b28	changed	2213542180	as suggested
+b024	Important	e18339c	changed	ac65d8efc1	as suggested
+b025	Important	e18a394	changed	66e822b7b2	as suggested
+b025	Important	e18a990	changed	d65cfbeee5	as suggested
+b026	Important	e18c6ec	changed	20f144a1a2	as suggested
+b026	Important	e18cd64	changed	7309ac6d1d	as suggested
+b026	Important	e18d100	changed	bd8585af50	as suggested
+b026	Important	e18d410	changed	f908e7e25d	as suggested
+b027	Important	e184e40	changed	a92f898353	as suggested
+b027	Important	e18556c	changed	ed8c09f386	as suggested
+b027	Important	e185f68	changed	3dededec79	own wording, or a later review's
+b027	Important	e186434	changed	d4d6dc3958	as suggested
+b027	Important	e186494	changed	935d9cdc00	as suggested
+b027	Important	e18670c	changed	44e76703a0	own wording, or a later review's
+b027	Important	e186968	changed	a4ea9a282b	as suggested
+b028	Important	e1872e4	changed	c6f1eecfcc	own wording, or a later review's
+b028	Important	e1873b8	changed	3ca714be7f	as suggested
+b028	Important	e18788c	changed	5180ae6c39	as suggested
+b028	Important	e187ce4	changed	0d94ff7c38	as suggested
+b028	Important	e187f84	changed	2e0136df41	own wording, or a later review's
+b028	Important	e1883e8	changed	a1c487fc8c	as suggested
+b028	Important	e18915c	changed	2de91a7eb1	own wording, or a later review's
+b029	Important	e1896d8	changed	4782919379	as suggested
+b029	Important	e189764	changed	33da0e711d	as suggested
+b030	Important	s14_0054	changed	2518d3d55b	own wording, or a later review's
+b031	Important	s15_0115	changed	84d341098d	as suggested
+b031	Important	s15_0131	changed	8af02e26c2	as suggested
+b031	Important	s15_0188	changed	06f08c2a4a	as suggested
+b032	Important	s15_0335	changed	a29370da3a	as suggested
+b032	Important	s15_0338	changed	c9ea0a14b9	as suggested
+b032	Important	s15_0413	changed	035f5f54b5	as suggested
+b032	Important	s15_0414	changed	45f9c88316	as suggested
+b032	Important	s15_0422	changed	8dd170b499	as suggested
+b033	Important	s15_0522	changed	6cfd1b0c2a	as suggested
+b033	Important	s15_0540	changed	e5092316eb	as suggested
+b033	Important	s15_0550	changed	1a872ccf57	as suggested
+b033	Important	s15_0554	changed	ab2261689b	as suggested
+b033	Important	s15_0595	changed	b48669a534	as suggested
+b034	Important	s15_0737	changed	74671627e1	as suggested
+b035	Important	s15_0853	changed	00eddabf8a	as suggested
+b035	Important	s15_0997	changed	ba6b923db4	as suggested
+b036	Important	s15_1083	changed	2233562021	as suggested
+b036	Important	s15_1098	changed	42c7a8acc9	as suggested
+b036	Important	s15_1128	changed	88d47ca397	own wording, or a later review's
+b036	Important	s15_1167	changed	94187c4398	as suggested
+b037	Important	s15_1258	changed	ce169fbd06	as suggested
+b037	Important	s15_1264	changed	3af31c44e9	as suggested
+b037	Important	s15_1266	changed	686c0ff766	as suggested
+b037	Important	s15_1333	changed	09a4611815	as suggested
+b038	Important	s15_1489	changed	fffea86bee	as suggested
+b038	Important	s15_1533	changed	8203c95d5d	as suggested
+b038	Important	s15_1547	changed	a97620c36d	as suggested
+b038	Important	s15_1572	changed	91d8e44bf7	as suggested
+b039	Important	s15_1586	changed	5503032769	as suggested
+b039	Important	s15_1637	changed	3bc1f289e4	own wording, or a later review's
+b039	Important	s15_1638	changed	001cb4b672	as suggested
+b040	Important	s15_1773	changed	2e4bed67a9	own wording, or a later review's
+b040	Important	s15_1774	changed	1f138b5d9f	own wording, or a later review's
+b041	Important	s16_0020	changed	e4aa102f86	own wording, or a later review's
+b041	Important	s16_0023	changed	e4d5aff588	as suggested
+b041	Important	s16_0026	changed	9561a7ad88	as suggested
+b041	Important	s16_0111	changed	4df1ea02dd	as suggested
+b041	Important	s16_0207	changed	9a96a11fcc	as suggested
+b042	Important	s17_0077	changed	5a58601ae0	as suggested
+b043	Important	s17_0188	changed	d0ba931269	own wording, or a later review's
+b043	Important	s17_0285	changed	a63611aa1e	as suggested
+b043	Important	s18_0024	changed	ae42635a14	as suggested
+b044	Important	s18_0215	changed	96dc85c30f	as suggested
+b045	Important	s19_0077	changed	39090f2e4e	as suggested
+b046	Important	s19_0164	changed	8edd016135	as suggested
+b046	Important	s19_0255	changed	ef3eb45891	as suggested
+b046	Important	s20_0017	changed	4d13d2ab1c	as suggested
+b048	Important	s21_0152	changed	2592fd1989	as suggested
+b048	Important	s21_0187	changed	c86cae111b	as suggested
+b048	Important	s22_0028	changed	35a27562be	as suggested
+b049	Important	s22_0045	changed	96d3a6d26e	as suggested
+b049	Important	s22_0047	changed	a7f16e7202	as suggested
+b049	Important	s22_0051	changed	eeda6dd231	own wording, or a later review's
+b049	Important	s22_0119	changed	4800f01103	as suggested
+b049	Important	s22_0127	changed	0b49bbb37f	as suggested
+b049	Important	s22_0174	changed	ff981a3a43	as suggested
+b050	Important	s23_0079	changed	d4a597e1e2	as suggested
+b050	Important	s23_0097	changed	d8b22f24bc	as suggested
+b050	Important	s23_0143	changed	41bdfb275e	as suggested
+b051	Important	s23_0258	changed	1f2579f795	as suggested
+b051	Important	s23_0334	changed	2d10875b05	as suggested
+b051	Important	s23_0340	changed	1e378e7c73	as suggested
+b052	Important	s25_0045	changed	89cd1e373b	as suggested
+b052	Important	s25_0071	changed	a83466e8c8	as suggested
+b053	Important	s26_0122	changed	afc688ed32	as suggested
+b053	Important	s27_0032	changed	ad8586d88a	as suggested
+b053	Important	s27_0033	changed	b5eee2128b	as suggested
+b054	Important	s27_0053	changed	d90cb1d644	as suggested
+b054	Important	s27_0056	changed	cbb1d7f8dd	as suggested
+b054	Important	s28_0023	changed	7aa92c4691	as suggested
+b054	Important	s28_0056	changed	970583f306	as suggested
+b055	Important	s28_0087	changed	f9818e6231	as suggested
+b055	Important	s28_0090	changed	98310e7d64	as suggested
+b055	Important	s29_0192	changed	ceca679b91	as suggested
+b056	Important	s29_0248	changed	ff6bfb404f	as suggested
+b056	Important	s29_0297	changed	ff25a2b53e	as suggested
+b056	Important	s29_0300	changed	3c1e8ea70c	as suggested
+b056	Important	s30_0020	changed	1ed3404632	as suggested
+b057	Important	s30_0149	changed	ae154b39da	as suggested
+b057	Important	s30_0152	changed	b2a91e811c	as suggested
+b057	Important	s30_0222	changed	aa53005b30	as suggested
+b058	Important	s30_0236	changed	59199563c2	as suggested
+b058	Important	s31_0092	changed	cb94f7081d	as suggested
+b058	Important	s32_0061	changed	592aad0de9	as suggested
+b059	Important	s32_0155	changed	af6fd58ac9	as suggested
+b059	Important	s33_0013	changed	2c07536437	as suggested
+b059	Important	s33_0079	changed	48dbb4c13c	as suggested
+b060	Important	s33_0232	changed	2000c77081	as suggested
+b061	Important	s34_0010	changed	60144b43e7	as suggested
+b061	Important	s34_0049	changed	9594bc01da	as suggested
+b062	Important	s34_0175	changed	ec368731ae	as suggested
+b062	Important	s34_0182	changed	d22a9d4c2a	as suggested
+b062	Important	s34_0213	changed	7f0739588c	as suggested
+b063	Important	s34_0375	changed	88f6ea9463	as suggested
+b063	Important	s34_0496	changed	1cb993c6b4	as suggested
+b064	Important	s35_0044	changed	d9a76e8db8	as suggested
+b064	Important	s35_0115	changed	ba6eef5858	as suggested
+b064	Important	s35_0137	changed	d9bcfacf17	own wording, or a later review's
+b065	Important	s36_0132	changed	ac2cc92fad	as suggested
+b065	Important	s36_0137	changed	24b37f4914	as suggested
+b065	Important	s36_0142	changed	4b60e09b3f	as suggested
+b066	Important	s36_0159	changed	fec97f1746	as suggested
+b066	Important	s36_0192	changed	cd1e5b8ae5	as suggested
+b066	Important	s36_0209	changed	8ea9af0bcc	as suggested
+b067	Important	s36_0449	changed	56711417a0	as suggested
+b067	Important	s37_0012	changed	8b181895dd	as suggested
+b068	Important	s37_0188	changed	3f55fcdbfe	as suggested
+b068	Important	s37_0223	changed	bccfa124ba	as suggested
+b068	Important	s38_0036	changed	4b4a3a0114	as suggested
+b069	Important	s38_0142	changed	c5cd353a68	as suggested
+b069	Important	s38_0195	changed	6d341386fd	as suggested
+b070	Important	s38_0269	changed	94c404e522	as suggested
+b070	Important	s38_0273	changed	53becc9d8e	as suggested
+b070	Important	s39_0021	changed	561a50d9e0	as suggested
+b070	Important	s39_0048	changed	cdfb434b96	as suggested
+b070	Important	s39_0060	changed	47f066aad4	as suggested
+b070	Important	s39_0111	changed	6e8b92fdf6	as suggested
+b070	Important	s39_0128	changed	58fd25e64d	as suggested
+b070	Important	s39_0130	changed	f69b4bb62b	as suggested
+b070	Important	s39_0140	changed	55c8267f57	as suggested
+b071	Important	s39_0175	changed	cc0a3f62a4	as suggested
+b071	Important	s39_0187	changed	0a8062acb5	as suggested
+b071	Important	s40_0026	changed	12c7f30d2f	as suggested
+b072	Important	s40_0197	changed	69fb0cacb1	as suggested
+b072	Important	s40_0244	changed	193d99cb73	as suggested
+b072	Important	s40_0245	changed	2a64ac9978	as suggested
+b073	Important	s40_0381	changed	73aec6ecc3	as suggested
+b073	Important	s40_0436	changed	66a951fa71	as suggested
+b073	Important	s40_0440	changed	b6ddc23a37	as suggested
+b074	Important	s40_0529	changed	d633748b27	as suggested
+b074	Important	s40_0557	changed	daaf2a3c56	as suggested
+b074	Important	s40_0568	changed	de9ab30f60	as suggested
+b074	Important	s40_0606	changed	4eec6423b8	as suggested
+b074	Important	s41_0029	changed	1b1dc98e69	as suggested
+b075	Important	s41_0055	changed	bbba4ac864	as suggested
+b075	Important	s41_0060	changed	9359544c00	own wording, or a later review's
+b075	Important	s41_0078	changed	a3a7779d8f	as suggested
+b075	Important	s41_0212	changed	6f876f712c	own wording, or a later review's
+b075	Important	s41_0215	changed	120c5576fd	as suggested
+b076	Important	s41_0377	changed	556f030555	as suggested
+b076	Important	s41_0382	changed	023fa6f13b	as suggested
+b076	Important	s41_0406	changed	14b8ffda5c	as suggested
+b077	Important	s41_0428	changed	218c3955bc	as suggested
+b077	Important	s42_0141	changed	481fb308fb	as suggested
+b078	Important	s42_0219	changed	e1a5c0dbf7	as suggested
+b078	Important	s42_0336	kept	435c3ae30f	The fixed notice keeps the exclamation mark of the Japanese (渡した！).
+b078	Important	s42_0347	changed	857c80d5d0	as suggested
+b079	Important	s42_0350	changed	2d8507671a	as suggested
+b079	Important	s42_0351	changed	ceaa2e533b	as suggested
+b079	Important	s42_0354	changed	68f5483b1c	as suggested
+b079	Important	s42_0535	changed	9af253a26b	as suggested
+b080	Important	s42_0601	changed	d93b63c96e	own wording, or a later review's
+b080	Important	s42_0707	changed	592346128a	own wording, or a later review's
+b081	Important	s42_0900	changed	fdbf7ec261	as suggested
+b082	Important	s43_0047	changed	b0ca87db04	as suggested
+b082	Important	s43_0089	changed	23b6d39947	as suggested
+b082	Important	s43_0177	changed	6afb29eab6	as suggested
+b082	Important	s43_0192	changed	86c80e0a30	as suggested
+b082	Important	s43_0203	changed	36ad206f3a	as suggested
+b082	Important	s43_0204	changed	86861a250d	as suggested
+b083	Important	s44_0012	changed	9e7b501499	own wording, or a later review's
+b083	Important	s44_0013	changed	c2290c69b7	as suggested
+b084	Important	s44_0056	changed	082b56586e	as suggested
+b084	Important	s44_0151	changed	eb2e32afb9	as suggested
+b084	Important	s44_0179	changed	792b6c77b7	own wording, or a later review's
+b084	Important	s44_0183	changed	646a41f318	own wording, or a later review's
+b084	Important	s44_0190	kept	cc002f0343	The glossary name is "the House of Liuis".
+b085	Important	s44_0240	changed	143f13db20	as suggested
+b085	Important	s44_0293	changed	e3fa2cb449	as suggested
+b085	Important	s44_0360	changed	c5e97d1603	as suggested
+b085	Important	s44_0382	changed	02452c4a7b	as suggested
+b086	Important	s44_0428	changed	30f6e90ebc	as suggested
+b086	Important	s44_0454	changed	831d15413d	own wording, or a later review's
+b086	Important	s44_0467	changed	2563594dc0	as suggested
+b086	Important	s45_0086	changed	adf9436af7	as suggested
+b087	Important	s45_0160	changed	2e0ae8980b	as suggested
+b087	Important	s45_0163	changed	84f920338a	as suggested
+b087	Important	s45_0173	changed	f44e59b6d8	as suggested
+b087	Important	s45_0212	changed	f05f0e931a	own wording, or a later review's
+b087	Important	s45_0238	changed	881b56f0a7	as suggested
+b088	Important	s45_0313	changed	d852626540	as suggested
+b088	Important	s45_0402	changed	ee94fc9dc2	as suggested
+b088	Important	s45_0483	changed	1f315f541d	as suggested
+b089	Important	s45_0499	changed	07585a7ad4	as suggested
+b089	Important	s45_0644	changed	5415e07995	as suggested
+b089	Important	s45_0670	changed	4d3c348344	as suggested
+b090	Important	s45_0755	changed	a44237808e	as suggested
+b090	Important	s45_0756	changed	93234993fc	as suggested
+b090	Important	s45_0789	changed	20b156b179	own wording, or a later review's
+b090	Important	s45_0794	changed	b71f1da03a	own wording, or a later review's
+b090	Important	s45_0859	changed	f8f4c0b70f	own wording, or a later review's
+b091	Important	s45_1005	changed	10859dec57	as suggested
+b091	Important	s45_1041	changed	9a33b3d625	as suggested
+b092	Important	s45_1110	changed	86f7ae70c5	as suggested
+b092	Important	s45_1111	changed	a6bd42af1b	as suggested
+b092	Important	s45_1160	changed	43079bbb4a	as suggested
+b092	Important	s45_1247	changed	683d0881e0	as suggested
+b093	Important	s45_1338	changed	3abac97dc5	as suggested
+b093	Important	s45_1348	changed	b47fa52484	as suggested
+b093	Important	s45_1350	changed	dcd4140e14	as suggested
+b093	Important	s45_1352	changed	a22bff429d	as suggested
+b093	Important	s45_1354	changed	8779d97cc7	as suggested
+b093	Important	s45_1357	changed	69fef1fd37	as suggested
+b093	Important	s45_1358	changed	f03f45a82a	as suggested
+b093	Important	s45_1363	changed	2a88993586	as suggested
+b093	Important	s45_1410	changed	5c061e3670	as suggested
+b094	Important	s47_0117	changed	8d2c264904	as suggested
+b094	Important	s47_0118	changed	f82f6658a2	own wording, or a later review's
+b095	Important	s48_0030	changed	c732512274	as suggested
+b095	Important	s48_0192	changed	fdf90ef529	own wording, or a later review's
+b095	Important	s48_0219	changed	dd0f88d00a	as suggested
+b096	Important	s49_0027	changed	ca7a397acc	as suggested
+b096	Important	s49_0085	changed	1d20b1399e	as suggested
+b096	Important	s49_0145	changed	fda1a9af71	as suggested
+b097	Important	s49_0218	changed	3e506dcf5f	as suggested
+b097	Important	s49_0236	changed	a3dfe4da93	as suggested
+b097	Important	s50_0046	changed	6fcdeee022	as suggested
+b097	Important	s50_0054	changed	701386c73f	as suggested
+b097	Important	s50_0057	changed	143cffaa35	as suggested
+b098	Important	s51_0164	changed	36b5d0b3a6	as suggested
+b099	Important	s51_0246	changed	30e02f0a80	as suggested
+b099	Important	s51_0250	changed	1f0a0a62a8	as suggested
+b099	Important	s51_0252	changed	edb760ba9f	as suggested
+b099	Important	s51_0254	changed	8b7d31959b	as suggested
+b099	Important	s54_0039	changed	77faf36188	as suggested
+b100	Important	s54_0068	changed	4c6456a3a0	as suggested
+b100	Important	s54_0070	changed	b1685806d2	own wording, or a later review's
+b100	Important	s54_0095	changed	0a861d4768	as suggested
+b102	Important	s54_0520	changed	b071ebe678	as suggested
+b102	Important	s54_0633	changed	eeb24410b5	as suggested
+b102	Important	s54_0644	changed	e942dc3abb	as suggested
+b103	Important	s54_0679	changed	63da33c20c	as suggested
+b103	Important	s54_0763	changed	dd86691d3c	as suggested
+b103	Important	s54_0785	changed	a6d3a531a9	as suggested
+b104	Important	s55_0052	changed	ace1cf6a67	as suggested
+b104	Important	s55_0067	changed	cdf1f6d0cd	as suggested
+b104	Important	s55_0077	changed	4e08febabf	as suggested
+b104	Important	s55_0116	changed	6a1bdd0516	as suggested
+b105	Important	s56_0041	changed	912a547f00	as suggested
+b105	Important	s57_0049	changed	6012d7d816	as suggested
+b105	Important	s57_0063	changed	ae9684b617	as suggested
+b106	Important	s58_0114	changed	2315218544	as suggested
+b106	Important	s59_0036	changed	af1f6bddcb	as suggested
+b106	Important	s59_0050	changed	a5abf41e35	as suggested
+b106	Important	s59_0078	changed	db20df70c3	as suggested
+b107	Important	s59_0157	changed	2b4955d04a	as suggested
+b107	Important	s60_0015	changed	b87a678e6e	as suggested
+b107	Important	s60_0039	changed	ce4b885fe1	as suggested
+b108	Important	s60_0159	changed	ebd9e597b5	as suggested
+b108	Important	s60_0201	changed	faa721b454	as suggested
+b108	Important	s60_0230	changed	873468a924	as suggested
+b108	Important	s60_0261	changed	b02ae0ee07	own wording, or a later review's
+b109	Important	s60_0277	changed	ce5576b18e	as suggested
+b109	Important	s61_0047	changed	fef014064f	as suggested
+b109	Important	s61_0060	changed	3fb8d14e21	own wording, or a later review's
+b109	Important	s61_0084	changed	0241d76882	as suggested
+b109	Important	s61_0119	changed	d102694ef3	own wording, or a later review's
+b109	Important	s61_0120	changed	52142fa161	as suggested
+b109	Important	s61_0124	changed	cc8cfea22c	as suggested
+b109	Important	s61_0125	changed	cd6c2a124c	as suggested
+b110	Important	s62_0036	changed	8971498822	as suggested
+b110	Important	s62_0077	changed	2d57576988	as suggested
+b110	Important	s64_0167	changed	bbd610e76b	as suggested
+b110	Important	s64_0168	changed	179c4fbb94	as suggested
+b110	Important	s64_0192	changed	7cf5ab51b5	as suggested
+b111	Important	s64_0313	changed	78416c8900	as suggested
+b111	Important	s66_0026	changed	05edd98dc4	as suggested
+b111	Important	s66_0097	changed	74f52af1a2	as suggested
+b111	Important	s66_0124	changed	b3b1129318	as suggested
+b112	Important	s66_0266	changed	9264972642	as suggested
+b112	Important	s66_0278	changed	a134d00266	as suggested
+b113	Important	s71_0002	changed	28fd8a71d0	as suggested
+b113	Important	s71_0003	changed	0e1f64daa6	as suggested
+b113	Important	s71_0008	changed	3f5b35e2d1	as suggested
+b113	Important	s74_0028	changed	7938a8827d	as suggested
+b113	Important	s74_0048	changed	674fd27e00	as suggested
+b114	Important	s77_0001	changed	8ad5201cb1	as suggested
+play_02_r1	Important	s16_0167	changed	817af60b7c	as suggested
+play_02_r1	Important	s64_0202	changed	a5b9eb1820	as suggested
+play_03_r2	Important	s28_0082	changed	abc5308f37	as suggested
+play_04_r1	Important	s17_0192	changed	ab5d2efc6b	as suggested
+play_04_r1	Important	s18_0010	changed	5d811bf4ed	as suggested
+play_06_r1	Important	s56_0018	changed	3aae54c029	as suggested
+play_08_r2	Important	s40_0014	changed	230718b89a	as suggested
+play_08_r2	Important	s40_0015	changed	e323b09442	as suggested
+play_08_r2	Important	s40_0019	changed	3e876734d7	as suggested
+play_09_r1	Important	s42_0224	changed	1be1997e13	as suggested
+play_12_r1	Important	s47_0000	kept	e93b91be80	The English is unchanged: the play order was wrong. docs/story/order.tsv now has the gate (47:0-11) before Achlites (23:0).
+play_12_r1	Important	s47_0115	changed	2f531aae18	as suggested
+play_13_r1	Important	s59_0154	changed	4e1ac0647f	as suggested
+play_13_r1	Important	s69_0001	changed	f91035fd10	as suggested
+play_15_r1	Important	s54_0589	changed	4ec9e1256f	own wording
+play_16_r1	Important	s45_0569	kept	0f6cee0db6	The event speaks the blessing s45_0506 again right after this line (command 2131 of scene 45).
+play_21_r1	Important	s15_1881	changed	eb9a5ba5c2	own wording
+play_21_r1	Important	s15_1890	changed	5bf7893a2b	as suggested
+play_25_r2	Important	s41_0251	kept	373b0c2d8c	The English is unchanged: the play order was wrong. docs/story/order.tsv now has this talk (41:249-263) after her collapse (41:449-469).
+story_01	Important	s64_0098	changed	0c9c819985	as suggested
+story_01	Important	s64_0218	changed	7c7ce413d1	as suggested
+story_02	Important	s54_0105	changed	388929bb34	as suggested
+story_02	Important	s54_0245	changed	71f5c5fcf2	as suggested
+story_03	Important	s14_0020	changed	cbd85b2017	as suggested
+story_03	Important	s27_0043	changed	b1cac3b42e	as suggested
+story_05	Important	s29_0283	changed	fc7cfaf016	as suggested
+story_06	Important	s30_0223	changed	0056c453d4	as suggested
+story_06	Important	s55_0036	changed	686b724547	as suggested
+story_08	Important	s34_0272	changed	98dbf0f806	as suggested
+story_09	Important	s35_0046	changed	643aa32f51	as suggested
+story_09	Important	s35_0077	changed	6e9cd5003d	as suggested
+story_10	Important	s38_0019	changed	6d2f3b5b9f	as suggested
+story_10	Important	s38_0154	changed	bfac76965c	as suggested
+story_11	Important	s40_0509	changed	ad0a9de519	as suggested
+story_12	Important	s57_0014	changed	41c5ddcaee	as suggested
+story_12	Important	s57_0041	changed	60f5ce0d8c	as suggested
+story_12	Important	s57_0043	changed	2a6199c254	as suggested
+story_12	Important	s57_0064	changed	7d58d055f4	as suggested
+story_16	Important	s44_0038	changed	420bd40f96	as suggested
+story_16	Important	s44_0137	changed	6046c2f1cb	as suggested
+story_16	Important	s44_0236	changed	28a6f3e562	as suggested
+story_17	Important	s44_0446	changed	675e4ae0df	as suggested
+story_20	Important	s45_1186	changed	3164895c74	as suggested
+story_21	Important	s23_0276	changed	67a35ce767	as suggested
+story_22	Important	s49_0197	changed	1dbeea93e4	as suggested
+story_22	Important	s49_0287	changed	a6deaba297	as suggested
+story_23	Important	s59_0041	changed	85f3fee4e1	as suggested
+story_23	Important	s59_0136	changed	cb8fda9bf0	as suggested
+story_25	Important	s15_0443	changed	c1cc2d91e3	as suggested
+story_27	Important	s15_1565	changed	4984172158	as suggested
+story_27	Important	s15_1614	changed	6599b07ace	as suggested
+story_27	Important	s15_1691	changed	cc1bcf010a	as suggested
+story_29	Important	s62_0043	changed	381e27a3df	as suggested
+story_29	Important	s77_0015	changed	feecbe42e5	as suggested

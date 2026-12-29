@@ -1,6 +1,6 @@
 # Graphics brief - Genso Suikoden: Tsumugareshi Hyakunen no Toki (PSP)
 
-You redraw Japanese text drawn as graphics (menu headings, banners, name sheets, logo) in English for a fan patch.
+You redraw Japanese text drawn as graphics (menu headings, banners, name sheets; the title logo stays Japanese, D14) in English for a fan patch.
 Work only on the groups named in your dispatch, one at a time in the order given, each one finished before the next.
 Do all the drawing yourself; do not dispatch subagents. Work from the repo root.
 
@@ -27,7 +27,7 @@ something, describe the change you need in your report.
 - Leave icons, numbers, English already there and artwork untouched: rects cover only the Japanese ink (with its outline and shadow).
   For labels on artwork use `clear=lerp`, `vlerp`, a flat colour or a copied block so the background stays whole.
 - Lettering style: italic menu labels -> FiraSansCondensed-BoldItalic (FiraSansExtraCondensed-Bold with shear for tight cells); upright ones ->
-  FiraSansCondensed-Bold; brush lettering (star titles, skill sheets) -> Almendra-Bold; logo -> Cinzel.
+  FiraSansCondensed-Bold; brush lettering (star titles, skill sheets) -> Almendra-Bold.
 
 ## Check every image, offline
 - `python -X utf8 tools/gfx.py <group> --view`, then Read `work/gfx/<group>_*.png` (original beside or above the English): every letter readable, nothing left

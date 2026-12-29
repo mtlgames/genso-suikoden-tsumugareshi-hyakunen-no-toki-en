@@ -23,7 +23,7 @@
 88,120,96,16	パーティメンバーと	With Party Members	meal
 0,136,88,16	仲のいいみんなと	With Close Friends	meal
 88,136,96,16	普段話さない人達と	With New Faces	meal
-0,152,112,16	お気に入りのメンバーと	With Favorites	meal
+0,152,112,16	お気に入りのメンバーと	With Favorite Members	meal
 120,152,88,16	お気に入りの編集	Edit Favorites	meal
 
 @image	1780:70bc0
@@ -38,7 +38,7 @@
 72,192,32,16	討伐	Slain	brown
 0,208,24,16	所持	Held	brown
 72,208,48,16	作成資金	Funds	brown
-0,224,40,16	入手金	Potch	brown
+0,224,40,16	入手金	Potch Gained	brown
 72,224,48,16	追加効果	Bonus Effect	brown
 
 @image	1780:80080

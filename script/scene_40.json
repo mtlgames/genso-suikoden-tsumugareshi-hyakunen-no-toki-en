@@ -188,7 +188,7 @@
    51004
   ],
   "jp": "しかし、朱キ斧は船を持っている。",
-  "en": "The Vermilion Axe, however, has ships.",
+  "en": "The Vermilion Axe, however, has boats.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -201,7 +201,7 @@
    51008
   ],
   "jp": "あっ！　そうか！\n第３枝団は船のこと知らないんだ！",
-  "en": "Oh! Of course! The 3rd Branch doesn't know about the ships!",
+  "en": "Oh! Of course! The 3rd Branch doesn't know about the boats!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -253,7 +253,7 @@
    51024
   ],
   "jp": "もし夜間に船でテラスファルマを送り込まれたら\nひとたまりもないでしょう。",
-  "en": "If Teras Pharma were sent across by ship at night, the 3rd Branch would not last a moment.",
+  "en": "If Teras Pharma were sent across by boat at night, the 3rd Branch would not last a moment.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1397,7 +1397,7 @@
    51376
   ],
   "jp": "あのバケモノどもさえいなきゃねえ・・・\n堤防も何とかするんだけどねえ・・・",
-  "en": "If only it weren't for those beasts... We'd do something about the levee, we really would...",
+  "en": "If only that beast and its pack were gone... We'd do something about the levee, we really would...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1891,7 +1891,7 @@
    51528
   ],
   "jp": "そいつの匂いを使って、\nちょいちょいっと誘き寄せてやるだけだ。",
-  "en": "I'll just use the smell to coax 'em on over here, nice and easy.",
+  "en": "I'll just use the smell to coax it on over here, nice and easy.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2957,7 +2957,7 @@
    51856
   ],
   "jp": "そこで戦いが始まってしまう・・・か。",
-  "en": "And that's where the fighting would start...",
+  "en": "And that's when the fighting would start...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3022,7 +3022,7 @@
    51876
   ],
   "jp": "◆その前に見つけたら？",
-  "en": "◆Why don't we try to find them first?",
+  "en": "◆Why don't we find the Vermilion Axe first?",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -4335,7 +4335,7 @@
    52280
   ],
   "jp": "しっかし、じいさんくらいの年のヤツに\nじっちゃんって呼ばれるのも妙な気分だな！",
-  "en": "Man, though, it sure feels weird getting called Grandpa by a guy as old as my own gramps!",
+  "en": "Man, it sure feels weird getting called Grandpa by a guy old enough to be my grandpa!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4868,7 +4868,7 @@
    52444
   ],
   "jp": "それよりも、我々は我々にしか\nできない戦い方をするべきです。",
-  "en": "Rather than that, we should fight in the way that only we can.",
+  "en": "We should fight in a way only we can.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4881,7 +4881,7 @@
    52448
   ],
   "jp": "ぼくたちにしかできない戦い方・・・？",
-  "en": "The way that only we can...?",
+  "en": "Fight in a way only we can...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -7689,7 +7689,7 @@
    53312
   ],
   "jp": "よ、ヨウィンって、\n別の人の矢をそっくりに作ってた人だよね。",
-  "en": "Y-Yowinn's the one who used to make perfect copies of somebody else's arrows, right?",
+  "en": "Y-Yowinn's the one who made those perfect copies of somebody else's arrows, right?",
   "max": null,
   "box": "dialogue",
   "status": "todo",

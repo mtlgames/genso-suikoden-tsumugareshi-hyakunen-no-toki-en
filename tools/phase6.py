@@ -3,9 +3,12 @@
     python -X utf8 tools/phase6.py
 
 lint     every row has English that passes the text checks (tools/batches.py lint)
-reviews  every batch has an independent review whose fixes are applied (docs/reviews.tsv)
-graphics every graphics-text row of docs/re/graphics.md is redrawn and current (tools/gfx.py --check)
-story    every chapter, regenerated from today's script, has a current ok/fixed verdict
+reviews  every batch has a complete independent review, and every Critical and Important finding an outcome that the
+         saved script bears out (docs/reviews.tsv, docs/review-issues.tsv; Minors in the script or docs/polish.md)
+graphics every graphics-text row of docs/re/graphics.md is redrawn and current, and a label that stands in the art and
+         in the menu text has one English (tools/gfx.py --check)
+story    every chapter in play order (docs/story/order.tsv), made from today's script, was reviewed in exactly this
+         text and that review left nothing to change
 """
 import subprocess
 import sys
@@ -19,8 +22,9 @@ JOBS = {
     "lint": [["tools/batches.py", "lint"]],
     "reviews": [["tools/review.py", "check"]],
     "graphics": [["tools/gfx.py", "--check"]],
-    "story": [["tools/batches.py", "chapters", "docs/synopsis.md", f"{STORY}/chapters"],
+    "story": [["tools/batches.py", "chapters"],
               ["tools/skill.py", "qa_gate.py", "init", f"{STORY}/manifest.tsv", f"{STORY}/chapters", "--glob", "*.txt"],
+              ["tools/review.py", "verdicts"],  # after init: a verdict older than the change it answers does not count
               ["tools/skill.py", "qa_gate.py", "check", f"{STORY}/manifest.tsv", f"{STORY}/verdicts"]],
 }
 

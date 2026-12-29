@@ -110,7 +110,7 @@
    12628
   ],
   "jp": "ま、またあのバケモノの声だ！",
-  "en": "Th-There it is again! It's that monster's voice!",
+  "en": "Th-There's that monster's cry again!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -175,7 +175,7 @@
    12648
   ],
   "jp": "ええい、声だけで恐れおののくとは軟弱な！\n恥ずかしいとは思わんのかっ!!",
-  "en": "Bah! Quaking in terror at a mere voice! What weaklings! Have you no shame!?",
+  "en": "Bah! You quake at the mere sound of its cry! What weaklings! Have you no shame!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1527,7 +1527,7 @@
    13064
   ],
   "jp": "フェザートライブに混じって\n死ぬまで森で暮らしてたらしいよ。\nその人も俺らのことが気に入ってたのかねえ。",
-  "en": "Lived in the forest among us Featherfolk till the day they died, I hear. Guess they'd taken a liking to us too, eh?",
+  "en": "Lived in the forest among us Featherfolk till the day he died, I hear. Guess he'd taken a liking to us too, eh?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1943,7 +1943,7 @@
    13192
   ],
   "jp": "ブートゥルーガやメアメイやオゥヤーも\nそうなのでしょうか？",
-  "en": "Would that go for Bhutruga, Meamei and Ouya as well?",
+  "en": "Could Bhutruga, Meamei and Ouya be Stars of Destiny too?",
   "max": null,
   "box": "dialogue",
   "status": "todo",

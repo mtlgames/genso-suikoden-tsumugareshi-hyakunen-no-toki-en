@@ -5,7 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`  -> build/suikoden_tsumu_en.iso (checks `rom.sha1` first). Add `--identity --smoke` for the no-edit rebuild, byte comparisons and cold boot.
 - Markers:  `python -X utf8 tools/marker.py --tour` -> build/suikoden_tsumu_marker.iso and work/qa/marker/. Then `python -X utf8 tools/marker.py --verify`. Width and insertion notes in docs/re/markers.md.
-- Text:     `python -X utf8 tools/batches.py lint | fix FILE.tsv | fit "text" --id ID`; reviews `tools/review.py`; graphics labels `tools/gfx.py all` / `--check` (from `gfx/*.tsv`); phase 6 gate `tools/phase6.py`
+- Text:     `python -X utf8 tools/batches.py lint | fix FILE.tsv | fit "text" --id ID`; reviews `tools/review.py` (`story` -> `fixes` -> `apply` -> `verdicts`; a text edit needs a new review of its chapter); menu labels in the game `tools/debug/pilot.py`; graphics labels `tools/gfx.py all` / `--check` (from `gfx/*.tsv`); phase 6 gate `tools/phase6.py`
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/smoke.py` (built ISO, cold boot to the title menu); `tools/smoke.py rom` does the original
 - Emulator: `python -X utf8 tools/skill.py emu.py IMAGE --out work/qa/NAME --route-str "1500 -;30 start;500 -" --sheet` (never pipe it: the exit code is the result)

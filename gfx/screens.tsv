@@ -1,4 +1,4 @@
-# Full screens and the title logo
+# Full screens (the title logo stays Japanese: docs/decisions.md D14)
 # Written by work/gfx/make_screens.py
 @style	head	font=FiraSansCondensed-Bold size=24 fill=#f60000 pad=0 clear=none
 @style	body	font=FiraSansCondensed-Medium size=17 fill=#141414 pad=0 clear=none
@@ -19,20 +19,6 @@
 411,193,45,24	-	illegal	red
 455,193,4,24	-	.	body
 70,219,340,24	-	We ask for your understanding and cooperation.	body
-@style	title	font=Cinzel-wght size=60 fill=#231815 edge=#231815:0.9 edge2=#eef1f4:2 pad=0 min=0.55 clear=none align=center
-@style	sub	font=Cinzel-wght size=18 fill=#231815 edge=#231815:0.45 edge2=#eef1f4:1.8 pad=0 min=0.6 clear=none align=center
-@image	6:60840
-0,55,256,50	幻想水滸伝		title	clear=alpha
-0,117,256,43	紡がれし百年の時		sub	clear=alpha
-213,53,8,2	(縁の残り)		title	clear=alpha
-63,55,5,2	(縁)		title	clear=#eef1f4
-75,55,16,2	(縁)		title	clear=#eef1f4
-107,55,25,2	(縁)		title	clear=#eef1f4
-136,55,16,2	(縁)		title	clear=#eef1f4
-167,55,16,2	(縁)		title	clear=#eef1f4
-184,55,5,2	(縁)		title	clear=#eef1f4
-1,50,254,55	幻想水滸伝	SUIKODEN	title	size=65
-0,116,256,44	紡がれし百年の時	Tsumugareshi|Hyakunen no Toki	sub	lead=19
 @style	name	font=FiraSansCondensed-Medium size=13.5 fill=#ffffff:#e4e8ea edge=#101a22:0.6 shadow=#000000cc:1,1 pad=0 clear=lerp min=0.6
 @style	banner	font=FiraSansCondensed-Medium size=14.5 align=center fill=#ffffff:#e4e8ea edge=#101a22:0.6 shadow=#000000cc:1,1 pad=0 clear=lerp min=0.6
 @style	small	font=FiraSansCondensed-Medium size=10.5 align=center fill=#ffffff:#e4e8ea edge=#101a22:0.6 shadow=#000000cc:1,1 pad=0 clear=lerp min=0.6

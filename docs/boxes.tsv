@@ -11,7 +11,7 @@ command	px	82	work/qa/marker/fight/step12.png	14 1 x354..436 before cost icon at
 year	px	100	work/qa/marker/system/step02.png	14 1 Reserve x10..110 in the save location row for era text.
 debug	px	124	work/qa/marker/bio0/step02.png	14 1 Roster x26..150. Debug actor aliases inherit this cell.
 star	px	86	work/qa/marker/bio0/step02.png	14 1 Star column.
-job	px	42	work/qa/marker/detail/step00.png	14 1 Short category.
+job	px	66	work/qa/marker/detail/step00.png	14 1 Never drawn: no code asks for strings 1957-1973, the screens show the art of 5:15b140. Room for the full names.
 total	px	115	work/qa/marker/purchase/step01.png	14 1 Shop totals row.
 number	px	148	work/qa/marker/tour/menu_status.png	14 1 Numeric status field.
 dialogue	px	380	work/qa/marker/font/step00.png	16 3 x44 to x424 before arrow at 438. Shared by portrait and unvoiced lines.
@@ -26,16 +26,16 @@ item_info	px	151	work/qa/marker/purchase/step00.png	14 4 Shop x303..454, also in
 inventory	px	185	work/qa/marker/tour/menu_items.png	14 4 Description x270..455 below stats.
 skill	px	94	work/qa/marker/detail/step00.png	14 1 x30 to x124 before star.
 skill_info	px	149	work/qa/marker/detail/step00.png	14 4 x205..354 below target.
-stat	px	80	work/qa/marker/detail/step00.png	14 1 x274..354 target field.
+stat	px	88	work/qa/marker/detail/step00.png	14 1 x274..362 target field, panel edge x367. The longest Japanese ends at x358.
 objective	px	196	work/qa/marker/tour/menu_adventure.png	14 3 x30..226 inside left journal.
 place	px	144	work/qa/marker/tour/world_map.png	14 1 x190..334 in map banner.
 legacy	px	50	work/qa/marker/bio0/step03.png	14 1 Profile skill caption x264..314 before skill x320.
-facility	px	69	work/qa/marker/tour/home_facilities.png	14 1 x26..95 after facility icon.
-button	px	85	work/qa/marker/home/step01.png	14 1 Includes icon. Four footer hints between x230 and x474, check combined row too.
+facility	px	131	work/qa/marker/tour/home_facilities.png	14 1 From x44 after the icon. The ribbon grows with its longest label (131 px drawn whole in an English pilot).
+button	px	108	work/qa/marker/home/step01.png	14 1 Includes icon. Hints are right-aligned to x474 and share the row: four share x230..474, so give a long one only to a row of one or two. The Japanese goes up to 126.
 guide	px	336	work/qa/marker/tour/name_entry.png	14 2 Top ribbon after portrait at x122, end x474.
 prompt	px	412	work/qa/marker/tour/clear_data.png	16 7 Centred system message x34..446.
 answer	px	62	work/qa/marker/home/step00.png	16 1 Small confirmation x219..281.
-label	px	82	work/qa/marker/tour/menu_main.png	14 1 x44 to x126 after icon.
+label	px	86	work/qa/marker/tour/menu_main.png	14 1 x44 to x130 after icon, before the ribbon's point at x137.
 heading	px	122	work/qa/marker/tour/menu_plan.png	14 1 x25..147 party list.
 chapter	px	108	work/qa/marker/tour/menu_rulebook.png	14 1 Left page title x36..144.
 topic	px	110	work/qa/marker/tour/menu_rulebook.png	14 1 x42..152 after pointer.

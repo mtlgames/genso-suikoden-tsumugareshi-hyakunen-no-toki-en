@@ -864,7 +864,7 @@
    37876
   ],
   "jp": "我ながら性急すぎましたか。",
-  "en": "Perhaps I was too hasty. I must admit as much.",
+  "en": "Perhaps I was too hasty.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2268,7 +2268,7 @@
    38308
   ],
   "jp": "そして、陛下は森羅宮をお出になりません。\nこのようなおぞましい行為が\nこれ以上続くことはないでしょう。",
-  "en": "And His Majesty does not leave the Palace. This abominable practice should go no further.",
+  "en": "And His Majesty does not leave the Palace. That should put an end to this abominable practice.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2827,7 +2827,7 @@
    38480
   ],
   "jp": "ほう・・・驚いたな。\nこれがそうか！",
-  "en": "Hm... Well, now. So this is it!",
+  "en": "Hm... That took me by surprise. So this is it!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3581,7 +3581,7 @@
    38712
   ],
   "jp": "皇妃殿下から通達があったようです。",
-  "en": "It seems there has been a notice from Her Highness the Empress.",
+  "en": "It seems Her Highness the Empress has issued orders, sir.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3724,7 +3724,7 @@
    38756
   ],
   "jp": "入室拒否。",
-  "en": "Entry refused.",
+  "en": "Entry declined.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4517,7 +4517,7 @@
    39000
   ],
   "jp": "宿星なる者どうしの間では\n瞬時にして術を継承することも可能、\nというあのお話も！",
-  "en": "That between those called Stars of Destiny, a spell can be passed on in an instant!",
+  "en": "That one Star of Destiny can pass an art on to another in an instant!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4543,7 +4543,7 @@
    39008
   ],
   "jp": "ならば我が術、\nそちらの呪術師に継いでいただきたい！",
-  "en": "Then I would have your hexer inherit my spell!",
+  "en": "Then I would have your hexer inherit my art!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5180,7 +5180,7 @@
    39204
   ],
   "jp": "またですか・・・",
-  "en": "Not this again...",
+  "en": "Not again...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5765,7 +5765,7 @@
    39384
   ],
   "jp": "呪石職人が新たな呪石生成術を得ることはできても\n呪石職人でないものが呪石職人になることは\nできないのではないでしょうか。",
-  "en": "A Malicite crafter can gain a new method of creating Malicite, but someone who isn't one can't simply become a Malicite crafter. That would be my guess.",
+  "en": "I can see how a Malicite crafter might learn a new technique that way. But could someone become a Malicite crafter that way in the first place?",
   "max": null,
   "box": "dialogue",
   "status": "todo",

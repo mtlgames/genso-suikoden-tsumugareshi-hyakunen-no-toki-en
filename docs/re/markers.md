@@ -84,6 +84,20 @@ use it with zero staff accesses address zero at PC 0x088F9BB8, reproduced on bot
 the original and first markers. This is a debug setup problem. Set up members
 before warping rather than using the empty workshop as a test of hunting.
 
+## Menu boxes measured with English text (phase 6)
+
+`tools/debug/pilot.py` builds `build/pilot.iso`: the English menu text in the ELF, with the long groups (database,
+help, credits) cut to "-" because they do not fit the pools yet. `--set ID=TEXT` tries other labels. Take shots with
+`tools/debug/warp.py run SCENE --rom build/pilot.iso --out DIR`; the ones behind these widths are in `work/qa/labels/`.
+
+- Facility ribbons and the header tabs grow with their longest label. The ribbons of the main menu and of the plan list
+  are fixed: their points end at about x137 and x150. The banner on the world map holds about 144 px and does not clip.
+- The game asks for menu strings by number, in one table of pointers at file address 0x258510, so a string's index tells
+  who draws it. No code asks for 1957-1973, the job names: the screens draw the art of 5:15b140 instead.
+- The settings page draws the art of 5:15b140 for its labels; the marker tour shows none of the strings e199ec0-e199f14 there.
+- A label that stands both in the art and in the text must have one English: `tools/gfx.py --check` compares them, and
+  the intended differences are in `docs/shared-terms.tsv`.
+
 ## Coverage limits
 
 The gate checks the extracted targets and the measured views in docs/boxes.tsv.

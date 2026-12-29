@@ -4,6 +4,7 @@
 # brown upright labels
 @style	title font=FiraSansExtraCondensed-Bold size=12 fill=#544023 pad=0.5 min=0.6
 @style	brown font=FiraSansExtraCondensed-Bold size=12 fill=#644822 pad=0.5 min=0.6
+@style	brownthin font=FiraSansExtraCondensed-Bold size=10.5 fill=#644822 pad=0 min=0.6
 @style	smith font=FiraSansExtraCondensed-Bold size=11 fill=#664926 pad=0.5 min=0.6
 # framed production tags
 @style	tagblue font=FiraSansCondensed-Bold size=11.5 fill=#32357b pad=0 min=0.6 align=center clear=lerp
@@ -35,7 +36,7 @@
 96,64,96,16	アイテムを売却する	Sell Items	title
 0,80,72,16	武具を購入する	Buy Equipment	title
 72,80,72,16	武具を売却する	Sell Equipment	title
-144,80,48,16	鍛冶上限	Smith Limit	brown
+144,80,48,16	鍛冶上限	Smithing Limit	brown
 0,96,56,16	アイテム名	Item	brown
 56,96,40,16	武具名	Equipment	brown
 96,96,24,16	所持	Held	brown
@@ -44,11 +45,11 @@
 168,96,24,16	単価	Price	brown
 192,96,24,16	合計	Total	brown
 0,112,40,16	防御力	Defense	brown
-40,112,24,16	回避	Evade	brown
+40,112,24,16	回避	Evasion	brown
 64,112,24,16	耐性	Resist	brown
 88,112,24,16	効果	Effect	brown
 112,112,24,16	効力	Potency	brown
-136,112,24,16	命中	Aim	brown
+136,112,24,16	命中	Accuracy	brownthin
 160,112,24,16	威力	Power	brown
 184,112,24,16	急所	Critical	brown
 
@@ -70,7 +71,7 @@
 112,128,48,16	全体消費	Total Cost	brown
 160,128,48,16	必要素材	Materials	brown
 0,144,24,16	威力	Power	brown
-32,144,24,16	属性	Type	brown
+32,144,24,16	属性	Element	brown
 64,144,24,16	効果	Effect	brown
 96,144,24,16	説明	Info	brown
 128,144,24,16	所持	Held	brown

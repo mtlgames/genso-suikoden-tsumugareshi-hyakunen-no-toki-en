@@ -1527,7 +1527,7 @@
    18428
   ],
   "jp": "それからどこへ行ったのか皆目わからねえんだと。\nやっと捜索隊を出し始めたとこらしい。",
-  "en": "They haven't got the faintest idea where they went after that. Sounds like they've only just started sending out search parties.",
+  "en": "The 3rd Branch hasn't got the faintest idea where the Vermilion Axe went after that. Sounds like they've only just started sending out search parties.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2892,7 +2892,7 @@
    18848
   ],
   "jp": "◆でも、ぼくたちは…",
-  "en": "◆But we're only...",
+  "en": "◆But we were told...",
   "max": null,
   "box": "choice",
   "status": "todo",

@@ -1,144 +1,208 @@
-# name	reviewer	issues	fixed	minors
-b001	codex	0	2	4
-b002	codex	2	1	5
-b003	codex	5	1	3
-b004	codex	0	0	0
-b005	codex	0	0	0
-b006	codex	5	14	11
-b007	codex	2	7	6
-b008	codex	3	1	1
-b009	codex	1	5	4
-b010	codex	3	4	4
-b011	codex	0	0	1
-b012	codex	3	19	16
-b013	codex	2	12	11
-b014	codex	3	5	5
-b015	codex	1	7	9
-b016	codex	1	4	4
-b017	codex	0	0	3
-b018	codex	0	0	0
-b019	codex	1	1	2
-b020	codex	0	1	2
-b021	codex	11	5	7
-b022	codex	0	5	5
-b023	codex	2	10	8
-b024	codex	4	12	9
-b025	codex	2	8	7
-b026	codex	4	15	11
-b027	codex	7	21	16
-b028	codex	0	0	0
-b029	codex	2	5	4
-b030	codex	1	7	6
-b031	codex	3	16	13
-b032	codex	5	16	11
-b033	codex	5	20	15
-b034	codex	1	8	7
-b035	codex	2	13	11
-b036	codex	4	14	10
-b037	codex	4	10	7
-b038	codex	4	20	16
-b039	codex	3	15	12
-b040	codex	2	10	8
-b041	codex	5	11	6
-b042	codex	1	6	5
-b043	codex	3	9	6
-b044	codex	1	16	15
-b045	codex	1	11	10
-b046	codex	3	14	11
-b047	codex	0	7	7
-b048	codex	3	10	7
-b049	codex	6	20	14
-b050	codex	3	8	6
-b051	codex	3	12	9
-b052	codex	2	8	6
-b053	codex	3	11	8
-b054	codex	4	15	11
-b055	codex	3	13	10
-b056	codex	4	12	8
-b057	codex	3	10	7
-b058	codex	3	14	11
-b059	codex	3	14	13
-b060	codex	1	9	8
-b061	codex	2	10	8
-b062	codex	3	12	9
-b063	codex	2	11	9
-b064	codex	3	12	9
-b065	codex	3	13	10
-b066	codex	3	12	9
-b067	codex	2	12	10
-b068	codex	3	13	10
-b069	codex	2	10	8
-b070	codex	9	21	12
-b071	codex	3	10	7
-b072	codex	3	9	6
-b073	codex	3	13	10
-b074	codex	5	13	8
-b075	codex	5	13	8
-b076	codex	3	10	7
-b077	codex	2	10	8
-b078	codex	3	16	15
-b079	codex	4	16	12
-b080	codex	2	10	8
-b081	codex	1	10	9
-b082	codex	6	13	7
-b083	codex	2	10	8
-b084	codex	5	15	11
-b085	codex	4	14	10
-b086	codex	4	12	8
-b087	codex	5	20	16
-b088	codex	3	13	11
-b089	codex	3	15	12
-b090	codex	5	18	14
-b091	codex	2	16	14
-b092	codex	4	10	6
-b093	codex	9	19	10
-b094	codex	2	14	12
-b095	codex	3	16	13
-b096	codex	3	17	14
-b097	codex	5	20	15
-b098	codex	1	10	9
-b099	codex	5	16	11
-b100	codex	3	10	7
-b101	codex	0	8	8
-b102	codex	3	13	11
-b103	codex	3	15	12
-b104	codex	4	14	10
-b105	codex	3	11	8
-b106	codex	4	18	14
-b107	codex	3	13	10
-b108	codex	4	21	17
-b109	codex	8	24	16
-b110	codex	5	15	10
-b111	codex	4	14	10
-b112	codex	2	15	13
-b113	codex	5	16	11
-b114	codex	1	4	3
-story_01	codex	2	14	13
-story_02	codex	2	11	10
-story_03	codex	2	13	11
-story_04	codex	0	13	13
-story_05	codex	1	13	12
-story_06	codex	2	13	11
-story_07	codex	0	11	11
-story_08	codex	1	14	13
-story_09	codex	2	17	15
-story_10	codex	2	13	11
-story_11	codex	1	9	8
-story_12	codex	4	15	11
-story_13	codex	0	11	11
-story_14	codex	0	9	9
-story_15	codex	0	6	6
-story_16	codex	3	8	5
-story_17	codex	1	13	12
-story_18	codex	0	12	12
-story_19	codex	0	9	9
-story_20	codex	1	8	7
-story_21	codex	1	12	11
-story_22	codex	2	11	9
-story_23	codex	2	14	13
-story_24	codex	0	15	15
-story_25	codex	1	10	9
-story_26	codex	0	13	13
-story_27	codex	3	13	11
-story_28	codex	0	10	10
-story_29	codex	2	14	12
+# name	reviewer	critical	important	minor	edits	reviewed text	report
+b001	codex	0	0	4	2	c705ea555256	20509c023cb9
+b002	codex	0	2	5	1	1c25ae5d83e0	5acf5c279967
+b003	codex	0	5	3	1	91cc960a4e32	501be6f60781
+b004	codex	0	0	0	0	08251b40d6eb	aede0a6fd3ab
+b005	codex	0	0	0	0	3efe28da05a4	e648a459a89c
+b006	codex	0	5	11	14	efebc21b4d0a	b19f1f01ba44
+b007	codex	0	2	6	7	3259a014a8cf	33e7b338bb61
+b008	codex	0	3	1	1	07937703a32c	f395d4fc82e6
+b009	codex	0	1	4	5	35925a362df3	7e13a824b70a
+b010	codex	0	3	4	4	0ddf1ecd15b0	6478bcd7b6ee
+b011	codex	0	0	1	0	9d42121e83dd	ed2cb61e224b
+b012	codex	0	3	16	19	94cc55fea75e	b8c9df25c249
+b013	codex	0	2	11	12	209e4e07d590	783f0f2ae1df
+b014	codex	0	3	5	5	d91873dd4276	405b150c2b14
+b015	codex	0	1	9	7	dd7e2e6d2296	32ae326b3040
+b016	codex	0	1	4	4	06be56ef32ee	1572dacfb9f8
+b017	codex	0	0	3	0	53aafbab4c7a	63df8f186a3f
+b018	codex	0	0	0	0	5505ac78e93b	38fb9fa8d1cb
+b019	codex	0	1	2	1	98262a7c59d9	0f5d2c27179b
+b020	codex	0	0	2	1	144a3b809d64	d5aa4cd75489
+b021	codex	0	11	7	5	07fd3d20ae6a	7df55bfe8842
+b022	codex	0	0	5	5	5a7c91726e3e	33a172746165
+b023	codex	0	2	8	10	f2fd08345bee	51bbaf42cf57
+b024	codex	0	4	9	12	53417fff6241	1d849bfc9dae
+b025	codex	0	2	7	8	561f89e2d419	7dca4a0a5627
+b026	codex	0	4	11	15	8cb5b414e806	4b61eb210af8
+b027	codex	0	7	16	21	634bd4d282db	87d620e900af
+b028	codex	0	7	17	0	81c285cf39a3	6b0cf81c3f62
+b029	codex	0	2	4	5	8329af51e023	e16499cba174
+b030	codex	0	1	6	7	829068cf3c61	6694033a2887
+b031	codex	0	3	13	16	e879d80b9061	a321971024da
+b032	codex	0	5	11	16	f769ee28367f	59506741e821
+b033	codex	0	5	15	20	f7db5859f091	78be78097a60
+b034	codex	0	1	7	8	51adf86572b3	855b327646c1
+b035	codex	0	2	11	13	69a7c6f0be1a	89325cb5238d
+b036	codex	0	4	10	14	3732039eae03	18c6fe5efb7a
+b037	codex	0	4	7	10	2d1f43272de7	f83749e68b86
+b038	codex	0	4	16	20	90eec4bcd68e	4f9bd77b861d
+b039	codex	0	3	12	15	9a41b8fa11c9	c578d9789f03
+b040	codex	0	2	8	10	2d55f2a9b47d	cf9eeeb0c50c
+b041	codex	0	5	6	11	ada13463b300	0c1e78d3f397
+b042	codex	0	1	5	6	e7a032af544c	c2ab29726fa0
+b043	codex	0	3	6	9	20db10e443d9	ebd4239e003e
+b044	codex	0	1	15	16	695727198d7b	36c7823ffc6c
+b045	codex	0	1	10	11	2b0084d29abf	cba7828347de
+b046	codex	0	3	11	14	21679efbb0a0	35c2b908bafa
+b047	codex	0	0	7	7	e970f2a8c069	64e5aaad7973
+b048	codex	0	3	7	10	df127c05f36e	912aeb245361
+b049	codex	0	6	14	20	3b856d6c0525	c634ca9bc5f6
+b050	codex	0	3	6	8	c25fb980d8d7	21094c149585
+b051	codex	0	3	9	12	8ff05915361f	560649437610
+b052	codex	0	2	6	8	1698da65f0a2	c48a4d5d1b5d
+b053	codex	0	3	8	11	f01ff439923d	b110dab4d135
+b054	codex	0	4	11	15	aece6442b2af	ed1dd422bc27
+b055	codex	0	3	10	13	f2c94310fca3	47ba3383597b
+b056	codex	0	4	8	12	4ca9a5805711	0fa834ec02e7
+b057	codex	0	3	7	10	cc4c4bc43d34	d3ea91ba7dab
+b058	codex	0	3	11	14	41712ea1d4be	2e597b7ad6df
+b059	codex	0	3	13	14	df49b1bb7592	54b9a9cbbbf6
+b060	codex	0	1	8	9	fb9bd81ed56d	16a4c7f07179
+b061	codex	0	2	8	10	929227cdad94	326e628f5830
+b062	codex	0	3	9	12	38fb7cc74686	5c765a4f9c16
+b063	codex	0	2	9	11	2874b7ab05cf	41d0532d33c5
+b064	codex	0	3	9	12	80ab400d3451	53db2b27d497
+b065	codex	0	3	10	13	e1ee9d7ab5d7	74f425103927
+b066	codex	0	3	9	12	87c2e272bf00	e90fb750c45b
+b067	codex	0	2	10	12	534d36cf0b9b	80e487e79ec7
+b068	codex	0	3	10	13	7cbd8076a348	6740b84c2e77
+b069	codex	0	2	8	10	419a0744a4de	617688afd339
+b070	codex	0	9	12	21	388f8b545e8c	7487e6572c3c
+b071	codex	0	3	7	10	caaa426307e9	2e15000d4c8c
+b072	codex	0	3	6	9	57143d6efbb1	26837ad09eda
+b073	codex	0	3	10	13	7f4782cc5972	c6a90ff8e6b5
+b074	codex	0	5	8	13	84e167a16354	cdbc085755f1
+b075	codex	0	5	8	13	174e949dd2b4	707d275bafdd
+b076	codex	0	3	7	10	74bb521de9db	5a1ae6b54f70
+b077	codex	0	2	8	10	988e748ee8f8	4632626d950f
+b078	codex	0	3	15	16	9d8d208a89de	aa5626a0d3a4
+b079	codex	0	4	12	16	b6e0d1886ebe	11336171a250
+b080	codex	0	2	8	10	4fe8bd2a5887	a216ee299ac9
+b081	codex	0	1	9	10	8ace7d61ed8b	8538fc5ac92a
+b082	codex	0	6	7	13	feb166e3f19c	fa93487c8a22
+b083	codex	0	2	8	10	e05383054d4b	c03236cdfa6e
+b084	codex	0	5	11	15	e9bcb401c406	e877fb075a3e
+b085	codex	0	4	10	14	9dec42fe9a69	6cde07cc9295
+b086	codex	0	4	8	12	2f7a91b2016b	80525e977f29
+b087	codex	0	5	16	20	7fdff76b817a	bf18ea9fa391
+b088	codex	0	3	11	13	a22d90fcfa36	bd80426253c8
+b089	codex	0	3	12	15	ea9ab3294f46	e2e45761c80f
+b090	codex	0	5	14	18	3a867a124511	2ab372659358
+b091	codex	0	2	14	16	ebb0b7c91c45	00abaa6718cd
+b092	codex	0	4	6	10	27bc1a8d021a	8bfb00b9c803
+b093	codex	0	9	10	19	f6cc439aec15	fc4c2f11f161
+b094	codex	0	2	12	14	4804b93116a9	9f41b3c67106
+b095	codex	0	3	13	16	acac743ca85c	52e38c8ab8a4
+b096	codex	0	3	14	17	0bb4244da93c	ce9dda66107e
+b097	codex	0	5	15	20	476e139a47f9	5a7cdaa306b5
+b098	codex	0	1	9	10	6321556942b1	8d532af70fe1
+b099	codex	0	5	11	16	20628c0a90ec	12ff8ba26f25
+b100	codex	0	3	7	10	2f0240cf5bd5	c982527de6dd
+b101	codex	0	0	8	8	ca5a8b097de7	b74d1713ac89
+b102	codex	0	3	11	13	4fad10a05ebd	3300d0e50d1a
+b103	codex	0	3	12	15	5a3436b6fc37	18cc384d795a
+b104	codex	0	4	10	14	28ea14504f61	105aeb95381c
+b105	codex	0	3	8	11	066093c9ac89	eb057cab14ac
+b106	codex	0	4	14	18	e3fd838419fc	3af1a64eb518
+b107	codex	0	3	10	13	3553d55811e3	c4949b7d8f56
+b108	codex	0	4	17	21	808951e460b9	c712535c1735
+b109	codex	0	8	16	24	0485d759ef0a	aa230631017b
+b110	codex	0	5	10	15	81c1eaa76002	cfc931078a45
+b111	codex	0	4	10	14	0674c60d7717	68d79b27f55c
+b112	codex	0	2	13	15	1dfab3acba1b	7e259173285c
+b113	codex	0	5	11	16	cb110b38948a	d6e131679528
+b114	codex	0	1	3	4	6de2100c63f9	5b2d3dc444af
+play_01_r1	codex	0	0	9	9	eddc94652128	29c843b807b4
+play_01_r2	codex	0	0	2	0	e11b9220e6a6	7c58ca8975d8
+play_02_r1	codex	0	2	7	9	5196bed357ed	45a3ad62ddea
+play_02_r2	codex	0	0	5	0	61d1f1aa663d	30ae596f997b
+play_03_r1	codex	0	0	10	10	e1c360119d45	3548dc9f3081
+play_03_r2	codex	0	1	1	2	487d85fd7311	21f9589bcb0e
+play_03_r3	codex	0	0	1	0	635cdcfcebdb	2d967ccc059c
+play_04_r1	codex	0	2	7	9	1c04a5a9c06f	920eebed3c0e
+play_04_r2	codex	0	0	7	0	f161419f809f	a727fe66d6ae
+play_05_r1	codex	0	0	7	7	e81f7048b6c2	b74cee96b096
+play_05_r2	codex	0	0	4	0	3a8879c4991c	e4ade7d0bbc3
+play_06_r1	codex	0	1	6	7	4139efa70c76	436819499562
+play_06_r2	codex	0	0	2	0	dbbed73b6de9	1d1f3d67297e
+play_07_r1	codex	0	0	8	8	62d2745a9d13	b21e71c0da52
+play_07_r2	codex	0	0	4	0	9059f0ca3fac	fed9037e99ef
+play_08_r1	codex	0	0	6	6	8a9157ff6fac	c3c13bc99cd8
+play_08_r2	codex	0	3	7	10	e39aae5cc92b	5cb54966c5f5
+play_08_r3	codex	0	0	3	0	de639c3813df	a78f3bb96342
+play_09_r1	codex	0	1	5	6	f5e3c643ff0a	0354fe309c14
+play_09_r2	codex	0	0	2	0	9e1fe0f91b32	0ef80e4bb839
+play_10_r1	codex	0	0	4	4	90b99fc1e081	2fbe0d606e96
+play_10_r2	codex	0	0	1	0	6a9da27d8576	383aa362f64d
+play_11_r1	codex	0	0	8	8	73b0e955c8a1	9d8bfcc8ce23
+play_11_r2	codex	0	0	2	0	84ccfad7bead	26a2a2996538
+play_12_r1	codex	0	2	5	6	8c8a474ba26b	f302f3f5d6e8
+play_12_r2	codex	0	0	2	0	a7b230ca114d	e6aed083ee7b
+play_13_r1	codex	0	2	9	10	a4a364919a38	73c02d7b4717
+play_13_r2	codex	0	0	3	0	7767d1e79cfc	d00c6e18b66a
+play_14_r1	codex	0	0	7	7	c0ddd00f30ca	0edb7b50df30
+play_14_r2	codex	0	0	6	0	cb30130ffef2	0624f41fb7dd
+play_15_r1	codex	0	1	5	6	c62abffb1df6	38266d8ddf00
+play_15_r2	codex	0	0	3	0	6ac1f6ffab10	cacf27079665
+play_16_r1	codex	0	1	7	7	20e17976334c	cf3c79bf9926
+play_16_r2	codex	0	0	5	0	ee260cae8434	6fb7c4519f70
+play_17_r1	codex	0	0	6	6	2d689c4362d4	8a4d449926ab
+play_17_r2	codex	0	0	3	0	72f552705dba	84d959ab270d
+play_18_r1	codex	0	0	6	6	65243e1bb683	7d2df828859c
+play_18_r2	codex	0	0	3	0	b02dcbf04cfe	b590cd3b3b48
+play_19_r1	codex	0	0	11	11	29abc4254f33	631e339a70d8
+play_19_r2	codex	0	0	3	0	f0321c96c1af	9143b8647137
+play_20_r1	codex	0	0	8	8	125d046099a0	51cac8312851
+play_20_r2	codex	0	0	1	0	34fae96507f7	a570ec1b6729
+play_21_r1	codex	0	2	11	13	d88b485a3162	35d58428e71d
+play_21_r2	codex	0	0	3	0	d3c8170186cd	0da6442d7094
+play_22_r1	codex	0	0	8	8	eba4628914bc	fbaf26f40faf
+play_22_r2	codex	0	0	2	0	e88d89c99400	f5a3185c8c1b
+play_23_r1	codex	0	0	10	10	39fb7385004c	371c774ddee7
+play_23_r2	codex	0	0	3	0	0253402e4900	b560f09f0bf9
+play_24_r1	codex	0	0	4	4	53448e873620	c1c18f07ea5f
+play_24_r2	codex	0	0	3	0	52191edbd8c5	e342fd83eb21
+play_25_r1	codex	0	0	6	6	224a1da75cb7	e6c9db8184f9
+play_25_r2	codex	0	1	3	3	ab4671fe6983	ba0c00ff32c9
+play_25_r3	codex	0	0	3	0	a9ba9e7626d3	df94071f9bd3
+play_26_r1	codex	0	0	9	9	dbd030d74cc4	38750e669e76
+play_26_r2	codex	0	0	3	0	b4855c8454e3	ee4a3a647f93
+play_27_r1	codex	0	0	6	6	787265d4fdd4	2780d31f2f5a
+play_27_r2	codex	0	0	2	0	1fa3ffb8bfcf	01dfa18b7217
+play_28_r1	codex	0	0	8	8	325d8a383217	c0bf144036b3
+play_28_r2	codex	0	0	5	0	9b6be6ad00d4	7afc81b1a339
+play_29_r1	codex	0	0	4	4	677739cd71dc	52c6575c2578
+play_29_r2	codex	0	0	1	0	63902c054e76	9615d31d8ff8
+play_30_r1	codex	0	0	7	7	452cd575ff9e	ed5784c2a0fc
+play_30_r2	codex	0	0	2	0	0c1c89380018	68ff759993c1
+play_31_r1	codex	0	0	0	0	9bcdc7c93c5e	c45bd3cf9976
+story_01	codex	0	2	13	14	-	64445b9a6817
+story_02	codex	0	2	10	11	-	e777cc7aac2c
+story_03	codex	0	2	11	13	-	9a81966b0232
+story_04	codex	0	0	13	13	-	45ae4b049b63
+story_05	codex	0	1	12	13	-	0ce4025dc947
+story_06	codex	0	2	11	13	-	e870b255264e
+story_07	codex	0	0	11	11	-	7f086f9b43a6
+story_08	codex	0	1	13	14	-	924bd763cfb1
+story_09	codex	0	2	15	17	-	ea90ae9b7bc7
+story_10	codex	0	2	11	13	-	bf88dd569630
+story_11	codex	0	1	8	9	-	8dbd1ea27c5a
+story_12	codex	0	4	11	15	-	e00b1661da85
+story_13	codex	0	0	11	11	-	11ab424fe639
+story_14	codex	0	0	9	9	-	25401299a0a1
+story_15	codex	0	0	6	6	-	59e0e14581a2
+story_16	codex	0	3	5	8	-	3bb953be9fd8
+story_17	codex	0	1	12	13	-	a7ae87216f67
+story_18	codex	0	0	12	12	-	66c356432242
+story_19	codex	0	0	9	9	-	46e32edca52e
+story_20	codex	0	1	7	8	-	35633ec59400
+story_21	codex	0	1	11	12	-	124605e4c3d6
+story_22	codex	0	2	9	11	-	20223a54c130
+story_23	codex	0	2	13	14	-	63ef4f121076
+story_24	codex	0	0	15	15	-	c37cd6753d3f
+story_25	codex	0	1	9	10	-	6c2124fef3e1
+story_26	codex	0	0	13	13	-	78d4a5deb996
+story_27	codex	0	3	11	13	-	016ccce41bff
+story_28	codex	0	0	10	10	-	f5ad2676a9f3
+story_29	codex	0	2	12	14	-	d1a7a75cc2e8

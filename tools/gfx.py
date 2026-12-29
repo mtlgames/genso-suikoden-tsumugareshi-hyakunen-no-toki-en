@@ -32,6 +32,7 @@ import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 import archive
+import batches
 import tex
 from paths import ROOT
 
@@ -351,10 +352,38 @@ def check_one(group, ref, rebuild, rows):
     return bad
 
 
+def shared_terms():
+    """A label that stands both in the art and in the menu text (or in the glossary's Menu terms) needs one English.
+    docs/shared-terms.tsv lists the labels that differ on purpose."""
+    glossary = (ROOT / "glossary.md").read_text(encoding="utf-8").split("## Menu terms")[1].split("\n## ")[0]
+    uses = {jp: {en.strip().lower(): en.strip()} for jp, en in re.findall(r"(?<![/぀-ヿ一-鿿])([぀-ヿ一-鿿]+) ([A-Z][A-Za-z ]+)(?![/A-Za-z ])", glossary)}
+
+    def use(jp, en):
+        plain = [batches.TOKEN.sub("", text).replace("|", " ").strip("・：　 -:") for text in (jp, en)]
+        if plain[1]:
+            uses.setdefault(plain[0], {}).setdefault(plain[1].lower(), plain[1])
+
+    for eid, entry in batches.index().items():
+        if eid.startswith("e") and "\n" not in entry["jp"]:
+            use(entry["jp"], entry["en"])
+    for images in groups().values():
+        for _, _, rows in images:
+            for _, jp, en, *_ in rows:
+                if batches.JAPANESE.search(jp):
+                    use(jp, en)
+    lines = (ROOT / "docs/shared-terms.tsv").read_text(encoding="utf-8").splitlines()
+    meant = {jp: ens for jp, ens, _ in (line.split("\t") for line in lines if line and not line.startswith("#"))}
+    differ = {jp: " | ".join(ens.values()) for jp, ens in uses.items() if len(ens) > 1}
+    same = {jp for jp in differ if jp in meant and sorted(differ[jp].split(" | ")) == sorted(meant[jp].split(" | "))}
+    return [f"{jp}: {differ[jp]}: one Japanese label, several Englishes" for jp in differ if jp not in same] + [
+        f"docs/shared-terms.tsv: {jp} no longer differs that way" for jp in meant if jp not in same]
+
+
 def check():
     jobs = [(group, *image) for group, images in groups().items() for image in images]
     done = {ref for _, ref, *_ in jobs}
     bad = [] if len(done) == len(jobs) else ["a texture is drawn twice"]
+    bad += shared_terms()
     with ProcessPoolExecutor(4) as pool:
         for found in pool.map(check_one, *zip(*jobs)):
             bad += found
