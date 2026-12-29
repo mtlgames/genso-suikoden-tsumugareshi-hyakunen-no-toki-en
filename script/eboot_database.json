@@ -10332,7 +10332,7 @@
    2463488
   ],
   "jp": "誘惑に負けた僧。それでもなお酒を手放すことができない彼らは\n理性ある瞳もなくし、ただ付近を通りがかるものを襲う\n追いはぎに成り下がってしまった。",
-  "en": "A monk who gave in to temptation. Still unable to give up the drink, they've lost even the light of reason in their eyes, and have been reduced to mere robbers who attack anyone passing by.",
+  "en": "A monk who gave in to temptation. Still unable to give up the drink, he has lost even the light of reason in his eyes, and has been reduced to a mere robber who attacks anyone passing by.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -17968,7 +17968,7 @@
    2465836
   ],
   "jp": "アイオニア聖皇国標準兵装。\nそのあつらえは素晴らしく、\n敵を一閃の元突き刺す。",
-  "en": "Standard arms of the Holy Empire of Ionia. Superbly made, it runs enemies through in a flash.",
+  "en": "The standard weapon of the Holy Empire of Ionia. Superbly made, it runs enemies through in a flash.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -35590,7 +35590,7 @@
    2472864
   ],
   "jp": "@+L変更（＊注意）",
-  "en": "@+LChange *Note",
+  "en": "@+LChange (*Caution)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -35746,7 +35746,7 @@
    2472912
   ],
   "jp": "@DE変更（＊注意）",
-  "en": "@DEChange *Note",
+  "en": "@DEChange (*Caution)",
   "max": null,
   "box": "database",
   "status": "todo",

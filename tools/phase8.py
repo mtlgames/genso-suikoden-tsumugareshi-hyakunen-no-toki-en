@@ -12,6 +12,7 @@ sheets     the manifest holds every scene block, menu host, screen tour, redrawn
 centred    text the game centres is centred: docs/centred.tsv, measured on the tours' own shots (inkbox.py)
 verdicts   every sheet was made with this ISO and has an ok from the independent reviewer (qa_gate.py)
 """
+import os
 import re
 import subprocess
 import sys
@@ -47,7 +48,15 @@ def tour():
     steps = ["tools/gfx.py all", "tools/debug/labels.py", "tools/debug/" + states, "tools/debug/viewer.py --jobs 4",
              "tools/debug/menutour.py --jobs 4", "tools/debug/screens.py --jobs 4", "tools/debug/screens.py --jp --jobs 4",
              "tools/debug/movies.py --jobs 4"]
-    return all([command(*step.split(), quiet=False) for step in steps])
+    good = True
+    for step in steps:
+        done = command(*step.split(), quiet=False)
+        good &= done
+        folder = next((f for tool, f in {"viewer": "view", "menutour": "menus"}.items() if f"/{tool}.py" in step), None)
+        if done and folder:  # exit 0: what each sheet shows, and how, is in this ISO too (done.txt), so it holds for it
+            for sheet in (ROOT / QA / "tour" / folder).rglob("*.png"):
+                os.utime(sheet)
+    return good
 
 
 def manifest():

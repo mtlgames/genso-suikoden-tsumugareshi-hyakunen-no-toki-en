@@ -159,7 +159,7 @@ HELD = ("ending", "credits")  # screens that would go on by themselves
 LASTS = {"battle": 25}  # pictures before the game closes the box; then the way there again
 MAIN, TARGETS, SKILL = (0, 145, 145, 250), (260, 80, 480, 230), (200, 60, 480, 250)
 CROPS = {  # what one picture on a sheet shows of the screen
-    "item": (0, 70, 244, 236), "item_info": (250, 150, 470, 236), "button": (230, 250, 480, 272),
+    "item": (0, 70, 244, 236), "item_info": (250, 150, 470, 236), "button": (96, 250, 480, 272),
     "skill_info": SKILL, "stat": SKILL, "skill_bar": (0, 0, 480, 40), "name": (0, 70, 180, 122), "place": (120, 0, 440, 84), "objective": (0, 20, 250, 172),
     **{group: MAIN for group in ("label", "job", "star", "number", "total", "year")},
     "guide": (0, 22, 480, 48), "facility": (0, 40, 220, 145), "prompt": (0, 70, 480, 195), "mission": (0, 74, 270, 100),

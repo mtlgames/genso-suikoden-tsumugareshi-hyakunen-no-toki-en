@@ -47,7 +47,7 @@ All addresses below are **verified** live in PPSSPPHeadless on the original ISO 
 | `tools/debug/menutour.py` | every numbered menu string, swapped into a real screen (`menus.py`) | `work/qa/tour/menus` |
 | `tools/debug/screens.py` | 41 played tours of the real screens; `--jp` does the original at the same steps | `work/qa/tour/screens`, `tour_jp` |
 | `tools/debug/labels.py` | every redrawn texture beside its original, as sheets | `work/qa/tour/labels` |
-| `tools/debug/movies.py` | every subtitle cue | `work/qa/movies` |
+| `tools/debug/movies.py` | every subtitle cue | `work/qa/tour/movies` |
 | `tools/tourcover.py` | fails on a string no tour has shown; exceptions in `docs/text_unshown.tsv` | |
 
 - The first two skip what is unchanged (a hash of the text, font and centring code); `screens.py` keys on the ISO.

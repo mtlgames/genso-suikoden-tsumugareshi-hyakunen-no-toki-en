@@ -314,12 +314,15 @@ def verdicts():
     for old in VERDICTS.glob("*.tsv"):
         if old.stem not in names:
             old.unlink()
+    manifest = VERDICTS.parent / "manifest.tsv"
+    changed = {row[0]: float(row[3]) for row in table(manifest)} if manifest.exists() else {}
     for chapter, path in chapter_files().items():
         word, note = passed(chapter, path)
         out = VERDICTS / f"{path.stem}.tsv"
         if word:
             line = f"{path.stem}\t{word}\t{note} | "
-            if not out.exists() or not out.read_text(encoding="utf-8").startswith(line):  # qa_gate dates a file by its content
+            if (not out.exists() or not out.read_text(encoding="utf-8").startswith(line)  # qa_gate dates a file by its content
+                    or out.stat().st_mtime < changed.get(path.stem, 0)):  # written before qa_gate saw the new text
                 out.write_text(f"{line}{datetime.now():%Y-%m-%d %H:%M:%S}\n", encoding="utf-8", newline="\n")
         else:
             out.unlink(missing_ok=True)

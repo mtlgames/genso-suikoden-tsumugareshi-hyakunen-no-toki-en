@@ -44,3 +44,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/emulator-qa.md` §Tours: a screen that goes on by itself (staff roll, epilogue, battle log) needs a freeze, or a new start every N swaps. "The picture changed" proves nothing over a moving background: count the letters' own colour.
 - `references/emulator-qa.md` §Tours: the "already current" stamp of a tour must cover the code patches and sprite tables, not only the text. A centring fix was skipped as current.
 - `references/platform-psp.md`: text can be centred by letter count times half the size, and pages can turn after a fixed number of letters. Look for strlen near draw calls and for a counter compared with a round number (here 120) in any text that types by itself.
+- `scripts/qa_gate.py`: a verdict file must be younger than the change `init` recorded. A tool that writes verdicts only when their text differs has to compare the file's time with the manifest's 4th column too.
+- `references/emulator-qa.md` §Visual QA: a reviewer can misread punctuation the same way twice. Send that sheet alone (`--batch 1`) and tell it to zoom in before reporting a mark.
+- `references/emulator-qa.md` §Tours: crop the whole row a string shares, or the crop's own edge is reported as clipping.

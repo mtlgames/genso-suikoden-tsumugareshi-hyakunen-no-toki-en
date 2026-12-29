@@ -287,7 +287,7 @@ Spellings from the fan wiki of the game (Gensopedia, D2). Kutan people keep the 
 ## Menu terms (not checked by the tool; use them whenever a line speaks of the menu or a rule)
 - Stats: 強さ Strength, 丈夫さ Toughness, 賢さ Intelligence, すばやさ/素早さ Speed, 器用さ Dexterity, 威力 Power, 防御力 Defense, 命中 Accuracy,
   回避 Evasion, 急所 Critical / critical hit, 耐性 Resistance, 効果 Effect, 気力 Spirit (SP), 状態異常 status ailment.
-- Skills: 技 skill, 習得 Learn / learned, 伝承 Teach (menu) / pass on, 習得度 Mastery, 師匠/弟子 master/student, 師弟 master-student bond.
+- Skills: 技 skill, 習得 Learn / learned, 伝承 Teach (menu) / pass on, but Legacy as the caption over an inherited skill (tablet's character page; graphics sheet 1784_127ca0_3), 習得度 Mastery, 師匠/弟子 master/student, 師弟 master-student bond.
 - 連携 Unite (連携設定 Unite Setup, a named Unite group); 友好度 Friendship; パーティ編成 Party Setup; サブメンバー Reserve Members; 配置 Positions.
 - 職業 Class, サブ職業 Subclass; 鍛冶 Smithing (it gives gear a temporary effect), 鍛冶上限 Smithing Limit; 生産 Production; 設計 Design.
 - 本拠地 Headquarters; 武具屋 Armory; 雑貨屋 Item Shop; 買取屋 Trading Post; 厨房 Kitchen; 宿屋 Inn; 市場 Market; ハンティング Hunting.

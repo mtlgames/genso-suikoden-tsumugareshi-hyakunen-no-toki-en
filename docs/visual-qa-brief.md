@@ -41,6 +41,8 @@ Standing non-bugs, `ok`:
   stand for the names the player types. A plate name with a letter or a place ("Militia Woman A") is a minor character;
 - `view/`: people talk in their own voices: dialect and loose grammar ("ain't", "us Scalehorde", "me and her", two short
   sentences joined by a comma) are on purpose. Typos, wrong words and lines that make no sense are still issues;
+- a missing or wrong punctuation mark is an issue only when you have zoomed in on that line and read it again: the font's
+  "?" and "!" are small, and a sentence may end in the middle of a row;
 - `view/`: a line of only dots or marks has as many as the Japanese;
 - `view/`: neighbouring messages on a sheet often come from different events and are not in play order, so a line that does
   not answer the one before it is no issue;
@@ -54,6 +56,11 @@ Standing non-bugs, `ok`:
   names in `main` ("Smith", "Chemist") are for a narrow cell; the coloured "r" there is a sample letter; 湖畔の砦 is
   "Lakeside Fortress" in the music list, and only 湖の砦 is "Lake Fortress"; 足防具 is "Footwear", 靴 is "Boots"; the
   epilogue text runs over a wide portrait in the original too;
+- `menus/`: a name or number inside a message ("Azure Dragon Eye Staff Standby Members") is the longest one the game has,
+  put there to test the width; the game itself puts a fitting one;
+- `screens/smith_*`: the window to choose an effect opens over the equipment list, and hides the end of names in it; the
+  full name of the chosen piece stands in the panel at the lower right. The pointer lies on the first letter of "Bonus" there
+  as it does on the first letter of 付加 in the original;
 - `screens/make_*`: the window to choose a product opens over the workshop's greyed list, and its pointer lies on that
   list's text: the original's window covers long names there as well;
 - `screens/`: the tour's save has every item at 999 (or 99), 9999999 potch, all fighters at level 99 with the same numbers,
