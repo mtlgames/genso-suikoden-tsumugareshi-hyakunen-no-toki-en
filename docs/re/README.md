@@ -1,7 +1,6 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem. Mark every finding with how far it is proven, so a later session doesn't build on a guess:
 
 - **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
   passing roundtrip test. Name the test or savestate.
@@ -12,4 +11,14 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [archive.md](archive.md) | disc files, data.dat table and compression, free space | verified except the PGD install copy |
+| [text.md](text.md) | encoding, script and EBOOT strings, control codes, wrapper, fonts, name entry | verified; Latin font tables to prove with the marker build |
+| [graphics.md](graphics.md) | `.tx` texture format, every graphics-text element, movies | verified decode; map skins not surveyed |
+
+Tools: `tools/archive.py`, `tools/tex.py`, `tools/debug/ramdump.py`, `tools/debug/breakread.py`.
+Route to the first in-engine dialogue: `tools/routes/newgame.txt` (to the opening movie), then hold Start per movie.
+
+## Prior work
+An English fan patch exists: "Suikoden: Woven Web of the Centuries" 1.0.2 (Twisted Phoenix, 2021;
+https://suikodenwoven.website/; built for the same dump, CRC32 D746B3AB). This project uses it only for name spellings
+(D2) and copies no script or art from it.
