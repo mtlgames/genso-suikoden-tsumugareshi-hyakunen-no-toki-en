@@ -9,6 +9,7 @@ audio. A cue's text is wrapped to at most two lines; `|` forces the break.
 """
 import argparse
 import hashlib
+import json
 from functools import cache
 from pathlib import Path
 
@@ -19,6 +20,7 @@ import archive
 import batches
 import pmf
 from paths import ROOT
+from writes import Log
 
 SUBS = ROOT / "movies/subs.tsv"
 CACHE = ROOT / "work/movies/cache"
@@ -31,40 +33,57 @@ TAIL = 0.5  # a cue may stay this long after its voice to be read
 SPEECH = ROOT / "movies/speech.tsv"  # the voiced stretches, measured apart from the cues
 SPOKEN = range(3052, 3066)  # D17
 SLACK = 0.3  # how far a cue may stand before its first voice or end after its last
+SHOWN_MAX = 15 # mean luma error under the lettering up to which an encoded frame shows its subtitle
 
 
 def speech(path=None):
-    """{movie: [(start, end, kind, heard or reason)]} of movies/speech.tsv."""
+    """{movie: [(start, end, kind, heard or reason, speaker, cue)]} of movies/speech.tsv. A `line` row is one turn of
+    one speaker; cue is the start of its subtitle, with `:1` or `:2` for its line in a dashed cue of two speakers."""
     result = {}
     for line in (path or SPEECH).read_text(encoding="utf-8").splitlines():
         if line and not line.startswith("#"):
-            movie, start, end, kind, note = line.split("\t")
-            if kind not in ("line", "skip") or not note:
+            cells = line.split("\t")
+            if len(cells) != (7 if cells[3:4] == ["line"] else 5) or cells[3] not in ("line", "skip") or not all(cells):
                 raise ValueError(f"speech.tsv: {line!r}")
-            result.setdefault(int(movie), []).append((float(start), float(end), kind, note))
+            movie, start, end, kind, note, *turn = cells
+            result.setdefault(int(movie), []).append((float(start), float(end), kind, note, *(turn or ("", ""))))
     return result
 
 
 def coverage(cue_map, inventory):
-    """The cues against the voices: nothing spoken is missing, and no cue is early, late or over silence."""
+    """The cues against the voices: every turn has its cue, or its own line in a shared one, and no cue is early, late
+    or over silence."""
     bad = []
     for movie in sorted(set(cue_map) | set(inventory)):
         rows, voices = cue_map.get(movie, []), inventory.get(movie, [])
-        lines_ = [v for v in voices if v[2] == "line"]
-        covered = {n: [] for n in range(len(rows))}
-        for start, end, _, heard in lines_:
-            hit = [n for n, row in enumerate(rows) if row[0] - SLACK <= start and end <= row[1] + SLACK]
-            if hit:
-                covered[hit[0]].append((start, end))
-            else:
-                bad.append(f"{movie} {start:.2f}: no subtitle for the voice {heard}")
-        for n, (start, end, *_) in enumerate(rows):
-            if not covered[n]:
-                bad.append(f"{movie} {start:.2f}: a subtitle with no voice in movies/speech.tsv")
+        turns = {n: [] for n in range(len(rows))}  # [(start, end, speaker, line)]
+        for start, end, kind, heard, speaker, target in voices:
+            if kind != "line":
                 continue
-            first, last = covered[n][0][0], max(e for _, e in covered[n])
+            at, _, part = target.partition(":")
+            hit = [n for n, row in enumerate(rows) if abs(row[0] - float(at)) < 0.005]
+            if not hit or not (rows[hit[0]][0] - SLACK <= start and end <= rows[hit[0]][1] + SLACK):
+                bad.append(f"{movie} {start:.2f}: no subtitle for the voice {heard}")
+                continue
+            turns[hit[0]].append((start, end, speaker, int(part) if part else 0))
+        for n, (start, end, who, _, en) in enumerate(rows):
+            where = f"{movie} {start:.2f}"
+            if not turns[n]:
+                bad.append(f"{where}: a subtitle with no voice in movies/speech.tsv")
+                continue
+            first, last = min(t[0] for t in turns[n]), max(t[1] for t in turns[n])
             if start < first - SLACK or start > first + SLACK or end > last + SLACK:
-                bad.append(f"{movie} {start:.2f}: cue {start:.2f}-{end:.2f}, voice {first:.2f}-{last:.2f}")
+                bad.append(f"{where}: cue {start:.2f}-{end:.2f}, voice {first:.2f}-{last:.2f}")
+            parts = en.split("|")
+            shared = len(parts) > 1 and all(p.startswith("- ") for p in parts)
+            wanted = set(range(1, len(parts) + 1)) if shared else {0}
+            if {t[3] for t in turns[n]} != wanted:
+                bad.append(f"{where}: the turns of movies/speech.tsv name lines "
+                           f"{sorted({t[3] for t in turns[n]})}, the subtitle has {sorted(wanted)}: {en!r}")
+                continue
+            speakers = [{t[2] for t in turns[n] if t[3] == line} for line in sorted(wanted)]
+            if any(len(s) != 1 for s in speakers) or "/".join(s.pop() for s in speakers) != who:
+                bad.append(f"{where}: speaker {who!r} is not what movies/speech.tsv gives for these turns")
     return bad
 
 
@@ -178,30 +197,83 @@ def painted(movie, spans, a, b):
     return frames
 
 
-def built(number, say=print):
-    """The subtitled movie, the same size as the original."""
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def replayed(original, cached, recorded):
+    """The write log of a cached movie, once the cache is exactly the original with the recorded writes applied:
+    recorded is [(offset, length, hash of the original bytes, hash of the new bytes)]."""
+    log, result = Log(original), bytearray(original)
+    for offset, length, was, now in recorded:
+        data = cached[offset:offset + length]
+        if digest(original[offset:offset + length]) != was or digest(data) != now or was == now:
+            raise ValueError(f"cached movie does not hold the recorded write at {offset:#x}")
+        log.put(result, offset, data, "movie pictures")
+    if result != cached:
+        raise ValueError("cached movie has bytes no recorded write made")
+    return log
+
+
+def built(number, say=print, logs=None):
+    """The subtitled movie, the same size as the original. logs[number] receives its write log."""
     movie, spans = archive.stored(number), shown(cues()[number])
-    key =hashlib.sha256(movie + repr(spans).encode() + Path(__file__).read_bytes() +
-                         Path(pmf.__file__).read_bytes() + FONT.read_bytes()).hexdigest()[:20]
-    path = CACHE / f"{number}-{key}.pmf"
-    if not path.exists():
+    key = digest(movie + repr(spans).encode() + Path(__file__).read_bytes() +
+                 Path(pmf.__file__).read_bytes() + FONT.read_bytes())[:20]
+    path, record = CACHE / f"{number}-{key}.pmf", CACHE / f"{number}-{key}.json"
+    if not (path.exists() and record.exists()):
         say(f"movie {number}: encoding")
+        log = Log(movie)
         new = pmf.rebuild(movie, lambda a, b: painted(movie, spans, a, b),
-                          lambda a, b: any(first < b and last > a for first, last, _ in spans), say=say)
-        if bad := pmf.problems(movie, new):
+                          lambda a, b: any(first < b and last > a for first, last, _ in spans), say=say, log=log)
+        if bad := pmf.problems(movie, new) + missing(number, new):
             raise ValueError(f"movie {number}: {bad}")
         CACHE.mkdir(parents=True, exist_ok=True)
         temp = path.with_suffix(".tmp")
         temp.write_bytes(new)
         temp.replace(path)
-    return path.read_bytes()
+        record.write_text(json.dumps([(at, len(data), digest(was), digest(data)) for at, was, data, _ in log]),
+                          encoding="utf-8")
+    new = path.read_bytes()
+    log = replayed(movie, new, json.loads(record.read_text(encoding="utf-8")))
+    if logs is not None:
+        logs[number] = log
+    return new
 
 
-def movies(say=print):
+def missing(number, movie, rows=None):
+    """The cues whose subtitle the encoded movie does not show: its first, middle and last frame are decoded and held
+    to the original picture with the cue painted on it, where the lettering lies."""
+    original = archive.stored(number)
+    bad, decoded = [], {}
+    for first, last, en in shown(cues()[number] if rows is None else rows):
+        top, alpha, _ = overlay(en)
+        mask = alpha > 0.9
+        for n in (first, (first + last) // 2, last - 1):
+            if n not in decoded:
+                decoded[n] = [pmf.decode(m, n, n + 1)[0].copy() for m in (original, movie)]
+            clean, got = decoded[n]
+            want = clean.copy()
+            paint(want, en)
+            region = [f[top:top + alpha.shape[0]].astype(np.float32)[mask] for f in (clean, got, want)]
+            plain, error = (float(np.abs(f - region[2]).mean()) for f in region[:2])
+            if error > SHOWN_MAX or error > plain / 4:
+                bad.append(f"{number} {first / FPS:.2f}: frame {n} does not show {en!r} (off by {error:.0f} of "
+                           f"{plain:.0f})")
+                break
+    return bad
+
+
+def voiced():
+    """The movies with a spoken line in movies/speech.tsv."""
+    return sorted(movie for movie, rows in speech().items() if any(r[2] == "line" for r in rows))
+
+
+def movies(say=print, logs=None):
     """{movie id: subtitled bytes} for every movie with cues."""
     if bad := problems():
         raise ValueError("subtitles: " + "; ".join(bad[:10]))
-    return {number: built(number, say) for number in cues()}
+    return {number: built(number, say, logs) for number in cues()}
 
 
 def sheet(number, out):

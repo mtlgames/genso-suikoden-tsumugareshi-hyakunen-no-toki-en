@@ -72,7 +72,8 @@ def prewrapped(elf, log=None):
     return bytes(result)
 
 
-def replace_scene(blob, strings):
+def replace_scene(blob, strings, log=None):
+    log = Log(blob) if log is None else log
     h = list(struct.unpack_from("<11I", blob))
     if not strings:
         return blob
@@ -81,16 +82,18 @@ def replace_scene(blob, strings):
         offsets.append(offsets[-1] + len(raw))
     table = struct.pack(f"<{len(offsets)+1}I", len(strings), *offsets) + b"".join(strings)
     table += bytes(-len(table) % 4)
-    result = bytearray(blob[:h[7]] + table + blob[h[8]:])
+    result = bytearray(blob)
+    log.splice(result, h[7], h[8] - h[7], table, "message table")
     for i in range(8, 11):
         h[i] += len(result) - len(blob)
-    struct.pack_into("<11I", result, 0, *h)
+    log.put(result, 0, struct.pack("<11I", *h), "scene header")
     if [r for _, _, r in extract.section(result, h[7], h[8])] != strings:
         raise ValueError("bad script relocation")
     return bytes(result)
 
 
-def scenes(banks, edits):
+def scenes(banks, edits, logs=None):
+    """(id, unpacked entry) of the font and every scene; logs: a dict that receives each scene's write log."""
     with ROM.open("rb") as disc:
         base = next(lba * archive.SECTOR for path, lba, _, _ in build.iso9660.listing(disc)
                     if path == build.ARCHIVE)
@@ -102,7 +105,10 @@ def scenes(banks, edits):
                 original = archive.unpack(archive.read(disc, table[sid], base))
                 strings = [edits[r["id"]] if r["id"] in edits else extract.codec().encode(r["jp"])
                            for r in rows]
-                yield sid, replace_scene(original, strings)
+                log = Log(original)
+                if logs is not None:
+                    logs[sid] = log
+                yield sid, replace_scene(original, strings, log)
 
 
 PHDR = struct.Struct("<8I")  # type, offset, vaddr, paddr, filesz, memsz, flags, align

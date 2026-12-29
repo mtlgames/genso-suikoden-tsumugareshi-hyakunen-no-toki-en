@@ -79,14 +79,14 @@ def changes(logs=None):
     logs["eboot"] = Log(extract.ELF.read_bytes())
     elf = program(banks, english, logs["eboot"])
     entries = {}
-    for i, blob in insert.scenes(banks, english):
+    for i, blob in insert.scenes(banks, english, logs):
         if i == 5:
             logs[5] = Log(archive.unpacked(5))
             blob = latin.patch_atlas(archive.unpacked(5), logs[5])
         entries[i] = blob
     labels = drawn_labels()
     entries = textures(entries, labels, logs)
-    entries.update(subtitles.movies())
+    entries.update(subtitles.movies(logs=logs))
     return entries, insert.signed(sprites.patch(elf, labels, logs["eboot"]))
 
 

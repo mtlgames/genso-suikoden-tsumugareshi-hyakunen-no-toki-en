@@ -112,13 +112,16 @@ def program_problems(elf):
 
 
 def scene_problems(entries, banks):
-    pool = bytearray()
-    for index, blob in entries.items():
-        if f"scene_{index:02d}" in banks:
-            head = struct.unpack_from("<11I", blob)
-            pool += blob[head[7]:head[8]]
-    if not pool:
+    """Every scene of the banks is scanned: one that entries lacks is a problem."""
+    scenes = sorted(int(name[6:]) for name in banks if name.startswith("scene_"))
+    if not scenes:
         return ["no message pool to scan"]
+    if missed := [i for i in scenes if i not in entries]:
+        return [f"no message pool to scan for scenes {missed}"]
+    pool = bytearray()
+    for index in scenes:
+        head = struct.unpack_from("<11I", entries[index])
+        pool += entries[index][head[7]:head[8]]
     with tempfile.TemporaryDirectory() as folder:
         path = Path(folder) / "pools.bin"
         path.write_bytes(pool)

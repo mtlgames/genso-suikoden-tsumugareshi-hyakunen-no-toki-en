@@ -23,4 +23,17 @@ Reviewer: codex (read-only), 2026-12-30, over `speech.tsv`, `subs.tsv` and the r
 | 3063 11.0 | Minor | fixed: レイロ, "reiro" |
 | 3064 6.9 | Minor | fixed: "won't come out unscathed" |
 
-In game: `tools/debug/movies.py` shot all 124 cues in PPSSPP on the built image, and the sheets show each cue's text.
+## Phase 7 re-review (2026-12-30): turns, speakers, spellings
+
+`speech.tsv` now lists one row per turn with its speaker and its cue (or line of a shared cue), and the check holds
+the cues to that. Rechecked against the frames, the Demucs voice stem and pitch:
+
+- 3055 86.6 Gino's "Hey..." and the Hero's reply; 3056 19.5 split at the pause (Hero, Myra); 3059 23.8 two lines.
+- 3057 49.45: "Teacher!" removed. The voice stem gives no words for the first call (laughter or "ah"; Myra smiles with
+  her mouth open), so it reads "Wow!" before the Hero's "That's amazing...". A call to her father, as the reviewer
+  heard it, could not be confirmed.
+- Speakers: Myra in 3056 85.8, 3057 39.1, 67.7, 69.0 and 3058 3.8; Ilia in 3056 56.9; "Aaron-sama, look!" is a woman's
+  voice, marked `Rochelle?`.
+- Japanese fields respelled to the script's 頭領, 政, 森羅宮, 光葉騎士団 and トルギア; `heard.tsv` keeps the raw output.
+
+In game: `tools/debug/movies.py` shot all 125 cues in PPSSPP on the built image, and the sheets show each cue's text.

@@ -17,3 +17,10 @@ class Log(list):
             raise ValueError(f"{by}: write at {offset:#x} leaves a gap")
         buffer[offset:offset + len(data)] = data
         self.append((offset, bytes(self.original[offset:offset + len(data)]).ljust(len(data), b"\xff"), data, by))
+
+    def splice(self, buffer, offset, length, data, by):
+        """Replace `length` original bytes with `data` of any length; what follows moves. The entry's old and new
+        bytes then differ in length, and offsets stay those of the original."""
+        data = bytes(data)
+        buffer[offset:offset + length] = data
+        self.append((offset, bytes(self.original[offset:offset + length]), data, by))

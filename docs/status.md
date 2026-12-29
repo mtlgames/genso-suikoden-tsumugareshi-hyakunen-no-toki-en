@@ -9,6 +9,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 7 review rework (2026-12-30): the 5 Important and 4 Minor findings are fixed.
     - Movies: 124 cues retimed to the voice stems; `movies/speech.tsv` lists every voiced stretch and `tools/subtitles.py check` holds the cues to it. Codex reviewed it (`movies/review.md`). All 124 cues shot in PPSSPP (`tools/debug/movies.py`).
     - `tools/phase7.py` audits the built ISO against ranges declared from the original and the build's write log (`tools/audit.py`); `tools/check.py` now runs the lint, graphics, subtitle, review and final-text gates (`tools/textgate.py`, verified non-dialogue hits in `docs/jp_left.tsv`).
+  - Phase 7 second review rework (2026-12-30): the 3 Important and 2 Minor findings are fixed. The gate derives the required entries from the original (`audit.required`), compares each texture with its redraw and each movie with its cues (`subtitles.missing`); `movies/speech.tsv` is one row per turn. 125 cues.
   - Phase 7 (2026-12-30, check `python -X utf8 tools/phase7.py`, about 2 min, 5 more when the movies are not cached):
     - EXE text that does not fit the pools goes into an added loaded segment (`tools/insert.py`).
     - Textures redrawn in the build; sprite records widened to the English (`tools/sprites.py`).

@@ -207,9 +207,10 @@ def fit(old, frames, tune=None):
     return best, low
 
 
-def rebuild(pmf, english, wanted, jobs=3, tune=None, say=print):
+def rebuild(pmf, english, wanted, jobs=3, tune=None, say=print, log=None):
     """The movie with new pictures, the same size. wanted(a, b) says whether frames a..b-1 change at all, and
-    english(a, b) returns these frames as I420 (called in order, one GOP at a time, from this thread)."""
+    english(a, b) returns these frames as I420 (called in order, one GOP at a time, from this thread). log: a
+    writes.Log that receives one write per replaced group of pictures."""
     pk = packs(pmf)
     out, at, running, done = bytearray(pmf), 0, [], 0
     spans = []
@@ -222,7 +223,10 @@ def rebuild(pmf, english, wanted, jobs=3, tune=None, say=print):
         nonlocal done
         (a, b, f0, f1), job = running.pop(0)
         data, crf = job.result()
-        out[HDR + a * PACK:HDR + b * PACK] = data
+        if log is None:
+            out[HDR + a * PACK:HDR + b * PACK] = data
+        else:
+            log.put(out, HDR + a * PACK, data, f"movie frames {f0}-{f1 - 1}")
         done += 1
         say(f"  {done}/{len(spans)}: frames {f0}-{f1 - 1}, crf {crf}")
 

@@ -44,7 +44,7 @@
 3055	77.18	78.68	Gino	無茶言うなよ	Don't ask for miracles...
 3055	78.70	82.96	Myra	無茶じゃない お前は私の魔石を作るんだ	It's not impossible! You're going to make my Magicite!
 3055	83.78	85.30	Gino	困った姉貴だな	What a handful, Sis...
-3055	86.62	88.58	Hero	な、なんだい、ジーノ	Wh-What is it, Gino?
+3055	86.62	88.58	Gino/Hero	なあ／なんだい、ジーノ	- Hey...|- What is it, Gino?
 3055	89.25	92.68	Gino	姉貴のことを…頼む…	Look after... my sis...
 3055	94.29	96.90	Hero	な、なに言ってんだよ！ジーノ！	Wh-What are you saying!? Gino!
 3055	97.40	102.60	Myra	そうだ！弟のくせに！弟のくせに…ジーノ？	That's right! You're just my little brother... Gino?
@@ -56,22 +56,23 @@
 3056	11.35	13.30	Renefarious	遠いところをよく来てくれたね	Thank you for coming all this way,
 3056	13.77	15.34	Renefarious	テルベの里の勇者たちよ	brave souls of Therbe Village.
 3056	16.26	18.50	Renefarious	私がレネフェリアス13世だ	I am Renefarious XIII.
-3056	19.45	22.97	party	この人が、女、いや、男か。	That's him? A woman... No, a man?
+3056	19.45	20.24	Hero	この人が	So that's the one...
+3056	21.13	22.97	Myra	女、いや、男か。	A woman? No... a man?
 3056	28.87	31.41	Ilia	ご招待いただきありがとうございます	Thank you for inviting us.
-3056	32.11	36.36	Ilia	テルベの里の統領、ハガルの名代、イリアと申します	I am Ilia, here on behalf of Hagar, chief of Therbe Village.
+3056	32.11	36.36	Ilia	テルベの里の頭領、ハガルの名代、イリアと申します	I am Ilia, here on behalf of Hagar, chief of Therbe Village.
 3056	37.57	39.16	Ilia	こちらはミュラと剣士です	With Myra and a fellow swordsman.
 3056	41.99	44.08	Renefarious	皆、想像していたよりも若いね	You're all younger than I imagined.
 3056	45.29	47.12	Renefarious	ではこちらも紹介しておこう	Let me introduce my side, too.
 3056	48.82	53.09	Renefarious	あちらが我がアイオニアの全軍を率いるダムディン将軍だ	That is General Damdin, who leads all of Ionia's armies.
 3056	54.14	56.00	Damdin	スケイルホードは珍しいかな？	Is a Scalehorde such a rare sight?
-3056	56.86	61.74	party/Damdin	は、はい／我が一族の大半は西の砂漠に居を構えておる	- Y-Yes...|- Most of my people live in the western desert.
+3056	56.86	61.74	Ilia/Damdin	は、はい／我が一族の大半は西の砂漠に居を構えておる	- Y-Yes...|- Most of my people live in the western desert.
 3056	62.77	65.39	Damdin	東の民である貴殿らが知らぬも道理よ	Small wonder that you easterners don't know us.
 3056	66.84	68.15	Renefarious	こちらはルガト・ルガム	And this is Lugat Lugam.
-3056	68.89	71.78	Renefarious	私に代わって祭り事を取り仕切ってくれている	He runs the affairs of state for me.
+3056	68.89	71.78	Renefarious	私に代わって政を取り仕切ってくれている	He runs the affairs of state for me.
 3056	72.12	76.40	Lugat	聖皇陛下に代わってなどとは恐れ多いことでございますが	"For you," Your Majesty? You do me too much honor.
 3056	78.23	79.36	Renefarious	そしてこちらが	And this is...
-3056	79.96	84.41	Renefarious	私と神羅宮の警護を担う紅葉騎士団の長 マキア	Machia, whose Radiant Leaf Knights guard me and the Palace.
-3056	85.83	89.55	party	アイオニアのお偉いさんが上から4人も勢ぞろいってこと	So that's the top four in all Ionia, right here?
+3056	79.96	84.41	Renefarious	私と森羅宮の警護を担う光葉騎士団の長 マキア	Machia, whose Radiant Leaf Knights guard me and the Palace.
+3056	85.83	89.55	Myra	アイオニアのお偉いさんが上から4人も勢ぞろいってこと	So that's the top four in all Ionia, right here?
 3056	90.15	93.40	Renefarious	あなた方の話はそれだけ重要なんだ	That is how much your story matters.
 3056	95.39	98.97	Renefarious	早速で申し訳ないけれども聞かせてもらえないかな	Forgive me for rushing, but won't you tell us,
 3056	99.89	103.56	Renefarious	あなた方が遭遇したという怪物の話を	about the monsters you say you encountered?
@@ -79,24 +80,24 @@
 3056	105.65	106.85	Renefarious	かしこまることはない	No need to be so formal.
 3056	107.68	110.01	Renefarious	こちらがお願いする立場なのだからね	We are the ones asking, after all.
 3057	24.86	26.36	Hero?/Ducas?	しまった！／クソッ！	- Oh, no!|- Damn it!
-3057	39.11	40.68	Hero?/Ilia?	あれは？／マキアさん！	- What's that?|- Machia-san!
-3057	49.45	50.86	Ilia?	先生！すごい！	Teacher! Amazing!
+3057	39.11	40.68	Myra/Hero	あれは？／マキアさん！	- What's that?|- Machia-san!
+3057	49.45	51.70	Myra?/Hero	（歓声）／すごい	- Wow!|- That's amazing...
 3057	51.80	52.78	Aaron	まだまだ	I'm not done yet.
-3057	56.40	58.30	Aaron/soldier?	何？／アーロン様、あれを	- What?|- Aaron-sama, look!
+3057	56.40	58.30	Aaron/Rochelle?	何？／アーロン様、あれを	- What?|- Aaron-sama, look!
 3057	65.62	66.86	Hero	城が動いてる	The castle is moving!
-3057	67.72	68.55	Hero?	なんだよあれ	What is that!?
-3057	68.99	71.12	Hero?/Ducas?	なんで動いてるんだ／俺が知るか	- Why's it moving!?|- How should I know!?
+3057	67.72	68.55	Myra	なんだよあれ	What is that!?
+3057	68.99	71.12	Myra/Ducas	なんで動いてるんだ／俺が知るか	- Why's it moving!?|- How should I know!?
 3057	71.70	74.52	Ducas	トルギアの城にこんな仕掛けがあったのかよ	So Torgia Castle was hiding a trick like this!?
 3057	75.65	77.41	Damdin	総員攻撃を開始せよ	All units, attack!
 3057	77.95	80.45	Damdin	一匹たりともアイオニアの地を踏ませるな	Not one of them sets foot on Ionian soil!
-3058	3.82	4.66	Ilia	テラスファルマ！	A Teras Pharma!
+3058	3.82	4.66	Myra	テラスファルマ！	A Teras Pharma!
 3058	5.92	6.67	Ducas	でけぇ…	It's huge...
 3058	7.06	8.14	Hero	やっぱり、ここに…	So they're here...
 3058	9.00	11.53	man on the ledge?	やあ諸君、よく来たね。	Welcome, everyone.
 3059	6.15	7.52	Ducas	こいつがワイバーン！？	Th-That's a Wyvern!?
 3059	7.76	8.30	Ducas	いきなりかよ！	Already!?
 3059	19.70	21.13	Myra	野郎！	You bastard!
-3059	23.82	24.62	Hero?	危ない！ミュラ！	Look out, Myra!
+3059	23.82	24.62	Ilia/Hero	危ない！／ミュラ！	- Look out!|- Myra!
 3060	4.58	7.34	Hero	あ、あの、これから何を？	Um... what happens now?
 3060	7.42	8.82	Lugat?/Hero	控えよ／え？	- Stand back.|- Huh?
 3060	9.60	11.67	Lugat?	この魔術は高度な制御を要する	This spell demands the utmost control.
@@ -106,7 +107,7 @@
 3060	55.92	56.70	Hero?	これは…	This is...
 3060	58.90	60.80	Hero?	なんだ、これ…	What... is this...?
 3060	62.05	63.40	Hero?	なんだ、これ！	What is this!?
-3062	1.93	5.27	Hero	ドルギアの浮城だ！もうシュラートに来てたんだ！	The floating fortress of Torgia! It's reached Schradt already!
+3062	1.93	5.27	Hero	トルギアの浮城だ！もうシュラートに来てたんだ！	The floating fortress of Torgia! It's reached Schradt already!
 3062	7.52	8.95	man in black?	浮城に乗り付けられますか？	Can you get us alongside?
 3062	9.83	11.04	captain	や、やってみよう！	I-I can try!
 3062	16.55	18.96	Jagwan	俺らの鱗より頑丈じゃねえか！	That thing's tougher than our scales!

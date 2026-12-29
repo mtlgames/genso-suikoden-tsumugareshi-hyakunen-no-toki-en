@@ -11,6 +11,8 @@ import mmap
 import struct
 import zlib
 
+from PIL import Image
+
 import archive
 import build
 import extract
@@ -182,6 +184,60 @@ def scene(old, new, rows, english):
     return []
 
 
+def scene_log(old, new, log):
+    """The scene's two writes, the header and the message table, give the built entry from the original."""
+    h = struct.unpack_from("<11I", old)
+    writes = sorted(log or ())
+    if [(offset, len(was)) for offset, was, _, _ in writes] != [(0, 44), (h[7], h[8] - h[7])]:
+        return ["write log: not one write of the header and one of the message table"]
+    result = bytearray(old)
+    for offset, was, data, by in reversed(writes):
+        if old[offset:offset + len(was)] != was:
+            return [f"write log: {by} at {offset:#x} did not replace what it says"]
+        result[offset:offset + len(was)] = data
+    return [] if result == new else ["write log: the writes do not give the built entry"]
+
+
+def required(banks):
+    """The data.dat entries the English build must change, from the original's scene banks, the Latin font, the
+    graphics-text survey (docs/re/graphics.md) and the voiced movies (movies/speech.tsv): nothing a writer made."""
+    return ({int(name[6:]) for name in banks if name.startswith("scene_")} | {5}
+            | {int(ref.split(":")[0]) for ref in gfx.survey()} | set(subtitles.voiced()))
+
+
+def required_problems(entries, banks):
+    wanted = required(banks)
+    return ([f"data.dat entry {i}: the build does not make it" for i in sorted(wanted - set(entries))]
+            + [f"data.dat entry {i}: the build changes it, and nothing requires it" for i in sorted(set(entries) - wanted)])
+
+
+def redraws():
+    """{entry: [(ref, offset, approved redraw)]} of every surveyed texture (tools/check.py holds gfx/out current)."""
+    groups = {ref: group for group, images in gfx.groups().items() for ref, _, _ in images}
+    result = {}
+    for ref in gfx.survey():
+        entry, offset = ref.split(":")
+        path = gfx.target(groups[ref], ref) if ref in groups else None
+        result.setdefault(int(entry), []).append((ref, int(offset, 16), path))
+    return result
+
+
+def content(index, old, new):
+    """What a required entry, unpacked, must hold in the built image: a change, its approved redraws, its subtitles."""
+    if new == old:
+        return [f"data.dat entry {index}: still the original"]
+    problems = []
+    for ref, offset, path in redraws().get(index, []):
+        if path is None or not path.exists():
+            problems.append(f"texture {ref}: no redraw")
+        elif tex.decode(new[offset:]).tobytes() != Image.open(path).convert("RGBA").tobytes():
+            problems.append(f"texture {ref}: does not show its redraw {path.name}")
+    if index in subtitles.voiced():
+        problems += ([f"movie {p}" for p in subtitles.missing(index, new)] if index in subtitles.cues()
+                     else [f"movie {index}: voiced, and it has no subtitles"])
+    return problems
+
+
 def movie_ranges(old, cues):
     """The packs of the groups of pictures that show a subtitle."""
     spans, ranges, frame = subtitles.shown(cues), [], 0
@@ -199,9 +255,14 @@ def resource(index, old, new, banks, english, log):
               if int(ref.split(":")[0]) == index]
     rows = banks.get(f"scene_{index:02d}")
     if index in subtitles.MOVIES and index in subtitles.cues():
-        found = held(old, new, movie_ranges(old, subtitles.cues()[index])) if len(old) == len(new) else ["resized"]
+        if len(old) != len(new):
+            return [f"data.dat entry {index}: resized"]
+        ranges = movie_ranges(old, subtitles.cues()[index])
+        found = held(old, new, ranges, log or [])
+        if sorted((offset, offset + len(data)) for offset, _, data, _ in log or ()) != ranges:
+            found.append("write log: not one write per subtitled group of pictures")
     elif rows is not None and not images:
-        found = scene(old, new, rows, english)
+        found = scene(old, new, rows, english) + scene_log(old, new, log)
     elif images or index == 5:
         if len(old) != len(new):
             return [f"data.dat entry {index}: resized"]
