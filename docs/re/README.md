@@ -11,7 +11,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| [archive.md](archive.md) | disc files, data.dat table and compression, free space | verified except the PGD install copy |
+| [archive.md](archive.md) | disc files, data.dat, compression, identity build and growth | verified, including install copy. Installed asset precedence untested |
 | [text.md](text.md) | encoding, script and EBOOT strings, control codes, wrapper, fonts, name entry | verified (incl. proportional Latin font in-game via `msgview.py`) |
 | [graphics.md](graphics.md) | `.tx` texture format, every graphics-text element, movies | verified decode; map skins not surveyed |
 | [debug.md](debug.md) | mode loop, cold-boot warps, map/town tables, dialogue buffer, save layout & checksum | verified (`tools/debug/verify.py`) |

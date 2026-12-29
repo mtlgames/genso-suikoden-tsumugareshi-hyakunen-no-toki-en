@@ -6,3 +6,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/emulator-qa.md` §PPSSPP: the debugger's `cpu.resume` sends no reply, so `psp.py`'s `WS.call("cpu.resume")` times out; send it with `_send` and wait for `cpu.stepping`.
 - `references/platform-psp.md`: `gim.py` (`to_rgba`) fails with `bpp None` on one GIM of this game, and `showgim.py` then stops on it.
 - `references/emulator-qa.md` §PPSSPP: under heavy multi-repo host load, `PPSSPPHeadless` can fail at startup with `Memory init failed` before opening the debugger port; wrap `psp.Run(...)` in a short retry loop (3-4 attempts, 5 s sleep).
+- `references/platform-psp.md` — `iso9660.patch` appends an entire grown file. Moving a single asset in an 842 MB archive pushed this test image over 2 GB.
+- `references/pipeline.md` §Identity — gzip member padding can contain arbitrary bytes. Here 49 of 2,328 chunks had non-CD padding, so preserve it with unchanged streams.

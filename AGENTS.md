@@ -3,7 +3,7 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/SKILL.md`). `python tools/skill.py` prints its folder; `python tools/skill.py X.py ...` runs one of its scripts. Read SKILL.md before ROM, text or QA work.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`  -> build/suikoden_tsumu_en.iso (checks the dump against `rom.sha1` first; written in phase 3)
+- Build:    `python -X utf8 tools/build.py`  -> build/suikoden_tsumu_en.iso (checks `rom.sha1` first). Add `--identity --smoke` for the no-edit rebuild, byte comparisons and cold boot.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/smoke.py` (built ISO, cold boot to the title menu); `tools/smoke.py rom` does the original
 - Emulator: `python -X utf8 tools/skill.py emu.py IMAGE --out work/qa/NAME --route-str "1500 -;30 start;500 -" --sheet` (never pipe it: the exit code is the result)

@@ -8,16 +8,33 @@ Extracted copy: `work/iso/` (`$SKILL/scripts/iso9660.py x`).
 | `PSP_GAME/USRDIR/data.dat` (842 MB) | the only asset archive | verified: `tests/test_archive.py` |
 | `PSP_GAME/SYSDIR/EBOOT.BIN` | `~PSP` encrypted; `pyeboot.decrypt(in_path, out_path)` gives the ELF (`work/re/EBOOT.ELF`) | verified |
 | `PSP_GAME/SYSDIR/BOOT.BIN` | all zeros | verified |
-| `PSP_GAME/INSDIR/DATA.DAT` (410 MB) | PGD, drm type 1: the memory-stick install copy (title menu "データインストール") | guess: not decrypted yet |
+| `PSP_GAME/INSDIR/DATA.DAT` (410 MB) | PGD memory-stick install copy (title menu "データインストール") | verified byte-for-byte copy, contents and lookup precedence untested |
+
+## Optional install (verified in PPSSPP)
+From the title menu after `tools/routes/boot.txt`, press Down, Circle, Down, Circle to select Game Data
+then Data Install. The identity ISO copied all 409,670,704 bytes of INSDIR/DATA.DAT verbatim to
+`PSP/SAVEDATA/NPJH50535INST11121201/DATA.DAT` (compared with `filecmp.cmp(..., shallow=False)`).
+The test memstick is under `work/qa/identity_install_full/memstick/`. This is a separate folder from
+the player's normal save. Compare cold boots with and without this install when markers exist.
 
 ## data.dat (verified)
 - Starts with a table of little-endian `(u32 offset, u32 size)`; the file id is the index. 13,031 entries, then
   `0xCDCDCDCD` fill up to 0x19800, where the first entry starts.
-- No copy of the offsets was found in the EBOOT: the game reads this table, so an entry can move or grow (not yet proven
-  by a boot test; phase 3).
+- Every entry starts on a 2048-byte sector. Fill between entries and after the last entry is 0xCD. ID 3047 has
+  zero size and shares its offset with the next entry.
 - A **packed** entry: `u32 toc_offset, u32 0x20000 (chunk), u32 unpacked_size`, gzip streams from 0x40 (each holds up to
   128 KB, padded with 0xCD to 64 bytes), and at `toc_offset`: `u32 count`, `(u32 offset, u32 unpacked_size) x count`.
-- Reader: `tools/archive.py`.
+- Reader and writer in `tools/archive.py`. All 243 packed files use the above format. The 2,328 gzip members
+  include 49 with nonstandard trailing padding. The writer decodes every member and reuses its original stream
+  and padding if the bytes match. It rebuilds both tables and every packed header, gzip-compresses changed
+  chunks and checks the modified entry by unpacking it. Entries 14-77 are stored plain.
+
+## Identity build (verified)
+`python -X utf8 tools/build.py --identity --smoke` checks the input against `rom.sha1`, reads the archive
+directly from the ISO, rebuilds all 13,031 entries, compares the archive, reinserts it through `iso9660.patch`
+and compares the entire ISO before cold booting it. No extracted files are needed. The signed EBOOT and
+the optional install package pass through unchanged. This check does not cover modifications to either.
+`tests/test_build.py` does the same byte comparisons in a temporary directory and tests edits on synthetic data.
 
 ## Entries by id
 | Ids | Content |
@@ -29,8 +46,13 @@ Extracted copy: `work/iso/` (`$SKILL/scripts/iso9660.py x`).
 | 3051-3067 | PSMF movies (17) |
 | others | `.tx` textures (`xt.` on disk), `.ax` / `.bx` data, GIM |
 
-## Free space
-No need for any: data.dat entries are addressed by the table above, so larger entries can be appended at the end of
-data.dat and repointed, and `iso9660.patch` moves a grown file to the end of the image. The EBOOT grows as
-`$SKILL/references/platform-psp.md` describes (give the `.bss` segment file bytes, move the relocations).
-Open: keep unchanged entries at their offsets so the xdelta patch carries no game data.
+## Growth
+`archive.rebuild` keeps unchanged slots fixed. A replacement too large for its sector allocation goes at the
+end of data.dat. Verified for the title assets on PPSSPP by freshly compressing the same decoded entry 6,
+clearing its original slot, moving it from offset 1,157,120 to 841,775,104 (113,124 to 108,324 stored bytes)
+and updating its table row. The cold boot still showed the title art at `work/qa/moved6/f002335.png`.
+This proves the game followed the new location and accepted a new gzip stream for that entry.
+
+Watch the disc size before the marker build. `iso9660.patch` appends the whole grown archive, leaving
+the old copy in place. The move test made a 2,209,652,736-byte ISO. Prefer using freed slots or moving
+the following INSDIR file to make room for growth. Test installed data and audit the eventual patch separately.
