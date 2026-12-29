@@ -13,7 +13,7 @@ screen).
 - Line break `\n`, at most 3 lines, up to 38 characters a line.
 - Variables: `@PLYER` (hero name), `@MYGROUP`, `@MYHOMENM`, `@HT`, `@20`..`@23` (guess: text colours; `@21%d@20` wraps
   numbers in EBOOT strings), `@BB`, `@BU` (button icons, guess). `◆` starts a choice.
-- Entries 13, 46, 52, 65 fail this layout; phase 4 must account for them.
+- Entries 13, 46, 52, 65 use the exact same header/layout, with `h[7]` message count = 0 (only flag/var tables).
 
 ## EBOOT strings (ELF `work/re/EBOOT.ELF`; verified by reading them)
 - NUL-terminated cp932 with `%s` / `%d`. Database block 0x17ED28-0x19D060: about 3,100 strings (59k characters):
@@ -33,7 +33,7 @@ screen).
 | Font | Where | State |
 |---|---|---|
 | Full-width, 18 px cells, 2,180 glyphs | atlas: entry 5 at 0x168200 (512x1536, 4bpp, two glyphs per cell as 2-bit planes); code table: ELF 0x1A1FF8 (sorted cp932) | verified: rendered, pointer chain from the drawer |
-| **Single-byte proportional Latin** (A-Z, a-z, digits, punctuation) | atlas: entry 5 at 0x6A700 (320x96); supported characters ELF 0x1A3108, widths ELF 0x1A3214, char-to-glyph ELF 0x1A3296 | guess from the drawer's pointers; prove with a marker string (phase 5) |
+| **Single-byte proportional Latin** (A-Z, a-z, digits, punctuation) | atlas: entry 5 at 0x6A700 (320x96); supported characters ELF 0x1A3108, widths ELF 0x1A3214, char-to-glyph ELF 0x1A3296 | **verified** live in the game's dialogue box via `tools/debug/msgview.py` |
 
 So English can very likely be written as plain ASCII with the game's own variable-width font. Missing from its list:
 `\`, `^`, backquote.

@@ -16,6 +16,7 @@ tools/*/
 *.nds
 *.iso
 *.bin
+!tests/saves/base/NPJH50535DATA00/DATA.BIN
 *.cue
 *.sav
 *.srm

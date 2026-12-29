@@ -1,0 +1,52 @@
+# Cold-boot scene list for tools/debug/warp.py regen (NPJH50535)
+# Format: scene<TAB>ram_addr[&mask]=hex_val<TAB>frames
+# Every scene boots cold from the ISO (no user save, no playthrough), proves its RAM flag, and writes
+# work/states/<scene>.ppst + work/states/<scene>.png.
+#
+# Key RAM addresses:
+#   0x08A6C420 = gameState+0x2790 (mode: 0=Title/Credits, 1=Field/Battle, 2=World, 3=Home, 4=Town, 6=Movie/End)
+#   0x08A69C84 = config+0xC0      (loaded data.dat script ID: 14=World, 15=Home, 16..25=Towns, 26..77=Fields)
+#   0x08A69BC8 = config+0x04      (u16 substate inside mode)
+#   0x08A69BD6 = config+0x12      (u8 mode-0 submode: 4=Credits/108 Stars Epilogue)
+#   0x08A6BB94 = gameState+0x1F04 (bits 17..25 = field mapId)
+
+# Boot & prologue
+title	0x08A6C420=0x0	2400
+name_entry	0x08A6C420=0x1	2800
+prologue_dlg	0x08A69C84=0x36	5000
+
+# Core game modes & eras
+world_map	0x08A6C420=0x2	2900
+home_base	0x08A69C84=0x0F	2900
+home_facilities	0x08A69C84=0x0F	3050
+town_terube	0x08A69C84=0x10	2900
+town_shraat	0x08A69C84=0x11	2900
+town_fairpeak	0x08A69C84=0x13	2900
+town_navale	0x08A69C84=0x18	2900
+shop_weapon	0x08A69C84=0x11	3200
+shop_item	0x08A69C84=0x11	3200
+
+# Field / dungeon maps across all 3 eras + final dungeon
+field_present	0x08A69C84=0x1A	2950
+field_100y	0x08A6BB94&0x03FE0000=0x00040000	2950
+field_200y	0x08A6BB94&0x03FE0000=0x00C40000	2950
+field_zoe	0x08A69C84=0x3E	2950
+
+# Combat & results
+battle_result	0x08A69BC8&0xFFFF=0x004A	3300
+
+# Pause menu & every submenu (including list entries, config/controls, rulebook)
+menu_main	0x08A6C420=0x2	3000
+menu_status	0x08A6C420=0x2	3150
+menu_equip	0x08A6C420=0x2	3150
+menu_plan	0x08A6C420=0x2	3100
+menu_items	0x08A6C420=0x2	3150
+menu_adventure	0x08A6C420=0x2	3150
+menu_system	0x08A6C420=0x2	3100
+menu_config	0x08A6C420=0x2	3200
+menu_rulebook	0x08A6C420=0x2	3250
+
+# Movies, ending & credits
+movie_op	0x08A69BC8&0xFFE0=0x0020	3500
+clear_data	0x08A69BC8&0xFFFF=0x0052	3600
+credits	0x08A69BD6&0xFF=0x04	3400
