@@ -1,0 +1,161 @@
+"""Relocate cp932 strings using the validated extraction, preserving non-text bytes."""
+import struct
+import tempfile
+from pathlib import Path
+
+import archive
+import build
+import extract
+from paths import ROM
+
+
+def latin_table(elf):
+    """Replace three redundant space aliases with ASCII punctuation."""
+    table = list(zip(elf[0x1a3108:0x1a318a], elf[0x1a318b:]))
+    for i, code in enumerate((92, 94, 96)):
+        if table[26+i] != (32, 116+i):
+            raise ValueError("unexpected Latin table")
+        table[26+i] = (code, 116+i)
+    table.sort(key=lambda pair: pair[0])
+    data = bytearray(elf)
+    data[0x1a3108:0x1a318a] = bytes(char for char, glyph in table)
+    data[0x1a318b:0x1a320d] = bytes(glyph for char, glyph in table)
+    return bytes(data)
+
+
+def latin_atlas(blob):
+    """Original 9x18 glyphs in unused cells of entry 5's swizzled T4 font."""
+    start = 0x6A700
+    if blob[start:start+8] != b"xt.\x0000.1":
+        raise ValueError("unexpected font")
+    result = bytearray(blob)
+    for i, x0 in enumerate((144, 156, 168)):
+        for y in range(18):
+            for x in range(9):
+                xx, yy = x0+x, 72+y
+                pos = start + 0x30 + (yy//8*10 + xx//32)*128 + yy%8*16 + xx%32//2
+                shift = xx%2*4
+                if blob[pos] >> shift & 15:
+                    raise ValueError("occupied glyph")
+                if i == 0:  # backslash
+                    distance = abs(x - (1 + (y-2)*0.48)) if 2 <= y <= 15 else 9
+                elif i == 1:  # caret
+                    distance = abs(abs(x-4) - (y-2)*0.57) if 2 <= y <= 8 else 9
+                else:  # grave
+                    distance = abs(x - (2 + (y-2)*0.82)) if 2 <= y <= 5 else 9
+                result[pos] |= min(15, max(0, round(25 - 16*distance))) << shift
+    return bytes(result)
+
+
+def prewrapped(elf):
+    """Use the native no-auto-wrap path in both measurement and drawing.
+
+    Preserve explicit LF resets, glyph advances, variable expansion and paging.
+    The script wrapper has two callers. Generic text also has a line-count
+    pass and a separate size calculator, both of which must agree with draw.
+    """
+    result = bytearray(elf)
+    for addr, old, new in (
+        (0x08816C6C, 0x340B0018, 0x340B00FF),  # ori t3,zero,255
+        (0x08816E04, 0x340B0018, 0x340B00FF),
+        (0x0894F034, 0x1085001F, 0x1000001F),  # beq zero,zero,same target
+        (0x0894F20C, 0x5085002E, 0x5000002E),  # beql, preserve delay slot
+        (0x0896FFF4, 0x10A6002E, 0x1000002E),
+    ):
+        offset = addr - 0x08803F40
+        if struct.unpack_from("<I", elf, offset)[0] != old:
+            raise ValueError(f"unexpected wrapper at {addr:#x}")
+        struct.pack_into("<I", result, offset, new)
+    return bytes(result)
+
+
+def replace_scene(blob, strings):
+    h = list(struct.unpack_from("<11I", blob))
+    if not strings:
+        return blob
+    offsets = [0]
+    for raw in strings:
+        offsets.append(offsets[-1] + len(raw))
+    table = struct.pack(f"<{len(offsets)+1}I", len(strings), *offsets) + b"".join(strings)
+    table += bytes(-len(table) % 4)
+    result = bytearray(blob[:h[7]] + table + blob[h[8]:])
+    for i in range(8, 11):
+        h[i] += len(result) - len(blob)
+    struct.pack_into("<11I", result, 0, *h)
+    if [r for _, _, r in extract.section(result, h[7], h[8])] != strings:
+        raise ValueError("bad script relocation")
+    return bytes(result)
+
+
+def scenes(banks, edits):
+    with ROM.open("rb") as disc:
+        base = next(lba * archive.SECTOR for path, lba, _, _ in build.iso9660.listing(disc)
+                    if path == build.ARCHIVE)
+        table = archive.table(disc, base)
+        yield 5, latin_atlas(archive.unpack(archive.read(disc, table[5], base)))
+        for name, rows in banks.items():
+            if name.startswith("scene_"):
+                sid = int(name[6:])
+                original = archive.unpack(archive.read(disc, table[sid], base))
+                strings = [edits[r["id"]] if r["id"] in edits else extract.codec().encode(r["jp"])
+                           for r in rows]
+                yield sid, replace_scene(original, strings)
+
+
+def executable(elf, banks, edits):
+    """Pool only edited slots. Pack longest first into contiguous spans between protected rows."""
+    result = bytearray(elf)
+    spans = []
+    targets = []
+    for name, _, end, _, _ in extract.POOLS:
+        rows = banks["eboot_" + name]
+        for i, row in enumerate(rows):
+            if row["id"] not in edits:
+                continue
+            if row["status"] == "data":
+                raise ValueError("protected target")
+            start = row["offset"]
+            stop = rows[i+1]["offset"] if i+1 < len(rows) else end
+            if spans and spans[-1][1] == start:
+                spans[-1][1] = stop
+            else:
+                spans.append([start, stop])
+            targets.append(row)
+    for start, stop in spans:
+        result[start:stop] = bytes(stop-start)
+    for row in sorted(targets, key=lambda r: -len(edits[r["id"]])):
+        raw = edits[row["id"]] + b"\0"
+        for span in spans:
+            pos = span[0]
+            if span[1] - pos >= len(raw):
+                break
+        else:
+            raise ValueError(f"ELF text pools exhausted at {row['id']}")
+        result[pos:pos+len(raw)] = raw
+        span[0] += len(raw)
+        for ptr in row["ptr"]:
+            struct.pack_into("<I", result, ptr, pos - 0xC0)
+    for name, rows in banks.items():
+        if not name.startswith("eboot_"):
+            continue
+        for row in rows:
+            raw = edits.get(row["id"])
+            if raw is None:
+                raw = extract.codec().encode(row["jp"])
+            for ptr in row["ptr"]:
+                pos = struct.unpack_from("<I", result, ptr)[0] + 0xC0
+                if result[pos:pos+len(raw)+1] != raw + b"\0":
+                    raise ValueError(f"bad relocation {row['id']} at {ptr:#x}")
+    return bytes(result)
+
+
+def signed(elf):
+    import pyeboot
+    with tempfile.TemporaryDirectory() as folder:
+        src, dest, check = (Path(folder) / n for n in ("input.elf", "EBOOT.BIN", "check.elf"))
+        src.write_bytes(elf)
+        pyeboot.sign(str(src), str(dest), "1")
+        pyeboot.decrypt(str(dest), str(check))
+        if check.read_bytes() != elf or dest.read_bytes()[:4] != b"~PSP":
+            raise ValueError("EBOOT failed signed roundtrip")
+        return dest.read_bytes()

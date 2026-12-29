@@ -8,6 +8,7 @@ checks both the archive and the entire image against the original.
 import argparse
 import hashlib
 import mmap
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -22,6 +23,35 @@ sys.path.append(SCRIPTS)
 import iso9660  # noqa: E402
 
 ARCHIVE = "/PSP_GAME/USRDIR/data.dat"
+INSTALL = "/PSP_GAME/INSDIR/DATA.DAT"
+EBOOT = "/PSP_GAME/SYSDIR/EBOOT.BIN"
+
+
+def insert_archive(source, image, data, replacements):
+    """Grow the penultimate file in place and slide the install package as a unit."""
+    with source.open("rb") as disc:
+        files = {p: (lba, size, pos) for p, lba, size, pos in iso9660.listing(disc)}
+        start, size, pos = files[ARCHIVE]
+        if len(data) <= size:
+            iso9660.patch(source, image, {ARCHIVE: data, **replacements})
+            return
+        tail, _, record = files[INSTALL]
+        sector = archive.SECTOR
+        if (size % sector or len(data) % sector or tail * sector < start * sector + size
+                or any(lba > start and p != INSTALL for p, (lba, _, _) in files.items())):
+            raise ValueError("unexpected ISO tail layout")
+        with image.open("wb") as out:
+            disc.seek(0)
+            out.write(disc.read(start * sector))
+            out.write(data)
+            disc.seek(start * sector + size)
+            shutil.copyfileobj(disc, out)
+            out.seek(pos + 10)
+            out.write(iso9660.both(len(data)))
+            out.seek(record + 2)
+            out.write(iso9660.both(tail + (len(data) - size) // sector))
+    # Also updates the volume descriptor from the new image length.
+    iso9660.patch(image, image, replacements)
 
 
 def compare(original, rebuilt, size, label):
@@ -38,9 +68,9 @@ def compare(original, rebuilt, size, label):
     print(f"{label}: {size:,} bytes identical", flush=True)
 
 
-def build(destination=BUILD, *, identity=False, changes=None):
+def build(destination=BUILD, *, identity=False, changes=None, eboot=None):
     check_rom.check()
-    if identity and changes:
+    if identity and (changes or eboot):
         raise ValueError("identity builds cannot include edits")
     destination = Path(destination)
     if destination.exists() and destination.samefile(ROM):
@@ -58,7 +88,7 @@ def build(destination=BUILD, *, identity=False, changes=None):
                     disc.seek(base)
                     compare(disc, data, size, ARCHIVE)
             with mmap.mmap(data.fileno(), 0, access=mmap.ACCESS_READ) as mapped:
-                iso9660.patch(ROM, image, {ARCHIVE: mapped})
+                insert_archive(ROM, image, mapped, {EBOOT: eboot} if eboot else {})
         if identity:
             with ROM.open("rb") as original, image.open("rb") as rebuilt:
                 compare(original, rebuilt, ROM.stat().st_size, "ISO")

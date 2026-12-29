@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build next. Phases 0 through 4 passed. The current ISO is the unedited Japanese identity build.
+- **Phase:** 6. Translation and graphics batches next. Phases 0 through 5 passed. The regular build is still the Japanese identity build.
 - **Done:**
   - Phase 1 recon in `docs/re/` (archive, text, fonts, graphics survey), `tools/archive.py`, `tools/tex.py`, `glossary.md`.
   - Phase 2 debug tool (`docs/re/debug.md`):
@@ -13,8 +13,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3 identity build (2026-12-29) in `tools/build.py`, `tools/archive.py` and `tests/test_build.py`. All 13,031 entries rebuilt directly from the dump. The archive and ISO matched byte for byte (ISO SHA-1 `0fabef0bd8ad9fa5782f9fc9c25dd61728bc6e2c`). Cold boot reached the title menu. A separate relocation test proved entry 6 can move and use new gzip streams. See `docs/re/archive.md`.
   - Phase 4 extraction (2026-12-29). `python -X utf8 tools/extract.py --check` passed on the original ISO and pinned local `work/re/EBOOT.ELF`. 67 JSON banks in `script/`, 17,002 messages plus 3,926 EBOOT targets, all 20,928 rows byte-exact, 22,505 pointer slots. All 13,031 unpacked entries and ELF scanned for kana and glossary names. See `docs/re/text.md` for coverage, exclusions, controls and offsets. `tools/check.py` passed 19 tests.
   - `msgview.py --ids s14_0000,e2326e0,e235214,e248a54,e19737c` accepts JSON IDs. Verified all five in `work/qa/extract_view_final/sheet.png`, including the FA B1 glyph 﨑 and a literal [15].
-- **Next (phase 5):** Read the skill's marker, width gate and PSP notes. Test the game's proportional ASCII font and wrapper in each native box, build markers, refine the broad database groups, measure widths with proof shots and pass `boxes.py`. Preserve control codes and all references. Exclude `data` rows from edits. Check the `keep` labels in context. See `docs/re/text.md` for the limits of the phase 4 scan.
-- **Before marker QA:** The identity build preserves the signed executable and install package unchanged. Installed asset precedence needs a separate test once markers exist. Plan for archive growth because the current ISO writer appends the entire archive if it grows.
+  - Phase 5 engine work in `docs/re/markers.md`. `build/suikoden_tsumu_marker.iso` SHA-1 `f061c2c08b7999824a511a19e66412f368e212c1` cold-booted in PPSSPP. Read back all 61 nonempty banks, entry 5 and the signed ELF. Tested the original install with a prologue marker. Keep checking the installed graphics in later phases. The ISO writer now grows data.dat in place and shifts the install extent.
+  - `python -X utf8 tools/marker.py --verify` exited 0. 20,672 targets, 21,767 width rows including secondary uses, 42 groups in `docs/boxes.tsv`. Marker evidence under `work/qa/marker/`. The stored-break patch and proportional Latin support all printable ASCII. The final opening battle confirms the 82 px command cap clears the cost icon. Tested Badamhatan on the speaker plate. `tools/check.py` passed 25 tests.
+- **Next (phase 6):** Read the skill's translation and graphics notes, then `docs/re/markers.md`. Use `marker.group` and `widths` for batch export and lint. Keep doubled name codes together and check all secondary uses. The marker audit covers representative layouts. Several short labels also appear as textures and debug-only aliases use the roster limits. Check those separately. Keep the marker build and its proof independent of translated builds.
 - **Later, from recon:** movies 3051-3067 need subtitles; map and model textures were not surveyed for signs.
 - **Open bugs:** none.
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`). Input through `emu.py` is proven.

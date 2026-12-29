@@ -15,7 +15,14 @@ From the title menu after `tools/routes/boot.txt`, press Down, Circle, Down, Cir
 then Data Install. The identity ISO copied all 409,670,704 bytes of INSDIR/DATA.DAT verbatim to
 `PSP/SAVEDATA/NPJH50535INST11121201/DATA.DAT` (compared with `filecmp.cmp(..., shallow=False)`).
 The test memstick is under `work/qa/identity_install_full/memstick/`. This is a separate folder from
-the player's normal save. Compare cold boots with and without this install when markers exist.
+the player's normal save. A cold boot of the first signed marker ISO with that memstick showed
+`[54_0000]` in the dialogue buffer, just like a clean boot (work/qa/marker/install/installed.png).
+That tests script 54 only. Check edited graphics separately before release.
+
+When USRDIR/data.dat grows, `build.insert_archive` keeps its LBA and copies the disc suffix
+starting at the original end of that file. It advances the INSDIR extent by the growth in
+sectors and updates the ISO volume length. This keeps the install data and inter-file gap
+intact. Only the identity path uses the original archive size unconditionally.
 
 ## data.dat (verified)
 - Starts with a table of little-endian `(u32 offset, u32 size)`; the file id is the index. 13,031 entries, then

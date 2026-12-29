@@ -121,7 +121,7 @@ def start_psp(iso, out, *, state=None, memstick=None, extra=(), retries=4):
     for attempt in range(retries):
         try:
             return psp.Run(emu, str(iso), str(out), state=state, memstick=memstick, extra=extra)
-        except RuntimeError as e:
+        except (RuntimeError, TimeoutError) as e:
             last_err = e
             if attempt + 1 < retries:
                 time.sleep(5)
@@ -215,26 +215,30 @@ def trigger_mode(ws, mode, extra_c30=0):
 
 
 def execute_scene(iso, scene_name, out_dir, *, flag=None, save_state=None,
-                  god=False, noenc=False, fast=False, shot_every=0):
+                  god=False, noenc=False, fast=False, shot_every=0, at_title=None):
     spec = SCENES[scene_name]
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     boot_txt = (ROOT / "tools/routes/boot.txt").read_text(encoding="utf-8")
-    run = start_psp(iso, out)
+    # A marker tour can fork from its own freshly booted title screen.
+    run = at_title or start_psp(iso, out)
     try:
         ws = run.ws
         kind = spec["kind"]
         if kind == "title":
-            cur = run_route(run, 0, boot_txt, shot_every=shot_every)
+            cur = 0 if at_title else run_route(run, 0, boot_txt, shot_every=shot_every)
         elif kind == "name_entry":
-            cur = run_route(run, 0, boot_txt, shot_every=shot_every)
+            cur = 0 if at_title else run_route(run, 0, boot_txt, shot_every=shot_every)
             cur = run_route(run, cur, "6 up;60 -;6 circle;20 -", shot_every=shot_every)
             cur, ok = wait_ram(run, cur, GAMESTATE + 0x2790, 0xFFFFFFFF, 1, max_frames=300)
             if not ok:
                 return f"{scene_name}: New Game did not enter mode 1"
             cur = run_route(run, cur, f"{spec.get('wait', 240)} -", shot_every=shot_every)
         elif kind == "prologue":
-            cur = run_route(run, 0, (ROOT / "tools/routes/newgame.txt").read_text(encoding="utf-8"), shot_every=shot_every)
+            route = (ROOT / "tools/routes/newgame.txt").read_text(encoding="utf-8")
+            if at_title:
+                route = route[route.index("6 up"):]
+            cur = run_route(run, 0, route, shot_every=shot_every)
             for _ in range(18):
                 flg = r32(ws, SCRIPTOBJ + 0x974)
                 buf0 = ws.mem(SCRIPTOBJ + 0x788, 2)
@@ -245,7 +249,7 @@ def execute_scene(iso, scene_name, out_dir, *, flag=None, save_state=None,
             cur += 10
             run.run_to(cur)
         elif kind == "warp":
-            cur = run_route(run, 0, boot_txt, shot_every=shot_every)
+            cur = 0 if at_title else run_route(run, 0, boot_txt, shot_every=shot_every)
             cur = run_route(run, cur, "6 up;60 -;6 circle;20 -", shot_every=shot_every)
             cur, ok = wait_ram(run, cur, GAMESTATE + 0x2790, 0xFFFFFFFF, 1, max_frames=300)
             if not ok:
@@ -290,7 +294,7 @@ def execute_scene(iso, scene_name, out_dir, *, flag=None, save_state=None,
         else:
             return f"{scene_name}: unknown kind {kind!r}"
 
-        fin = run.shot("final.png")
+        fin = run.shot(str(out.resolve() / "final.png"))
         if psp.blank(fin):
             return f"{scene_name}: blank final frame ({out})"
         if flag is not None:
@@ -304,7 +308,8 @@ def execute_scene(iso, scene_name, out_dir, *, flag=None, save_state=None,
     except Exception as e:
         return f"{scene_name}: {e} ({out})"
     finally:
-        run.close()
+        if not at_title:
+            run.close()
 
 
 def same_picture(out_dir, names):

@@ -1,0 +1,43 @@
+# group	wrap	line_max	shot	note (em size, max rows, measurement in PSP pixels)
+notice	px	270	work/qa/marker/room2/step02.png	16 3 Centred message x100..370, arrow x389.
+bio	px	185	work/qa/marker/bio0/step03.png	14 9 x264..449 before next-page arrow.
+track	px	244	work/qa/marker/room0/step02.png	14 1 x116..360 in player.
+save	px	250	work/qa/marker/system/step02.png	14 4 Firmware metadata.
+mission	px	180	work/qa/marker/hunt/step04.png	14 1 Hunting list x30..210 before new tag.
+enemy	px	130	work/qa/marker/hunt/step04.png	14 1 Hunt target x284..414, count x428.
+record	px	96	work/qa/marker/hunt/step04.png	14 1 Personal best caption x284..380 before time x390.
+battle	px	420	work/qa/marker/fight/step16.png	14 1 Battle log starts x12. Reserve right edge, y229..250.
+command	px	82	work/qa/marker/fight/step12.png	14 1 x354..436 before cost icon at x441.
+year	px	100	work/qa/marker/system/step02.png	14 1 Reserve x10..110 in the save location row for era text.
+debug	px	124	work/qa/marker/bio0/step02.png	14 1 Roster x26..150. Debug actor aliases inherit this cell.
+star	px	86	work/qa/marker/bio0/step02.png	14 1 Star column.
+job	px	42	work/qa/marker/detail/step00.png	14 1 Short category.
+total	px	115	work/qa/marker/purchase/step01.png	14 1 Shop totals row.
+number	px	148	work/qa/marker/tour/menu_status.png	14 1 Numeric status field.
+dialogue	px	380	work/qa/marker/font/step00.png	16 3 x44 to x424 before arrow at 438. Shared by portrait and unvoiced lines.
+choice	px	292	work/qa/marker/options/step02.png	16 1 x67 to x359 including diamond. Right portrait begins at x375.
+name	px	108	work/qa/marker/detail/step01.png	14 1 x30 to x138 before affinity icon x155.
+plate	px	166	work/qa/marker/font/step00.png	16 1 Center x118 within x35..201.
+ending	px	322	work/qa/marker/last/step01.png	14 3 Alternating sides x124..446 and x10..332.
+credits	px	148	work/qa/marker/last/step05.png	14 1 Two columns with inner edges near x200 and x210.
+item	px	118	work/qa/marker/purchase/step00.png	14 1 x35 to x153 before quantity.
+equipment	px	152	work/qa/marker/tour/menu_status.png	14 1 x208 to x360 in status list.
+item_info	px	151	work/qa/marker/purchase/step00.png	14 4 Shop x303..454, also inventory.
+inventory	px	185	work/qa/marker/tour/menu_items.png	14 4 Description x270..455 below stats.
+skill	px	94	work/qa/marker/detail/step00.png	14 1 x30 to x124 before star.
+skill_info	px	149	work/qa/marker/detail/step00.png	14 4 x205..354 below target.
+stat	px	80	work/qa/marker/detail/step00.png	14 1 x274..354 target field.
+objective	px	196	work/qa/marker/tour/menu_adventure.png	14 3 x30..226 inside left journal.
+place	px	144	work/qa/marker/tour/world_map.png	14 1 x190..334 in map banner.
+legacy	px	50	work/qa/marker/bio0/step03.png	14 1 Profile skill caption x264..314 before skill x320.
+facility	px	69	work/qa/marker/tour/home_facilities.png	14 1 x26..95 after facility icon.
+button	px	85	work/qa/marker/home/step01.png	14 1 Includes icon. Four footer hints between x230 and x474, check combined row too.
+guide	px	336	work/qa/marker/tour/name_entry.png	14 2 Top ribbon after portrait at x122, end x474.
+prompt	px	412	work/qa/marker/tour/clear_data.png	16 7 Centred system message x34..446.
+answer	px	62	work/qa/marker/home/step00.png	16 1 Small confirmation x219..281.
+label	px	82	work/qa/marker/tour/menu_main.png	14 1 x44 to x126 after icon.
+heading	px	122	work/qa/marker/tour/menu_plan.png	14 1 x25..147 party list.
+chapter	px	108	work/qa/marker/tour/menu_rulebook.png	14 1 Left page title x36..144.
+topic	px	110	work/qa/marker/tour/menu_rulebook.png	14 1 x42..152 after pointer.
+article	px	240	work/qa/marker/tour/menu_rulebook.png	14 10 Right page x207..447 above page counter.
+shop	px	124	work/qa/marker/tour/shop_item.png	14 1 x65..189 inside purchase/sell strip.

@@ -5,5 +5,5 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| Entry 5 Latin atlas | Original disc, 0x6A700 | Original game | Only as a delta against the dump | Dialogue, credits and UI | Original proportional metrics |
+| `tools/insert.py` (`latin_atlas`) | Three strokes drawn for this project | Same as repo | Yes | Backslash, caret and grave accent | Blank slots 116–118, no external font |

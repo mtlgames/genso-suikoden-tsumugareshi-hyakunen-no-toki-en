@@ -15,7 +15,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 
 ## Characters
 Spellings from the earlier patch's 108 Stars guide (D2). Katakana matched to the guide by reading; check the role in
-the script when a line makes it doubtful. `max` is filled after the width gate (phase 5).
+the script when a line makes it doubtful. A blank `max` in this table uses the shared name
+limits from `docs/boxes.tsv`, 108 px at size 14 in the list and 166 px at size 16 on the
+speaker plate. Badamhatan is the widest of the 108 spellings (91 and 102 px respectively).
 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|

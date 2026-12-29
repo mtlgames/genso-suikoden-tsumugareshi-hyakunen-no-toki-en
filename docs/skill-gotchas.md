@@ -10,3 +10,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/pipeline.md` §Identity — gzip member padding can contain arbitrary bytes. Here 49 of 2,328 chunks had non-CD padding, so preserve it with unchanged streams.
 - `references/pipeline.md` §Extract — `tbl.py` interprets literal place suffixes like [15] as bytes. Leave the opening bracket unmapped so it decodes as [5B].
 - `references/platform-psp.md` — The PSP font here has FA B1 for 﨑 and lacks Python cp932's ED 95. Prefer the game's mapping in both the table and viewer.
+- `references/pipeline.md` §Marker — In Suikoden the 24-character wrap counts a single-byte letter just like a kanji. Generic text has separate measurement, pre-pass and draw branches, all three need the same stored-break policy.
+- `references/emulator-qa.md` §PPSSPP — A native null access can generate a continuous stream of debugger events. A socket timeout alone may never fire, so use a wall-clock watchdog on the exact Run subprocess.
+- `references/platform-psp.md` — The script object's +0x40C points at the message count, not the start of the script. Subtract h[7] before inspecting command offsets.

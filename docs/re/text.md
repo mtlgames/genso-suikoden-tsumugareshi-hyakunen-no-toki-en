@@ -82,8 +82,9 @@ out isolated kanji, text assembled by code, text drawn as images, movie speech o
 installed copy. Follow up with the marker build and the graphics survey.
 
 ## Line wrapper and drawer (verified by breakpoints on a dialogue line: `tools/debug/breakread.py`)
-- Wrapper around RAM 0x8818240: single-byte characters count 1 unit, Shift-JIS pairs 2, `\n` breaks, then Japanese
-  kinsoku rules. The unit limit per box is not measured yet (phase 5).
+- The original wrapper at RAM 0x881824C advances the string cursor by 1 or 2 bytes but
+  counts either as one displayed character towards the 24-character dialogue limit.
+  See [markers.md](markers.md) and [boxes.tsv](../boxes.tsv) for the English stored-break path.
 - Drawer: RAM 0x894EAE0; glyph lookup 0x894D75C (binary search over the sorted code table); single-byte characters
   (< 0x81) take their own branch at 0x894EC68.
 
@@ -91,7 +92,7 @@ installed copy. Follow up with the marker build and the graphics survey.
 | Font | Where | State |
 |---|---|---|
 | Full-width, 18 px cells, 2,180 glyphs | atlas: entry 5 at 0x168200 (512x1536, 4bpp, two glyphs per cell as 2-bit planes); code table: ELF 0x1A1FF8 (sorted cp932) | verified: rendered, pointer chain from the drawer |
-| **Single-byte proportional Latin** (A-Z, a-z, digits, punctuation) | atlas: entry 5 at 0x6A700 (320x96); supported characters ELF 0x1A3108, widths ELF 0x1A3214, char-to-glyph ELF 0x1A3296 | **verified** live in the game's dialogue box via `tools/debug/msgview.py` |
+| **Single-byte proportional Latin** (A-Z, a-z, digits, punctuation) | atlas: entry 5 at 0x6A700 (320x96); supported characters ELF 0x1A3108, widths ELF 0x1A3214, char-to-glyph ELF 0x1A318B, atlas X 0x1A3296 | **verified** live in the game's dialogue box via `tools/debug/msgview.py` |
 
 So English can very likely be written as plain ASCII with the game's own variable-width font. Missing from its list:
 `\`, `^`, backquote.
