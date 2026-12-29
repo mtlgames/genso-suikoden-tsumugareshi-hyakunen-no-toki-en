@@ -32,7 +32,7 @@
    15708
   ],
   "jp": "この洞窟にオロスク村の者が\nお邪魔していると思うのだが！",
-  "en": "I believe some people from Orosk Village are imposing on you in this cave!",
+  "en": "I believe you have some people from Orosk Village here as your guests!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -474,7 +474,7 @@
    15844
   ],
   "jp": "それで、近所のヤツと世間話してた時に\nアイオニアの兵隊の方がマシだ、って言ったんだ。\nそのせいかもしれん。",
-  "en": "Well, I was gossiping with a neighbor, and I said we were better off with the Ionian soldiers. That might be what did it.",
+  "en": "Well, I was just making small talk with a neighbor, and I said we were better off with the Ionian soldiers. Maybe that's what did it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1020,7 +1020,7 @@
    16012
   ],
   "jp": "貴様らも同じこと！\n我等の敵だ!!",
-  "en": "And the same goes for you! You are our enemies!!",
+  "en": "You are no different! You are our enemies!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1397,7 +1397,7 @@
    16128
   ],
   "jp": "ぼくも・・・母さんを殺したヤツを見つけて\nこの剣で切り刻んでやりたいと思ったことがある。",
-  "en": "There was a time when I... wanted to find whoever killed my mother, and cut them to pieces with this sword.",
+  "en": "I know how that feels... I once wanted to find whoever killed my mother and cut them to pieces with this sword.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1540,7 +1540,7 @@
    16172
   ],
   "jp": "確かに、君の言うとおり\n我々がやっているのは復讐かもしれん。",
-  "en": "Indeed, it may be as you say. It may be that what we are doing is revenge.",
+  "en": "As for you, young man... Perhaps you are right. Perhaps what we are doing is indeed revenge.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1592,7 +1592,7 @@
    16188
   ],
   "jp": "怪物を倒すためならもっとひどい怪物に\nなってもいいなんて道理はないよ。",
-  "en": "It can't be right to turn into an even worse monster, just because you want to bring one down.",
+  "en": "Fighting a monster doesn't give you the right to become an even worse one.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

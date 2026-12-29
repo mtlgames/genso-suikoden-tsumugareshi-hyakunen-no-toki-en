@@ -175,7 +175,7 @@
    10764
   ],
   "jp": "頭が上がらないなあ。",
-  "en": "We really owe him one.",
+  "en": "We'll never be able to repay him.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -617,7 +617,7 @@
    10900
   ],
   "jp": "ルルサさんには悪いけど、\n今回ばかりは言うこと聞けないな。",
-  "en": "I feel bad for Lulusa-san, but this is one time we can't do as we're told.",
+  "en": "I'm sorry, Lulusa-san, but just this once, we can't do as we're told.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -916,7 +916,7 @@
    10992
   ],
   "jp": "怪物は里を襲わなかったことになって、\nジーノもみんなも死ななかったことに・・・\nなるんだな？",
-  "en": "So then the monsters never attacked the village, and Gino and everyone else never died... That's how it works, right?",
+  "en": "So the monsters never attacked the village, and Gino and everyone else... They never died, right?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1228,7 +1228,7 @@
    11088
   ],
   "jp": "新しい土地に行ったら\nつらいことがあってもがんばろうって\n決心してるとこなのに。",
-  "en": "Here I am, making up my mind to do my best in a new land, no matter how hard it gets.",
+  "en": "Just when I'd made up my mind to stick it out in a new land, no matter how hard things got...",
   "max": null,
   "box": "dialogue",
   "status": "todo",

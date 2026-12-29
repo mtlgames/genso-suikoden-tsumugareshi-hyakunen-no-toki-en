@@ -604,7 +604,7 @@
    21524
   ],
   "jp": "はいっ!!\nこのご恩は必ずお返ししますっ!!",
-  "en": "Yes, sir!! I promise I'll return the favor!!",
+  "en": "Yes, sir!! I promise I'll pay you back for this!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -656,7 +656,7 @@
    21540
   ],
   "jp": "ラスカリス様の隊が途中、\nテラスファルマに奇襲をかけられたものの、\n彼等に救われたとのことです！",
-  "en": "Laskaris-sama's unit was ambushed by Teras Pharma on the way, but we're told those people saved them!",
+  "en": "Laskaris-sama's unit was ambushed by Teras Pharma on the way, but we've received word that our allies saved them!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1020,7 +1020,7 @@
    21652
   ],
   "jp": "弁解する気はないよ。\nおまえたちを止めるまでは！",
-  "en": "I won't make excuses. Not until we've stopped you!",
+  "en": "I'm not going to explain myself. Not until we've stopped you!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1540,7 +1540,7 @@
    21812
   ],
   "jp": "朱キ斧がここで戦っている間に、\n自分だけ・・・ですか？",
-  "en": "You mean he took his own unit and left the rest of the Vermilion Axe to fight here...?",
+  "en": "While the rest of the Vermilion Axe was fighting here, he just... took his own men and left?",
   "max": null,
   "box": "dialogue",
   "status": "todo",

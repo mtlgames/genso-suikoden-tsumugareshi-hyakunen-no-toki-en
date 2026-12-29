@@ -58,7 +58,7 @@
    22612
   ],
   "jp": "やるじゃないか！\n俺たちもうかうかしてられんな！",
-  "en": "Not bad! The rest of us had better not get complacent!",
+  "en": "Not bad! We'd better keep on our toes too!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -474,7 +474,7 @@
    22740
   ],
   "jp": "だが、言いなりになるつもりはないし\n我々の土地に土足で踏み込む口実にもさせん。",
-  "en": "But I don't intend to do as I'm told, and I won't hand them an excuse to come trampling over our land either.",
+  "en": "But I won't let them order us around, and I won't let them use the monsters as an excuse to come trampling over our land.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1280,7 +1280,7 @@
    22988
   ],
   "jp": "時代樹は意外と不便でね。\n100年前にしか戻れないんだ。",
-  "en": "Era Trees are surprisingly inconvenient, you see. This one only goes back 100 years.",
+  "en": "Era Trees are surprisingly inconvenient, you see. You can only go back exactly 100 years.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1787,7 +1787,7 @@
    23144
   ],
   "jp": "じっと・・・してろよお・・・",
-  "en": "Just... hold still, would you...?",
+  "en": "Just... hold still... please...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1852,7 +1852,7 @@
    23164
   ],
   "jp": "いいじゃないか。\nしたいようにさせてあげてよ。",
-  "en": "It's fine, isn't it? Just let her do what she wants.",
+  "en": "It's all right. Just let her hold you for a little while.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2073,7 +2073,7 @@
    23232
   ],
   "jp": "それに、あの時のミュラの涙だって\nなかったことにしたのと同じだよ。",
-  "en": "And Myra... it's as if we'd made it so you never shed those tears back then, either.",
+  "en": "And Myra... it's as if we erased those tears you shed, too.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2840,7 +2840,7 @@
    23468
   ],
   "jp": "そういう意味では、\n悩んでもしょうがないことで悩んでるな。",
-  "en": "Guess I'm worrying myself sick over something I can't change.",
+  "en": "So I guess there's no point worrying about it... and here I am worrying anyway.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3113,7 +3113,7 @@
    23552
   ],
   "jp": "また戻って来るかもしれませんね・・・",
-  "en": "They might well come back again, mightn't they...",
+  "en": "They might come back, too...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3945,7 +3945,7 @@
    23808
   ],
   "jp": "@MYHOMENM@MYHOMENMで待ってると\nある時いきなり、それまでおぼえてたのとは\n別の記憶が頭ん中に浮かぶのさ。",
-  "en": "But back at @MYHOMENM@MYHOMENM, you're waiting for everyone to come home when all of a sudden you remember things happening a different way.",
+  "en": "When I'm waiting back at @MYHOMENM@MYHOMENM, all of a sudden I remember things happening a different way.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3971,7 +3971,7 @@
    23816
   ],
   "jp": "ホドス村は何十年も前に沈んだって記憶と、\nずっとあそこにあったって記憶。\nそういう食い違った記憶が両方あるんだよ。",
-  "en": "The memory of Hodos Village sinking decades ago, and the memory of it always being right there where it is. They don't match up, but you've got both of them.",
+  "en": "I remember Hodos Village sinking decades ago, and I remember it always being right there. They don't match up, but I've got both sets of memories.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

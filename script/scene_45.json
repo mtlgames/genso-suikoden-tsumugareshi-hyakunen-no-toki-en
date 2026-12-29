@@ -2190,7 +2190,7 @@
    94196
   ],
   "jp": "ただし、少なくともそこの者が\n虚言を弄しているようには見受けられぬ、とは\n申し上げて差し支えないかと。",
-  "en": "This much, however, may safely be said: these people do not appear to be telling falsehoods.",
+  "en": "This much I can say with confidence. The one who spoke shows no sign of deceit.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3347,7 +3347,7 @@
    94552
   ],
   "jp": "あ、それで、ウォーグさん。",
-  "en": "Oh, about that, Warrg-san...",
+  "en": "Oh, and Warrg-san, there's something else...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4062,7 +4062,7 @@
    94772
   ],
   "jp": "それ以上のことを知ったところで\n何ができるわけでもない。\n無力感や絶望感、焦燥感に苛まれるだけです。",
-  "en": "Knowing more would enable one to do no more. It would only torment one with feelings of helplessness, despair and anxiety.",
+  "en": "Knowing more would do nothing to help them. It would only torment them with feelings of helplessness, despair and anxiety.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5037,7 +5037,7 @@
    95072
   ],
   "jp": "え、叡智の館では・・・\n何も・・・なかったという記憶が！\n勝手に・・・頭の中に・・・！",
-  "en": "I-I have a memory... of there being nothing... in the House of Wisdom! It just... appeared in my head...!",
+  "en": "I-I remember... We found nothing... at the House of Wisdom! That memory... it just forced its way into my head...!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5206,7 +5206,7 @@
    95124
   ],
   "jp": "杞憂ならばそれで良かったのですが\n残念ながら的中してしまったようですね。",
-  "en": "I would have been glad to be proven wrong, but unfortunately it seems I was right on the mark.",
+  "en": "I would have been glad to find my fears unfounded. Unfortunately, they appear to have been justified.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6376,7 +6376,7 @@
    95484
   ],
   "jp": "我等がアストリッド殿下と共に\nタクシスを出撃して参ったのが１年前！",
-  "en": "It was one year ago that we marched forth from Thaksis at Your Highness Astrid's side!",
+  "en": "Empress Astrid, it was but a year ago that we marched forth from Thaksis at your side!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6610,7 +6610,7 @@
    95556
   ],
   "jp": "アストリッド殿下。",
-  "en": "Your Highness Astrid.",
+  "en": "Empress Astrid.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6662,7 +6662,7 @@
    95572
   ],
   "jp": "あ、アストリッド殿下！",
-  "en": "Y-Your Highness Astrid!",
+  "en": "E-Empress Astrid!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6987,7 +6987,7 @@
    95672
   ],
   "jp": "自らテラスファルマを\n養っているというのですかっ!?",
-  "en": "You are telling me that it is breeding Teras Pharma itself!?",
+  "en": "That very Palace is breeding Teras Pharma!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -7104,7 +7104,7 @@
    95708
   ],
   "jp": "ふふっ、ごめんなさい。",
-  "en": "Heh heh. Forgive me.",
+  "en": "Ah, forgive me.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -7286,7 +7286,7 @@
    95764
   ],
   "jp": "ただ、あの人は聖皇の名にふさわしい方だと・・・\nたとえ偽りでも、伴侶としてお支えできるのは\n身に余る光栄だと信じてのことだったのですが。",
-  "en": "Only, I believed him worthy of the name of Holy Emperor... and that to support him as his consort, even a sham one, was an honor beyond my due.",
+  "en": "I agreed because I believed him worthy of the title of Holy Emperor... I thought it a greater honor than I deserved to stand by him as his wife, even if only in name.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -7442,7 +7442,7 @@
    95812
   ],
   "jp": "ふふっ、何のことです？",
-  "en": "Heh heh. Whatever do you mean?",
+  "en": "Oh? Whatever do you mean?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -10250,7 +10250,7 @@
    96676
   ],
   "jp": "あなたもわたくしの子孫・・・\nというのはさすがにできすぎですね。",
-  "en": "Then you, too, are my descendant... No, that would be altogether too neat.",
+  "en": "Could you, too, be a descendant of mine...? No, that would be altogether too neat.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -10263,7 +10263,7 @@
    96680
   ],
   "jp": "きっと・・・わたくしはこの先、\n何か良い働きをした剣士に短剣を授けるのでしょう。",
-  "en": "I imagine that one day... I shall bestow the dagger upon someone who has served me well with the sword.",
+  "en": "I imagine that one day... I shall bestow the dagger upon a swordsman for some fine deed.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -10276,7 +10276,7 @@
    96684
   ],
   "jp": "その剣士がぼくの先祖・・・\nってことですか。",
-  "en": "And that person... is my ancestor?",
+  "en": "And that swordsman... would be my ancestor?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -10328,7 +10328,7 @@
    96700
   ],
   "jp": "実は、あなたの祖先に当たるであろう剣士に\n心当たりがあるのですが・・・",
-  "en": "As it happens, I have some idea who that sword-wielding ancestor of yours might be...",
+  "en": "As it happens, I have a certain swordsman in mind who may well be your ancestor...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -10523,7 +10523,7 @@
    96760
   ],
   "jp": "そう・・・\n彼とは近しい間柄のようですね。",
-  "en": "I see... It seems that you and he are very close.",
+  "en": "I see... You seem to be very close to your commander.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -10874,7 +10874,7 @@
    96868
   ],
   "jp": "どうするんです？\nまさか、魔術の撃ち合いとか？",
-  "en": "So what do we do? Don't tell me we're gonna sling magic at each other.",
+  "en": "How do we do this? You don't mean we're going to trade spells, do you?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -11173,7 +11173,7 @@
    96960
   ],
   "jp": "はい。\nかの者に同じ剣士として話がありますれば。",
-  "en": "Yes. I would speak with them, as one who lives by the sword to another.",
+  "en": "Yes. I would speak with that person, swordsman to swordsman.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -12304,7 +12304,7 @@
    97308
   ],
   "jp": "とりあえず、この術、\nありがたく使わせてもらいますね！",
-  "en": "Anyway, thanks for the spell! I'll put it to good use!",
+  "en": "Well, thank you for the spell! I'll put it to good use!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -13019,7 +13019,7 @@
    97528
   ],
   "jp": "200年後の貴様が安穏と暮らしていられるのも\n殿下のおかげなのだぞ!!",
-  "en": "If you live in peace and comfort 200 years from now, that too is thanks to Her Highness!!",
+  "en": "Even the peace and comfort you enjoy 200 years from now are thanks to Her Highness!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -14839,7 +14839,7 @@
    98088
   ],
   "jp": "はっはっは。\n本当に大丈夫かねえ。",
-  "en": "Ha ha ha! I wonder if it really will be fine.",
+  "en": "Ha ha ha! You think we really have nothing to worry about?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -15216,7 +15216,7 @@
    98204
   ],
   "jp": "こんな技術が伝わってるなら\nオイラだって知ってるはずだー。",
-  "en": "If know-how like this had been passed down, even I oughta've heard of iiit.",
+  "en": "If anybody'd passed down a trick like this, even I'd know it by nooow.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -15424,7 +15424,7 @@
    98268
   ],
   "jp": "ぶ、無事に伝わって良かった。\nだって、す、すごいから。",
-  "en": "I-I'm glad we managed to pass it on. It's r-really amazing.",
+  "en": "I-I'm glad it made it down to us. It's r-really amazing.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -16581,7 +16581,7 @@
    98624
   ],
   "jp": "けっこうすごい技術ですよ、これ。\nこんなの考えてる時に話しかけられたら\n殴りたくなるのもわかります。",
-  "en": "This is a pretty amazing technique, you know. If somebody talked to me while I was thinking up something like this, I'd want to hit them too.",
+  "en": "This really is quite a remarkable technique. I can understand why he'd want to hit anyone who interrupted him while he was working it out.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -17426,7 +17426,7 @@
    98884
   ],
   "jp": "今の不思議な光・・・\n全く気にならないとは。",
-  "en": "That mysterious light just now... and it doesn't bother you in the least?",
+  "en": "That mysterious light just now... Aren't you the least bit curious about it?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -18648,7 +18648,7 @@
    99260
   ],
   "jp": "そんな気の毒そうな目で見んな。\nオレだって納得が行ったら考える。",
-  "en": "Don't look at me like you're sorry for me. Once I'm satisfied, I'll think about what's next.",
+  "en": "Don't look at me like you're sorry for me. Once I can accept it, I'll give it some thought.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -18713,7 +18713,7 @@
    99280
   ],
   "jp": "見回りなんかもうしなくていいんだよ。",
-  "en": "You don't have to do any more damn patrols.",
+  "en": "You can quit patrolling now, you know.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -18752,7 +18752,7 @@
    99292
   ],
   "jp": "オレの薬術が未来で役に立つなら\nオレが未来に行けなくてもガマンするよ！",
-  "en": "If my medicine's gonna be useful in the future, then I can put up with not getting to go there myself!",
+  "en": "If what I know about medicine's gonna help people in the future, I can live with not getting to go there myself!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

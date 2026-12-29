@@ -253,7 +253,7 @@
    23708
   ],
   "jp": "そう言やおまえら、なんであの小娘に\n自分のこと言わなかったんだ？",
-  "en": "Come to think of it, why didn't you two tell that girl about yourselves?",
+  "en": "Come to think of it, why didn't you two tell that little brat about yourselves?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -266,7 +266,7 @@
    23712
   ],
   "jp": "ぼくは親をアイオニアに殺されたし、\nイリアはマルティリオンの生き残りだ。",
-  "en": "You mean, \"Ionia killed one of my parents, and Ilia survived Martylion...",
+  "en": "You mean, \"Ionia killed my mother, and Ilia survived Martylion...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -708,7 +708,7 @@
    23848
   ],
   "jp": "呪術師がいねえから呪石職人もいらねえと！\nいま、そう言おうとしましたね!?",
-  "en": "\"Any hexers, so we don't need a Malicite crafter!\" That's what you were about to say, wasn't it!?",
+  "en": "\"Hexers, so we don't need a Malicite crafter!\" That's what you were about to say, wasn't it!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1202,7 +1202,7 @@
    24000
   ],
   "jp": "我々も@22アピロ丘陵@20へ向かいましょう。",
-  "en": "I suggest that we head for the @22Apiro Hills@20 as well.",
+  "en": "To pursue them, I suggest we head for the @22Apiro Hills@20.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

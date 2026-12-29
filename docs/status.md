@@ -2,21 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation and graphics batches next. Phases 0 through 5 passed. The regular build is still the Japanese identity build.
+- **Phase:** 7. Insert, fit and check is next. Phases 0 through 6 passed. `tools/build.py` still builds the Japanese identity ISO.
 - **Done:**
-  - Phase 1 recon in `docs/re/` (archive, text, fonts, graphics survey), `tools/archive.py`, `tools/tex.py`, `glossary.md`.
-  - Phase 2 debug tool (`docs/re/debug.md`):
-    - `tools/debug/warp.py` + `tools/debug/scenes.tsv`: cold-boot PPSSPPHeadless warps for 29 distinct scenes (title, name entry, prologue dialogue, world map, home base & facilities, 4 towns, weapon & item shops, present/100y/200y/Zoe fields, battle results, pause menu & every submenu incl. config/controls and rulebook, movie playback, clear data prompt, 108-stars epilogue/credits), with RAM-flag proofs, duplicate-shot detection, and opt-in `--god`/`--noenc`/`--fast` (`FLG_DB_*`).
-    - `tools/debug/save.py` + `tools/debug/save_layout.md` + `tools/debug/ppsspp_plain_save.ini` + game-written base save `tests/saves/base/NPJH50535DATA00/`: edits names, potch, levels, mode/location, flags, items/weapons, stress presets, and 4-word checksum (`0x8008..0x8018`); 3 edited saves (`test_world`, `test_home`, `test_stress`) verified via cold-boot Continue load.
-    - `tools/debug/msgview.py`: renders any script (`14-77`) or EBOOT string in the game's live dialogue box (`0x08A6CC68`) with `TEXT <id>` coverage logging and cropped 2x contact sheets; also proved the built-in proportional single-byte Latin font live in-game.
-    - `tools/debug/verify.py` (all 29 scenes + 3 edited saves + string viewer + `tools/check.py` exit 0) and `tests/test_debug.py`.
-  - Phase 3 identity build (2026-12-29) in `tools/build.py`, `tools/archive.py` and `tests/test_build.py`. All 13,031 entries rebuilt directly from the dump. The archive and ISO matched byte for byte (ISO SHA-1 `0fabef0bd8ad9fa5782f9fc9c25dd61728bc6e2c`). Cold boot reached the title menu. A separate relocation test proved entry 6 can move and use new gzip streams. See `docs/re/archive.md`.
-  - Phase 4 extraction (2026-12-29). `python -X utf8 tools/extract.py --check` passed on the original ISO and pinned local `work/re/EBOOT.ELF`. 67 JSON banks in `script/`, 17,002 messages plus 3,926 EBOOT targets, all 20,928 rows byte-exact, 22,505 pointer slots. All 13,031 unpacked entries and ELF scanned for kana and glossary names. See `docs/re/text.md` for coverage, exclusions, controls and offsets. `tools/check.py` passed 19 tests.
-  - `msgview.py --ids s14_0000,e2326e0,e235214,e248a54,e19737c` accepts JSON IDs. Verified all five in `work/qa/extract_view_final/sheet.png`, including the FA B1 glyph 﨑 and a literal [15].
-  - Phase 5 engine work in `docs/re/markers.md`. `build/suikoden_tsumu_marker.iso` SHA-1 `f061c2c08b7999824a511a19e66412f368e212c1` cold-booted in PPSSPP. Read back all 61 nonempty banks, entry 5 and the signed ELF. Tested the original install with a prologue marker. Keep checking the installed graphics in later phases. The ISO writer now grows data.dat in place and shifts the install extent.
-  - `python -X utf8 tools/marker.py --verify` exited 0. 20,672 targets, 21,767 width rows including secondary uses, 42 groups in `docs/boxes.tsv`. Marker evidence under `work/qa/marker/`. The stored-break patch and proportional Latin support all printable ASCII. The final opening battle confirms the 82 px command cap clears the cost icon. Tested Badamhatan on the speaker plate. `tools/check.py` passed 25 tests.
-- **Next (phase 6):** Read the skill's translation and graphics notes, then `docs/re/markers.md`. Use `marker.group` and `widths` for batch export and lint. Keep doubled name codes together and check all secondary uses. The marker audit covers representative layouts. Several short labels also appear as textures and debug-only aliases use the roster limits. Check those separately. Keep the marker build and its proof independent of translated builds.
-- **Later, from recon:** movies 3051-3067 need subtitles; map and model textures were not surveyed for signs.
+  - Phases 1-5: recon, debug tool, identity build, extraction, marker build. Notes in `docs/re/` (index: `docs/re/README.md`), decisions in `docs/decisions.md`.
+  - Phase 6 (2026-12-29), check `python -X utf8 tools/phase6.py`:
+    - `script/*.json`: all 20,824 text rows in English, stored without line breaks (D11). `tools/layout.py` wraps them against `docs/boxes.tsv`; `batches.py lint` finds 0 problems.
+    - Codex reviewed all 114 batches and then all 29 story chapters; the fixes are applied and counted in `docs/reviews.tsv`.
+    - `gfx/*.tsv` holds the English of every graphics label, drawn into 36 textures by `tools/gfx.py all`. The output `gfx/out/` holds original art, so it is not in git.
+    - The condensed font (`tools/latin.py`, D10) was checked in the game's dialogue box with ten real lines (`work/qa/pilot2/sheet.png`).
+- **Next (phase 7):**
+  1. **The English does not fit in the ELF yet.** EBOOT text needs about 155,600 bytes and its pools hold 130,544, so `tools/english.py` stops with "ELF text pools exhausted". Nearly all the excess is in `eboot_database`, and sharing identical strings saves only about 1,500 bytes. Find room for about 25 KB (a new loaded segment, or text moved to an archive entry); do not cut the text.
+  2. Build the English ISO from `tools/english.py` in `tools/build.py`: script banks, EBOOT text, font, textures. Until then only a pilot without the long EBOOT rows has been booted.
+  3. `docs/polish.md`: menu labels limited by width. Widen the box or window first (D4).
+  4. Movies 3051-3067 need English subtitles.
+  5. Measure in the game what phase 6 took from the code or the textures:
+     - Sprite rectangles of the graphics labels, and the tight ones: Thunder Blade, Shadow Stitch, Radiant Edge, Radiant Armor, Potency, Accuracy, Critical; the Unite and Bond tabs (44 px), "Learned" (36 px).
+     - Whether the 伝承 label on the character sheet (`gfx/sheets.tsv`, "Legacy") heads the inherited skills or is the Teach command.
+     - Graphics say "Smith Limit" where the menu text says "Smithing Limit"; "Craft" and "Smith" where the menus say Production and Smithing.
+     - The underline label e19ce80; "*Note" in e198630 and e1986d8; the `%s x%d` order in "Obtained %s x%d."; 薬 and 矢, single strings shared by several menus.
+     - The riddle in s59_0205-0213 against its room.
+     - The title logo: keep the Japanese one only if there is no official English version (D5).
+- **Later, from recon:** map and model textures were not surveyed for signs.
 - **Open bugs:** none.
-- **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`). Input through `emu.py` is proven.
+- **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`). Input through `emu.py` is proven. The redrawn textures have been checked as images only, never in the game.
 - **Waiting on the user:** nothing blocking. For information: a complete English fan patch already exists ("Suikoden: Woven Web of the Centuries" 1.0.2, Twisted Phoenix, 2021, same base dump). This project continues as its own translation and takes only name spellings from it (D2); say so if you'd rather stop.

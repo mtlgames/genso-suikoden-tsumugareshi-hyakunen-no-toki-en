@@ -162,7 +162,7 @@
    24020
   ],
   "jp": "はあ、はあ、はあ・・・\nつ、強かったですね・・・",
-  "en": "*Pant*, *pant*... Th-They were strong, weren't they...?",
+  "en": "Haah, haah, haah... Th-They were strong, weren't they...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1345,7 +1345,7 @@
    24384
   ],
   "jp": "ぼくも、シルディスさんは\n母さんに似てる気がします。",
-  "en": "I noticed a resemblance, too. You remind me of my mother, Syldis-san.",
+  "en": "I thought so, too. Syldis-san, you remind me of my mother.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1839,7 +1839,7 @@
    24536
   ],
   "jp": "あなた、一緒に来てくれる？",
-  "en": "You there, would you come with me?",
+  "en": "Would you come with me?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2567,7 +2567,7 @@
    24760
   ],
   "jp": "この、毒矢・・・テラスファルマにも、効く。\nだから・・・誰かが、作る。",
-  "en": "These, poison arrows... work, on Teras Pharma too. So... somebody, makes them.",
+  "en": "These poison arrows... work even on Teras Pharma... So... someone has to make them...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2580,7 +2580,7 @@
    24764
   ],
   "jp": "それが、たまたま・・・彼女。",
-  "en": "And that, just happened to be... her.",
+  "en": "And that someone... just happened to be her...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2632,7 +2632,7 @@
    24780
   ],
   "jp": "弓矢職人・・・連れて、来る。\n毒矢・・・教える。\nうふ、うふふ・・・",
-  "en": "A fletcher... bring one, here. Poison arrows... she'll teach them, how to make them. Hee hee, hee hee hee...",
+  "en": "A fletcher... bring one here... Mephitis... teach them to make poison arrows... Hee hee, hee hee hee...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3490,7 +3490,7 @@
    25044
   ],
   "jp": "いや、火ぃつけて燃やそう。",
-  "en": "Nah, let's set him on fire and burn him.",
+  "en": "Nah. Let's set him on fire.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3724,7 +3724,7 @@
    25116
   ],
   "jp": "じゃからわしが最初にそう言うたじゃろうが。",
-  "en": "Which is exactly what I told you in the first place.",
+  "en": "I told you from the start that no Teras Pharma could have escaped!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3737,7 +3737,7 @@
    25120
   ],
   "jp": "叡智の館にテラスファルマがいるなんて言われたら\n確認しないわけにいかないじゃないですか。",
-  "en": "When someone tells me there are Teras Pharma in the House of Wisdom, I have to see for myself, don't I?",
+  "en": "Once you told me there were Teras Pharma at the House of Wisdom, I had to check that report about the cave, didn't I?",
   "max": null,
   "box": "dialogue",
   "status": "todo",

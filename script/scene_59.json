@@ -279,7 +279,7 @@
    29060
   ],
   "jp": "どういうことだ・・・\nどういうことなんだっ!?",
-  "en": "What does it mean... What in blazes does it mean!?",
+  "en": "What does it mean... What does it all mean!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -292,7 +292,7 @@
    29064
   ],
   "jp": "く、くくくく・・・\nふはは・・・ふはははははははは!!",
-  "en": "Heh, heh heh heh... Bwa ha ha... Bwa ha ha ha ha ha!!",
+  "en": "Heh... Heh heh heh... Ha ha... Ha ha ha ha ha ha ha!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -539,7 +539,7 @@
    29140
   ],
   "jp": "そして！\nここから出てマルティリオンを襲ったのだっ!!",
-  "en": "And it was from here that they escaped and attacked Martylion!!",
+  "en": "And it was from here that they came to attack Martylion!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -591,7 +591,7 @@
    29156
   ],
   "jp": "プレゲート山を北に下れば・・・\nマルティリオンは目の前です！",
-  "en": "If one goes down Mt. Plegate to the north... Martylion is directly ahead!",
+  "en": "Martylion lies right at the foot of Mt. Plegate's northern slope!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1046,7 +1046,7 @@
    29296
   ],
   "jp": "ふははは・・・ははははははは！\nはははははははははははははははは!!",
-  "en": "Bwa ha ha ha... Ha ha ha ha ha ha! Ha ha ha ha ha ha ha ha ha ha ha ha ha!!",
+  "en": "Ha ha ha... Ha ha ha ha ha ha! Ha ha ha ha ha ha ha ha ha ha ha ha ha!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1072,7 +1072,7 @@
    29304
   ],
   "jp": "さらには自国の兵までも無駄に死なせて！\nそれでも維持せねばならぬ秩序とは！\n笑わせてくれる!!",
-  "en": "You even send your own country's soldiers to die for nothing! And this is the order that must be maintained at such a price!? Do not make me laugh!!",
+  "en": "You even send your own soldiers to die for nothing! And this is the order you must preserve at any cost!? What a magnificent joke!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1774,7 +1774,7 @@
    29520
   ],
   "jp": "わたくしはあなたにとって母親の仇。\n見捨ててお行きなさい。",
-  "en": "I killed your mother. Leave me here and go.",
+  "en": "I am your mother's murderer. You have every reason to leave me here. Go.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2580,7 +2580,7 @@
    29768
   ],
   "jp": "いったん腰を落ち着けたい。\nアクリテスに戻らないか？",
-  "en": "I'd like to sit down and collect myself first. Shall we go back to Achlites?",
+  "en": "I'd like us to sit down and think this through. Shall we return to Achlites?",
   "max": null,
   "box": "dialogue",
   "status": "todo",

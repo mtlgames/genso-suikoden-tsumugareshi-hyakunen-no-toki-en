@@ -253,7 +253,7 @@
    23640
   ],
   "jp": "あれを退治するって約束で\nブートゥルーガとオゥヤーに\n手伝ってもらってるんだから。",
-  "en": "Bhutruga and Ouya are only helping us because we promised to get rid of that thing.",
+  "en": "We promised Bhutruga and Ouya we'd get rid of that thing when they agreed to help us.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -903,7 +903,7 @@
    23840
   ],
   "jp": "ヤツめ！\n我が物顔をしおって！",
-  "en": "The fiend! It struts about as though it owned the place!",
+  "en": "The fiend! It flies about as though it owned the very skies!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2008,7 +2008,7 @@
    24180
   ],
   "jp": "確か、フェザートライブに呪術や呪石作りを\n教えた者を知らないか、と\nわしにおたずねになったはずでございますが。",
-  "en": "If I recall, you asked me whether I knew who had taught the Featherfolk hexcraft and Malicite crafting.",
+  "en": "If I recall, you asked me whether I knew who had taught the Featherfolk hexcraft or Malicite crafting.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2996,7 +2996,7 @@
    24484
   ],
   "jp": "メアメイだよー♪",
-  "en": "I'm Meamei♪",
+  "en": "Meamei here♪",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3269,7 +3269,7 @@
    24568
   ],
   "jp": "ええ、そうです！\nアストリッド様はとてもすごいお方なんです！",
-  "en": "Yes, isn't it! Astrid-sama is a truly amazing person!",
+  "en": "Oh, yes! Astrid-sama truly is amazing!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

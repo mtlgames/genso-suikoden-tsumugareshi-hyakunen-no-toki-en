@@ -786,7 +786,7 @@
    32552
   ],
   "jp": "けど、朱キ斧と戦ってる連中が他にいるなら\nそいつらと組んだ方が\nもっとたくさん奴等をブチ殺せる！",
-  "en": "But if there's anyone else out there fighting the Vermilion Axe, I can team up with 'em and butcher a whole lot more of 'em!",
+  "en": "But if I team up with other people fighting the Vermilion Axe, I can butcher a hell of a lot more of that scum!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1124,7 +1124,7 @@
    32656
   ],
   "jp": "え、そうですか？",
-  "en": "Oh, do I?",
+  "en": "Huh? I do?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2762,7 +2762,7 @@
    33160
   ],
   "jp": "魔術を使えば命が尽きるとわかっている者に\n魔石を与え続けた。\n即ち、間接的に殺したも同じ・・・と。",
-  "en": "To keep giving Magicite to people you know will die from using it is as good as killing them yourself, if indirectly... or so the thinking goes.",
+  "en": "Your Magicite crafter kept supplying them, knowing that casting would cost them their lives. That was as good as killing them, if indirectly... or so your crafter believes.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4842,7 +4842,7 @@
    33800
   ],
   "jp": "クタンの民はご存知でございましょう。\nユガの民も彼等と同じ。",
-  "en": "You are familiar with the Kutan, I trust. Much the same is true of the Yuga.",
+  "en": "You are familiar with the Kutan, I trust. We Yuga are much like them.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5011,7 +5011,7 @@
    33852
   ],
   "jp": "忍術は細々と伝わってたみたいですけど、\n呪術は失われた術だって言われてます。",
-  "en": "Ninjutsu seems to have been handed down by a few people, but they say hexcraft is a lost art.",
+  "en": "In Ionia, it seems a few people kept ninjutsu alive, but they say hexcraft is a lost art.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5375,7 +5375,7 @@
    33964
   ],
   "jp": "こんな・・・こんな私なんかが\n生き延びてしまって・・・\n本当に、なんてお詫びしていいか・・・",
-  "en": "And yet... someone like me... I was the one who survived... Truly, I don't know how I can ever apologize...",
+  "en": "And yet... someone like me... I'm still alive... I truly don't know how I can ever apologize...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5453,7 +5453,7 @@
    33988
   ],
   "jp": "魔石職人が魔石を作ってくれたから\nリファイアントも他の魔術師も戦えたんです！",
-  "en": "It's because Magicite crafters made Magicite that the Refiants and all the other mages were able to fight!",
+  "en": "The Refiants and all the other mages could fight because you and the other crafters made Magicite for them!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5492,7 +5492,7 @@
    34000
   ],
   "jp": "ラクイラさんは！\nそれが間違いだったって言ってるんですよ!?",
-  "en": "And Laquila-san, you're saying that was all a mistake!?",
+  "en": "Laquila-san! Do you realize you're saying all that was a mistake!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5674,7 +5674,7 @@
    34056
   ],
   "jp": "う・・・ううう・・・\nうううううう・・・",
-  "en": "Ohh... Ohhh... Ohhhhh...",
+  "en": "Ngh... Uuuh... Uwaaah...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5804,7 +5804,7 @@
    34096
   ],
   "jp": "早く帰るがいい。\n君は目の毒だ。",
-  "en": "Go home, and quickly. You're too great a temptation.",
+  "en": "Go home. Quickly. The very sight of you tests my resolve.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6116,7 +6116,7 @@
    34192
   ],
   "jp": "目の毒だと言っただろう。\n私の意志の強さを試そうと言うのか？",
-  "en": "I told you that you're a temptation. Do you mean to test the strength of my will?",
+  "en": "I told you the sight of you tests my resolve. Are you trying to see how long it holds?",
   "max": null,
   "box": "dialogue",
   "status": "todo",

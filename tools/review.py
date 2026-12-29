@@ -4,7 +4,9 @@
     python -X utf8 tools/review.py story 01 02 ..      [--jobs 4]   story pass (docs/story-reviewer-brief.md)
     python -X utf8 tools/review.py fixes NAME ..                    the reports' new lines as fix files (all severities)
     python -X utf8 tools/review.py apply NAME ..                    write those fixes into script/ and record the review
-    python -X utf8 tools/review.py check                            every batch and chapter has a finished, applied review
+    python -X utf8 tools/review.py verdicts                         story verdicts for qa_gate.py; after `batches.py chapters`
+                                                                    and `qa_gate.py init`, once the fixes are applied
+    python -X utf8 tools/review.py check                          every batch and chapter has a finished, applied review
 
 The reviewer can't read files, so the prompt carries everything: brief, tone, terms, voices, scene notes, text.
 Reports: work/review/<name>.md. Records that count for `check`: docs/reviews.tsv (name, model, entries, issues, minors).
@@ -143,6 +145,23 @@ def apply(label):
     return 0
 
 
+def verdicts():
+    """A story-pass verdict per chapter whose report is applied: ok when it had no Critical/Important, else fixed."""
+    done = {r.split("\t")[0]: r.split("\t") for r in RECORD.read_text(encoding="utf-8").splitlines()}
+    folder = ROOT / "work/qa/story/verdicts"
+    folder.mkdir(parents=True, exist_ok=True)
+    left = []
+    for path in sorted(CHAPTERS.glob("*.txt")):
+        row = done.get(f"story_{path.name[:2]}")
+        if not row:
+            left.append(path.stem)
+            continue
+        word, note = ("ok", "no Critical or Important") if row[2] == "0" else ("fixed", f"{row[2]} Critical/Important, {row[3]} lines changed")
+        (folder / f"{path.stem}.tsv").write_text(f"{path.stem}\t{word}\t{note}\n", encoding="utf-8", newline="\n")
+    print("\n".join(f"{name}: no applied story review" for name in left) or "verdicts written for every chapter")
+    return 1 if left else 0
+
+
 def check():
     done = {r.split("\t")[0] for r in RECORD.read_text(encoding="utf-8").splitlines()} if RECORD.exists() else set()
     missing = [p.stem for p in batches.existing() if p.stem not in done]
@@ -152,13 +171,15 @@ def check():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["batch", "story", "fixes", "apply", "check"])
+    ap.add_argument("command", choices=["batch", "story", "fixes", "apply", "verdicts", "check"])
     ap.add_argument("names", nargs="*")
     ap.add_argument("--jobs", type=int, default=4)
     args = ap.parse_args()
     REVIEWS.mkdir(parents=True, exist_ok=True)
     if args.command == "check":
         return check()
+    if args.command == "verdicts":
+        return verdicts()
     if args.command in ("fixes", "apply"):
         return max([(fixes if args.command == "fixes" else apply)(name) or 0 for name in args.names], default=0)
     batches.index()  # fill the caches before the threads start

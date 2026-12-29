@@ -328,7 +328,7 @@ Spellings from the fan wiki of the game (Gensopedia, D2). Kutan people keep the 
 - @HT is a heart, ♪ stays as ♪.
 
 ## Decisions from earlier batches
-- Items take no article in system lines: `Obtained Era Tree Sapling.`, `Handed over Era Tree Sapling.`; the Orb keeps `the`.
+- Items take no article in system lines: `Obtained Era Tree Sapling.`, `Handed over Era Tree Sapling.` (`!` where the Japanese ends in ！); the Orb keeps `the`.
 - Star names stay romaji ("Tenkai Star"); other 〜の星 are translated ("stars of upheaval").
 - 動力源 power source; 術 (barriers, control) art; 将軍 General; 母屋 main house; 本国 (Ionia) the homeland; 参謀 adviser.
 - 上級魔術師 high-ranking mage; 上級槍長 Senior Lance Captain; 総帥 supreme commander; 義勇軍 volunteer army; 砂クジラ Sand Whale.

@@ -760,7 +760,7 @@
    18192
   ],
   "jp": "あら、村長のお知り合いのお子さんですか？\nお店のお手伝い、えらいですね@HT",
-  "en": "Oh my, are you the child of someone the village head knows? Helping out in the shop, what a good boy you are@HT",
+  "en": "Oh my, does the village head know your parents? What a good boy you are, helping out in the shop@HT",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1280,7 +1280,7 @@
    18352
   ],
   "jp": "アイオニアの連中は嫌いだが\n朱キ斧なんて物騒なヤツを\n村にいれるわけには行かない。",
-  "en": "I don't like that Ionian bunch, but we can't let something as dangerous as the Vermilion Axe into our village.",
+  "en": "I don't like that Ionian bunch, but we can't let anyone as dangerous as the Vermilion Axe in here.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1813,7 +1813,7 @@
    18516
   ],
   "jp": "一応、捜索隊を出すには出したらしいが\nちゃんと調べて来るかどうかは怪しいな。",
-  "en": "I hear they did send out a search party, just for show. Whether they'll bother to look properly is anybody's guess.",
+  "en": "I hear they did send out a search party, at least. Whether they'll bother to look properly is anybody's guess.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2216,7 +2216,7 @@
    18640
   ],
   "jp": "おまえたちのようなシロウトの出る幕ではない。\n幼稚な正義感で行き当たりばったりに行動されても\n邪魔なだけだと言っているのだ。",
-  "en": "This is no place for amateurs like you. You rush about without a plan, driven by some childish sense of justice, and all you do is get in our way. That is what I am telling you.",
+  "en": "This is no place for amateurs like you. You rush about without a plan, driven by some childish sense of justice. All you do is get in our way.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

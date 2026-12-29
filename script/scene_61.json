@@ -32,7 +32,7 @@
    17084
   ],
   "jp": "将軍閣下！\n後方より何かが接近して来ます!!",
-  "en": "General! Something is approaching from behind us!!",
+  "en": "Your Excellency! Something is approaching from behind us!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -136,7 +136,7 @@
    17116
   ],
   "jp": "それを壊せばいいんだね。",
-  "en": "So we just have to break whatever that is.",
+  "en": "So we just have to destroy whatever makes it move.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -552,7 +552,7 @@
    17244
   ],
   "jp": "いきなり妄言扱いとはね。",
-  "en": "Ravings, just like that, huh?",
+  "en": "You're very quick to dismiss what we say as ravings.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -734,7 +734,7 @@
    17300
   ],
   "jp": "しょ、将軍閣下！",
-  "en": "G-General!",
+  "en": "Y-Your Excellency!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -786,7 +786,7 @@
    17316
   ],
   "jp": "第１、第２で立て直し西岸に後退せよ！\n我も直ちに戻る！",
-  "en": "Use the first and second units to steady her, and withdraw to the west shore! I shall return at once!",
+  "en": "Use the first and second engines to steady her, and withdraw to the west shore! I shall return at once!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -903,7 +903,7 @@
    17352
   ],
   "jp": "俺としちゃあダムディンの野郎を\nブチのめしてえんだが・・・",
-  "en": "Me, I'd rather be poundin' that damn Damdin into the floor...",
+  "en": "Me, I'd rather be poundin' that scum Damdin into the floor...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1475,7 +1475,7 @@
    17528
   ],
   "jp": "俺はよ・・・てめえを認めてたから\n妹を嫁にやったんだぜ・・・？",
-  "en": "I let you marry my little sister... 'cause I respected you... You know that, don't ya...?",
+  "en": "I respected you, you know... That's why I let you marry my little sister...",
   "max": null,
   "box": "dialogue",
   "status": "todo",

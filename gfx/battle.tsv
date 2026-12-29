@@ -11,7 +11,7 @@
 0,0,112,24	習得中の技で倒す	Kill with a Skill in Training	result	dy=-1
 0,24,112,24	ノーダメージ	No Damage	result	dy=-1
 0,48,112,24	2体同時に倒す	Double Kill	result	dy=-1
-0,72,112,24	ボーナスExp	Bonus Exp	result	dy=-1
+0,72,112,24	ボーナスExp	Bonus EXP	result	dy=-1
 120,0,88,24	入手金	Potch Gained	result	dy=-1
 120,24,88,24	所持金	Potch Held	result	dy=-1
 120,48,88,24	入手アイテム	Items Gained	result	dy=-1

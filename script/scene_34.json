@@ -539,7 +539,7 @@
    48536
   ],
   "jp": "朱キ斧がアイオニアを倒すって言うなら\n好きにさせればいい。",
-  "en": "If the Vermilion Axe says it'll bring down Ionia, let it do as it likes.",
+  "en": "If the Vermilion Axe wants to bring down Ionia, let them.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3451,7 +3451,7 @@
    49432
   ],
   "jp": "ふむ・・・やはりか。",
-  "en": "Hm... So that's how it is.",
+  "en": "Hm... Just as I thought.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3542,7 +3542,7 @@
    49460
   ],
   "jp": "◆いえ、いいんです。",
-  "en": "◆It's all right. We don't mind.",
+  "en": "◆It's all right, really.",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -3555,7 +3555,7 @@
    49464
   ],
   "jp": "でも、これから何が起きるか知ってるのに\n放っておくことはできませんでした。",
-  "en": "But we knew what was going to happen. We couldn't just leave you to it.",
+  "en": "But we knew what was going to happen. We couldn't just stand by and let it happen.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4296,7 +4296,7 @@
    49692
   ],
   "jp": "それより、わたし、やっとわかった。\nあなたたちが朱キ斧を止めようとする理由。",
-  "en": "More importantly, I finally understand why you're trying to stop the Vermilion Axe.",
+  "en": "Anyway... I finally understand. I know why you're trying to stop the Vermilion Axe.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4699,7 +4699,7 @@
    49816
   ],
   "jp": "本当は、一緒に来てくれて嬉しい。\nこれからもよろしく、リュセリ。",
-  "en": "The truth is, I'm happy you're coming with us. I look forward to traveling with you, Luseri.",
+  "en": "The truth is, I'm glad you're coming with us. I'll be counting on you, Luseri.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4946,7 +4946,7 @@
    49892
   ],
   "jp": "なんじゃ、欲がないのう。\n仲間の拳法家を鍛えたいならいつでも来るがええ。",
-  "en": "What's this? You don't ask for much, do you? If you want your martial artist friend trained, come by any time.",
+  "en": "Passing up a chance like that, eh? Well, if you ever want me to train your martial artist friend, come by anytime.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6688,7 +6688,7 @@
    50428
   ],
   "jp": "・・・いやいや、まさかな！\nそんなことがあるわけがない！\n私もヤキが回ったものだ、はははははは！",
-  "en": "...No, no, surely not! Such things cannot be! I must be losing my touch, ha ha ha ha ha!",
+  "en": "...No, no, surely not! Such things cannot be! I must be going soft in the head, ha ha ha ha ha!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

@@ -474,7 +474,7 @@
    117248
   ],
   "jp": "おまえの剣がスゴいのは\n英雄の子孫だからじゃないって\nあいつもわかってるはずなんだけど。",
-  "en": "He knows you're not amazing with a sword just because you're descended from a hero. At least, he should.",
+  "en": "He should know you're that good with a sword because you worked at it, not because you're descended from a hero.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -916,7 +916,7 @@
    117384
   ],
   "jp": "情けないな・・・\nこの時のために修行して来たはずなのに・・・",
-  "en": "This is pathetic... This is exactly what we've been training for...",
+  "en": "I'm pathetic... I've been training all this time for this very moment...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1371,7 +1371,7 @@
    117524
   ],
   "jp": "ボクの名前は@21ゼフォン@20。\n何者なのかは、とりあえず重要じゃない。",
-  "en": "My name's @21Zephon@20. As for what I am, that's not important for now.",
+  "en": "My name's @21Zephon@20. That's all you need to know about me for now.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1865,7 +1865,7 @@
    117676
   ],
   "jp": "で、さっき渡した玉を持った人が触れると\n100年前に戻ることができるのさ。",
-  "en": "And when someone holding that orb I gave you touches it, they can go back 100 years.",
+  "en": "And anyone holding the Orb I gave you can go back 100 years just by touching the tree.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3191,7 +3191,7 @@
    118084
   ],
   "jp": "@PLYER@PLYERたちの話では\nよくわからない人物のようだが、\n何者なんだ？",
-  "en": "From what @PLYER@PLYER and Myra tell me, you're rather hard to make out. What are you?",
+  "en": "From what @PLYER@PLYER and Myra tell me, you're something of a mystery. Just who are you?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4452,7 +4452,7 @@
    118472
   ],
   "jp": "人の力で切り抜けられない災厄ではないんだ。\nそれを忘れないでくれ。",
-  "en": "We have the strength to overcome this disaster. Never forget that.",
+  "en": "This is a disaster we can overcome by our own strength. Never forget that.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4712,7 +4712,7 @@
    118552
   ],
   "jp": "勝手にぼくたちの時代に\n戻っちゃったんだけど。",
-  "en": "We ended up back in our own time without doing anything.",
+  "en": "We suddenly found ourselves back in our own time. We didn't even try to go back.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5739,7 +5739,7 @@
    118868
   ],
   "jp": "・・・それで、トルワドさん！",
-  "en": "...Anyway, Thorwad-san!",
+  "en": "...Thorwad-san, about what we were discussing!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6610,7 +6610,7 @@
    119136
   ],
   "jp": "まあともかく、そのネルヴァンが今、\n砂漠にいるらしいんだ。",
-  "en": "Well, anyway, it seems this Nelvan is out in the desert at the moment.",
+  "en": "Well, anyway, I hear Nelvan's out in the desert at the moment.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -7442,7 +7442,7 @@
    119392
   ],
   "jp": "小競り合いにはなったが、すぐ追い返した。\n被害はなかったと言っていい。",
-  "en": "There was a skirmish, but we soon drove them off. We took next to no losses.",
+  "en": "There was a skirmish, but we soon drove them off. We came through practically unscathed.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -7637,7 +7637,7 @@
    119452
   ],
   "jp": "信じられないのはわかります。",
-  "en": "I don't blame you for not believing it.",
+  "en": "I know it's hard to believe.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -8079,7 +8079,7 @@
    119588
   ],
   "jp": "いや、少ししかわからなかったって\n言うべきだったかな。",
-  "en": "Well, perhaps I should have said I found out only a little.",
+  "en": "Well, perhaps I should have put more emphasis on \"a little.\"",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -8469,7 +8469,7 @@
    119708
   ],
   "jp": "その気持ちだけで嬉しいです。",
-  "en": "Just knowing you feel that way makes me happy.",
+  "en": "Just knowing you feel that way means a lot to me.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -8534,7 +8534,7 @@
    119728
   ],
   "jp": "一緒に戦えないのが歯がゆい、か。",
-  "en": "It's frustrating that we can't fight alongside them, is it?",
+  "en": "\"It's frustrating not to be able to fight at your side,\" huh...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -8560,7 +8560,7 @@
    119736
   ],
   "jp": "テラスファルマの増殖施設の話を聞いちゃったら\nそうも言ってられなくなったな。",
-  "en": "But now that I've heard about these facilities for breeding Teras Pharma, I can't very well go on saying that.",
+  "en": "But now that I've heard about the Teras Pharma breeding facility at the Palace, I can't very well go on saying that.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -8911,7 +8911,7 @@
    119844
   ],
   "jp": "叔父は今ごろ、たぶんラロスの森にいると思う。\n君たちが行ってみるなら、\n時代樹の苗木を引き受けるよ。",
-  "en": "He's probably in Laros Forest around now. If you'd like to go and see him, I'll take that Era Tree sapling off your hands.",
+  "en": "He's probably in Laros Forest around now. If you'd like to go and see him, I'll take care of the Era Tree sapling for you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -9496,7 +9496,7 @@
    120024
   ],
   "jp": "仲間に・・・料理人がいたら\n連れて来て、いい。",
-  "en": "If you've got... a cook with you... bring them. I don't mind.",
+  "en": "If one of your friends... is a cook... you can bring them here.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -10432,7 +10432,7 @@
    120312
   ],
   "jp": "どうかしたのか？\nいつになく焦っているようだが。",
-  "en": "Is something wrong? It's not like you to be in such a rush.",
+  "en": "Is something wrong? You seem unusually on edge.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

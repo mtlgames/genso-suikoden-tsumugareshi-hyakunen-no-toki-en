@@ -1813,7 +1813,7 @@
    51504
   ],
   "jp": "オレがバケモンを誘い出すからよ、\nあんたらでやっつけてくれ！",
-  "en": "I'll go lure the beasts out, and you guys clobber 'em!",
+  "en": "I'll lure that beast out, and you guys clobber it!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1982,7 +1982,7 @@
    51556
   ],
   "jp": "来た！　来たぞーーーっ!!",
-  "en": "They're coming! Here they cooome!!",
+  "en": "It's coming! Here it cooomes!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2008,7 +2008,7 @@
    51564
   ],
   "jp": "ヤツめ、引っかかりおった！",
-  "en": "Hah, they fell for it!",
+  "en": "Hah, the beast took the bait!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3022,7 +3022,7 @@
    51876
   ],
   "jp": "◆その前に見つけたら？",
-  "en": "◆What if we find them first?",
+  "en": "◆Why don't we try to find them first?",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -3867,7 +3867,7 @@
    52136
   ],
   "jp": "これは何のまやかしじゃ!?\n堤防だけ昔に戻したとでも言うんかっ!?",
-  "en": "What sort of trickery is this!? Are you telling me you've sent just the levee back in time!?",
+  "en": "What sort of trickery is this!? Are you telling me you've turned back time for just the levee!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5024,7 +5024,7 @@
    52492
   ],
   "jp": "そんなお門違いの罪悪感で\n仲間を無駄死にさせるつもりですか？",
-  "en": "Do you mean to let your friends die for nothing, over guilt that is not yours to bear?",
+  "en": "Do you intend to get your friends killed for nothing over a misplaced sense of guilt?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5622,7 +5622,7 @@
    52676
   ],
   "jp": "ワフディさんが仲間の薬使いから\nもらっておいてくれたんですね？",
-  "en": "So Wafdi-san did get it from his medic friend for us?",
+  "en": "So Wafdi-san got it from his medic friend for you after all?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6623,7 +6623,7 @@
    52984
   ],
   "jp": "あんたらの仲間に弓矢職人はいないのか？",
-  "en": "Don't you guys have a fletcher with you?",
+  "en": "Do you guys have a fletcher in your group?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -8326,7 +8326,7 @@
    53508
   ],
   "jp": "村の者がふがいないばかりに\nお世話をおかけしましたのう・・・",
-  "en": "I'm sorry you had to go to all this trouble because we villagers were too timid to act...",
+  "en": "I'm sorry we put you to so much trouble... We villagers should've got on with the job ourselves.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

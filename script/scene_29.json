@@ -227,7 +227,7 @@
    33168
   ],
   "jp": "いつ、どうしてこうなったのか\nまだわからないのに・・・",
-  "en": "We still don't know when it got like this, or why...",
+  "en": "We still don't know exactly when it happened or how it all came about...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -292,7 +292,7 @@
    33188
   ],
   "jp": "ケガで苦しんでるみんなを\n見捨てるのか!?",
-  "en": "Are you going to abandon all those people suffering from their wounds!?",
+  "en": "Are you just going to leave all those wounded people to suffer!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1215,7 +1215,7 @@
    33472
   ],
   "jp": "じゃあ、わたしはムーイーさんの術を\nおぼえられるかもしれないんですよね@HT",
-  "en": "Then that means I might be able to learn Mui-san's spells, doesn't it? @HT",
+  "en": "Then I might be able to learn Mui-san's healing techniques, too, mightn't I? @HT",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2164,7 +2164,7 @@
    33764
   ],
   "jp": "はい。\nわたしもムーイーさんの術、おぼえたいです。",
-  "en": "Yes. I'd like to learn Mui-san's spells as well.",
+  "en": "Yes. I'd like to learn Mui-san's healing techniques as well.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2190,7 +2190,7 @@
    33772
   ],
   "jp": "ただ、イリアさんにはムーイーの術を\n伝えられなかったね。",
-  "en": "We didn't manage to pass Mui's spells on to you, though, Ilia-san.",
+  "en": "We didn't manage to pass Mui's healing techniques on to you, though, Ilia-san.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2788,7 +2788,7 @@
    33956
   ],
   "jp": "やっちまってから気づいた俺が\nエラそうに言えた義理でもねえよな。",
-  "en": "I only thought of it once the deed was done, so I'm in no position to go lecturing anybody.",
+  "en": "I didn't think of it till after we'd gone and done it. Guess I've got no business lecturing anybody.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3685,7 +3685,7 @@
    34232
   ],
   "jp": "それに、ムーイーさんだって\nただの弱虫なんかじゃありません。\n立派な薬使いじゃないですか@HT",
-  "en": "Besides, you're not just a coward either, Mui-san. You're a very fine medic! @HT",
+  "en": "Besides, there's much more to you than that, Mui-san. You're a very fine medic! @HT",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3958,7 +3958,7 @@
    34316
   ],
   "jp": "そうなんです@HT",
-  "en": "Yes, I am! @HT",
+  "en": "That's just what I was hoping for! @HT",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4530,7 +4530,7 @@
    34492
   ],
   "jp": "よくねーよ！",
-  "en": "I do mind!",
+  "en": "No way! You're the perfect example!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4686,7 +4686,7 @@
    34540
   ],
   "jp": "母さんの時もそうだったけど・・・\nジーノが・・・",
-  "en": "It was like that with my mother... and when you, Gino...",
+  "en": "I felt that way when I lost Mom... and, Gino, when you...",
   "max": null,
   "box": "dialogue",
   "status": "todo",

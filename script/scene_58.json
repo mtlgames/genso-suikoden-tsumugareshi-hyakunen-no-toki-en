@@ -812,7 +812,7 @@
    12016
   ],
   "jp": "東は確かめてないけど、たぶんテルベの里から\nそんなに遠くじゃないと思う。",
-  "en": "I haven't seen the east for myself, but I don't think it goes very far past Therbe Village.",
+  "en": "I haven't checked how far east it goes, but I don't think it's much farther than Therbe Village.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1098,7 +1098,7 @@
    12104
   ],
   "jp": "アイオニアを滅ぼせば結界が消えて\n我々も全て食らい尽くされると言うのか？",
-  "en": "Destroy Ionia, you say, and the barrier will vanish, and we too will all be devoured?",
+  "en": "Are you saying that if we destroy Ionia, the barrier will vanish and we too will be devoured, every last one of us?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1189,7 +1189,7 @@
    12132
   ],
   "jp": "・・・何のことかね？",
-  "en": "...I have no idea what you mean.",
+  "en": "...Whatever do you mean?",
   "max": null,
   "box": "dialogue",
   "status": "todo",

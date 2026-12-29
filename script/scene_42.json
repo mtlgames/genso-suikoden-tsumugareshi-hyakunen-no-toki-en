@@ -565,7 +565,7 @@
    63492
   ],
   "jp": "でも、宝珠がないと・・・",
-  "en": "But without the orb...",
+  "en": "But without the Orb...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -669,7 +669,7 @@
    63524
   ],
   "jp": "あれ・・・100年前に・・・来た!?\n宝珠がないのに!?",
-  "en": "Wait... We came... 100 years back!? Without the orb!?",
+  "en": "Wait... We made it back... 100 years!? Without the Orb!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1020,7 +1020,7 @@
    63632
   ],
   "jp": "なかなかいい面構えではないか。",
-  "en": "But that's the look of a commander you've got there.",
+  "en": "But that's a commander's face if ever I saw one.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1644,7 +1644,7 @@
    63824
   ],
   "jp": "いなくなったとたん、\n我が物顔で暴れ回るようになってな。\n近在の者が迷惑している。",
-  "en": "But the moment those monsters were gone, they started rampaging around like they own the place. The folk who live nearby are suffering for it.",
+  "en": "But the moment the Teras Pharma were gone, those beasts started rampaging around like they owned the place. The folk who live nearby are suffering for it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2216,7 +2216,7 @@
    64000
   ],
   "jp": "当時の聖皇陛下のお妃様が将軍として\n陣頭指揮に当たっていらしたそうだから\nテラスファルマに詳しい側近もいたでしょう。",
-  "en": "I'm told the Holy Emperor's own wife led them in person, as their general. She must have had aides who knew a great deal about the Teras Pharma.",
+  "en": "I'm told the wife of the reigning Holy Emperor at the time led them in person as their general. She must have had aides who knew a great deal about the Teras Pharma.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2918,7 +2918,7 @@
    64216
   ],
   "jp": "ありがたくいただけばいいのではありませんか？\nあの様子ではお断りしても無駄でしょう。",
-  "en": "Why not simply accept it with thanks? From the look of her, refusing would do no good.",
+  "en": "Why not simply accept it with thanks? She seems quite determined to take no for an answer.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5687,7 +5687,7 @@
    65068
   ],
   "jp": "ただ、星が真の時代樹に\n関わるものじゃということは恐らく間違いない。\nすなわち、時間には縛られぬのじゃよ。",
-  "en": "Still, I doubt I am wrong that the stars are bound up with the True Era Tree. Which is to say, time does not bind them.",
+  "en": "Still, I've little doubt the stars are bound up with the True Era Tree. Which is to say, time does not bind them.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5713,7 +5713,7 @@
    65076
   ],
   "jp": "ゆえに、星はひとつの時代だけでなく\n何かでつながれたいくつかの時代に散らばり\nそこの人間に宿るというわけじゃ。",
-  "en": "And so the stars do not keep to a single age. They scatter over the several ages that something has connected, and dwell in the people there.",
+  "en": "And so, if something links several ages, the stars scatter across them all instead of keeping to one age. They dwell in the people of those ages.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5791,7 +5791,7 @@
    65100
   ],
   "jp": "そのせいで真の時代樹の力が強くなって\nテラスファルマの絶滅が過去に遡った。",
-  "en": "That made the True Era Tree stronger, so the Teras Pharma died out even earlier in history.",
+  "en": "That made the True Era Tree stronger and pushed the extinction of the Teras Pharma further back in time.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5843,7 +5843,7 @@
    65116
   ],
   "jp": "いえ・・・充分です。\nありがとうございました！",
-  "en": "No... This is more than enough. Thank you very much!",
+  "en": "That's all right... This is more than enough. Thank you very much!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6181,7 +6181,7 @@
    65220
   ],
   "jp": "ふん・・・まあ、ええじゃろう。",
-  "en": "Hmph... Well, very good.",
+  "en": "Hmph... Very well, then.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -7130,7 +7130,7 @@
    65512
   ],
   "jp": "いえ、ぼくたちもいつそうなるかわからないし\n他人ごとじゃありませんから。",
-  "en": "Not at all. The same thing could happen to us at any time. It concerns us too.",
+  "en": "Not at all. It's hard to think of it as someone else's problem when it could happen to us any day.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -7819,7 +7819,7 @@
    65724
   ],
   "jp": "知らねぇよ！\nそんなこと・・・",
-  "en": "How the hell should I know!? Something like that...",
+  "en": "How the hell should I know!? Me, a Star of Destiny...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -11186,7 +11186,7 @@
    66760
   ],
   "jp": "ええ、ぼくたちの話をしても\nぜんぜん信じてくれなかったそうです。",
-  "en": "No. He told Ketil-san about us, but I hear he wouldn't believe a word of it.",
+  "en": "No. I hear he wouldn't believe a word Kiaro told him about us.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -11459,7 +11459,7 @@
    66844
   ],
   "jp": "おお・・・これは！",
-  "en": "Ohh... This is it!",
+  "en": "Oh... This is...!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -11550,7 +11550,7 @@
    66872
   ],
   "jp": "が、術に溺れれば術に使われる。\nせいぜい気をつけることじゃな。",
-  "en": "But let yourself drown in the art, and the art will be the one using you. See that you take care.",
+  "en": "But lose yourself in the art, and the art will use you. Take heed.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

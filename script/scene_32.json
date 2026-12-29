@@ -1150,7 +1150,7 @@
    16556
   ],
   "jp": "そんなこと言っちゃダメだよ。",
-  "en": "You mustn't say things like that.",
+  "en": "You shouldn't say that.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1397,7 +1397,7 @@
    16632
   ],
   "jp": "だから、そんなこと言っちゃダメだって。",
-  "en": "I told you, you mustn't say things like that.",
+  "en": "I told you, you shouldn't say that.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1579,7 +1579,7 @@
    16688
   ],
   "jp": "◆・・・なぜです？",
-  "en": "◆...Why would we?",
+  "en": "◆...Why do you ask?",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -1683,7 +1683,7 @@
    16720
   ],
   "jp": "その前に手を打っとくのが常道だな。",
-  "en": "Standard practice is to deal with it before that happens.",
+  "en": "Best to take care of it before it comes to that.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

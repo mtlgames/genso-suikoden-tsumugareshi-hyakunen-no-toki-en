@@ -6,7 +6,7 @@
    21496
   ],
   "jp": "岩場が深く切れ込んでいるところ、か。\nたぶんここのことだね。",
-  "en": "A place where a cove cuts deep into the rocks... I think this must be it.",
+  "en": "A place where the sea has carved a deep cleft into the rocks... I think this must be it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -942,7 +942,7 @@
    21784
   ],
   "jp": "その後は、船があればできることも\n船があれば助けられる人も\nあきらめるしかなくなった。",
-  "en": "After that, people had to give up on everything they could have done with a ship... even on the people they could have saved.",
+  "en": "In the history we know, once the ships were gone, people had to give up on everything they could have done with one... even on the people they could have saved.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -981,7 +981,7 @@
    21796
   ],
   "jp": "でも、ぼくたちはあきらめたくないんです。\n船があればできることをやり遂げたい！\n船があれば助けられる人を助けたいんです！",
-  "en": "But we don't want to give up. We want to do what a ship would let us do! We want to save the people a ship would let us save!",
+  "en": "But we don't want to give up. If there's something we can do with a ship, we want to see it through! If there are people we can save with a ship, we want to save them!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1319,7 +1319,7 @@
    21900
   ],
   "jp": "ああ、諸君。\n戻ったか。",
-  "en": "Ah, there you are, my friends. You have returned.",
+  "en": "Ah, there you are. You have returned, I see.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1436,7 +1436,7 @@
    21936
   ],
   "jp": "諸君の策は成功したのだよ。",
-  "en": "Your stratagem, my friends, was a success.",
+  "en": "Your stratagem was a success, you see.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2827,7 +2827,7 @@
    22364
   ],
   "jp": "だから、あなたたちには感謝しているの。\n職人さんたちを説得してくれてありがとう！",
-  "en": "So I'm very grateful to you all. Thank you for talking the shipwrights around!",
+  "en": "So I'm very grateful to you all. Thank you for talking the craftsmen around!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3009,7 +3009,7 @@
    22420
   ],
   "jp": "あの・・・近づくも何も・・・\n薬術を教えていただくだけなんですけど。",
-  "en": "Um... Getting close to you...? I only wanted you to teach me a little about medicine.",
+  "en": "Um... I don't see why we'd have to get close... I only wanted you to teach me a little about medicine.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

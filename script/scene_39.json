@@ -84,7 +84,7 @@
    17240
   ],
   "jp": "焼き殺された人々の無念の想いがこの地に残り\n新たな命が芽生えることを許さないのだと\n言う人もいます。",
-  "en": "Some say that the bitter regret of those who burned to death still lingers in this land, and will not allow new life to take root.",
+  "en": "Some say the anguish of those who were burned alive still lingers in this land and will not allow new life to take root.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -422,7 +422,7 @@
    17344
   ],
   "jp": "ここで倒れたらしいと聞いたので\nあんな、墓標とも言えんモノを作ってはみたが\nあの下に彼女の遺体があるわけでもない。",
-  "en": "I heard that she fell somewhere here, so I made that thing, though you could hardly call it a grave marker. It is not as if her body lies beneath it.",
+  "en": "I heard she fell somewhere near here, so I made her that marker, such as it is. Her body does not lie beneath it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -552,7 +552,7 @@
    17384
   ],
   "jp": "だが、その剣はどうか？\n母であり師であるシグニイ、\nそして蒼閃流の名に恥じぬだけの腕か！",
-  "en": "But what of your sword? Are you skilled enough not to shame Syggni, your mother and your teacher, and the name of the Blue Flash Style!?",
+  "en": "But what of your blade? Can you do honor to Syggni, your mother and teacher, and to the name of the Blue Flash Style!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1163,7 +1163,7 @@
    17572
   ],
   "jp": "はい！\nよろしくお願いします！",
-  "en": "Yes! And I with you!",
+  "en": "Yes! I'm glad to have you with us!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1917,7 +1917,7 @@
    17804
   ],
   "jp": "わしの奥義を授けてくれよう！",
-  "en": "My secret art I will bestow!",
+  "en": "I shall bestow my secret art upon them!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2359,7 +2359,7 @@
    17940
   ],
   "jp": "そ、そう言われましても・・・\nこれは困りました・・・",
-  "en": "B-But what am I supposed to do about it...? Oh dear, this is a problem...",
+  "en": "I-I'm not sure what to say... Oh dear, this is a problem...",
   "max": null,
   "box": "dialogue",
   "status": "todo",

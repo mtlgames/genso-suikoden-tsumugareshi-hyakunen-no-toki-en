@@ -916,7 +916,7 @@
    128336
   ],
   "jp": "いぎなーし♪",
-  "en": "No objections♪",
+  "en": "No objectiooons♪",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2424,7 +2424,7 @@
    128800
   ],
   "jp": "みながこの事実を知っていれば\n内輪もめに血道を上げる余裕などないはずだ。",
-  "en": "If everyone knew the truth, no one would have time to waste fighting among ourselves.",
+  "en": "If everyone knew the truth, none of us would have time to waste fighting among ourselves.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4153,7 +4153,7 @@
    129332
   ],
   "jp": "丸ごと叩きつぶしちまっても\nかまわねえってわけだ！",
-  "en": "So we can smash up the whole damn place and nobody's gonna mind!",
+  "en": "So we can smash the whole damn place to bits!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5440,7 +5440,7 @@
    129728
   ],
   "jp": "俺は・・・朱キ斧は、結局のところ\n奴等から供給されたテラスファルマを使っていた。",
-  "en": "I... The Vermilion Axe, in the end, was using Teras Pharma supplied by those people.",
+  "en": "I... In the end, the Vermilion Axe was using Teras Pharma supplied by the Palace itself.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5765,7 +5765,7 @@
    129828
   ],
   "jp": "しまったな。\nその話もヤツに聞けば良かった。",
-  "en": "Damn. We should've asked him about that too.",
+  "en": "Damn. We should've asked Zephon about that too, before he left.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6155,7 +6155,7 @@
    129948
   ],
   "jp": "え・・・そうだったのか!?",
-  "en": "Huh...? It does!?",
+  "en": "Huh...? Only on those!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6246,7 +6246,7 @@
    129976
   ],
   "jp": "100年前と200年前で３体ずつ\n外のテラスファルマを中に入れて試した。",
-  "en": "We let Teras Pharma in from outside and tested them. Three from 100 years ago, and three from 200 years ago.",
+  "en": "We let three Teras Pharma inside the barrier 100 years ago and another three 200 years ago. We tested the art on all six.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6493,7 +6493,7 @@
    130052
   ],
   "jp": "俺も必要でなければ貴様のような\n得体の知れん小僧など願い下げだったのだが。",
-  "en": "Had it not been necessary, I too would have wanted nothing to do with a shady brat like you.",
+  "en": "Had it not been necessary, I too would have gladly done without you. Who knows what you are, brat?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -7442,7 +7442,7 @@
    130344
   ],
   "jp": "これからどうなろうとよ！",
-  "en": "Who gives a damn what happens next!",
+  "en": "Whatever the hell comes our way...!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -7728,7 +7728,7 @@
    130432
   ],
   "jp": "閉じ込められて、騙されて、\n憎しみ合うように仕向けられて、\n殺し合いをさせられて！",
-  "en": "They've locked us in, and lied to us! They've set us up to hate each other, and made us kill each other!",
+  "en": "They've locked us in! They've lied to us! They've made us hate each other! They've made us kill each other!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -9808,7 +9808,7 @@
    131072
   ],
   "jp": "いろいろ気をつけないと・・・",
-  "en": "I'd better keep my eyes open, in more ways than one...",
+  "en": "I'd better keep a close eye on things around here...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -10120,7 +10120,7 @@
    131168
   ],
   "jp": "後は、次の日にオレがダンジョンで入手できた成果を\n持っていくから楽しみにしてな！",
-  "en": "Then the next day, I'll bring you whatever we got out of the dungeon, so look forward to it!",
+  "en": "Then the next day, I'll bring you whatever I found in the dungeon. Bet you can't wait!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -13045,7 +13045,7 @@
    132068
   ],
   "jp": "槍が異様にうまいヤツがいてよ、\nよくバカにされたもんだぜ。",
-  "en": "There was this one guy who was freakishly good with a spear, and he never let me hear the end of it.",
+  "en": "There was this one guy who was freakishly good with a spear. Used to make fun of me all the damn time.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -13123,7 +13123,7 @@
    132092
   ],
   "jp": "ほっとけ。",
-  "en": "Mind your own business.",
+  "en": "Oh, lay off.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -13136,7 +13136,7 @@
    132096
   ],
   "jp": "てことは、はじめてだな。\n俺にそんなことを言ったやつは。",
-  "en": "Then I guess you're the first. The first one who ever told me that.",
+  "en": "Then I guess you're the first. First guy who ever said I had a knack for the spear.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -13773,7 +13773,7 @@
    132292
   ],
   "jp": "なに、共に戦うとなれば、君には背中を預ける。\n何を考えているかくらい、\n聞いておきたいものだからね。",
-  "en": "Oh, it's only that if we are to fight side by side, I shall be trusting you with my back! I would like to know what is on your mind, at the very least!",
+  "en": "Well, if we are to fight side by side, I shall be trusting you to watch my back. I would at least like to know what is on your mind.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -13838,7 +13838,7 @@
    132312
   ],
   "jp": "その感情は、\n無理やりどうにかできるものでもないだろう。\nだったら、抱えたまま歩くしかない。",
-  "en": "That feeling is not something you can simply wrestle into submission! In that case, all you can do is keep walking, and carry it with you!",
+  "en": "You cannot simply force those feelings to go away. All you can do is carry them with you and keep walking.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -13890,7 +13890,7 @@
    132328
   ],
   "jp": "その光は、闇の道を照らしてくれるだろう。",
-  "en": "Their light will show you the way down the dark road ahead!",
+  "en": "Those memories will light your way along the dark road ahead.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -14644,7 +14644,7 @@
    132560
   ],
   "jp": "・・・あーん？\nおめえ、俺にケンカ売ってんのか？",
-  "en": "...Huh? You trying to pick a fight with me?",
+  "en": "...Huh? You offering me a fight?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -14657,7 +14657,7 @@
    132564
   ],
   "jp": "先に売ってきたのはそっちだろ。\n私を剣士と知っててさ。",
-  "en": "You are the one who picked it first. You said that knowing full well I'm a swordswoman.",
+  "en": "You made the first offer. You knew full well I was a swordswoman.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -14670,7 +14670,7 @@
    132568
   ],
   "jp": "それとも、\nそのケンカは買われちゃ困るものか？\nだったら軒先には出さないことだな。",
-  "en": "Or would you rather I didn't take you up on it? Don't put it in the shop window if it's not for sale.",
+  "en": "Or were you hoping there'd be no takers? If it's not for sale, keep it out of the shop window.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -16204,7 +16204,7 @@
    133040
   ],
   "jp": "今度食事の時にでも\nじっくり話をしてみようではないか！",
-  "en": "The next time we share a meal, I shall sit down and have a good long talk about it!",
+  "en": "Next time I share a meal with someone who feels that way, I shall have a good long talk with them!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -18661,7 +18661,7 @@
    133796
   ],
   "jp": "ん。\nなんでもない。\n憧れの人には、まだまだだなって。",
-  "en": "Mm. Nothing. Just thinking you're still a long way from measuring up to someone I admire.",
+  "en": "Mm. Nothing. Just thinking you've got a long way to go to catch up to someone I used to look up to.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19311,7 +19311,7 @@
    133996
   ],
   "jp": "・・・ほんとに違う？",
-  "en": "...It's really not?",
+  "en": "...You really don't like him that way?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19558,7 +19558,7 @@
    134072
   ],
   "jp": "そうですね・・・\nいつ相手を失うか、いつ相手を残してしまうか。\nそんなことを考えたら、なかなか・・・",
-  "en": "You're right... When might I lose him? When might I leave him behind? Once you start thinking that way, it's not easy...",
+  "en": "You're right... What if I lose him? What if I'm the one who leaves him behind? Once you start thinking like that, it's hard to...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19961,7 +19961,7 @@
    134196
   ],
   "jp": "父もそうだし、\n・・・シグニイさんにも、\n私は生きていて欲しかった。",
-  "en": "My father was the same, and... Syggni-san, too. I wanted them to live.",
+  "en": "I wanted my father to live... and Syggni-san, too.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -20351,7 +20351,7 @@
    134316
   ],
   "jp": "そんなことができる相手ではないことは\n十分承知です。",
-  "en": "I'm well aware that we can't afford to show them any mercy, sir.",
+  "en": "I know full well how dangerous they are, sir. I couldn't afford to hold back.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -20832,7 +20832,7 @@
    134464
   ],
   "jp": "言葉が見つからないだけだ。\nどうせ、恨みを言ったところで、\nお互い様だと言い返されるだけだろう。",
-  "en": "I just can't find the words. Even if I told you how much I hate you, you'd only say it cuts both ways.",
+  "en": "I just can't find the words. Even if I threw what you did in your face, you'd only say it cuts both ways.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -20975,7 +20975,7 @@
    134508
   ],
   "jp": "むろん、\nお前の背中を狙うこともない。\nデューカスも同じだ。",
-  "en": "Nor will I stab you in the back, of course. The same goes for Ducas.",
+  "en": "And of course I will not stab either you or Ducas in the back.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -20988,7 +20988,7 @@
    134512
   ],
   "jp": "信じろといっても、なんの保障もないが\nここにきてじたばたするような\nみっともないまねはしない。",
-  "en": "I can offer you nothing but my word. But I will not disgrace myself by making a scene at this late hour.",
+  "en": "I can offer you nothing but my word. But I will not disgrace myself by lashing out after coming this far.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -21287,7 +21287,7 @@
    134604
   ],
   "jp": "禁書の存在が、\n真理の探究を妨げていることは明らかです。",
-  "en": "It is clear that banning these forbidden books hinders the pursuit of truth.",
+  "en": "It is clear that the ban on forbidden books hinders the pursuit of truth.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -23055,7 +23055,7 @@
    135148
   ],
   "jp": "大事な仲間は・・・もういない。\nみんなは奴等に・・・",
-  "en": "The comrades I cared about... are gone. They killed them all...",
+  "en": "The comrades I cared about... they're gone. What those scum did to them...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -23068,7 +23068,7 @@
    135152
   ],
   "jp": "だから早くあのクソ野郎どもをブッつぶしたい！",
-  "en": "That's why I wanna crush those damn scum as soon as I can!",
+  "en": "That's why I want to crush every damn one of them! The sooner the better!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -24602,7 +24602,7 @@
    135624
   ],
   "jp": "・・・自分だけ、こんな幸せでいいのか・・・？",
-  "en": "...Is it okay for me to be this happy, when I'm the only one...?",
+  "en": "...I'm the only one left... Do I really deserve to be this happy?",
   "max": null,
   "box": "dialogue",
   "status": "todo",

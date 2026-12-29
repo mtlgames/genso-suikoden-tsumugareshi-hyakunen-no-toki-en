@@ -1605,7 +1605,7 @@
    22096
   ],
   "jp": "村の連中は、朱キ斧が怪物を使うってウワサを\nまるで信じてなかった。",
-  "en": "Your fellow villagers didn't believe a word of those rumors about the Vermilion Axe using monsters.",
+  "en": "The folks back in the village didn't believe a word of those rumors about the Vermilion Axe using monsters.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1644,7 +1644,7 @@
    22108
   ],
   "jp": "村の北東に@22オロスク山@20って山があってさ。\n朱キ斧の連中がそこに大きな荷物を\nいっぱい運び込んでるのを見たんだ。",
-  "en": "There's a mountain called @22Mt. Orosk@20 northeast of the village. I saw the Vermilion Axe hauling a whole lot of big crates up there.",
+  "en": "There's a mountain called @22Mt. Orosk@20 northeast of the village. I saw the Vermilion Axe hauling a whole lot of bulky cargo up there.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1722,7 +1722,7 @@
    22132
   ],
   "jp": "この人が見た大きな荷物の中に\nあの箱も入ってるかもしれない。",
-  "en": "Those boxes could've been in with the big crates this guy saw.",
+  "en": "Those boxes might've been part of the load this guy saw.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2905,7 +2905,7 @@
    22496
   ],
   "jp": "そんなことはない・・・\nいいかね？　もう一度初めから・・・",
-  "en": "I am doing no such thing... Now, listen. Once more, from the beginning...",
+  "en": "Of course I am... Now, listen. Once more, from the beginning...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3243,7 +3243,7 @@
    22600
   ],
   "jp": "せっかく100年目の怪物を退けたというのに\n私がこんなありさまでは息子も喜ばないし・・・",
-  "en": "We drove back the centennial monsters, after all. My son would take no joy in seeing me in such a state...",
+  "en": "After all we went through to drive back the centennial monsters, my son would take no joy in seeing me like this...",
   "max": null,
   "box": "dialogue",
   "status": "todo",

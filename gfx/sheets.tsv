@@ -229,10 +229,10 @@
 0,432,24,24	技	Skill	star	dy=1
 64,432,48,24	伝承	Legacy	star	dy=1
 @image	12:15700
-0,0,48,24	剣術	Swords	skill
-0,24,48,24	拳法	Fists	skill
-0,48,48,24	槍術	Spears	skill
-0,72,48,24	弓術	Bows	skill
+0,0,48,24	剣術	Sword	skill
+0,24,48,24	拳法	Fist	skill
+0,48,48,24	槍術	Spear	skill
+0,72,48,24	弓術	Bow	skill
 0,96,48,24	忍術	Ninjutsu	skill
 0,120,48,24	魔術	Magic	skill
 0,144,48,24	呪術	Hexcraft	skill

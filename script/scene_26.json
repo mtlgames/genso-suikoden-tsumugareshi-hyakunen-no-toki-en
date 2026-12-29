@@ -448,7 +448,7 @@
    22084
   ],
   "jp": "砦の中でトルワドさんに\n修行の相手をしてもらってもダメなのか。",
-  "en": "So that's why it's no good just having you spar with him inside the fortress, Thorwad-san.",
+  "en": "So just sparring with him inside the fortress wouldn't do the trick, huh, Thorwad-san?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1059,7 +1059,7 @@
    22272
   ],
   "jp": "その人に会えば、キミも新しい魔術を\nサクッとおぼえられるかもしれないってこと。\nさっきの@PLYER@PLYER君みたいにさ。",
-  "en": "And if you meet them, you might pick up some new magic too, just like thaaat. The way @PLYER@PLYER-kun did a moment ago.",
+  "en": "Meet that mage and you might learn some new magic just like thaaat. Just like @PLYER@PLYER-kun learned that technique a moment ago.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1150,7 +1150,7 @@
    22300
   ],
   "jp": "こっちに来てからだいぶ過ぎた気がする。\nあっちがどうなってるか、すごく心配だ。",
-  "en": "I feel like we've been here a good long while. I'm really worried about how things are going back there.",
+  "en": "Feels like we've been here forever. I'm really worried about what's happening back home.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1943,7 +1943,7 @@
    22544
   ],
   "jp": "はあ・・・\nイリアにはかなわないな・・・",
-  "en": "*Sigh*... There's no fooling you, is there, Ilia...",
+  "en": "Haaah... There's no fooling you, is there, Ilia...",
   "max": null,
   "box": "dialogue",
   "status": "todo",

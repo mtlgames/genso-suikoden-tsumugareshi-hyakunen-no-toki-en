@@ -370,7 +370,7 @@
    16940
   ],
   "jp": "100年前、あそこにご禁制の書物があるってんで\nアイオニア軍が探しに行ったんだけど、\n結局見つからなかった、って話はご存知ですかね？",
-  "en": "100 years ago, the Ionian army went looking for a forbidden book that was supposed to be there, but they never did find it. Do you know that story, by any chance?",
+  "en": "100 years ago, the Ionian army went looking for forbidden books that were supposed to be there, but they never did find them. Ever hear that story, by any chance?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -604,7 +604,7 @@
    17012
   ],
   "jp": "残ってる書物を調べりゃ、\nアイオニアがなんで古い本をご禁制にしてるのか\nわかるかもしれねえ！",
-  "en": "Go through the books that are left, and you just might find out why Ionia forbids the old ones!",
+  "en": "Why, those books that are left might just hold the answer to why Ionia forbids old books!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -864,7 +864,7 @@
    17092
   ],
   "jp": "本当にテラスファルマがいない。",
-  "en": "There really aren't any Teras Pharma.",
+  "en": "The Teras Pharma really is gone.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -968,7 +968,7 @@
    17124
   ],
   "jp": "そんな・・・それじゃ、\nアイオニアの兵隊を犠牲にして・・・!?",
-  "en": "But... that means you sacrificed Ionian soldiers...!?",
+  "en": "But... that means you're sacrificing Ionian soldiers...!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -981,7 +981,7 @@
    17128
   ],
   "jp": "あんた、えげつないことするな。",
-  "en": "That's a nasty way to do things.",
+  "en": "You really do play dirty.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1007,7 +1007,7 @@
    17136
   ],
   "jp": "今のうちにテラスファルマとの戦闘を\n経験しておくことは\n第３枝団にとっても有意義だと思いますが。",
-  "en": "I believe that it is worthwhile for the 3rd Branch, too, to gain experience in fighting Teras Pharma while it still can.",
+  "en": "I would think the 3rd Branch would also benefit from gaining some experience fighting Teras Pharma now.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1787,7 +1787,7 @@
    17376
   ],
   "jp": "大先輩！\n材料、採って来たんだー！",
-  "en": "Grand masterrr! We got the materiallll!",
+  "en": "Grand master! We got the material you needed! Yeaaah!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2632,7 +2632,7 @@
    17636
   ],
   "jp": "あ！\nこれ、研究中の技術の覚え書きみたい。\nネイサって署名もあります。",
-  "en": "Oh! These look like notes on a technique she was working on. They're signed, too. \"Neisa.\"",
+  "en": "Oh! These look like notes on a technique someone's working on. They're signed, too. \"Neisa.\"",
   "max": null,
   "box": "dialogue",
   "status": "todo",

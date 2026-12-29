@@ -513,7 +513,7 @@
    37768
   ],
   "jp": "しかし、今やただの１隻たりとも存在せず\nそればかりか、大多数の人間は\n船というもの自体を全く知りません。",
-  "en": "Yet today not a single one exists. What is more, the great majority of people have never even heard of such a thing as a ship.",
+  "en": "Yet today not a single ship is known to exist. What is more, the vast majority of people have never even heard of one.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1488,7 +1488,7 @@
    38068
   ],
   "jp": "それに、メリスマ平原の先には\n空を飛ぶテラスファルマがいて、\n朱キ斧を捜すどころではないでしょう。",
-  "en": "Besides, there is a flying Teras Pharma beyond the Melisma Plains. You would hardly be in a position to search for the Vermilion Axe.",
+  "en": "Besides, a flying Teras Pharma blocks the way through the Melisma Plains. You would hardly be in a position to search for the Vermilion Axe.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1527,7 +1527,7 @@
    38080
   ],
   "jp": "早く朱キ斧を追撃したいところですが、\nメリスマ平原の先には空を飛ぶテラスファルマがいて\n朱キ斧を捜すどころではない。",
-  "en": "I would like to pursue the Vermilion Axe at once, but there is a flying Teras Pharma beyond the Melisma Plains. We are hardly in a position to search for them.",
+  "en": "I would like to pursue the Vermilion Axe at once, but a flying Teras Pharma blocks the way through the Melisma Plains. We are hardly in a position to search for them.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4595,7 +4595,7 @@
    39024
   ],
   "jp": "もし・・・\nもし私が宿星であれば！",
-  "en": "But if... If I were a Star of Destiny!",
+  "en": "But if... If I am a Star of Destiny...!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5713,7 +5713,7 @@
    39368
   ],
   "jp": "お詫びと言っては何ですけれど、\nよろしければ私の呪石生成術を・・・",
-  "en": "It is a poor sort of apology, but if you would like, my own method of creating Malicite...",
+  "en": "It is a poor sort of apology, but if you would like, I could teach you my own method of creating Malicite...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5778,7 +5778,7 @@
    39388
   ],
   "jp": "うちでも、そんな例はありませんし。",
-  "en": "We've never had a case of it among our own people, either.",
+  "en": "At least, nothing like that has ever happened in our group.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6025,7 +6025,7 @@
    39464
   ],
   "jp": "接触終了。",
-  "en": "Contact concluded.",
+  "en": "Contact terminated.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6038,7 +6038,7 @@
    39468
   ],
   "jp": "あっ！\n消えた!?",
-  "en": "Ah! Vanished!?",
+  "en": "Ah! Where'd you go!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6116,7 +6116,7 @@
    39492
   ],
   "jp": "俺の技で100年後の一族も守ってやってくれ。",
-  "en": "Use my skill to protect our people 100 years from now, too.",
+  "en": "Use my skill to protect my people 100 years from now, too.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

@@ -162,7 +162,7 @@
    37540
   ],
   "jp": "そいつが言うには、わしの知り合いが\nひとりでこの砂漠に行ったんじゃと。\nで、心配になって追いかけて来たんじゃ。",
-  "en": "Seems someone I know went off into this desert all alone. I got worried when I heard that, so I came lookin'.",
+  "en": "That old workmate told me someone I know had gone off into this desert all alone. I got worried, so I came lookin'.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -500,7 +500,7 @@
    37644
   ],
   "jp": "うむ・・・\n家族をアイオニアに殺されたんじゃ・・・",
-  "en": "Aye... Ionia killed her family...",
+  "en": "Aye... She's lost family to Ionia too...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1618,7 +1618,7 @@
    37988
   ],
   "jp": "気を確かに持っていなさい。",
-  "en": "Keep your wits about you.",
+  "en": "Brace yourselves.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1787,7 +1787,7 @@
    38040
   ],
   "jp": "君は・・・テラスファルマのこと、\n知ってたんじゃないのか？",
-  "en": "You... You knew about the Teras Pharma, didn't you?",
+  "en": "You... You knew all this about the Teras Pharma, didn't you?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3074,7 +3074,7 @@
    38436
   ],
   "jp": "・・・いや、汝が為さんと望むことを為し遂げよ。\n我が与えたのはそのための剣だ。",
-  "en": "...No. See your own wishes fulfilled. For that purpose I gave you the sword.",
+  "en": "...No. Do what you wish to do, and see it through. For that I taught you my sword art.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4608,7 +4608,7 @@
    38908
   ],
   "jp": "逆に、自分の隊の戦果が低かった責任を\n矢になすりつけたんだとしても、そういう人は\nやっぱり森には行かないと思うんです。",
-  "en": "And if he'd blamed the arrows to cover up his own unit's poor results, I don't think that sort of person would go to a forest either.",
+  "en": "And even if he'd blamed the arrows for his unit's poor showing, I don't think someone like that would go off and hide in the forest either.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5011,7 +5011,7 @@
    39032
   ],
   "jp": "おうよ！　遺してやらあ！\nオレの渾身の力作をな！",
-  "en": "Damn right! I'll leave you something, all right! The best thing I ever made!",
+  "en": "Damn right! I'll leave you the best arrow I'll ever make! I'll put everything I've got into it!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5245,7 +5245,7 @@
    39104
   ],
   "jp": "戦ってる間に自分が何をやったか思い出して\n死ぬほど後悔することもあるんだ。",
-  "en": "Sometimes you remember what you did while you were fighting, and you regret it so bad you wanna die.",
+  "en": "Sometimes you think back on what you did while you were fighting, and the regret just about kills you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5635,7 +5635,7 @@
    39224
   ],
   "jp": "なんとも・・・不思議なことでありますな。",
-  "en": "It is most... mysterious, sir.",
+  "en": "I must say, it is most... mysterious.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5687,7 +5687,7 @@
    39240
   ],
   "jp": "ようし・・・来た来たっ!!",
-  "en": "All right... Here it comes!!",
+  "en": "All right... Got it! I got it!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5726,7 +5726,7 @@
    39252
   ],
   "jp": "エルミオーネ殿・・・\n強くなって、お仲間の仇を討つのでありますか？",
-  "en": "Ermione-dono... When you are stronger, will you avenge your comrades, ma'am?",
+  "en": "Ermione-dono... Is it to avenge your comrades that you seek to grow stronger, ma'am?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5804,7 +5804,7 @@
    39276
   ],
   "jp": "けど・・・もう仇討ちとか横に置いといて\nやらなきゃいけねえことがあるって気がしてるぜ。",
-  "en": "But... I get the feelin' there's somethin' I've gotta do, and revenge can wait.",
+  "en": "But... I'm startin' to think there's somethin' I've gotta do, and I've gotta put revenge aside to do it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5843,7 +5843,7 @@
    39288
   ],
   "jp": "また俺の見回りにつきあってくれるというのか？\nいや、気持ちはありがたいがもう充分だ！",
-  "en": "You wish to join me on patrol again? No, I appreciate the thought, but you've done quite enough!",
+  "en": "You wish to join me on patrol again? No, I appreciate the thought, but you've already done more than enough!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5908,7 +5908,7 @@
    39308
   ],
   "jp": "先に言っとくが、100年後にオレの矢の作り方が\n遺ってたかどうか、オレに言うんじゃねえぞ！",
-  "en": "I'm warnin' you now! Don't tell me whether my instructions for makin' arrows are still around 100 years from now!",
+  "en": "I'm warnin' you now! Don't tell me whether anyone still knows how to make my arrow 100 years from now!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

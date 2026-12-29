@@ -383,7 +383,7 @@
    17556
   ],
   "jp": "ロシェル・・・さん？",
-  "en": "Rochelle... -san?",
+  "en": "Rochelle-san...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2320,7 +2320,7 @@
    18152
   ],
   "jp": "だが、おまえにはその血筋ゆえにではなく\n己の意志でことを為す力があると私は思う。",
-  "en": "But I believe you have the strength to get things done by your own will, and not because of the blood in your veins.",
+  "en": "But I believe it's your own will that gives you the strength to act, not the blood in your veins.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2385,7 +2385,7 @@
    18172
   ],
   "jp": "@MYHOMENM@MYHOMENMの留守番組から\nだいたいのことは聞いていたが・・・\n改めて説明されると驚くばかりだな。",
-  "en": "I'd heard most of it from the people looking after @MYHOMENM@MYHOMENM, but... having it all explained to me again, I can only marvel.",
+  "en": "I'd heard most of it from the people looking after @MYHOMENM@MYHOMENM, but... hearing the whole story from you now, I'm still stunned.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2801,7 +2801,7 @@
    18300
   ],
   "jp": "そんな・・・イヤだな、頭領。",
-  "en": "Oh, come on... Stop it, Chief.",
+  "en": "Oh, Chief... You're embarrassing me.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3048,7 +3048,7 @@
    18376
   ],
   "jp": "おまえは・・・知らず知らずのうちに\nシグニイの遺志を継いでいたのだな。",
-  "en": "Without ever knowing it... you've been carrying on what Syggni left undone.",
+  "en": "All this time... you've been carrying on Syggni's fight without even knowing it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3061,7 +3061,7 @@
    18380
   ],
   "jp": "ああ・・・そうか。\nそういうことなんだね・・・",
-  "en": "Oh... I see. So that's what it means...",
+  "en": "Oh... I see. I suppose I have, haven't I...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3152,7 +3152,7 @@
    18408
   ],
   "jp": "・・・そんなふうにも思ってるよ。\nすごく強く、ね。",
-  "en": "...That's how I feel, too. With all my heart.",
+  "en": "...I feel that just as strongly. With all my heart.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3633,7 +3633,7 @@
    18556
   ],
   "jp": "第４枝団はもうボロボロだぜ。\n俺の上官も戦死しちまった。\n鋼の枝の１本が根本から折れたも同然だ。",
-  "en": "The 4th Branch is in tatters. My superior officer was killed in action, too. It's as good as having one of the Steel Branches snapped off at the base.",
+  "en": "The 4th Branch is in tatters. My superior officer was killed in action, too. That's one of the Steel Branches all but snapped off at the base.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

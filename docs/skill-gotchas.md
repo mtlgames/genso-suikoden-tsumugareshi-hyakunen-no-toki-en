@@ -13,3 +13,9 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/pipeline.md` §Marker — In Suikoden the 24-character wrap counts a single-byte letter just like a kanji. Generic text has separate measurement, pre-pass and draw branches, all three need the same stored-break policy.
 - `references/emulator-qa.md` §PPSSPP — A native null access can generate a continuous stream of debugger events. A socket timeout alone may never fire, so use a wall-clock watchdog on the exact Run subprocess.
 - `references/platform-psp.md` — The script object's +0x40C points at the message count, not the start of the script. Subtract h[7] before inspecting command offsets.
+- `references/pipeline.md` §Marker — English menu and database text can overflow the executable's own string pools even when every line fits its box (here 156 KB into 131 KB). Compare total bytes with the pool size at the end of phase 5, not in phase 7.
+- `references/platform-psp.md` — This engine truncates `advance * size / cell`, so a font drawn at the size its advances assume has touching letters. Draw the glyphs slightly smaller than the advances.
+- `references/translation.md` §Review — Asking the codex reviewer for a ready replacement line per finding makes fixing Minors as cheap as Importants: read them, drop the ones that break a ruling, apply the file with `batches.py fix`.
+- `references/translation.md` §Review — Reviewers suggest new wording for terms and stage directions one batch at a time. Check each against the glossary, and grep for the old form elsewhere before applying it.
+- `assets/batches.py` — `write_doc` should keep the extractor's JSON indent. A different indent turned 25,000 changed lines into 277,000 in the first diff.
+- `references/graphics.md` §Parallel redraws — Give each graphics agent its own scratch folder; shared preview names overwrite each other.
