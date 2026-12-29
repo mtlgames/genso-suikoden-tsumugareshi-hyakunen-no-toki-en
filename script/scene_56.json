@@ -6,7 +6,7 @@
    16064
   ],
   "jp": "@PLYER@PLYER・・・わかる？",
-  "en": "",
+  "en": "@PLYER@PLYER... You feel it?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19,7 +19,7 @@
    16068
   ],
   "jp": "なんとなく、ね。\n気配がする。",
-  "en": "",
+  "en": "Yes, I think so. There's someone here.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -32,7 +32,7 @@
    16072
   ],
   "jp": "朱キ斧だろうかっ!?",
-  "en": "",
+  "en": "Could it be the Vermilion Axe!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -45,7 +45,7 @@
    16076
   ],
   "jp": "みんな、気をつけて。",
-  "en": "",
+  "en": "Be careful, everyone.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -58,7 +58,7 @@
    16080
   ],
   "jp": "いた！",
-  "en": "",
+  "en": "There they are!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -71,7 +71,7 @@
    16084
   ],
   "jp": "やっぱり朱キ斧か！",
-  "en": "",
+  "en": "So it was the Vermilion Axe!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -84,7 +84,7 @@
    16088
   ],
   "jp": "むっ!?　侵入者か！",
-  "en": "",
+  "en": "Hm!? Intruders!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -97,7 +97,7 @@
    16092
   ],
   "jp": "こいつら、アイオニア軍じゃないぞ！\n何者だ!?",
-  "en": "",
+  "en": "These aren't Ionian troops! Who are you people!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -110,7 +110,7 @@
    16096
   ],
   "jp": "ちっ！　面倒な！\n生かして帰すなっ!!",
-  "en": "",
+  "en": "Tch! What a nuisance! Don't let them leave alive!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -123,7 +123,7 @@
    16100
   ],
   "jp": "やっぱり、ここに・・・",
-  "en": "",
+  "en": "So they are here...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -136,7 +136,7 @@
    16104
   ],
   "jp": "奥にテラスファルマを隠してるかもしれない。\n使う前に止めないと！",
-  "en": "",
+  "en": "They might have Teras Pharma hidden farther in. We've got to stop them before they use them!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -149,7 +149,7 @@
    16108
   ],
   "jp": "おかしいな・・・朱キ斧は最初にいた３人だけだ。\nあの後、ひとりも出て来ない。",
-  "en": "",
+  "en": "That's odd... The only Vermilion Axe members we've seen are those three we met at the start. Nobody's come out since then.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -162,7 +162,7 @@
    16112
   ],
   "jp": "どこかにー、隠れてるのかもー？",
-  "en": "",
+  "en": "Maybe they're hiding somewheeere?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -175,7 +175,7 @@
    16116
   ],
   "jp": "ならいいんだけど・・・",
-  "en": "",
+  "en": "If that's all it is, fine, but...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -188,7 +188,7 @@
    16120
   ],
   "jp": "こ、これ・・・っ!?",
-  "en": "",
+  "en": "Th-This is...!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -201,7 +201,7 @@
    16124
   ],
   "jp": "テラスファルマ!!",
-  "en": "",
+  "en": "Teras Pharma!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -214,7 +214,7 @@
    16128
   ],
   "jp": "やはり間違いなかったかっ!!",
-  "en": "",
+  "en": "So there was no mistake!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -227,7 +227,7 @@
    16132
   ],
   "jp": "いいや、間違いじゃよ。",
-  "en": "",
+  "en": "Oh, but there was. A big one.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -240,7 +240,7 @@
    16136
   ],
   "jp": "おまえはっ!?",
-  "en": "",
+  "en": "You!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -253,7 +253,7 @@
    16140
   ],
   "jp": "朱キ斧の幹部・・・\n確か、ゾシオムって言ったな。",
-  "en": "",
+  "en": "One of the Vermilion Axe's leaders... Zoxiom, wasn't it?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -266,7 +266,7 @@
    16144
   ],
   "jp": "ふん・・・\nまったくもって迷惑千万な小僧どもよな。",
-  "en": "",
+  "en": "Hmph... What an infernal nuisance you whelps are.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -279,7 +279,7 @@
    16148
   ],
   "jp": "第３枝団を引っかけるはずじゃったに、\nどうでもええザコが引っかかりよった。\n大間違いもええところじゃ。",
-  "en": "",
+  "en": "It was the 3rd Branch I meant to snare, and what do I get? A pack of worthless small fry. It's as big a mistake as they come.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -292,7 +292,7 @@
    16152
   ],
   "jp": "どういう意味かねっ!?",
-  "en": "",
+  "en": "What is the meaning of this!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -305,7 +305,7 @@
    16156
   ],
   "jp": "ひゃははははは！　わからぬか!?\nこれは罠じゃと言うておるんじゃ!!",
-  "en": "",
+  "en": "Hya ha ha ha ha! You still don't see!? It's a trap, I'm telling you!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -318,7 +318,7 @@
    16160
   ],
   "jp": "第３枝団をこの山におびき寄せ\nそこのテラスファルマを解き放って\n皆殺しにしてくれようと待ち構えておったのよ！",
-  "en": "",
+  "en": "I was lying in wait to lure the 3rd Branch up this mountain, turn those Teras Pharma loose, and slaughter the lot of 'em!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -331,7 +331,7 @@
    16164
   ],
   "jp": "くっ・・・そういうことか！",
-  "en": "",
+  "en": "Ngh... So that's what this was!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -344,7 +344,7 @@
    16168
   ],
   "jp": "そのためにわざと目立つように動き回り\nダメ押しに途中の村まで襲ったと言うに・・・",
-  "en": "",
+  "en": "That's why we made such a show of moving about. We even raided the village on the way, just to make sure of it, and still...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -357,7 +357,7 @@
    16172
   ],
   "jp": "な・・・!?",
-  "en": "",
+  "en": "Wha...!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -370,7 +370,7 @@
    16176
   ],
   "jp": "つまらん！\nまったくつまらんわい！",
-  "en": "",
+  "en": "What a bore! What an utter bore!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -383,7 +383,7 @@
    16180
   ],
   "jp": "せめて、わしの仕掛けを台無しにしてくれた報い！\n受けてもらわねばなっ!!",
-  "en": "",
+  "en": "But you've gone and spoiled my lovely little trap, and you'll pay for that, at the very least!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -396,7 +396,7 @@
    16184
   ],
   "jp": "むおっ!?",
-  "en": "",
+  "en": "Mrgh!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -409,7 +409,7 @@
    16188
   ],
   "jp": "テラスファルマがっ!?",
-  "en": "",
+  "en": "The Teras Pharma!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -422,7 +422,7 @@
    16192
   ],
   "jp": "ひゃはははははははは！\nそやつのエサになるが良いわ!!",
-  "en": "",
+  "en": "Hya ha ha ha ha ha ha! Go on, be its supper!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -435,7 +435,7 @@
    16196
   ],
   "jp": "うぬっ!?",
-  "en": "",
+  "en": "Grrh!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -448,7 +448,7 @@
    16200
   ],
   "jp": "また来ますっ!!",
-  "en": "",
+  "en": "There's another one coming!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -461,7 +461,7 @@
    16204
   ],
   "jp": "はあ、はあ・・・",
-  "en": "",
+  "en": "Hah, hah...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -474,7 +474,7 @@
    16208
   ],
   "jp": "さ、さっきのおじいさんはー？",
-  "en": "",
+  "en": "Wh-Where did that old man gooo?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -487,7 +487,7 @@
    16212
   ],
   "jp": "むう、とうに逃げたかっ！",
-  "en": "",
+  "en": "Hrmm! So he fled some time ago!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -500,7 +500,7 @@
    16216
   ],
   "jp": "ごめん・・・わたしのせい。\nわたしが、朱キ斧を見たなんて言ったから・・・",
-  "en": "",
+  "en": "Sorry... This is my fault. I'm the one who said I saw the Vermilion Axe...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -513,7 +513,7 @@
    16220
   ],
   "jp": "リュセリは見たままを教えてくれただけだ。\n何も悪くないよ。",
-  "en": "",
+  "en": "You only told us what you saw, Luseri. You didn't do anything wrong.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -526,7 +526,7 @@
    16224
   ],
   "jp": "そうだよー。",
-  "en": "",
+  "en": "That's riiight.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -539,7 +539,7 @@
    16228
   ],
   "jp": "でもあいつらきっと、わたしが見てたのも知ってた。\nわたしは、泳がされてただけ・・・",
-  "en": "",
+  "en": "But I bet they knew I was watching, too. They just let me go so I'd spread the word...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -552,7 +552,7 @@
    16232
   ],
   "jp": "そうだとしても、\nぼくは引っかけられたとは思わないよ。",
-  "en": "",
+  "en": "Even if they did, I don't feel like we were tricked.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -565,7 +565,7 @@
    16236
   ],
   "jp": "え・・・？",
-  "en": "",
+  "en": "Huh...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -578,7 +578,7 @@
    16240
   ],
   "jp": "ぼくたちが来なければ、連中の狙いどおり\nアイオニアの兵隊が来たかもしれない。",
-  "en": "",
+  "en": "If we hadn't come, the Ionian soldiers might have, just like they were hoping.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -591,7 +591,7 @@
    16244
   ],
   "jp": "テラスファルマに襲われて\nひどい被害が出たかもしれない。\nヒオニ村までやられたかもしれない。",
-  "en": "",
+  "en": "The Teras Pharma might have attacked them, and a lot of people could have been hurt. Even Hioni Village might have been hit.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -604,7 +604,7 @@
    16248
   ],
   "jp": "それに比べたら、\nぼくたちが少し苦労しただけですんで良かった、\nって思えるだろ？",
-  "en": "",
+  "en": "Compared to that, we should be glad it only cost us a little trouble. Don't you think?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -617,7 +617,7 @@
    16252
   ],
   "jp": "・・・・・・・・・お人好し。",
-  "en": "",
+  "en": ".........You're too nice.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -630,7 +630,7 @@
    16256
   ],
   "jp": "おひとよしー♪",
-  "en": "",
+  "en": "Too niiice♪",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -643,7 +643,7 @@
    16260
   ],
   "jp": "そ、そうかな。",
-  "en": "",
+  "en": "Y-You think so?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -656,7 +656,7 @@
    16264
   ],
   "jp": "そう。",
-  "en": "",
+  "en": "Yes.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -669,7 +669,7 @@
    16268
   ],
   "jp": "でも、ありがとう。",
-  "en": "",
+  "en": "But thank you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -682,7 +682,7 @@
    16272
   ],
   "jp": "諸君っ！\nお取り込み中たいへん恐縮だがっ！",
-  "en": "",
+  "en": "My friends! I do so hate to interrupt this tender moment!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -695,7 +695,7 @@
    16276
   ],
   "jp": "お取り込み中って・・・",
-  "en": "",
+  "en": "Tender moment...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -708,7 +708,7 @@
    16280
   ],
   "jp": "我々は一度フェアピークに\n戻るべきではないだろうかっ！",
-  "en": "",
+  "en": "But should we not return to Fairpeak for the time being!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -721,7 +721,7 @@
    16284
   ],
   "jp": "そうか・・・\n朱キ斧の狙いは第３枝団だったんだから。",
-  "en": "",
+  "en": "Right... The 3rd Branch was what the Vermilion Axe was after.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -734,7 +734,7 @@
    16288
   ],
   "jp": "・・・・・・・",
-  "en": "",
+  "en": ".......",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -747,7 +747,7 @@
    16292
   ],
   "jp": "◆うん…",
-  "en": "",
+  "en": "◆Yeah...",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -760,7 +760,7 @@
    16296
   ],
   "jp": "◆いや、でも…",
-  "en": "",
+  "en": "◆Well, but...",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -773,7 +773,7 @@
    16300
   ],
   "jp": "フェアピークに何か仕掛けてるかもしれない。\n様子を見に戻った方が良さそうだね。",
-  "en": "",
+  "en": "They might have set something up at Fairpeak. We'd better go back and check on things.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -786,7 +786,7 @@
    16304
   ],
   "jp": "フェアピークを襲うなら、\n最初からやってるんじゃないかな。",
-  "en": "",
+  "en": "If they were going to attack Fairpeak, I think they'd have done it from the start.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -799,7 +799,7 @@
    16308
   ],
   "jp": "こんなまどろっこしい罠なんか仕掛けないで。",
-  "en": "",
+  "en": "They wouldn't have bothered with such a roundabout trap.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -812,7 +812,7 @@
    16312
   ],
   "jp": "それは確かにそうだがっ！",
-  "en": "",
+  "en": "That is certainly true!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -825,7 +825,7 @@
    16316
   ],
   "jp": "ここからどこへ行くにしたって通り道なんだし\n一応様子を見るくらい、いいと思うけど。",
-  "en": "",
+  "en": "We have to pass through there wherever we go next. I don't see the harm in checking on it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -838,7 +838,7 @@
    16320
   ],
   "jp": "ああ・・・それもそうだね。",
-  "en": "",
+  "en": "Oh... That's true.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -851,7 +851,7 @@
    16324
   ],
   "jp": "スイッチ１を押した！",
-  "en": "",
+  "en": "Pressed Switch 1!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -864,7 +864,7 @@
    16328
   ],
   "jp": "スイッチ２を押した！",
-  "en": "",
+  "en": "Pressed Switch 2!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -877,7 +877,7 @@
    16332
   ],
   "jp": "スイッチ３を押した！",
-  "en": "",
+  "en": "Pressed Switch 3!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -890,7 +890,7 @@
    16336
   ],
   "jp": "スイッチ４を押した！",
-  "en": "",
+  "en": "Pressed Switch 4!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -903,7 +903,7 @@
    16340
   ],
   "jp": "石壁が開いた！",
-  "en": "",
+  "en": "The stone wall opened!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -916,7 +916,7 @@
    16344
   ],
   "jp": "これ、何だろう・・・カバンかな？",
-  "en": "",
+  "en": "I wonder what this is... A bag, maybe?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -929,7 +929,7 @@
    16348
   ],
   "jp": "中にいろいろ入ってるけどみんなボロボロだな。\n古いものなのかも・・・",
-  "en": "",
+  "en": "There are all sorts of things inside, but they're all falling apart. It might be pretty old...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -942,7 +942,7 @@
    16352
   ],
   "jp": "あ、これ・・・楽譜みたいだ。\nでも、ぼくたちが知ってる楽譜とは\nちょっと違う気がするな。",
-  "en": "",
+  "en": "Oh, this... It looks like sheet music. But it seems a little different from the kind we know.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -955,7 +955,7 @@
    16356
   ],
   "jp": "見せて見せてー♪",
-  "en": "",
+  "en": "Show Meamei, show Meameiii♪",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -968,7 +968,7 @@
    16360
   ],
   "jp": "うん、いいけど・・・",
-  "en": "",
+  "en": "Sure, here you go...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -981,7 +981,7 @@
    16364
   ],
   "jp": "あー♪\nこれ、メアメイたちの楽譜だよー♪",
-  "en": "",
+  "en": "Ohhh♪ This is sheet music from Meamei's people♪",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -994,7 +994,7 @@
    16368
   ],
   "jp": "えっ？\nフェザートライブの楽譜ってこと？",
-  "en": "",
+  "en": "Huh? You mean it's Featherfolk sheet music?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1007,7 +1007,7 @@
    16372
   ],
   "jp": "そうー♪",
-  "en": "",
+  "en": "That's riiight♪",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1020,7 +1020,7 @@
    16376
   ],
   "jp": "ほらー、ここに@21クーカブラ@20って書いてあるー♪\nきっとこれ、作曲した人の名前だよー♪",
-  "en": "",
+  "en": "Look, it says @21Kookaburra@20 right here♪ Meamei bets that's the name of whoever wrote it♪",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1033,7 +1033,7 @@
    16380
   ],
   "jp": "んー、でもこれ難しそうだよー。\nメアメイに弾けるかなあ・・・",
-  "en": "",
+  "en": "Hmm, but this looks really haaard. Meamei's not sure she can play it...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1046,7 +1046,7 @@
    16384
   ],
   "jp": "うわっ!?",
-  "en": "",
+  "en": "Whoa!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1059,7 +1059,7 @@
    16388
   ],
   "jp": "えっ!?　なに!?　なにー!!!?",
-  "en": "",
+  "en": "Huh!? What!? What is iiit!!!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1072,7 +1072,7 @@
    16392
   ],
   "jp": "今のは・・・\n技を受け継ぐ時と同じ・・・？",
-  "en": "",
+  "en": "That was... just like when we inherit a skill...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1085,7 +1085,7 @@
    16396
   ],
   "jp": "あー、ビックリしたー！",
-  "en": "",
+  "en": "Ohhh, that scared Meamei!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1098,7 +1098,7 @@
    16400
   ],
   "jp": "メアメイ、もしかしてその曲、\n弾けるようになってない？",
-  "en": "",
+  "en": "Meamei, by any chance, can you play that piece now?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1111,7 +1111,7 @@
    16404
   ],
   "jp": "え？",
-  "en": "",
+  "en": "Huh?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1124,7 +1124,7 @@
    16408
   ],
   "jp": "・・・・・・・・・",
-  "en": "",
+  "en": ".........",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1137,7 +1137,7 @@
    16412
   ],
   "jp": "ほ、ほんとだー♪",
-  "en": "",
+  "en": "Y-You're riiight♪ Meamei can play it♪",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1150,7 +1150,7 @@
    16416
   ],
   "jp": "ぜんぜん知らない曲だったのに\nもう楽譜見なくても弾けるよー♪",
-  "en": "",
+  "en": "Meamei didn't know this piece at all, and now she can play it without even looking at the music♪",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1163,7 +1163,7 @@
    16420
   ],
   "jp": "すっごーーーい♪\nどうしてー!?",
-  "en": "",
+  "en": "Wooow♪ How come!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1176,7 +1176,7 @@
    16424
   ],
   "jp": "クーカブラってフェザートライブも\n宿星だったのかもしれない。",
-  "en": "",
+  "en": "Maybe this Featherfolk, Kookaburra, was a Star of Destiny too.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1189,7 +1189,7 @@
    16428
   ],
   "jp": "きっと、トルワドさんたちの技を受け継いだのと\n同じことなんだと思うけど・・・",
-  "en": "",
+  "en": "I think it must be the same thing as when we inherited skills from Thorwad-san and the others...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1202,7 +1202,7 @@
    16432
   ],
   "jp": "ふーん・・・？",
-  "en": "",
+  "en": "Hmmmm...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1215,7 +1215,7 @@
    16436
   ],
   "jp": "よくわかんないけど、\n弾けるようになって嬉しいよー♪\nいつでも弾いてあげるよー♪",
-  "en": "",
+  "en": "Meamei doesn't really get it, but she's happy she can play it♪ She'll play it for you anytime♪",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1228,7 +1228,7 @@
    16440
   ],
   "jp": "『クーカブラ』の技を受け継いだ",
-  "en": "",
+  "en": "Inherited Kookaburra's skill!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1241,7 +1241,7 @@
    16444
   ],
   "jp": "うーん、いまいち分からないな\n今度、誰か連れてこよう。",
-  "en": "",
+  "en": "Hmm, I can't quite make it out. I'll bring someone along next time.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1254,7 +1254,7 @@
    16448
   ],
   "jp": "氷結石を手に入れた",
-  "en": "",
+  "en": "Obtained Frost Stone.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1267,7 +1267,7 @@
    16452
   ],
   "jp": "これが氷結石かな。\nダグズマさんのところに持っていこう。",
-  "en": "",
+  "en": "I wonder if this is the Frost Stone. Let's take it to Dagzuma-san.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1280,7 +1280,7 @@
    16456
   ],
   "jp": "start event!!\nダミー400!!",
-  "en": "",
+  "en": "start event!!\nDummy 400!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1293,7 +1293,7 @@
    16460
   ],
   "jp": "start event!!\nダミー401!!",
-  "en": "",
+  "en": "start event!!\nDummy 401!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1306,7 +1306,7 @@
    16464
   ],
   "jp": "start event!!\nダミー402!!",
-  "en": "",
+  "en": "start event!!\nDummy 402!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1319,7 +1319,7 @@
    16468
   ],
   "jp": "start event!!\nダミー403!!",
-  "en": "",
+  "en": "start event!!\nDummy 403!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1332,7 +1332,7 @@
    16472
   ],
   "jp": "start event!!\nダミー404!!",
-  "en": "",
+  "en": "start event!!\nDummy 404!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1345,7 +1345,7 @@
    16476
   ],
   "jp": "start event!!\nダミー405!!",
-  "en": "",
+  "en": "start event!!\nDummy 405!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1358,7 +1358,7 @@
    16480
   ],
   "jp": "start event!!\nダミー406!!",
-  "en": "",
+  "en": "start event!!\nDummy 406!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1371,7 +1371,7 @@
    16484
   ],
   "jp": "start event!!\nダミー407!!",
-  "en": "",
+  "en": "start event!!\nDummy 407!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1384,7 +1384,7 @@
    16488
   ],
   "jp": "start event!!\nダミー408!!",
-  "en": "",
+  "en": "start event!!\nDummy 408!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1397,7 +1397,7 @@
    16492
   ],
   "jp": "start event!!\nダミー409!!",
-  "en": "",
+  "en": "start event!!\nDummy 409!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

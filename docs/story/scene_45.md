@@ -1,0 +1,22 @@
+# scene_45 - Behemoth's Bones (present camp) = Zephtelos Fortress (200y); desert ruin in 100y
+- s45_0000-0114 (present): Jagwan's camp under the giant bones. Gonbosren (Scalehorde armorer) wants a good bone; the shard gives him Trimalchio's skill; he joins (0096).
+- s45_0115-0152 (100y): an Era Tree already stands though Warrg has not planted his; Zephon says it is older. Warrg cannot travel with them.
+- s45_0153-0219 (200y): first meeting with Astrid, Radnin (Scalehorde) and Maximus. "What are Teras Pharma?": choice to hear now or not (0193-0207), both lead to meeting in the desert (scene_44).
+- s45_0220-0241: Sau Jin, head craftsman: the Jins are Kutan people, adults who look like children; the Kutan Republic is lost outside the barrier. s45_0242-0264 (100y): Warrg again.
+- s45_0265-0338 (100y): Nelvan. REVEAL: people threw the truth away themselves after Astrid's too-easy victory; forced book hunts came later; the same mood led Martylion and Schradt to independence and war. No off-cycle Teras Pharma on record.
+- s45_0339-0380 (present): Vermilion Axe men (red gauntlet on right hand) hunt Guilleriga, Regius's Featherfolk spy; taken to Bayan Oasis.
+- s45_0381-0415 (present, late): Quinelia, Zaveed (now ally), Jagwan, Ilia. ALTERNATE HISTORY: the Palace rewrites the past so the House of Wisdom is empty; those beside an Era Tree keep double memories (0387-0390). Therbe's Era Tree had also vanished (0393).
+- s45_0416-0468: plan to save ships from being scrapped: Sau plants at Navarre's east coast (200y), Nelvan is won over by the chance to see a ship (100y).
+- s45_0469-0507 (200y): Astrid told the Palace breeds Teras Pharma; will not go home (she would be killed), has it watched. s45_0508-0537: Satiyaka and Fridika report Grubs carrying boxes from the House of Wisdom (Mt. Hioni) and from the Palace itself (Mt. Orosk) and releasing Teras Pharma outside the barrier.
+- s45_0538-0576 (200y, before the final assault): REVEAL: Holy Emperor Renefarious never ages; the "4th" and "13th" are one man since the 1st, and he cannot leave the Palace. Astrid is empress in name only; she tests the Hero ("kill me?"). She is preparing something herself.
+- s45_0577-0677 (200y): Kiaro (medic). Skill: Ilia / Moudi.
+- s45_0678-0771, 1421-1440 (200y): Peljid, lancer who cannot stop patrolling. Ducas / Ermione. REVEAL (comic): she is a woman (0731). Smith brother Enhebat; Noderry / Cadmus cannot copy his work.
+- s45_0772-0795: Astrid recognises the Hero's dagger as her family's: heirloom passed to a swordsman, via Thorwad.
+- s45_0796-0948: Astrid tests Myra against an illusion (Zephon refuses: "I'm bad with her"); fail 0911-0924, win 0925-0948 (skill). Inside: 0842-0867 Riolta Plains lead, 0868-0910 Diriri lead (variants for Meamei 0871, Bhutruga 0878, Guilleriga 0880).
+- s45_0949-0991: Fridika tails the party; Regius proves himself with ninjutsu. s45_0992-1047: Radnin v. Jagwan brawl to friendship. s45_1048-1052: Maximus's summons to the desert.
+- s45_1053-1089 (100y): Forne meets Nelvan, author of her favourite book, and corrects it.
+- s45_1090-1101 (present): Scalehorde hands over a 200-year-old spear left for the group.
+- s45_1102-1200, 1201-1276: Sau, Seu and Sou Jin leave research on stone tablets, read 100 years later (Judiela / Gonbosren; Ouya / Ephil; Najin / Ristil). 1109-1144: Sau sends Kiaro to Tios about the "tiresome" armorer (Ketil).
+- s45_1277-1368 (200y): Jandak, soldier turned cook (Lulusa / Scharff); leads to the Liuis family butler on the Southern Road.
+- s45_1369-1420: Suu Jin's hammer lost in the waterway: found rusted in dry 100y, then intact in 200y; her tablet looks like scribble (Noderry / Cadmus).
+- s45_1441-1458: repeat chatter. s45_1446 and 1459-1468: dummies (1446 "start event!! / フリディカ!!", then 310-319).

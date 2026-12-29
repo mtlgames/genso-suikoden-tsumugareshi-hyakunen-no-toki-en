@@ -1,0 +1,76 @@
+# Full screens and the title logo
+# Written by work/gfx/make_screens.py
+@style	head	font=FiraSansCondensed-Bold size=24 fill=#f60000 pad=0 clear=none
+@style	body	font=FiraSansCondensed-Medium size=17 fill=#141414 pad=0 clear=none
+@style	bold	font=FiraSansCondensed-Bold size=17 fill=#000000 pad=0 clear=none
+@style	red	font=FiraSansCondensed-Bold size=17 fill=#f60000 pad=0 clear=none
+@image	6:0
+0,26,480,49	違法な配信やダウンロードはやめましょう	Please Do Not Distribute or Download Illegally	head	clear=#ffffff align=center
+0,86,480,166	(本文)		body	clear=#ffffff
+39,89,403,24	-	Distributing game software over the Internet without the	bold
+38,115,185,24	-	rights holder's permission	bold
+227,115,12,24	-	is	body
+242,115,45,24	-	illegal	red
+290,115,154,24	-	under Article 113(1) of	body
+60,141,265,24	-	the Copyright Act. Since January 2010,	body
+328,141,93,24	-	downloading	bold
+102,167,277,24	-	while knowing that the source is illegal	bold
+21,193,386,24	-	no longer counts as copying for private use, and is also	body
+411,193,45,24	-	illegal	red
+455,193,4,24	-	.	body
+70,219,340,24	-	We ask for your understanding and cooperation.	body
+@style	title	font=Cinzel-wght size=60 fill=#231815 edge=#231815:0.9 edge2=#eef1f4:2 pad=0 min=0.55 clear=none align=center
+@style	sub	font=Cinzel-wght size=18 fill=#231815 edge=#231815:0.45 edge2=#eef1f4:1.8 pad=0 min=0.6 clear=none align=center
+@image	6:60840
+0,55,256,50	幻想水滸伝		title	clear=alpha
+0,117,256,43	紡がれし百年の時		sub	clear=alpha
+213,53,8,2	(縁の残り)		title	clear=alpha
+63,55,5,2	(縁)		title	clear=#eef1f4
+75,55,16,2	(縁)		title	clear=#eef1f4
+107,55,25,2	(縁)		title	clear=#eef1f4
+136,55,16,2	(縁)		title	clear=#eef1f4
+167,55,16,2	(縁)		title	clear=#eef1f4
+184,55,5,2	(縁)		title	clear=#eef1f4
+1,50,254,55	幻想水滸伝	SUIKODEN	title	size=65
+0,116,256,44	紡がれし百年の時	Tsumugareshi|Hyakunen no Toki	sub	lead=19
+@style	name	font=FiraSansCondensed-Medium size=13.5 fill=#ffffff:#e4e8ea edge=#101a22:0.6 shadow=#000000cc:1,1 pad=0 clear=lerp min=0.6
+@style	banner	font=FiraSansCondensed-Medium size=14.5 align=center fill=#ffffff:#e4e8ea edge=#101a22:0.6 shadow=#000000cc:1,1 pad=0 clear=lerp min=0.6
+@style	small	font=FiraSansCondensed-Medium size=10.5 align=center fill=#ffffff:#e4e8ea edge=#101a22:0.6 shadow=#000000cc:1,1 pad=0 clear=lerp min=0.6
+@style	panel	size=12.5 fill=#f4f8fa:#9cb4c2 edge=#152a35:1 shadow=#000000aa:1,1 font=FiraSansCondensed-BoldItalic pad=0 clear=lerp min=0.6 align=center
+@style	bond	size=12 fill=#fbf0ec:#d8707c edge=#3a0d04:1 shadow=#3a0d04cc:1,1 font=FiraSansCondensed-BoldItalic pad=0 clear=lerp min=0.6 align=center
+@style	unite	size=12 fill=#ffffff:#93a6b8 edge=#0a141e:1 shadow=#000000cc:1,1 font=FiraSansCondensed-BoldItalic pad=0 clear=lerp min=0.6 align=center
+@style	gold	size=14.5 fill=#fff6bc:#dcbc66 edge=#451b03:1 shadow=#451b03cc:1,1 font=FiraSansCondensed-BoldItalic pad=0 clear=lerp min=0.6 align=center
+@style	pupil	size=11.5 fill=#fdf0e4:#e8a878 edge=#561c0c:1 shadow=#561c0ccc:1,1 font=FiraSansCondensed-BoldItalic pad=0 clear=lerp min=0.6 align=center
+@style	mark	size=10 fill=#fff2b0:#e8c050 edge=#183040:0.6 font=FiraSansCondensed-Bold pad=0 clear=lerp min=0.6 align=center
+@image	816:0
+100,23,90,18	ゆうすけ	Yusuke	banner
+310,23,124,18	サブメンバー	Reserve Members	banner
+58,47,79,16	パーティ編成	Party Setup	panel
+366,61,58,17	レギウス	Regius	name
+366,81,44,17	ミュラ	Myra	name
+109,83,16,11	ダー	der	panel	clear=125,83 size=11
+@image	817:0
+15,43,27,16	師弟	Bond	bond
+15,153,28,16	連携	Unite	unite
+119,41,52,17	イリア	Ilia	name
+135,61,52,17	メアメイ	Meamei	name
+119,91,44,17	ミュラ	Myra	name
+119,121,54,17	レギウス	Regius	name
+119,151,54,17	ゆうすけ	Yusuke	name
+134,171,52,17	リュセリ	Luseri	name
+326,29,92,17	仲良し2人組	Buddy Attack	gold
+314,53,41,13	すばやさ	Speed	name	size=11.5
+331,106,60,16	メアメイ	Meamei	banner	align=left
+434,106,32,14	弟子	Student	pupil
+292,129,11,12	覚	L	mark
+310,128,80,16	薬効発揮	Healing Drop	name
+310,144,80,16	薬効分配	Healing Rain	name
+310,160,80,16	博愛	Mother Sea	name
+310,176,80,16	福音	Goddess Tears	name
+310,192,80,16	薬効拡大	Gentle Wind	name
+310,208,80,16	薬効青嵐	Loving Light	name
+423,146,32,11	習得済	Learned	small
+423,162,32,11	習得済	Learned	small
+423,178,32,11	習得済	Learned	small
+423,194,32,11	習得済	Learned	small
+423,210,32,11	習得済	Learned	small

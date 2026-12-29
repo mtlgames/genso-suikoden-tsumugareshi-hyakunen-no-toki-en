@@ -6,7 +6,7 @@
    21340
   ],
   "jp": "うわぁ・・・大きいね。",
-  "en": "",
+  "en": "Wow... It's huge.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19,7 +19,7 @@
    21344
   ],
   "jp": "この長城の向こうはアイオニアの中枢です。\n言わば最終防衛線というところでしょう。",
-  "en": "",
+  "en": "Beyond this great wall lies the heart of Ionia. One might call it their last line of defense.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -32,7 +32,7 @@
    21348
   ],
   "jp": "ああ、これはエフィルさん！\nこんにちは！",
-  "en": "",
+  "en": "Ah, Ephil-san! Good day to you!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -45,7 +45,7 @@
    21352
   ],
   "jp": "ええ、お疲れ様。",
-  "en": "",
+  "en": "Hello. Keep up the good work.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -58,7 +58,7 @@
    21356
   ],
   "jp": "クイネリア様でしたら\n本陣の方にいらっしゃいますよ。",
-  "en": "",
+  "en": "If you're looking for Quinelia-sama, she's at headquarters.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -71,7 +71,7 @@
    21360
   ],
   "jp": "それはよかったわ。",
-  "en": "",
+  "en": "How lovely.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -84,7 +84,7 @@
    21364
   ],
   "jp": "ね、友達を連れて来たんだけど\n一緒に入ってもいいかしら？",
-  "en": "",
+  "en": "Say, I've brought some friends along. You don't mind if they come in with me, do you?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -97,7 +97,7 @@
    21368
   ],
   "jp": "はい、もちろんです！",
-  "en": "",
+  "en": "Of course not!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -110,7 +110,7 @@
    21372
   ],
   "jp": "エフィルさんのご友人でしたら\nクイネリア様のご友人も同然！\nどうぞお通り下さい！",
-  "en": "",
+  "en": "Any friend of Ephil-san's is as good as a friend of Quinelia-sama's! Please, go right through!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -123,7 +123,7 @@
    21376
   ],
   "jp": "そう、ありがとう。",
-  "en": "",
+  "en": "Well, thank you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -136,7 +136,7 @@
    21380
   ],
   "jp": "ほら、こっちこっち。\n入ってもいいって。",
-  "en": "",
+  "en": "Come on, this way. He says you can come in.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -149,7 +149,7 @@
    21384
   ],
   "jp": "・・・いいのかな・・・\nこんな簡単で。",
-  "en": "",
+  "en": "...Is this really okay? It can't be this easy...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -162,7 +162,7 @@
    21388
   ],
   "jp": "伝令ーーーーーっっ!!!!",
-  "en": "",
+  "en": "Urgent message!!!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -175,7 +175,7 @@
    21392
   ],
   "jp": "どうした!?",
-  "en": "",
+  "en": "What is it!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -188,7 +188,7 @@
    21396
   ],
   "jp": "斥候隊より報告！",
-  "en": "",
+  "en": "Report from the scouts!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -201,7 +201,7 @@
    21400
   ],
   "jp": "西の地平に異形の影が多数！\nテラスファルマと思われますっ!!",
-  "en": "",
+  "en": "Multiple strange shapes on the western horizon! We believe they're Teras Pharma!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -214,7 +214,7 @@
    21404
   ],
   "jp": "何っ!?",
-  "en": "",
+  "en": "What!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -227,7 +227,7 @@
    21408
   ],
   "jp": "直ちにクイネリア閣下にお知らせしろ！",
-  "en": "",
+  "en": "Inform Her Excellency Quinelia at once!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -240,7 +240,7 @@
    21412
   ],
   "jp": "はっ!!",
-  "en": "",
+  "en": "Yes, sir!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -253,7 +253,7 @@
    21416
   ],
   "jp": "来たか！",
-  "en": "",
+  "en": "So they've come!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -266,7 +266,7 @@
    21420
   ],
   "jp": "第２枝団総員に通達！\n準戦闘待機から迎撃態勢に移れ！",
-  "en": "",
+  "en": "All units of the 2nd Branch! Leave your standby positions and move to intercept!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -279,7 +279,7 @@
    21424
   ],
   "jp": "総力戦だ!!",
-  "en": "",
+  "en": "This is all-out war!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -292,7 +292,7 @@
    21428
   ],
   "jp": "@MYGROUP@MYGROUPも出ます！",
-  "en": "",
+  "en": "@MYGROUP@MYGROUP will fight too!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -305,7 +305,7 @@
    21432
   ],
   "jp": "頼む！",
-  "en": "",
+  "en": "We're counting on you!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -318,7 +318,7 @@
    21436
   ],
   "jp": "貴殿はウチの息子の目標だ。\n死んでくれるなよ！",
-  "en": "",
+  "en": "You're the one my son looks up to, sir. Don't you go dying on us!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -331,7 +331,7 @@
    21440
   ],
   "jp": "もちろんそのつもりですけど、\n約束はできませんよ。",
-  "en": "",
+  "en": "I don't plan to, but I can't make any promises.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -344,7 +344,7 @@
    21444
   ],
   "jp": "それでいい！",
-  "en": "",
+  "en": "That will do!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -357,7 +357,7 @@
    21448
   ],
   "jp": "わたくしの隊はこの場を確保！\n第３班、第４班は左翼に展開なさい！",
-  "en": "",
+  "en": "My unit shall hold this position! 3rd and 4th Squads, deploy on the left flank!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -370,7 +370,7 @@
    21452
   ],
   "jp": "こちらは右から行く！\nアーロン様が来られるまでに露払いを済ませるぞ！",
-  "en": "",
+  "en": "We'll go in from the right! We clear the way before Aaron-sama arrives!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -383,7 +383,7 @@
    21456
   ],
   "jp": "我等の前に立ちふさがる者は\n全てねじ伏せ、なぎ払えっ!!",
-  "en": "",
+  "en": "Crush all who stand in our path! Cut them down!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -396,7 +396,7 @@
    21460
   ],
   "jp": "ははっ!!",
-  "en": "",
+  "en": "Yes, sir!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -409,7 +409,7 @@
    21464
   ],
   "jp": "始まった！",
-  "en": "",
+  "en": "It's started!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -422,7 +422,7 @@
    21468
   ],
   "jp": "我々も出撃しましょう。",
-  "en": "",
+  "en": "We should move out as well.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -435,7 +435,7 @@
    21472
   ],
   "jp": "ああ！",
-  "en": "",
+  "en": "Right!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -448,7 +448,7 @@
    21476
   ],
   "jp": "よし、ここはもういい！\n移動するよ！",
-  "en": "",
+  "en": "Okay, we're done here! Let's move!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -461,7 +461,7 @@
    21480
   ],
   "jp": "はい、ラスカリス隊長！",
-  "en": "",
+  "en": "Yes, Captain Laskaris!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -474,7 +474,7 @@
    21484
   ],
   "jp": "しまった!!",
-  "en": "",
+  "en": "Oh no!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -487,7 +487,7 @@
    21488
   ],
   "jp": "この距離では弓は・・・!!",
-  "en": "",
+  "en": "Our bows are no good at this range...!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -500,7 +500,7 @@
    21492
   ],
   "jp": "ラスカリスさん!!\n下がって!!",
-  "en": "",
+  "en": "Laskaris-san!! Get back!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -513,7 +513,7 @@
    21496
   ],
   "jp": "えっ!?",
-  "en": "",
+  "en": "Huh!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -526,7 +526,7 @@
    21500
   ],
   "jp": "@PLYER@PLYERさんっ!?",
-  "en": "",
+  "en": "@PLYER@PLYER-san!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -539,7 +539,7 @@
    21504
   ],
   "jp": "はああああっ!!",
-  "en": "",
+  "en": "Haaaaah!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -552,7 +552,7 @@
    21508
   ],
   "jp": "@PLYER@PLYERさん！　助かりました！\nありがとうございますっ!!",
-  "en": "",
+  "en": "@PLYER@PLYER-san! You saved us! Thank you so much!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -565,7 +565,7 @@
    21512
   ],
   "jp": "ああ、やっぱりすごいなあ！\nカッコいいなあっ!!",
-  "en": "",
+  "en": "Wow, you really are amazing! You're so cooool!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -578,7 +578,7 @@
    21516
   ],
   "jp": "いや、それはいいから。",
-  "en": "",
+  "en": "Um, never mind that.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -591,7 +591,7 @@
    21520
   ],
   "jp": "今のうちに早く行って！",
-  "en": "",
+  "en": "Go, quickly, while you can!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -604,7 +604,7 @@
    21524
   ],
   "jp": "はいっ!!\nこのご恩は必ずお返ししますっ!!",
-  "en": "",
+  "en": "Yes, sir!! I promise I'll return the favor!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -617,7 +617,7 @@
    21528
   ],
   "jp": "ありがとうございました!!",
-  "en": "",
+  "en": "Thank you very much!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -630,7 +630,7 @@
    21532
   ],
   "jp": "右翼から敵が回り込んでいる！\n第３弓兵隊に牽制させろ！",
-  "en": "",
+  "en": "The enemy is circling round from the right flank! Have the 3rd Archers keep them in check!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -643,7 +643,7 @@
    21536
   ],
   "jp": "クイネリア様!!",
-  "en": "",
+  "en": "Quinelia-sama!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -656,7 +656,7 @@
    21540
   ],
   "jp": "ラスカリス様の隊が途中、\nテラスファルマに奇襲をかけられたものの、\n彼等に救われたとのことです！",
-  "en": "",
+  "en": "Laskaris-sama's unit was ambushed by Teras Pharma on the way, but we're told those people saved them!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -669,7 +669,7 @@
    21544
   ],
   "jp": "馬鹿者！",
-  "en": "",
+  "en": "You fool!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -682,7 +682,7 @@
    21548
   ],
   "jp": "戦場ではあれも一分隊長に過ぎん！\n様づけも特別扱いもするなと\n言っておいたはずだ！",
-  "en": "",
+  "en": "On the battlefield he's a squad leader and nothing more! I told you, no \"-sama\", and no special treatment!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -695,7 +695,7 @@
    21552
   ],
   "jp": "はっ！\nも、申しわけありません!!",
-  "en": "",
+  "en": "Yes, ma'am! M-My apologies!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -708,7 +708,7 @@
    21556
   ],
   "jp": "・・・が、まあ気を回してくれたことには\n礼を言っておく。",
-  "en": "",
+  "en": "...Still, it was considerate of you. For that, I thank you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -721,7 +721,7 @@
    21560
   ],
   "jp": "い、いえ！\nもったいないお言葉であります！",
-  "en": "",
+  "en": "N-Not at all! You're too kind, ma'am!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -734,7 +734,7 @@
    21564
   ],
   "jp": "ふっ・・・これでは借りが増えるばかりだな。\nこちらもやることはやって見せねば。",
-  "en": "",
+  "en": "Heh... At this rate, our debt to them only grows. We'd better show them we can do our part too.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -747,7 +747,7 @@
    21568
   ],
   "jp": "西北西！　バケモノどもが来るぞ!!\n第２弓兵隊！　一斉射撃!!\n第１魔術師隊！　魔石を惜しむな!!",
-  "en": "",
+  "en": "West-northwest! Here come the monsters!! 2nd Archers! Fire a volley!! 1st Mages! Don't spare the Magicite!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -760,7 +760,7 @@
    21572
   ],
   "jp": "わたしも前線に行く！\nここの守りは頼むぞ！",
-  "en": "",
+  "en": "I'm going to the front line too! I leave the defense here to you!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -773,7 +773,7 @@
    21576
   ],
   "jp": "はっ！",
-  "en": "",
+  "en": "Yes, ma'am!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -786,7 +786,7 @@
    21580
   ],
   "jp": "ロシェル様！\n敵の抵抗が激しく、未だ突破できません！",
-  "en": "",
+  "en": "Rochelle-sama! The enemy is resisting fiercely! We still can't break through!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -799,7 +799,7 @@
    21584
   ],
   "jp": "テラスファルマも各個撃破されております!!",
-  "en": "",
+  "en": "The Teras Pharma are being picked off one by one, too!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -812,7 +812,7 @@
    21588
   ],
   "jp": "不甲斐ない！\nザヴィドは何をしていますの!?",
-  "en": "",
+  "en": "How pathetic! Whatever is Zaveed doing!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -825,7 +825,7 @@
    21592
   ],
   "jp": "右翼より突入を試みておられます！",
-  "en": "",
+  "en": "He's trying to force his way in from the right flank!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -838,7 +838,7 @@
    21596
   ],
   "jp": "急がせなさい！\nこれではアーロン様をお迎えできませんわ！",
-  "en": "",
+  "en": "Make him hurry! We cannot welcome Aaron-sama in a state like this!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -851,7 +851,7 @@
    21600
   ],
   "jp": "はっ!!",
-  "en": "",
+  "en": "Yes, ma'am!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -864,7 +864,7 @@
    21604
   ],
   "jp": "しかし・・・そろそろ動く頃合いのはず。\n気配も見えないのは・・・どういうこと？",
-  "en": "",
+  "en": "Even so... he ought to be making his move about now. And yet there's no sign of him... What does this mean?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -877,7 +877,7 @@
    21608
   ],
   "jp": "なんとか持ちこたえてるね。",
-  "en": "",
+  "en": "We're holding out somehow.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -890,7 +890,7 @@
    21612
   ],
   "jp": "今のところ優勢と言っていいかと。",
-  "en": "",
+  "en": "For the moment, I believe we may say we have the upper hand.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -903,7 +903,7 @@
    21616
   ],
   "jp": "しかし、これで朱キ斧の全戦力とは思えません。\nアーロン率いる本隊の姿が見当たらない。",
-  "en": "",
+  "en": "However, I cannot believe that this is the Vermilion Axe's entire strength. The main force under Aaron is nowhere to be seen.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -916,7 +916,7 @@
    21620
   ],
   "jp": "あとから援軍として来るつもりかな？",
-  "en": "",
+  "en": "Maybe he means to come in later as reinforcements?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -929,7 +929,7 @@
    21624
   ],
   "jp": "恐らくは。\n警戒を怠らないで下さい。",
-  "en": "",
+  "en": "Most likely. Please stay on your guard.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -942,7 +942,7 @@
    21628
   ],
   "jp": "わかった。",
-  "en": "",
+  "en": "All right.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -955,7 +955,7 @@
    21632
   ],
   "jp": "!?",
-  "en": "",
+  "en": "!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -968,7 +968,7 @@
    21636
   ],
   "jp": "むっ!?",
-  "en": "",
+  "en": "Hm!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -981,7 +981,7 @@
    21640
   ],
   "jp": "ザヴィド!!",
-  "en": "",
+  "en": "Zaveed!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -994,7 +994,7 @@
    21644
   ],
   "jp": "貴様ら！\n本当にアイオニアの犬になり下がったかっ!!",
-  "en": "",
+  "en": "You! Have you truly sunk so low as to become Ionia's dogs!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1007,7 +1007,7 @@
    21648
   ],
   "jp": "志は違えど、アイオニアに服従はせんという\nその心根だけは認めていたものをっ!!",
-  "en": "",
+  "en": "Our causes may differ, but your resolve never to submit to Ionia was the one thing I respected in you!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1020,7 +1020,7 @@
    21652
   ],
   "jp": "弁解する気はないよ。\nおまえたちを止めるまでは！",
-  "en": "",
+  "en": "I won't make excuses. Not until we've stopped you!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1033,7 +1033,7 @@
    21656
   ],
   "jp": "ならばもはや容赦せんっ!!",
-  "en": "",
+  "en": "Then I will show no more mercy!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1046,7 +1046,7 @@
    21660
   ],
   "jp": "貴様らも毒樹アイオニアの枝葉！\nここで斬り飛ばしてくれるっ!!",
-  "en": "",
+  "en": "You too are branch and leaf of the poison tree Ionia! I'll hack you off here and now!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1059,7 +1059,7 @@
    21664
   ],
   "jp": "ぐうっ・・・\nお、おのれ・・・不覚・・・っ！",
-  "en": "",
+  "en": "Guh... D-Damn you... How could I... be so careless...!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1072,7 +1072,7 @@
    21668
   ],
   "jp": "ザヴィド。\nアーロンはどこにいる？",
-  "en": "",
+  "en": "Zaveed. Where's Aaron?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1085,7 +1085,7 @@
    21672
   ],
   "jp": "お、俺が・・・しゃべると、思うか・・・？",
-  "en": "",
+  "en": "D-Do you think... I'd ever... tell you...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1098,7 +1098,7 @@
    21676
   ],
   "jp": "あなたがたが血路を開いた後に\n本隊を率いて突入して来る手はずなのでしょう？",
-  "en": "",
+  "en": "Once you had carved a path through, he was to lead the main force in. Was that not the plan?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1111,7 +1111,7 @@
    21680
   ],
   "jp": "しかし、それにはもう\n時機を逸しているようですが。",
-  "en": "",
+  "en": "However, it seems the moment for that has already passed.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1124,7 +1124,7 @@
    21684
   ],
   "jp": "なん・・・だと・・・？",
-  "en": "",
+  "en": "What... did you say...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1137,7 +1137,7 @@
    21688
   ],
   "jp": "ろ、ロシェル様っ!!",
-  "en": "",
+  "en": "R-Rochelle-sama!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1150,7 +1150,7 @@
    21692
   ],
   "jp": "ザヴィド様が！\nザヴィド様が例の奴等に討たれました！",
-  "en": "",
+  "en": "Zaveed-sama's down! That lot's taken down Zaveed-sama!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1163,7 +1163,7 @@
    21696
   ],
   "jp": "なんですって!?",
-  "en": "",
+  "en": "What did you say!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1176,7 +1176,7 @@
    21700
   ],
   "jp": "左翼もこのままでは総崩れです!!\nアーロン様はまだ来られないのですかっ!?",
-  "en": "",
+  "en": "The left flank's about to collapse as well!! Isn't Aaron-sama here yet!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1189,7 +1189,7 @@
    21704
   ],
   "jp": "くっ・・・",
-  "en": "",
+  "en": "Ngh...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1202,7 +1202,7 @@
    21708
   ],
   "jp": "一時撤退します！\n全員に伝えなさい！",
-  "en": "",
+  "en": "We are withdrawing for now! Tell everyone!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1215,7 +1215,7 @@
    21712
   ],
   "jp": "ええっ!?",
-  "en": "",
+  "en": "What!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1228,7 +1228,7 @@
    21716
   ],
   "jp": "し、しかし、それではアーロン様は!?",
-  "en": "",
+  "en": "B-But then what about Aaron-sama!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1241,7 +1241,7 @@
    21720
   ],
   "jp": "早くなさい!!\nここで全滅したいんですのっ!?",
-  "en": "",
+  "en": "Be quick about it!! Do you wish to be wiped out here!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1254,7 +1254,7 @@
    21724
   ],
   "jp": "わ、わかりましたっ!!",
-  "en": "",
+  "en": "U-Understood!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1267,7 +1267,7 @@
    21728
   ],
   "jp": "クイネリア様!!\n奴等が後退して行きますっ!!",
-  "en": "",
+  "en": "Quinelia-sama!! They're falling back!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1280,7 +1280,7 @@
    21732
   ],
   "jp": "そうか！",
-  "en": "",
+  "en": "Good!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1293,7 +1293,7 @@
    21736
   ],
   "jp": "追う必要はない！\n伏兵を警戒しつつ、全軍を引き戻せ！",
-  "en": "",
+  "en": "No need for pursuit! Watch for ambushes, and pull all troops back!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1306,7 +1306,7 @@
    21740
   ],
   "jp": "勝った・・・！\n勝ったぞ!!",
-  "en": "",
+  "en": "We won...! We won!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1319,7 +1319,7 @@
    21744
   ],
   "jp": "ああ！\n勝ったんだ!!",
-  "en": "",
+  "en": "Yeah! We won!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1332,7 +1332,7 @@
    21748
   ],
   "jp": "アイオニア万歳っ!!\nクイネリア様、万歳っ!!",
-  "en": "",
+  "en": "Long live Ionia!! Long live Quinelia-sama!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1345,7 +1345,7 @@
    21752
   ],
   "jp": "おまえたち、まだ早いぞ！\n奴等が本当に逃げたと確認できるまで気を抜くな！",
-  "en": "",
+  "en": "Not so fast, you lot! Don't let your guard down until we're certain they've really run!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1358,7 +1358,7 @@
    21756
   ],
   "jp": "喜びは祝勝会まで取っておけ！",
-  "en": "",
+  "en": "Save the cheering for the victory party!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1371,7 +1371,7 @@
    21760
   ],
   "jp": "は、はい！",
-  "en": "",
+  "en": "Y-Yes, ma'am!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1384,7 +1384,7 @@
    21764
   ],
   "jp": "おまえも、よくやった。",
-  "en": "",
+  "en": "You did well too.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1397,7 +1397,7 @@
    21768
   ],
   "jp": "うん！\n・・・あっ、は、はい！",
-  "en": "",
+  "en": "Yeah! ...Oh, I m-mean, yes, ma'am!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1410,7 +1410,7 @@
    21772
   ],
   "jp": "朱キ斧は侵攻を諦めたようですね。\n残存兵力をまとめて後退しています。",
-  "en": "",
+  "en": "The Vermilion Axe appears to have given up the attack. They are gathering their remaining troops and falling back.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1423,7 +1423,7 @@
    21776
   ],
   "jp": "ま、まさ・・・か・・・",
-  "en": "",
+  "en": "It... can't... be...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1436,7 +1436,7 @@
    21780
   ],
   "jp": "アーロンは来なかったな。",
-  "en": "",
+  "en": "Aaron never came.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1449,7 +1449,7 @@
    21784
   ],
   "jp": "そん・・・な・・・",
-  "en": "",
+  "en": "That... can't...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1462,7 +1462,7 @@
    21788
   ],
   "jp": "ザヴィド!?",
-  "en": "",
+  "en": "Zaveed!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1475,7 +1475,7 @@
    21792
   ],
   "jp": "・・・失神しただけのようですが\n手当てが必要ですね。",
-  "en": "",
+  "en": "...He appears only to have fainted, but he does need treatment.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1488,7 +1488,7 @@
    21796
   ],
   "jp": "うん。\nアクリテスに連れて行こう。",
-  "en": "",
+  "en": "Yeah. Let's take him to Achlites.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1501,7 +1501,7 @@
    21800
   ],
   "jp": "レギウス！\nアーロンの行方がわかったって？",
-  "en": "",
+  "en": "Regius! I heard you've found out where Aaron went?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1514,7 +1514,7 @@
    21804
   ],
   "jp": "はい。",
-  "en": "",
+  "en": "Yes.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1527,7 +1527,7 @@
    21808
   ],
   "jp": "確証を得るには至っていませんが、どうやら\n直属部隊とともに砂漠の北に向かったようです。",
-  "en": "",
+  "en": "I have yet to obtain firm proof, but it appears he headed north of the desert with the unit under his direct command.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1540,7 +1540,7 @@
    21812
   ],
   "jp": "朱キ斧がここで戦っている間に、\n自分だけ・・・ですか？",
-  "en": "",
+  "en": "You mean he took his own unit and left the rest of the Vermilion Axe to fight here...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1553,7 +1553,7 @@
    21816
   ],
   "jp": "しかも、ロシェルやザヴィドにも知らせてないなんて\nどういうことだ？",
-  "en": "",
+  "en": "And without even telling Rochelle or Zaveed. What's going on?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1566,7 +1566,7 @@
    21820
   ],
   "jp": "私がまだアイオニアにいたころ\n聞いたウワサですが・・・",
-  "en": "",
+  "en": "This is a rumor I heard while I was still with Ionia, but...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1579,7 +1579,7 @@
    21824
   ],
   "jp": "砂漠の北の@22プレゲート山@20には\n森羅宮直轄の秘密施設があるそうです。",
-  "en": "",
+  "en": "At @22Mt. Plegate@20, north of the desert, there is said to be a secret facility under the direct control of the Yggdrasilian Palace.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1592,7 +1592,7 @@
    21828
   ],
   "jp": "秘密施設・・・？",
-  "en": "",
+  "en": "A secret facility...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1605,7 +1605,7 @@
    21832
   ],
   "jp": "何の施設かはもちろん、\n実際にあるのかどうかすら確認できていません。",
-  "en": "",
+  "en": "I have been unable to confirm whether it even exists, let alone what kind of facility it is.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1618,7 +1618,7 @@
    21836
   ],
   "jp": "しかし、アーロンが北に向かったならば\nその施設が目的ということも考えられます。",
-  "en": "",
+  "en": "However, if Aaron has headed north, it is conceivable that this facility is his objective.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1631,7 +1631,7 @@
    21840
   ],
   "jp": "そうでないとしたら\n他に目的地の見当がつかないという\n消極的な根拠しかありませんが。",
-  "en": "",
+  "en": "Admittedly, my only reason for thinking so is that I can think of no other destination.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1644,7 +1644,7 @@
    21844
   ],
   "jp": "・・・そうか・・・",
-  "en": "",
+  "en": "...I see...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1657,7 +1657,7 @@
    21848
   ],
   "jp": "その話、本当かっ!?",
-  "en": "",
+  "en": "Is that true!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1670,7 +1670,7 @@
    21852
   ],
   "jp": "誰だ!?",
-  "en": "",
+  "en": "Who's there!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1683,7 +1683,7 @@
    21856
   ],
   "jp": "くっ・・・",
-  "en": "",
+  "en": "Ngh...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1696,7 +1696,7 @@
    21860
   ],
   "jp": "医務室を抜け出して来たのですか？\n監視がついていたはずですが。",
-  "en": "",
+  "en": "Did you slip out of the infirmary? You should have been under guard.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1709,7 +1709,7 @@
    21864
   ],
   "jp": "アイオニアの腑抜けどもを\n出し抜くことなど雑作もない。",
-  "en": "",
+  "en": "Outwitting Ionia's spineless fools is no trouble at all.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1722,7 +1722,7 @@
    21868
   ],
   "jp": "無茶です！\nケガだってまだ治ってないんでしょう!?",
-  "en": "",
+  "en": "You mustn't push yourself! Your wounds haven't even healed yet, have they!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1735,7 +1735,7 @@
    21872
   ],
   "jp": "余計な世話だ。",
-  "en": "",
+  "en": "Mind your own business.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1748,7 +1748,7 @@
    21876
   ],
   "jp": "そんなことより！",
-  "en": "",
+  "en": "Never mind that!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1761,7 +1761,7 @@
    21880
   ],
   "jp": "アーロン様がアイオニアの施設に向かったという話！\n本当かっ!?",
-  "en": "",
+  "en": "You said Aaron-sama was headed for an Ionian facility! Is that true!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1774,7 +1774,7 @@
    21884
   ],
   "jp": "その可能性がある、と言っただけです。",
-  "en": "",
+  "en": "I said only that it was a possibility.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1787,7 +1787,7 @@
    21888
   ],
   "jp": "・・・むう・・・",
-  "en": "",
+  "en": "...Hrm...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1800,7 +1800,7 @@
    21892
   ],
   "jp": "ザヴィド！\nどうするつもりなんだ!?",
-  "en": "",
+  "en": "Zaveed! What are you going to do!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1813,7 +1813,7 @@
    21896
   ],
   "jp": "知れたこと！",
-  "en": "",
+  "en": "Isn't it obvious!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1826,7 +1826,7 @@
    21900
   ],
   "jp": "俺はアーロン様に会わねばならん！\n会って、我等を戦場に置き去りにした理由を！\nその真意を問わねばならん！",
-  "en": "",
+  "en": "I must see Aaron-sama! I must see him, and ask why he abandoned us on the battlefield! I must know what he truly intended!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1839,7 +1839,7 @@
    21904
   ],
   "jp": "でなければ・・・\nここで散った同志たちに顔向けできん！",
-  "en": "",
+  "en": "If I don't... I can never face the comrades who fell here!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1852,7 +1852,7 @@
    21908
   ],
   "jp": "ザヴィド・・・",
-  "en": "",
+  "en": "Zaveed...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1865,7 +1865,7 @@
    21912
   ],
   "jp": "じゃあ、一緒に行かないか？",
-  "en": "",
+  "en": "Then why don't you come with us?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1878,7 +1878,7 @@
    21916
   ],
   "jp": "@PLYER@PLYER？",
-  "en": "",
+  "en": "@PLYER@PLYER?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1891,7 +1891,7 @@
    21920
   ],
   "jp": "貴様・・・何を考えている？",
-  "en": "",
+  "en": "You... What are you plotting?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1904,7 +1904,7 @@
    21924
   ],
   "jp": "難しいことは何も。",
-  "en": "",
+  "en": "Nothing complicated.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1917,7 +1917,7 @@
    21928
   ],
   "jp": "行き先は一緒なんだから\n一緒に行けばいいじゃないかと思って。",
-  "en": "",
+  "en": "We're all going to the same place, so I thought we might as well go together.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1930,7 +1930,7 @@
    21932
   ],
   "jp": "馬鹿か貴様。\n俺たちは敵どうしだぞ。",
-  "en": "",
+  "en": "Are you an idiot? You and I are enemies.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1943,7 +1943,7 @@
    21936
   ],
   "jp": "確かに、こないだまではね。",
-  "en": "",
+  "en": "We were until the other day, yes.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1956,7 +1956,7 @@
    21940
   ],
   "jp": "でも、いま敵対する理由はないよ。\nアーロンを捜すっていう目的は同じだ。",
-  "en": "",
+  "en": "But we've got no reason to fight each other now. We both want to find Aaron.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1969,7 +1969,7 @@
    21944
   ],
   "jp": "この先、何があるかわかりません。\nひとりじゃ危険ですよ。",
-  "en": "",
+  "en": "There's no telling what lies ahead. It's dangerous to go alone.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1982,7 +1982,7 @@
    21948
   ],
   "jp": "あなたは意地でもアーロンのところまで\n行かなきゃいけないんでしょう？",
-  "en": "",
+  "en": "You have to reach Aaron, no matter what it takes. Don't you?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1995,7 +1995,7 @@
    21952
   ],
   "jp": "・・・・・・・・・",
-  "en": "",
+  "en": ".........",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2008,7 +2008,7 @@
    21956
   ],
   "jp": "なぜだ？\n俺を同行させて貴様らに何の得がある？",
-  "en": "",
+  "en": "Why? What do you people gain by taking me along?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2021,7 +2021,7 @@
    21960
   ],
   "jp": "一緒の方が\nアーロンと話をしやすそうだから。",
-  "en": "",
+  "en": "I think it'll be easier to talk to Aaron if you're with us.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2034,7 +2034,7 @@
    21964
   ],
   "jp": "それと、そっちが先にアーロンと会って、\nそのままどこかに逃げられたら困るから。\n・・・ってところでどうかな？",
-  "en": "",
+  "en": "Also, it'd be a problem for us if you got to Aaron first, and the two of you just ran off somewhere. ...How does that sound?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2047,7 +2047,7 @@
    21968
   ],
   "jp": "俺に聞いてどうする。\n妙なヤツだ。",
-  "en": "",
+  "en": "Why ask me? You're a strange one.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2060,7 +2060,7 @@
    21972
   ],
   "jp": "アーロン様の話を聞いて納得がいけば、\n俺はその場で貴様らを殺しにかかるかもしれんぞ。",
-  "en": "",
+  "en": "If Aaron-sama's explanation satisfies me, I may well try to kill you all on the spot.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2073,7 +2073,7 @@
    21976
   ],
   "jp": "その時はその時だよ。",
-  "en": "",
+  "en": "We'll deal with that if it happens.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2086,7 +2086,7 @@
    21980
   ],
   "jp": "・・・いいだろう。",
-  "en": "",
+  "en": "...Very well.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2099,7 +2099,7 @@
    21984
   ],
   "jp": "『ザヴィド』が仲間になった。",
-  "en": "",
+  "en": "Zaveed joined your party!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2112,7 +2112,7 @@
    21988
   ],
   "jp": "よかったですね。",
-  "en": "",
+  "en": "I'm so glad.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2125,7 +2125,7 @@
    21992
   ],
   "jp": "うん。",
-  "en": "",
+  "en": "Me too.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2138,7 +2138,7 @@
    21996
   ],
   "jp": "でも、これでクイネリアさんとこに行ったら\nザヴィドが捕まっちゃうなあ。",
-  "en": "",
+  "en": "But if we go to Quinelia-san now, Zaveed's going to get arrested.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2151,7 +2151,7 @@
    22000
   ],
   "jp": "アーロンの情報、\n一応伝えとこうと思ってたんだけど。",
-  "en": "",
+  "en": "I was thinking we should at least let her know what we heard about Aaron.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2164,7 +2164,7 @@
    22004
   ],
   "jp": "アイオニアにご注進か？\nそんなことは俺がさせん！",
-  "en": "",
+  "en": "Running to Ionia with your report? That I will not allow!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2177,7 +2177,7 @@
    22008
   ],
   "jp": "ザヴィド殿のことは別にしても、\n私も知らせない方がいいと思います。",
-  "en": "",
+  "en": "Quite apart from the matter of Zaveed-dono, I too think it would be better not to tell her.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2190,7 +2190,7 @@
    22012
   ],
   "jp": "レギウス？",
-  "en": "",
+  "en": "Regius?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2203,7 +2203,7 @@
    22016
   ],
   "jp": "まだ確度が高いとは言えない情報です。\n大げさにはしたくありません。",
-  "en": "",
+  "en": "The information cannot yet be called reliable. I would prefer not to make too much of it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2216,7 +2216,7 @@
    22020
   ],
   "jp": "それに、もし秘密施設のウワサが本当で\nクイネリア将軍もご存知だとしたら\n我々を止めるでしょう。",
-  "en": "",
+  "en": "Moreover, if the rumor of a secret facility is true, and General Quinelia is aware of it, she will likely stop us.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2229,7 +2229,7 @@
    22024
   ],
   "jp": "そうかな・・・",
-  "en": "",
+  "en": "Do you think so...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2242,7 +2242,7 @@
    22028
   ],
   "jp": "将軍自身のお考えがどうであれ、\n立場上は止めざるを得ないということです。",
-  "en": "",
+  "en": "Whatever the general's own views may be, her position would leave her no choice but to stop us.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2255,7 +2255,7 @@
    22032
   ],
   "jp": "アイオニアの秘密施設に近づこうとする者を\nアイオニア軍人であるクイネリア将軍が\n阻止するのは、当然とも言えます。",
-  "en": "",
+  "en": "General Quinelia is an Ionian soldier. It is only natural that she should bar the way to anyone attempting to approach a secret Ionian facility.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2268,7 +2268,7 @@
    22036
   ],
   "jp": "・・・わかった。\nぼくたちだけで行こう。",
-  "en": "",
+  "en": "...All right. We'll go by ourselves.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2281,7 +2281,7 @@
    22040
   ],
   "jp": "エフィルさんのご友人でしたら問題ありません。\nどうぞお通り下さい！",
-  "en": "",
+  "en": "If you're friends of Ephil-san's, there's no problem at all. Please, go right through!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2294,7 +2294,7 @@
    22044
   ],
   "jp": "ここはアクリテスの長城です。",
-  "en": "",
+  "en": "This is the Great Wall of Achlites.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2307,7 +2307,7 @@
    22048
   ],
   "jp": "ここがあるかぎり、\nふらち者など一歩たりとも通しません！",
-  "en": "",
+  "en": "As long as this wall stands, no scoundrel will get one step past us!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2320,7 +2320,7 @@
    22052
   ],
   "jp": "先日の戦いぶり、お見事でした！\n感服いたしました！",
-  "en": "",
+  "en": "You fought superbly the other day! You have my deepest respect!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2333,7 +2333,7 @@
    22056
   ],
   "jp": "ようこそ！\nあなた方が我らと共に戦ってくれたこと、\n皆いつまでも忘れませんよ。",
-  "en": "",
+  "en": "Welcome! None of us will ever forget that you fought at our side.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2346,7 +2346,7 @@
    22060
   ],
   "jp": "こんなところにいては\n第１枝団の捜索隊に発見されてしまいます！",
-  "en": "",
+  "en": "If you stay around here, the 1st Branch's search parties will find you!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2359,7 +2359,7 @@
    22064
   ],
   "jp": "自分は見なかったことにしますから\n早く逃げて下さい！",
-  "en": "",
+  "en": "I'll say I never saw you, so please, get away, quickly!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2372,7 +2372,7 @@
    22068
   ],
   "jp": "おお、@PLYER@PLYER殿！\nお気をつけください。\n我が国はあなた方を敵としてしまった。",
-  "en": "",
+  "en": "Oh, @PLYER@PLYER-dono! Please be careful. Our nation has made enemies of you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2385,7 +2385,7 @@
    22072
   ],
   "jp": "我ら第２枝団はもちろんあなた方に\n弓を向けることはありませんが、\nここは安全とは言えません・・・",
-  "en": "",
+  "en": "We of the 2nd Branch would never turn our bows on you, of course, but I can't say it's safe here...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2398,7 +2398,7 @@
    22076
   ],
   "jp": "兵隊さんに見つかったら\nザヴィドさんが捕まっちゃいますよ？",
-  "en": "",
+  "en": "If the soldiers spot us, Zaveed-san will be arrested, you know?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2411,7 +2411,7 @@
    22080
   ],
   "jp": "start event!!\nダミー328!!",
-  "en": "",
+  "en": "start event!!\nDummy 328!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2424,7 +2424,7 @@
    22084
   ],
   "jp": "start event!!\nダミー329!!",
-  "en": "",
+  "en": "start event!!\nDummy 329!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

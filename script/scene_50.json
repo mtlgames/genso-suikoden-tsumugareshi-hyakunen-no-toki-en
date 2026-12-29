@@ -6,7 +6,7 @@
    9168
   ],
   "jp": "くそ、あっちいな！",
-  "en": "",
+  "en": "Damn, it's hot!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19,7 +19,7 @@
    9172
   ],
   "jp": "プレゲート山は活火山ですから。",
-  "en": "",
+  "en": "That is because Mt. Plegate is an active volcano.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -32,7 +32,7 @@
    9176
   ],
   "jp": "秘密施設のことがウワサの域に留まっているのも\nそれが原因です。",
-  "en": "",
+  "en": "It is also the reason that the secret facility has never been more than a rumor.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -45,7 +45,7 @@
    9180
   ],
   "jp": "危なくて誰も近づかないんですね。",
-  "en": "",
+  "en": "It's so dangerous that nobody comes near it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -58,7 +58,7 @@
    9184
   ],
   "jp": "おい、ここを見ろ！",
-  "en": "",
+  "en": "You there, look at this!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -71,7 +71,7 @@
    9188
   ],
   "jp": "こいつはハデにぶっ壊されてんな！",
-  "en": "",
+  "en": "Whoa, somebody really smashed this place up!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -84,7 +84,7 @@
    9192
   ],
   "jp": "地蟲の陣地・・・ですね。",
-  "en": "",
+  "en": "This was... a Grub encampment.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -97,7 +97,7 @@
    9196
   ],
   "jp": "でも・・・人の力じゃ\nこんなふうには壊せませんよ？",
-  "en": "",
+  "en": "But... no human strength could have wrecked it like this.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -110,7 +110,7 @@
    9200
   ],
   "jp": "テラスファルマか！",
-  "en": "",
+  "en": "Teras Pharma!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -123,7 +123,7 @@
    9204
   ],
   "jp": "アーロン様だ・・・",
-  "en": "",
+  "en": "It was Aaron-sama...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -136,7 +136,7 @@
    9208
   ],
   "jp": "アーロン様も地蟲と戦いながら\nこの先へ進んだのだ！",
-  "en": "",
+  "en": "Aaron-sama fought the Grubs, too, and pressed on ahead!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -149,7 +149,7 @@
    9212
   ],
   "jp": "いったい・・・何があるんだ？",
-  "en": "",
+  "en": "What on earth... is up there?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -162,7 +162,7 @@
    9216
   ],
   "jp": "これもあくまでウワサですが・・・",
-  "en": "",
+  "en": "This, too, is no more than a rumor, but...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -175,7 +175,7 @@
    9220
   ],
   "jp": "プレゲート山にある秘密施設は\n@22叡智の館@20という名だそうです。",
-  "en": "",
+  "en": "The secret facility on Mt. Plegate is said to be called the @22House of Wisdom@20.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -188,7 +188,7 @@
    9224
   ],
   "jp": "叡智の館・・・？",
-  "en": "",
+  "en": "The House of Wisdom...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -201,7 +201,7 @@
    9228
   ],
   "jp": "あ、あれは・・・!?",
-  "en": "",
+  "en": "Wait, is that...!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -214,7 +214,7 @@
    9232
   ],
   "jp": "今のは・・・ロシェルさん？",
-  "en": "",
+  "en": "Just now, was that... Rochelle-san?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -227,7 +227,7 @@
    9236
   ],
   "jp": "どういうことだ!?\nなぜロシェルが・・・",
-  "en": "",
+  "en": "What is this!? Why is Rochelle...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -240,7 +240,7 @@
    9240
   ],
   "jp": "それに・・・地蟲の奴等、\nロシェルを通したぞ！",
-  "en": "",
+  "en": "And... those Grubs, they let Rochelle through!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -253,7 +253,7 @@
    9244
   ],
   "jp": "@PLYER@PLYER。",
-  "en": "",
+  "en": "@PLYER@PLYER.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -266,7 +266,7 @@
    9248
   ],
   "jp": "以前、ギジェリガーが目撃したのは\n彼女ではないでしょうか。",
-  "en": "",
+  "en": "Could she be the woman Guilleriga saw some time ago?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -279,7 +279,7 @@
    9252
   ],
   "jp": "ああ！",
-  "en": "",
+  "en": "Oh!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -292,7 +292,7 @@
    9256
   ],
   "jp": "岩の根の関係者とこっそり会ってた\n朱キ斧の幹部、か！",
-  "en": "",
+  "en": "The senior member of the Vermilion Axe who was secretly meeting someone from the Mountain Roots!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -305,7 +305,7 @@
    9260
   ],
   "jp": "遠目でしたし、服が違うので判別し難いですが\n同一人物でないとも言い切れません。",
-  "en": "",
+  "en": "I saw her only from a distance, and her clothes are different, so it is hard to tell. But I cannot rule out that it is the same person, sir.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -318,7 +318,7 @@
    9264
   ],
   "jp": "貴様ら！\nデタラメを言うな!!",
-  "en": "",
+  "en": "You people! Enough of your lies!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -331,7 +331,7 @@
    9268
   ],
   "jp": "なんだと!?\nデタラメを言うな!!",
-  "en": "",
+  "en": "What!? Enough of your lies!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -344,7 +344,7 @@
    9272
   ],
   "jp": "我等の同志がアイオニアの手先と密会など！\nそんなことはあり得んっ!!",
-  "en": "",
+  "en": "One of our comrades, meeting in secret with Ionia's lackeys!? That is impossible!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -357,7 +357,7 @@
    9276
   ],
   "jp": "そんなことは・・・そんなことはっ!!",
-  "en": "",
+  "en": "It cannot be... It cannot be!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -370,7 +370,7 @@
    9280
   ],
   "jp": "ザヴィド・・・",
-  "en": "",
+  "en": "Zaveed...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -383,7 +383,7 @@
    9284
   ],
   "jp": "・・・事実、なのか・・・！",
-  "en": "",
+  "en": "...Is it... true, then...!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -396,7 +396,7 @@
    9288
   ],
   "jp": "このギジェリガーが現場を見ています。",
-  "en": "",
+  "en": "Guilleriga here witnessed the scene himself.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -409,7 +409,7 @@
    9292
   ],
   "jp": "現場を見た者がいます。",
-  "en": "",
+  "en": "There is someone who witnessed the scene.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -422,7 +422,7 @@
    9296
   ],
   "jp": "ロシェル・・・\n貴様はいったい・・・！",
-  "en": "",
+  "en": "Rochelle... What in the world are you...!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -435,7 +435,7 @@
    9300
   ],
   "jp": "アーロンは地蟲と戦いながら\n陣地を突破して進んだ。",
-  "en": "",
+  "en": "Aaron fought the Grubs, broke through their encampment and went on.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -448,7 +448,7 @@
    9304
   ],
   "jp": "その後を追うロシェルは\nぜんぜん邪魔されずに素通りした。",
-  "en": "",
+  "en": "And Rochelle, who's going after him, walked straight past without anyone trying to stop her.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -461,7 +461,7 @@
    9308
   ],
   "jp": "・・・どういうことなんだ？",
-  "en": "",
+  "en": "...What does it mean?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -474,7 +474,7 @@
    9312
   ],
   "jp": "・・・今のは・・・なんだ？\nあそこで・・・何があったのだ？",
-  "en": "",
+  "en": "...What was that... just now? What... happened in there?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -487,7 +487,7 @@
    9316
   ],
   "jp": "それが・・・",
-  "en": "",
+  "en": "Well, the thing is...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -500,7 +500,7 @@
    9320
   ],
   "jp": "・・・ま、まさか・・・そんなことが・・・",
-  "en": "",
+  "en": "...Th-That can't be... Such a thing...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -513,7 +513,7 @@
    9324
   ],
   "jp": "貴様ら、本当に知らなかったのか？",
-  "en": "",
+  "en": "You people truly didn't know?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -526,7 +526,7 @@
    9328
   ],
   "jp": "本当だ・・・\nそんな話は全く聞かされていない。",
-  "en": "",
+  "en": "Truly... We were told nothing of this. Not a word.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -539,7 +539,7 @@
    9332
   ],
   "jp": "私とて・・・未だ信じがたい思いでいる。",
-  "en": "",
+  "en": "Even I... still find it hard to believe.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -552,7 +552,7 @@
    9336
   ],
   "jp": "無理もありません・・・",
-  "en": "",
+  "en": "I don't blame you...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -565,7 +565,7 @@
    9340
   ],
   "jp": "・・・いや、疑っているわけではない。",
-  "en": "",
+  "en": "...No, it isn't that I doubt you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -578,7 +578,7 @@
    9344
   ],
   "jp": "地蟲どもは、我々がここに近づくのを阻もうとした。\nその話が真実でないのなら、\nそんなことをする必要はないはずだからな。",
-  "en": "",
+  "en": "The Grubs tried to keep us from coming near this place. If your story weren't true, they'd have had no need to do that.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -591,7 +591,7 @@
    9348
   ],
   "jp": "それに、岩の根と朱キ斧が接触しているという情報は\n我々の方でもつかんでいた。",
-  "en": "",
+  "en": "What's more, we had intelligence of our own that the Mountain Roots and the Vermilion Axe were in contact.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -604,7 +604,7 @@
    9352
   ],
   "jp": "岩の根に朱キ斧が入り込んでいるのかと\n疑っていたが・・・\n朱キ斧そのものが岩の根の謀略だったとはな。",
-  "en": "",
+  "en": "I suspected the Vermilion Axe had infiltrated the Mountain Roots... I never dreamed the Axe itself was a plot hatched by the Mountain Roots.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -617,7 +617,7 @@
    9356
   ],
   "jp": "そのせいで・・・どんなにたくさんの人が\n巻き込まれて、傷ついて、命を落としたか・・・",
-  "en": "",
+  "en": "Because of that... so many people got dragged in, and hurt, and lost their lives...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -630,7 +630,7 @@
    9360
   ],
   "jp": "ぼくたちが騙されてたことなんて\nどうだっていい。",
-  "en": "",
+  "en": "I don't care that we were being deceived.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -643,7 +643,7 @@
    9364
   ],
   "jp": "それでみんなが幸せになれるのなら・・・\n少なくとも、みんなを幸せにするための\nウソなら・・・受け入れられる。",
-  "en": "",
+  "en": "If it made everyone happy... or if it was at least a lie meant to make everyone happy... then I could accept it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -656,7 +656,7 @@
    9368
   ],
   "jp": "でも、こんなのは違う！\n人に殺し合いをさせるためのウソなんて・・・\nぼくは許せない！",
-  "en": "",
+  "en": "But this is different! A lie meant to make people kill each other... I can't forgive that!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -669,7 +669,7 @@
    9372
   ],
   "jp": "母さんもそう思ったから・・・\n３年前、マルティリオンに行ったんだ。",
-  "en": "",
+  "en": "My mother felt the same way... That's why she went to Martylion 3 years ago.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -682,7 +682,7 @@
    9376
   ],
   "jp": "@PLYER@PLYER・・・",
-  "en": "",
+  "en": "@PLYER@PLYER...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -695,7 +695,7 @@
    9380
   ],
   "jp": "私も同感だ。",
-  "en": "",
+  "en": "I feel the same.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -708,7 +708,7 @@
    9384
   ],
   "jp": "これでは・・・アイオニアのためと信じて戦い\n散って行った兵たちが浮かばれん！",
-  "en": "",
+  "en": "How can the soldiers who fought and fell believing they were serving Ionia... ever rest in peace now!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -721,7 +721,7 @@
    9388
   ],
   "jp": "俺たちとて同じ！",
-  "en": "",
+  "en": "It is no different for us!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -734,7 +734,7 @@
    9392
   ],
   "jp": "あんなバケモノを使うのが\nどれほど道に外れたことであるかなど\n俺たちにもわかっていた！",
-  "en": "",
+  "en": "We knew full well how far we would stray from the right path by using such monsters!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -747,7 +747,7 @@
    9396
   ],
   "jp": "それでも・・・アイオニアを斬り倒すためならば\nおぞましい禁忌をもあえて破ろうと！\n忌まわしい汚名をも甘んじて受けようと！",
-  "en": "",
+  "en": "Even so... to cut down Ionia, we would dare to break that dreadful taboo! We would willingly bear the infamy that came with it!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -760,7 +760,7 @@
    9400
   ],
   "jp": "そう皆で誓い合い・・・\n右手に朱をまとったのだ！",
-  "en": "",
+  "en": "That is what we all swore to one another... when we cloaked our right hands in vermilion!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -773,7 +773,7 @@
    9404
   ],
   "jp": "なのに・・・その全てが\n森羅宮の企てだったなどと・・・っ！",
-  "en": "",
+  "en": "And yet... all of it, every bit of it, was the Palace's scheme...!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -786,7 +786,7 @@
    9408
   ],
   "jp": "おのれ・・・おのれっ!!",
-  "en": "",
+  "en": "Damn them... Damn them!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -799,7 +799,7 @@
    9412
   ],
   "jp": "父は・・・\n自ら道を外れたんだと思います。",
-  "en": "",
+  "en": "I believe my father... strayed from the path by his own choice.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -812,7 +812,7 @@
    9416
   ],
   "jp": "でも・・・外れた先に別の道を・・・\n地獄より悪いところに通じる道を\n引いた者がいる。",
-  "en": "",
+  "en": "But... there was someone who laid another path for him where he strayed... a path that led somewhere worse than hell.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -825,7 +825,7 @@
    9420
   ],
   "jp": "自分で歩けばいいのに\n父に歩かせた者がいる・・・",
-  "en": "",
+  "en": "They should have walked that path themselves... Instead, they made my father walk it...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -838,7 +838,7 @@
    9424
   ],
   "jp": "そんな者たちが知らん顔をしているのは・・・\nわたしも許せません！",
-  "en": "",
+  "en": "And for people like that to look the other way as if they'd done nothing... I can't forgive that, either!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -851,7 +851,7 @@
    9428
   ],
   "jp": "・・・・・・・・・",
-  "en": "",
+  "en": ".........",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -864,7 +864,7 @@
    9432
   ],
   "jp": "俺はまあ・・・面倒くせえことは\nよくわからねえし考えたくもねえがよ。",
-  "en": "",
+  "en": "Me, well... I don't get all the complicated crap, and I don't wanna think about it, either.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -877,7 +877,7 @@
    9436
   ],
   "jp": "あの胸クソ悪いバケモノを使ってた黒幕は\nアイオニアのお偉い奴等だって話だろ？",
-  "en": "",
+  "en": "But the ones pulling the strings on those disgusting monsters were Ionia's high and mighty, right?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -890,7 +890,7 @@
    9440
   ],
   "jp": "だったら、アイオニアは俺らの敵だぜ。",
-  "en": "",
+  "en": "Then Ionia's our enemy.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -903,7 +903,7 @@
    9444
   ],
   "jp": "いや、スケイルホードも人間も\nフェザートライブも関係ねえ。\nここで生きてる俺ら全部の敵じゃねえのか？",
-  "en": "",
+  "en": "Nah, forget Scalehorde, humans, Featherfolk, all that. Ain't they the enemy of every last one of us living here?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -916,7 +916,7 @@
    9448
   ],
   "jp": "・・・そうだ。",
-  "en": "",
+  "en": "...You're right.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -929,7 +929,7 @@
    9452
   ],
   "jp": "アイオニアの全部じゃないけど・・・\n少なくとも、これを仕組んだ奴等は\nぼくたちみんなの敵だ！",
-  "en": "",
+  "en": "Not all of Ionia, but... at the very least, whoever set this up is the enemy of every one of us!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -942,7 +942,7 @@
    9456
   ],
   "jp": "@MYGROUP@MYGROUPが戦うべきなのは\nもう朱キ斧じゃない！\nそいつらなんだ！",
-  "en": "",
+  "en": "It's not the Vermilion Axe that @MYGROUP@MYGROUP should be fighting anymore! It's them!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -955,7 +955,7 @@
    9460
   ],
   "jp": "・・・はい！",
-  "en": "",
+  "en": "...Yes!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -968,7 +968,7 @@
    9464
   ],
   "jp": "ようし！\nよっくわかった！",
-  "en": "",
+  "en": "All right! Now that I get, loud and clear!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -981,7 +981,7 @@
    9468
   ],
   "jp": "そういうことならこの俺も\nてめえらに力ぁ貸そうじゃねえか！",
-  "en": "",
+  "en": "If that's how it is, then I'm gonna lend you lot some muscle too!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -994,7 +994,7 @@
    9472
   ],
   "jp": "ジャグワンさん・・・！",
-  "en": "",
+  "en": "Jagwan-san...!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1007,7 +1007,7 @@
    9476
   ],
   "jp": "俺もだ！",
-  "en": "",
+  "en": "As will I!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1020,7 +1020,7 @@
    9480
   ],
   "jp": "朱キ斧はもはやない・・・",
-  "en": "",
+  "en": "The Vermilion Axe is no more...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1033,7 +1033,7 @@
    9484
   ],
   "jp": "森羅宮と戦い続けるためなら！\nアーロン様のご遺志を果たすためなら！\n俺は貴様の軍門にだろうと喜んで降る!!",
-  "en": "",
+  "en": "If it lets me go on fighting the Palace! If it lets me carry out Aaron-sama's dying wish! Then I will gladly submit even to your command!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1046,7 +1046,7 @@
    9488
   ],
   "jp": "・・・わかった。",
-  "en": "",
+  "en": "...All right.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1059,7 +1059,7 @@
    9492
   ],
   "jp": "ふたりとも、ありがとう！",
-  "en": "",
+  "en": "Thank you, both of you!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1072,7 +1072,7 @@
    9496
   ],
   "jp": "@PLYER@PLYER、私はこれから手を尽くし\nことの真相を確かめようと思う。",
-  "en": "",
+  "en": "@PLYER@PLYER, I intend to do all in my power now to get to the truth of this matter.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1085,7 +1085,7 @@
    9500
   ],
   "jp": "森羅宮の誰が、どこまで噛んでいるのか。\nそれが分からねば戦いようがあるまい。",
-  "en": "",
+  "en": "Who in the Palace is mixed up in it, and how deeply? Until we know that, we've no way to fight.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1098,7 +1098,7 @@
    9504
   ],
   "jp": "そうですね・・・",
-  "en": "",
+  "en": "That's true...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1111,7 +1111,7 @@
    9508
   ],
   "jp": "待って下さい。",
-  "en": "",
+  "en": "Please wait.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1124,7 +1124,7 @@
    9512
   ],
   "jp": "その件は確かに重要です。",
-  "en": "",
+  "en": "That matter is certainly important.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1137,7 +1137,7 @@
    9516
   ],
   "jp": "ただ、今すぐ動くのは危ない。\nしばらくは我々全員、\n時代樹のある場所で待機するべきです。",
-  "en": "",
+  "en": "However, it is dangerous to act at once. For the time being, all of us should stand by at a place where there is an Era Tree.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1150,7 +1150,7 @@
    9520
   ],
   "jp": "時代樹・・・？",
-  "en": "",
+  "en": "An Era Tree...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1163,7 +1163,7 @@
    9524
   ],
   "jp": "@MYHOMENM@MYHOMENMまで戻っていては\n間に合わないかもしれません。",
-  "en": "",
+  "en": "If we go all the way back to @MYHOMENM@MYHOMENM, we may be too late.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1176,7 +1176,7 @@
    9528
   ],
   "jp": "巨獣の骨にあるスケイルホードの宿営地が\nいいでしょう。",
-  "en": "",
+  "en": "The Scalehorde camp at Behemoth's Bones will do.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1189,7 +1189,7 @@
    9532
   ],
   "jp": "クイネリア将軍。\nあなたにも同行していただきたい。",
-  "en": "",
+  "en": "General Quinelia. I would like you to accompany us as well.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1202,7 +1202,7 @@
    9536
   ],
   "jp": "なに・・・？\nどういうことだ？",
-  "en": "",
+  "en": "What...? What do you mean by this?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1215,7 +1215,7 @@
    9540
   ],
   "jp": "詳細は着いてから説明します。\n今は一刻も早く時代樹の近くへ。",
-  "en": "",
+  "en": "I will explain the details once we arrive. For now, we must get close to an Era Tree without a moment's delay.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1228,7 +1228,7 @@
    9544
   ],
   "jp": "start event!!\nダミー350!!",
-  "en": "",
+  "en": "start event!!\nDummy 350!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1241,7 +1241,7 @@
    9548
   ],
   "jp": "start event!!\nダミー351!!",
-  "en": "",
+  "en": "start event!!\nDummy 351!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1254,7 +1254,7 @@
    9552
   ],
   "jp": "start event!!\nダミー352!!",
-  "en": "",
+  "en": "start event!!\nDummy 352!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1267,7 +1267,7 @@
    9556
   ],
   "jp": "start event!!\nダミー353!!",
-  "en": "",
+  "en": "start event!!\nDummy 353!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1280,7 +1280,7 @@
    9560
   ],
   "jp": "start event!!\nダミー354!!",
-  "en": "",
+  "en": "start event!!\nDummy 354!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1293,7 +1293,7 @@
    9564
   ],
   "jp": "start event!!\nダミー355!!",
-  "en": "",
+  "en": "start event!!\nDummy 355!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1306,7 +1306,7 @@
    9568
   ],
   "jp": "start event!!\nダミー356!!",
-  "en": "",
+  "en": "start event!!\nDummy 356!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1319,7 +1319,7 @@
    9572
   ],
   "jp": "start event!!\nダミー357!!",
-  "en": "",
+  "en": "start event!!\nDummy 357!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1332,7 +1332,7 @@
    9576
   ],
   "jp": "start event!!\nダミー358!!",
-  "en": "",
+  "en": "start event!!\nDummy 358!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1345,7 +1345,7 @@
    9580
   ],
   "jp": "start event!!\nダミー359!!",
-  "en": "",
+  "en": "start event!!\nDummy 359!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

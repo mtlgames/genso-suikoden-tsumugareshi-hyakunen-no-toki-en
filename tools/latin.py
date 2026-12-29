@@ -1,0 +1,92 @@
+"""Condensed Latin font for the English build: same atlas, code table and size, new shapes and advances.
+
+The original letters average 8.1 px at size 14, so a shared skill name (82 px) held ten of them. Fira Sans Condensed
+averages 5.5. The marker build keeps the original font (tools/insert.py).
+"""
+import struct
+from functools import cache
+
+from PIL import Image, ImageDraw, ImageFont
+
+import extract
+import insert
+from paths import ROOT
+
+FONT = ROOT / "fonts/FiraSansCondensed/FiraSansCondensed-Medium.ttf"
+ATLAS = 0x6A700
+CODES, GLYPHS, WIDTHS, XS = 0x1A3108, 0x1A318B, 0x1A3214, 0x1A3296
+COUNT = 130
+CELL, BASELINE = 18, 13.75  # leaves room for the tail of "g"
+SIZE = 16.8  # for the advances: capitals as tall as the original's
+DRAWN = 16  # the engine truncates advance * size / 18, so letters drawn at SIZE would touch
+SPACE, DOT = 5, 6  # DOT keeps the dots of "..." apart
+ROWS = (26, 52, 78, 104, 130)  # the drawer finds the atlas row from the glyph number
+
+
+@cache
+def cells():
+    """{glyph: (char, x, y, width)}, one row of the atlas per 26 glyphs."""
+    elf = insert.latin_table(extract.ELF.read_bytes())
+    font = ImageFont.truetype(FONT, SIZE)
+    chars = {g: chr(c) for c, g in zip(elf[CODES:CODES + COUNT], elf[GLYPHS:GLYPHS + COUNT])}
+    result, x, row = {}, 0, 0
+    for glyph in range(COUNT):
+        if glyph == ROWS[row]:
+            x, row = 0, row + 1
+        char = chars.get(glyph, "@" if glyph == 79 else " ")
+        if glyph == 79:  # drawn for any code the table lacks
+            char = "@"
+        width = {" ": SPACE, ".": DOT}.get(char) or max(3, round(font.getlength(char)))
+        if char == " ":
+            result[glyph] = (char, 316, row * CELL, width)  # blank right edge, kept clear below
+            continue
+        result[glyph] = (char, x, row * CELL, width)
+        x += width + 1  # bilinear filtering reads the next column
+        if x > 316:
+            raise ValueError(f"atlas row {row} full")
+    return result
+
+
+@cache
+def metrics():
+    elf = insert.latin_table(extract.ELF.read_bytes())
+    table = {chr(c): cells()[g][3] for c, g in zip(elf[CODES:CODES + COUNT], elf[GLYPHS:GLYPHS + COUNT])}
+    table["@"] = cells()[79][3]
+    return table
+
+
+def patch_elf(elf):
+    """New advances and atlas positions; expects insert.latin_table's code table."""
+    result = bytearray(elf)
+    for glyph, (_, x, _, width) in cells().items():
+        result[WIDTHS + glyph] = width
+        struct.pack_into("<H", result, XS + 2 * glyph, x)
+    return bytes(result)
+
+
+@cache
+def image():
+    font = ImageFont.truetype(FONT, DRAWN)
+    sheet =Image.new("L", (320, 96), 0)
+    for char, x, y, width in cells().values():
+        if char == " ":
+            continue
+        cell = Image.new("L", (width, CELL), 0)
+        ImageDraw.Draw(cell).text((0, BASELINE), char, 255, font=font, anchor="ls")
+        sheet.paste(cell, (x, y))
+    return sheet
+
+
+def patch_atlas(blob):
+    """Entry 5 with its swizzled 4bpp Latin sheet redrawn; the palette is a 16-step alpha ramp."""
+    if blob[ATLAS:ATLAS + 8] != b"xt.\x0000.1":
+        raise ValueError("unexpected font")
+    result = bytearray(blob)
+    pixels = image().load()
+    data = ATLAS + 0x30
+    for y in range(96):
+        for x in range(0, 320, 2):
+            pos = data + (y // 8 * 10 + x // 32) * 128 + y % 8 * 16 + x % 32 // 2
+            low, high = (min(15, (pixels[x + i, y] + 8) // 17) for i in (0, 1))
+            result[pos] = low | high << 4
+    return bytes(result)

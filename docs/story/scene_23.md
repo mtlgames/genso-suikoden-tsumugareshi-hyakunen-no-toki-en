@@ -1,0 +1,12 @@
+# scene_23 - Achlites (アクリテス), town inside the Great Wall, present
+- s23_0000-0064: with Ephil. Meet youngest sister Ristil (ring-maker) and Laskaris (2nd Branch archer, Quinelia's son; hero-worships the hero). Teasing between the sisters.
+- s23_0066-0147: Quinelia. Respectful, frank; asks for the hero's group's help and gives up face to save her soldiers. Plan: 2nd Branch fights at range, the hero's group as a mobile unit. Ready check 0119-0128.
+- s23_0148-0168: morning after victory; innkeeper-cook Numistro gushes; townspeople cheer.
+- s23_0169-0193: Laskaris was rescued in the battle; Zaveed (Axe) is a wounded prisoner. Quinelia on why torture is useless.
+- s23_0194-0217: Machia Zaphir, captain of the Radiant Leaf Knights, brings thanks from Holy Emperor Renefarious XIII. She and the hero crossed swords earlier in the Palace.
+- s23_0218-0230: Regius doubts it is over; borrows Guilleriga to investigate.
+- s23_0231-0253: **Laskaris and Ristil join.**
+- s23_0254-0312: later. 1st Branch arrives: the hero's group is declared an Vermilion Axe splinter, with the Holy Emperor's knowledge. Lugat has realised they "kept their memories" (history was changed). Zaveed is now with the party and calls the whole Palace, Damdin and the Emperor the masterminds. Quinelia covers their escape. **Numistro joins.**
+- s23_0313-0343: side event after helping Numa in the past: Moslomas's bow, once lost, has now been handed down in the Liuis house. History change shown to a present-day person. Laskaris inherits Moslomas's technique (200 years ago).
+- s23_0344-0380: shop and town chatter by chapter. s23_0381-0385: Quinelia: Machia went home; Zaveed has escaped.
+- s23_0386-0395 dummies.

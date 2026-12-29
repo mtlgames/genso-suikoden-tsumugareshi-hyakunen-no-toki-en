@@ -12,6 +12,7 @@ import argparse
 import base64
 import hashlib
 import json
+import re
 import struct
 import subprocess
 import sys
@@ -230,6 +231,7 @@ def main(argv=None):
     ap.add_argument("--out", required=True, type=Path)
     ap.add_argument("--state", help="optional dialogue savestate (omit for cold boot)")
     ap.add_argument("--ids", action="append", default=[], help="JSON id, SCRIPT:IDX, SCRIPT:LO-HI or eboot:IDX, comma-separated")
+    ap.add_argument("--english", action="store_true", help="show the laid-out English of the JSON ids, colours dropped")
     ap.add_argument("--text", action="append", default=[], help="literal text string(s) to display")
     ap.add_argument("--speaker", type=int, help="override speaker character ID (u16)")
     ap.add_argument("--hero", default="主人公")
@@ -240,7 +242,13 @@ def main(argv=None):
     ap.add_argument("--verify-distinct", action="store_true", help="fail if any two rendered strings look identical")
     a = ap.parse_args(argv)
 
-    items = parse_id_specs(a.ids)
+    if a.english:
+        import english
+        edits = english.edits()
+        items = [(i, re.sub(r"@2[0-4]", "", edits[i].decode("cp932")).replace("@PLYER@PLYER", "@PLYER"))
+                 for spec in a.ids for i in spec.split(",")]
+    else:
+        items = parse_id_specs(a.ids)
     for i, t in enumerate(a.text):
         items.append((f"lit_{i:02d}", t))
     if not items:

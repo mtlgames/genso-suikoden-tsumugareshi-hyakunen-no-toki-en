@@ -6,6 +6,7 @@
 import argparse
 import struct
 import zlib
+from functools import cache
 from pathlib import Path
 
 from paths import ROOT
@@ -67,6 +68,13 @@ def unpack(blob):
     if not is_packed(blob):
         return blob
     return b"".join(part for part, _ in _chunks(blob))
+
+
+@cache
+def unpacked(index):
+    """Entry `index` of the original archive, unpacked."""
+    with open(DATA, "rb") as f:
+        return unpack(read(f, table(f)[index]))
 
 
 def pack(plain, original=None):

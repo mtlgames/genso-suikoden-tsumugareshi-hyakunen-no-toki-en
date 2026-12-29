@@ -6,7 +6,7 @@
    17076
   ],
   "jp": "兵どもの準備はよいな!?\n接岸と同時に上陸を開始させい！",
-  "en": "",
+  "en": "Are the men ready!? Begin the landing the moment we touch the shore!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19,7 +19,7 @@
    17080
   ],
   "jp": "はっ!!",
-  "en": "",
+  "en": "Yes, sir!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -32,7 +32,7 @@
    17084
   ],
   "jp": "将軍閣下！\n後方より何かが接近して来ます!!",
-  "en": "",
+  "en": "General! Something is approaching from behind us!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -45,7 +45,7 @@
    17088
   ],
   "jp": "後ろだと？",
-  "en": "",
+  "en": "From behind, you say?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -58,7 +58,7 @@
    17092
   ],
   "jp": "バカな！\n水の上を何が来ると言うのだ!?",
-  "en": "",
+  "en": "That's absurd! What could possibly come at us over the water!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -71,7 +71,7 @@
    17096
   ],
   "jp": "そ、それが！\n自分は見たこともないモノでして・・・",
-  "en": "",
+  "en": "W-Well, sir! It's like nothing I've ever seen before...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -84,7 +84,7 @@
    17100
   ],
   "jp": "なに？",
-  "en": "",
+  "en": "What?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -97,7 +97,7 @@
    17104
   ],
   "jp": "・・・で、乗り込んだのはいいが\nこれからどうすんだ？",
-  "en": "",
+  "en": "...So, we got aboard all right, but what do we do now?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -110,7 +110,7 @@
    17108
   ],
   "jp": "まさかこの人数で\n乗ってる兵隊全部ブチのめすのか？",
-  "en": "",
+  "en": "What, the few of us are gonna beat the hell outta every soldier on this thing!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -123,7 +123,7 @@
    17112
   ],
   "jp": "この浮城も船と同じように\n過去の技術で動いていると考えられます。",
-  "en": "",
+  "en": "We can assume that this floating fortress, just like the ship, runs on the technology of the past.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -136,7 +136,7 @@
    17116
   ],
   "jp": "それを壊せばいいんだね。",
-  "en": "",
+  "en": "So we just have to break whatever that is.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -149,7 +149,7 @@
    17120
   ],
   "jp": "そういうことです。",
-  "en": "",
+  "en": "Precisely.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -162,7 +162,7 @@
    17124
   ],
   "jp": "よし、行こう！",
-  "en": "",
+  "en": "All right, let's go!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -175,7 +175,7 @@
    17128
   ],
   "jp": "『ヤンセン』が仲間になった。",
-  "en": "",
+  "en": "Jansen joined your party!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -188,7 +188,7 @@
    17132
   ],
   "jp": "あ・・・！",
-  "en": "",
+  "en": "Ah...!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -201,7 +201,7 @@
    17136
   ],
   "jp": "叡智の館にも\nおんなじようなのがあったな。",
-  "en": "",
+  "en": "There was one just like this in the House of Wisdom too.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -214,7 +214,7 @@
    17140
   ],
   "jp": "ロシェルは確か、テラスファルマを増やす設備に\n魔力を供給する機関とか言ってた。",
-  "en": "",
+  "en": "I think Rochelle said it was an engine that supplied magical power to the equipment for breeding Teras Pharma.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -227,7 +227,7 @@
    17144
   ],
   "jp": "では、浮城の動力源もこれだと考えて\n間違いなさそうですね。",
-  "en": "",
+  "en": "Then it seems safe to assume that this is the floating fortress's power source as well.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -240,7 +240,7 @@
    17148
   ],
   "jp": "つまり、こいつをぶっ壊しゃいいってことか！",
-  "en": "",
+  "en": "So all we gotta do is smash this thing up!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -253,7 +253,7 @@
    17152
   ],
   "jp": "浮城は止まった・・・かな？",
-  "en": "",
+  "en": "Has the floating fortress... stopped?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -266,7 +266,7 @@
    17156
   ],
   "jp": "はっきりとは言えませんが\n動いている気配はしなくなりました。",
-  "en": "",
+  "en": "I cannot say for certain, but I no longer sense any movement.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -279,7 +279,7 @@
    17160
   ],
   "jp": "じゃあ、戻ろう。",
-  "en": "",
+  "en": "Then let's head back.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -292,7 +292,7 @@
    17164
   ],
   "jp": "はい。",
-  "en": "",
+  "en": "Yes.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -305,7 +305,7 @@
    17168
   ],
   "jp": "あっ!!",
-  "en": "",
+  "en": "Ah!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -318,7 +318,7 @@
    17172
   ],
   "jp": "やはり@MYGROUP@MYGROUPか！",
-  "en": "",
+  "en": "So it is @MYGROUP@MYGROUP, as I thought!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -331,7 +331,7 @@
    17176
   ],
   "jp": "烏合の衆かと侮っておれば\nここまでやりおるとはなっ！",
-  "en": "",
+  "en": "I had taken you for a mere rabble, and yet you have managed to come this far!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -344,7 +344,7 @@
    17180
   ],
   "jp": "ダムディン!!\nてめえかっ!!",
-  "en": "",
+  "en": "Damdin!! So it's you!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -357,7 +357,7 @@
    17184
   ],
   "jp": "ジャグワン・・・",
-  "en": "",
+  "en": "Jagwan...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -370,7 +370,7 @@
    17188
   ],
   "jp": "そうか、貴様も@MYGROUP@MYGROUPに\n加担しておったか。",
-  "en": "",
+  "en": "I see. So you too have thrown in your lot with @MYGROUP@MYGROUP.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -383,7 +383,7 @@
    17192
   ],
   "jp": "愚かなことを。",
-  "en": "",
+  "en": "What a foolish thing to do.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -396,7 +396,7 @@
    17196
   ],
   "jp": "けっ！\nてめえに言われる筋合いはねえぜ！",
-  "en": "",
+  "en": "Hah! I don't need to hear that from you!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -409,7 +409,7 @@
    17200
   ],
   "jp": "将軍なんぞとおだて上げられてても\n要は森羅宮の使い走りじゃねえか！",
-  "en": "",
+  "en": "They can butter you up and call you General all they like! You're still just the Palace's errand boy!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -422,7 +422,7 @@
    17204
   ],
   "jp": "ダムディン将軍を知ってるんですか？",
-  "en": "",
+  "en": "You know General Damdin?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -435,7 +435,7 @@
    17208
   ],
   "jp": "まあ、ちょいと因縁があってな。",
-  "en": "",
+  "en": "Yeah, well, him and me go back a ways.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -448,7 +448,7 @@
    17212
   ],
   "jp": "ダムディン！\nてめえは全部知ってんのか!?\n知ってて森羅宮の忠犬気取ってんのか！",
-  "en": "",
+  "en": "Damdin! You know the whole story!? And you're still playin' lapdog to the Palace!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -461,7 +461,7 @@
    17216
   ],
   "jp": "朱キ斧とかいう外道どもも！\n連中が使っているバケモノも！\n森羅宮が仕込んでやがったってことをよ!!",
-  "en": "",
+  "en": "Those Vermilion Axe scum! And the monsters they're usin'! Do you know the Palace was behind the whole damn thing!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -474,7 +474,7 @@
    17220
   ],
   "jp": "な、なにぃっ!?",
-  "en": "",
+  "en": "Wh-What!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -487,7 +487,7 @@
    17224
   ],
   "jp": "ふざけるな貴様ら！\nデタラメにもほどがあるっ!!",
-  "en": "",
+  "en": "Watch your mouths! That's the most outrageous lie I've ever heard!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -500,7 +500,7 @@
    17228
   ],
   "jp": "森羅宮は我等がアイオニアの象徴！\nそれを侮辱するとは許さんぞ!!",
-  "en": "",
+  "en": "The Palace is the symbol of our Ionia! We won't forgive an insult like that!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -513,7 +513,7 @@
    17232
   ],
   "jp": "うろたえるな！",
-  "en": "",
+  "en": "Do not lose your heads!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -526,7 +526,7 @@
    17236
   ],
   "jp": "賊の妄言ごときに腹を立てて何とする！\n雑音と思うておればよい！",
-  "en": "",
+  "en": "What good is it to grow angry over the ravings of bandits!? Think of it as so much noise!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -539,7 +539,7 @@
    17240
   ],
   "jp": "は、はっ！\nも、申しわけありません！",
-  "en": "",
+  "en": "Y-Yes, sir! Our apologies!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -552,7 +552,7 @@
    17244
   ],
   "jp": "いきなり妄言扱いとはね。",
-  "en": "",
+  "en": "Ravings, just like that, huh?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -565,7 +565,7 @@
    17248
   ],
   "jp": "ダムディン将軍、あなたは知らないのか？\nそれとも知らないフリをしてるのかな？",
-  "en": "",
+  "en": "General Damdin, do you really not know? Or are you only pretending not to?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -578,7 +578,7 @@
    17252
   ],
   "jp": "賊の妄言など聞かぬと言った！",
-  "en": "",
+  "en": "I said I will hear no ravings from bandits!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -591,7 +591,7 @@
    17256
   ],
   "jp": "聖皇国に仇なす禍根、ここで断つ！",
-  "en": "",
+  "en": "You are a bane upon the Holy Empire, and here I shall cut you out by the root!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -604,7 +604,7 @@
    17260
   ],
   "jp": "へっ！",
-  "en": "",
+  "en": "Hah!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -617,7 +617,7 @@
    17264
   ],
   "jp": "やっぱ俺とてめえが顔を合わせりゃ\nこうしかならねえよな！",
-  "en": "",
+  "en": "I knew it! This was always gonna happen the minute you and me came face to face!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -630,7 +630,7 @@
    17268
   ],
   "jp": "もし知らないのならあなたは敵じゃない。",
-  "en": "",
+  "en": "If you really don't know, then you're not our enemy.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -643,7 +643,7 @@
    17272
   ],
   "jp": "だけど、ぼくたちだって\nここで倒れるわけにはいかないんだ！",
-  "en": "",
+  "en": "But we can't afford to fall here either!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -656,7 +656,7 @@
    17276
   ],
   "jp": "むう・・・予想以上にやる！",
-  "en": "",
+  "en": "Hrm... You fight better than I expected!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -669,7 +669,7 @@
    17280
   ],
   "jp": "てめえもな！",
-  "en": "",
+  "en": "You ain't so bad yourself!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -682,7 +682,7 @@
    17284
   ],
   "jp": "@PLYER@PLYER。\n長引いては不利です。",
-  "en": "",
+  "en": "@PLYER@PLYER. The longer this drags on, the worse it is for us.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -695,7 +695,7 @@
    17288
   ],
   "jp": "わかってる！\nけど・・・",
-  "en": "",
+  "en": "I know! But...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -708,7 +708,7 @@
    17292
   ],
   "jp": "うおっ!?",
-  "en": "",
+  "en": "Whoa!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -721,7 +721,7 @@
    17296
   ],
   "jp": "な、なにごとっ!?",
-  "en": "",
+  "en": "Wh-What's happening!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -734,7 +734,7 @@
    17300
   ],
   "jp": "しょ、将軍閣下！",
-  "en": "",
+  "en": "G-General!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -747,7 +747,7 @@
    17304
   ],
   "jp": "第３機関が停止したため\n平衡が崩れ、傾斜が始まっております！",
-  "en": "",
+  "en": "The third engine has stopped, sir! The fortress is off balance and starting to list!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -760,7 +760,7 @@
    17308
   ],
   "jp": "このままでは・・・",
-  "en": "",
+  "en": "At this rate...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -773,7 +773,7 @@
    17312
   ],
   "jp": "沈みはせぬ！",
-  "en": "",
+  "en": "She will not sink!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -786,7 +786,7 @@
    17316
   ],
   "jp": "第１、第２で立て直し西岸に後退せよ！\n我も直ちに戻る！",
-  "en": "",
+  "en": "Use the first and second units to steady her, and withdraw to the west shore! I shall return at once!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -799,7 +799,7 @@
    17320
   ],
   "jp": "@MYGROUP@MYGROUPよ！　ジャグワンよ！\n不本意なれど決着は預ける！",
-  "en": "",
+  "en": "Hear me, @MYGROUP@MYGROUP! And you, Jagwan! Much as it galls me, we must settle this another day!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -812,7 +812,7 @@
    17324
   ],
   "jp": "あ、てめえ！\n待ちやがれっ!!",
-  "en": "",
+  "en": "Hey, you! Get back here!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -825,7 +825,7 @@
    17328
   ],
   "jp": "ダメです、ジャグワンさん！",
-  "en": "",
+  "en": "No, Jagwan-san!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -838,7 +838,7 @@
    17332
   ],
   "jp": "我々も今のうちに脱出を。",
-  "en": "",
+  "en": "We should escape while we can, too.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -851,7 +851,7 @@
    17336
   ],
   "jp": "くそ、しょうがねえ！",
-  "en": "",
+  "en": "Damn it, guess we got no choice!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -864,7 +864,7 @@
    17340
   ],
   "jp": "なんとか乗り込めましたね。",
-  "en": "",
+  "en": "We made it aboard somehow.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -877,7 +877,7 @@
    17344
   ],
   "jp": "こないだぶっ壊した妙なヤツとおんなじのを\nあとふたつ壊しゃいいんだな？",
-  "en": "",
+  "en": "So we just gotta smash two more of those weird things like the one we busted the other day, right?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -890,7 +890,7 @@
    17348
   ],
   "jp": "たぶん。\nそれで浮城は沈むはずです。",
-  "en": "",
+  "en": "I think so. That should make the floating fortress sink.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -903,7 +903,7 @@
    17352
   ],
   "jp": "俺としちゃあダムディンの野郎を\nブチのめしてえんだが・・・",
-  "en": "",
+  "en": "Me, I'd rather be poundin' that damn Damdin into the floor...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -916,7 +916,7 @@
    17356
   ],
   "jp": "ま、仕事には順番があらあな。\nそっちからすまそうぜ。",
-  "en": "",
+  "en": "Ah, well. First things first. Let's get those two outta the way.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -929,7 +929,7 @@
    17360
   ],
   "jp": "はい！",
-  "en": "",
+  "en": "Right!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -942,7 +942,7 @@
    17364
   ],
   "jp": "あった！",
-  "en": "",
+  "en": "Found it!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -955,7 +955,7 @@
    17368
   ],
   "jp": "よぉし！\nとっととぶっ壊すぜ！",
-  "en": "",
+  "en": "All right! Let's bust it up quick!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -968,7 +968,7 @@
    17372
   ],
   "jp": "これでひとつ、と。",
-  "en": "",
+  "en": "And that makes one.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -981,7 +981,7 @@
    17376
   ],
   "jp": "あとひとつです。\n急ぎましょう！",
-  "en": "",
+  "en": "Just one left. Let's hurry!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -994,7 +994,7 @@
    17380
   ],
   "jp": "おうよ！",
-  "en": "",
+  "en": "You got it!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1007,7 +1007,7 @@
    17384
   ],
   "jp": "ダムディン将軍!?",
-  "en": "",
+  "en": "General Damdin!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1020,7 +1020,7 @@
    17388
   ],
   "jp": "やはりな。\nここを狙うであろうことは先刻承知よ。",
-  "en": "",
+  "en": "As I thought. I knew full well that this is where you would strike.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1033,7 +1033,7 @@
    17392
   ],
   "jp": "へっ、こっちも捜す手間が省けたぜ！",
-  "en": "",
+  "en": "Hah, saves us the trouble of lookin' for you!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1046,7 +1046,7 @@
    17396
   ],
   "jp": "これ以上の狼藉、もはや看過できぬ！",
-  "en": "",
+  "en": "I can overlook your outrages no longer!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1059,7 +1059,7 @@
    17400
   ],
   "jp": "我等が世界に無用の波乱をもたらす悪鬼ども！\nこの場にて成敗してくれよう！",
-  "en": "",
+  "en": "Fiends who bring needless turmoil to our world! I shall strike you down where you stand!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1072,7 +1072,7 @@
    17404
   ],
   "jp": "我等が世界だぁ？\n笑わせんじゃねえよ！",
-  "en": "",
+  "en": "\"Our world\"? Don't make me laugh!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1085,7 +1085,7 @@
    17408
   ],
   "jp": "やい、ダムディン！\nてめえ、森羅宮が何やってやがるか全部知ってて\nまだそこに立ってんのか!?",
-  "en": "",
+  "en": "Hey, Damdin! You know everything the Palace has been up to, and you're still standin' there!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1098,7 +1098,7 @@
    17412
   ],
   "jp": "てめえが親兄弟も嫁もガキも放り出して\nアイオニアについたのは！\nこんなしょうもねえ箱庭を守るためだったのかよ!?",
-  "en": "",
+  "en": "You walked out on your parents, your brothers, your wife and your kid to side with Ionia! All to protect this lousy little world in a box!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1111,7 +1111,7 @@
    17416
   ],
   "jp": "吠えるなジャグワン。\nひとつ、つまらぬことを教えてやろう。",
-  "en": "",
+  "en": "Enough of your barking, Jagwan. Let me tell you something of little consequence.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1124,7 +1124,7 @@
    17420
   ],
   "jp": "貴様は我等スケイルホードがなぜテラスファルマを\n過剰に嫌悪するか、考えたことはあるか？",
-  "en": "",
+  "en": "Have you never wondered why we Scalehorde feel such excessive loathing for the Teras Pharma?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1137,7 +1137,7 @@
    17424
   ],
   "jp": "ああ？",
-  "en": "",
+  "en": "Huh?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1150,7 +1150,7 @@
    17428
   ],
   "jp": "それはな、我等がテラスファルマと戦うため\n造り出された種族であるがゆえのことよ。",
-  "en": "",
+  "en": "It is because we are a race created in order to fight the Teras Pharma.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1163,7 +1163,7 @@
    17432
   ],
   "jp": "なっ!?",
-  "en": "",
+  "en": "What!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1176,7 +1176,7 @@
    17436
   ],
   "jp": "なんだとお!?",
-  "en": "",
+  "en": "The hell are you sayin'!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1189,7 +1189,7 @@
    17440
   ],
   "jp": "かつて人は今よりも遙かに強力な魔術の力を\n持っておった。",
-  "en": "",
+  "en": "Long ago, humans wielded far more powerful magic than they do today.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1202,7 +1202,7 @@
    17444
   ],
   "jp": "その魔術師どもが我等を造ったのだ。\nテラスファルマに対抗する兵器としてな。",
-  "en": "",
+  "en": "It was their mages who made us. As weapons to set against the Teras Pharma.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1215,7 +1215,7 @@
    17448
   ],
   "jp": "う・・・あ・・・・・・？",
-  "en": "",
+  "en": "Wh... Ah......?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1228,7 +1228,7 @@
    17452
   ],
   "jp": "そんな・・・",
-  "en": "",
+  "en": "No...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1241,7 +1241,7 @@
    17456
   ],
   "jp": "わかるか？",
-  "en": "",
+  "en": "Do you see?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1254,7 +1254,7 @@
    17460
   ],
   "jp": "テラスファルマが存在せぬならば\n我等スケイルホードが存在する理由もないのだ。",
-  "en": "",
+  "en": "If the Teras Pharma did not exist, there would be no reason for us Scalehorde to exist either.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1267,7 +1267,7 @@
    17464
   ],
   "jp": "だから・・・？",
-  "en": "",
+  "en": "Is that... why?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1280,7 +1280,7 @@
    17468
   ],
   "jp": "だから森羅宮に協力してるのか!?\nテラスファルマをバラまいてるのか!?\nスケイルホードの存在理由のために!?",
-  "en": "",
+  "en": "Is that why you're helping the Palace!? Is that why you're spreading Teras Pharma everywhere!? To give the Scalehorde a reason to exist!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1293,7 +1293,7 @@
    17472
   ],
   "jp": "まさか。\nそのようなことは些事にすぎん。",
-  "en": "",
+  "en": "Hardly. That is no more than a trifle.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1306,7 +1306,7 @@
    17476
   ],
   "jp": "我が聖皇陛下に従うのは\n陛下のお考えこそ正道と信ずるがゆえ。",
-  "en": "",
+  "en": "I follow His Majesty the Holy Emperor because I believe that his way is the right one.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1319,7 +1319,7 @@
    17480
   ],
   "jp": "人はこの結界のうちに留まり\nアイオニアの秩序のもとで生きるべしと\n信ずるがゆえ。",
-  "en": "",
+  "en": "Because I believe that mankind should remain within this barrier and live by the order Ionia has established.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1332,7 +1332,7 @@
    17484
   ],
   "jp": "てめえ・・・っ！",
-  "en": "",
+  "en": "Why, you...!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1345,7 +1345,7 @@
    17488
   ],
   "jp": "どうしてだ!?",
-  "en": "",
+  "en": "Why!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1358,7 +1358,7 @@
    17492
   ],
   "jp": "こんな狭いところに閉じ込められて！\nウソを教え込まれて殺し合いまでさせられるのが\nどうして正しいなんて言えるんだっ!?",
-  "en": "",
+  "en": "People are shut up in this tiny place! They're taught lies, and even made to kill each other! How can you say that's right!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1371,7 +1371,7 @@
    17496
   ],
   "jp": "貴様らに語ったとて詮なきこと。",
-  "en": "",
+  "en": "There is no use in telling the likes of you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1384,7 +1384,7 @@
    17500
   ],
   "jp": "ダムディン！",
-  "en": "",
+  "en": "Damdin!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1397,7 +1397,7 @@
    17504
   ],
   "jp": "貴様ら宿星は波乱をもたらし！　秩序を破壊し！\nやがては破滅への道を開く！",
-  "en": "",
+  "en": "You Stars of Destiny bring turmoil! You destroy order! And in time you will open the way to ruin!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1410,7 +1410,7 @@
    17508
   ],
   "jp": "ゆえに！　滅すべしっ!!",
-  "en": "",
+  "en": "Therefore! You must perish!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1423,7 +1423,7 @@
    17512
   ],
   "jp": "・・・そ、その力だ・・・\nその、力が・・・波乱、を・・・",
-  "en": "",
+  "en": "...Th-That power... That power... of yours... brings... turmoil...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1436,7 +1436,7 @@
    17516
   ],
   "jp": "せ、聖皇・・・へい、か・・・\n申し、わ、け・・・",
-  "en": "",
+  "en": "H-Holy... Emperor... Your... Majesty... Forgive... me...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1449,7 +1449,7 @@
    17520
   ],
   "jp": "ダムディン将軍・・・",
-  "en": "",
+  "en": "General Damdin...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1462,7 +1462,7 @@
    17524
   ],
   "jp": "てめえほどの野郎が、なんてぇ死に様だ・・・",
-  "en": "",
+  "en": "A man like you, and this is how you go out...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1475,7 +1475,7 @@
    17528
   ],
   "jp": "俺はよ・・・てめえを認めてたから\n妹を嫁にやったんだぜ・・・？",
-  "en": "",
+  "en": "I let you marry my little sister... 'cause I respected you... You know that, don't ya...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1488,7 +1488,7 @@
    17532
   ],
   "jp": "何が秩序だ・・・何が波乱だよ・・・\n何もかもブチ壊したのはてめえの方じゃねえか・・・",
-  "en": "",
+  "en": "All that talk about order... about turmoil... You're the one who went and wrecked everything...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1501,7 +1501,7 @@
    17536
   ],
   "jp": "ジャグワンさん・・・",
-  "en": "",
+  "en": "Jagwan-san...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1514,7 +1514,7 @@
    17540
   ],
   "jp": "おい、あっちの部屋に\nなんかあるぜ！",
-  "en": "",
+  "en": "Hey, there's somethin' in that room over there!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1527,7 +1527,7 @@
    17544
   ],
   "jp": "なにやってんだ！\n急いで戻るんだろ！",
-  "en": "",
+  "en": "What are you doin'!? We're supposed to be hurryin' back!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1540,7 +1540,7 @@
    17548
   ],
   "jp": "なんだこれ？",
-  "en": "",
+  "en": "The hell is this?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1553,7 +1553,7 @@
    17552
   ],
   "jp": "術の力で通れなくなっていますね。\nそれに奥に何かのスイッチがある。",
-  "en": "",
+  "en": "Some kind of art is blocking the way. And I can see some sort of switch at the back.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1566,7 +1566,7 @@
    17556
   ],
   "jp": "浮城の小さな力で発生してそうなので\n何かすれば、術が消えそうですね。",
-  "en": "",
+  "en": "It looks like the art draws a little power from the floating fortress. Maybe if we do something about that, it'll disappear.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1579,7 +1579,7 @@
    17560
   ],
   "jp": "・・・よくわかるな。",
-  "en": "",
+  "en": "...How can you even tell?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1592,7 +1592,7 @@
    17564
   ],
   "jp": "いえ、はっきりとはわかりませんが、\nなんとなくです・・・",
-  "en": "",
+  "en": "Oh, I'm not really sure of it. It's just a feeling...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1605,7 +1605,7 @@
    17568
   ],
   "jp": "・・・そういうもんなのか。\n俺にはわかんねぇけどな。",
-  "en": "",
+  "en": "...So that's how it works, huh. Beats me.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1618,7 +1618,7 @@
    17572
   ],
   "jp": "術の気配が無くなった！",
-  "en": "",
+  "en": "I can't sense the art anymore!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1631,7 +1631,7 @@
    17576
   ],
   "jp": "術の気配が元に戻った・・・\n急がないといけないのかな。",
-  "en": "",
+  "en": "I can sense the art again... Maybe we have to hurry.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1644,7 +1644,7 @@
    17580
   ],
   "jp": "鉄格子が開いた!!",
-  "en": "",
+  "en": "The iron bars opened!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1657,7 +1657,7 @@
    17584
   ],
   "jp": "あのスイッチを押さないと！",
-  "en": "",
+  "en": "We have to press that switch!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1670,7 +1670,7 @@
    17588
   ],
   "jp": "start event!!\nダミー450!!",
-  "en": "",
+  "en": "start event!!\nDummy 450!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1683,7 +1683,7 @@
    17592
   ],
   "jp": "start event!!\nダミー451!!",
-  "en": "",
+  "en": "start event!!\nDummy 451!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1696,7 +1696,7 @@
    17596
   ],
   "jp": "start event!!\nダミー452!!",
-  "en": "",
+  "en": "start event!!\nDummy 452!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1709,7 +1709,7 @@
    17600
   ],
   "jp": "start event!!\nダミー453!!",
-  "en": "",
+  "en": "start event!!\nDummy 453!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1722,7 +1722,7 @@
    17604
   ],
   "jp": "start event!!\nダミー454!!",
-  "en": "",
+  "en": "start event!!\nDummy 454!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1735,7 +1735,7 @@
    17608
   ],
   "jp": "start event!!\nダミー455!!",
-  "en": "",
+  "en": "start event!!\nDummy 455!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1748,7 +1748,7 @@
    17612
   ],
   "jp": "start event!!\nダミー456!!",
-  "en": "",
+  "en": "start event!!\nDummy 456!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1761,7 +1761,7 @@
    17616
   ],
   "jp": "start event!!\nダミー457!!",
-  "en": "",
+  "en": "start event!!\nDummy 457!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1774,7 +1774,7 @@
    17620
   ],
   "jp": "start event!!\nダミー458!!",
-  "en": "",
+  "en": "start event!!\nDummy 458!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1787,7 +1787,7 @@
    17624
   ],
   "jp": "start event!!\nダミー459!!",
-  "en": "",
+  "en": "start event!!\nDummy 459!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

@@ -1,0 +1,160 @@
+# Shop, production, hunting and small menus
+# Cells follow the ink columns of each row (tools/gfx.py --boxes under-reads some row ends).
+
+# brown upright labels
+@style	title font=FiraSansExtraCondensed-Bold size=12 fill=#544023 pad=0.5 min=0.6
+@style	brown font=FiraSansExtraCondensed-Bold size=12 fill=#644822 pad=0.5 min=0.6
+@style	smith font=FiraSansExtraCondensed-Bold size=11 fill=#664926 pad=0.5 min=0.6
+# framed production tags
+@style	tagblue font=FiraSansCondensed-Bold size=11.5 fill=#32357b pad=0 min=0.6 align=center clear=lerp
+@style	tagred font=FiraSansCondensed-Bold size=11.5 fill=#9c1407 pad=0 min=0.6 align=center clear=lerp
+@style	tagorange font=FiraSansCondensed-Bold size=11.5 fill=#aa551a pad=0 min=0.6 align=center clear=lerp
+# filter buttons
+@style	btnblue font=FiraSansCondensed-Bold size=11 fill=#fffefe edge=#17314c:1 pad=0 min=0.6 align=center clear=lerp
+@style	btngold font=FiraSansCondensed-Bold size=11 fill=#fffefe edge=#9c7714:1 pad=0 min=0.6 align=center clear=lerp
+# slanted banner
+@style	hunt font=FiraSansCondensed-BoldItalic size=25 track=2.5 fill=#fbeaa0:#d9a22e:#a82c1c edge=#fffefe:1.6 edge2=#761003:1.6 pad=1 align=center
+# era icons
+@style	nowd font=FiraSansCondensed-Bold size=10 fill=#ffffff edge=#193e21:1 pad=0 min=0.6 align=center clear=lerp
+@style	nowl font=FiraSansCondensed-Bold size=10 fill=#ffffff edge=#45905f:1 pad=0 min=0.6 align=center clear=lerp
+@style	c100d font=FiraSansCondensed-Bold size=9 lead=8 fill=#ffffff edge=#6f2823:1 pad=0 min=0.6 align=center clear=lerp
+@style	c100l font=FiraSansCondensed-Bold size=9 lead=8 fill=#ffffff edge=#f0706a:1 pad=0 min=0.6 align=center clear=lerp
+@style	c200d font=FiraSansCondensed-Bold size=9 lead=8 fill=#ffffff edge=#585450:1 pad=0 min=0.6 align=center clear=lerp
+@style	c200l font=FiraSansCondensed-Bold size=9 lead=8 fill=#ffffff edge=#a6a6a6:1 pad=0 min=0.6 align=center clear=lerp
+# adventure log headings
+@style	log font=FiraSansCondensed-BoldItalic size=12.5 fill=#9d652e pad=2 min=0.6
+# title menu
+@style	menu font=FiraSansCondensed-Bold size=12.5 fill=#ffffff pad=2 min=0.6
+@style	menusel font=FiraSansCondensed-Bold size=12.5 fill=#167479 pad=2 min=0.6
+# name entry buttons
+@style	key font=FiraSansCondensed-BoldItalic size=12.5 fill=#f4f6f7:#c3ccd2:#7c919d edge=#0e2830:1 shadow=#0e283099:1,1 pad=0 min=0.6 align=center clear=lerp
+
+@image	5:13d300
+152,48,40,16	装備数	Equipped	brown
+0,64,96,16	アイテムを購入する	Buy Items	title
+96,64,96,16	アイテムを売却する	Sell Items	title
+0,80,72,16	武具を購入する	Buy Equipment	title
+72,80,72,16	武具を売却する	Sell Equipment	title
+144,80,48,16	鍛冶上限	Smith Limit	brown
+0,96,56,16	アイテム名	Item	brown
+56,96,40,16	武具名	Equipment	brown
+96,96,24,16	所持	Held	brown
+120,96,24,16	購入	Buy	brown
+144,96,24,16	売却	Sell	brown
+168,96,24,16	単価	Price	brown
+192,96,24,16	合計	Total	brown
+0,112,40,16	防御力	Defense	brown
+40,112,24,16	回避	Evade	brown
+64,112,24,16	耐性	Resist	brown
+88,112,24,16	効果	Effect	brown
+112,112,24,16	効力	Potency	brown
+136,112,24,16	命中	Aim	brown
+160,112,24,16	威力	Power	brown
+184,112,24,16	急所	Critical	brown
+
+@image	5:114a40
+152,150,1,2	(end of a kanji)
+88,152,1,5	(end of a kanji)
+4,66,56,12	生産中	Producing	tagblue
+68,66,56,12	生産停止中	Stopped	tagred
+132,66,56,12	生産予約中	Ordered	tagorange
+4,82,80,12	使用ライン数１	Lines in Use: 1	tagblue
+92,82,80,12	使用ライン数２	Lines in Use: 2	tagblue
+4,98,80,12	使用ライン数３	Lines in Use: 3	tagblue
+92,98,80,12	使用ライン数４	Lines in Use: 4	tagblue
+4,114,120,12	素材が不足しています	Not Enough Materials	tagred
+132,114,80,12	使用ライン数０	Lines in Use: 0	tagred
+0,128,40,16	生産品	Product	brown
+40,128,24,16	所持	Held	brown
+72,128,40,16	生産数	Quantity	brown
+112,128,48,16	全体消費	Total Cost	brown
+160,128,48,16	必要素材	Materials	brown
+0,144,24,16	威力	Power	brown
+32,144,24,16	属性	Type	brown
+64,144,24,16	効果	Effect	brown
+96,144,24,16	説明	Info	brown
+128,144,24,16	所持	Held	brown
+160,144,40,16	使用中	In Use	brown
+0,184,24,16	付加	Bonus	brown
+24,184,48,16	持続回数	Uses Left	brown
+120,184,24,16	なし	None	brown
+0,328,72,16	切れ味の冴え	Keen Edge	smith
+72,328,40,16	炎の刃	Fire Edge	smith
+112,328,40,16	氷の刃	Ice Edge	smith
+152,328,40,16	毒の刃	Poison Edge	smith
+0,344,48,16	致命の刃	Fatal Edge	smith
+48,344,40,16	光の刃	Radiant Edge	smith
+88,344,48,16	鎧の硬化	Harden Armor	smith
+136,344,40,16	防寒鎧	Cold Ward	smith
+176,344,40,16	防火鎧	Fire Ward	smith
+0,360,40,16	防毒鎧	Poison Ward	smith
+40,360,72,16	マヒ封じの鎧	Paralysis Ward	smith
+112,360,40,16	光の鎧	Radiant Armor	smith
+152,360,64,16	守りの研磨	Guard Polish	smith
+0,376,64,16	巧みの研磨	Deft Polish	smith
+64,376,64,16	聡明の研磨	Wise Polish	smith
+128,376,64,16	疾風の研磨	Gale Polish	smith
+0,392,64,16	体力の研磨	Health Polish	smith
+64,392,48,16	力の研磨	Power Polish	smith
+
+@image	5:cd7c0
+142,183,6,1	(top of a kanji)
+149,27,54,11	クリア済	Cleared	btnblue
+213,27,54,11	未クリア	Not Cleared	btnblue
+149,43,54,11	クリア済	Cleared	btngold
+213,43,54,11	未クリア	Not Cleared	btngold
+0,184,216,32	ハンティング成功！	Hunt Complete!	hunt	dy=-0.8
+
+@image	5:b26c0
+# background rebuilt from the ALL icon (same plate): its clean top and bottom rows copied, the middle blended between them
+25,2,22,5	現代		nowd	clear=1,2
+25,16,22,6	現代		nowd	clear=1,16
+25,7,22,9	現代		nowd	clear=vlerp
+49,2,22,5	100年前		c100d	clear=1,2
+49,16,22,6	100年前		c100d	clear=1,16
+49,7,22,9	100年前		c100d	clear=vlerp
+73,2,22,5	200年前		c200d	clear=1,2
+73,16,22,6	200年前		c200d	clear=1,16
+73,7,22,9	200年前		c200d	clear=vlerp
+25,26,22,5	現代		nowl	clear=1,26
+25,40,22,6	現代		nowl	clear=1,40
+25,31,22,9	現代		nowl	clear=vlerp
+49,26,22,5	100年前		c100l	clear=1,26
+49,40,22,6	100年前		c100l	clear=1,40
+49,31,22,9	100年前		c100l	clear=vlerp
+73,26,22,5	200年前		c200l	clear=1,26
+73,40,22,6	200年前		c200l	clear=1,40
+73,31,22,9	200年前		c200l	clear=vlerp
+26,2,20,19	現代	Now	nowd	clear=none
+50,2,20,19	100年前	100|Ago	c100d	clear=none
+74,2,20,19	200年前	200|Ago	c200d	clear=none
+26,26,20,19	現代	Now	nowl	clear=none
+50,26,20,19	100年前	100|Ago	c100l	clear=none
+74,26,20,19	200年前	200|Ago	c200l	clear=none
+
+@image	5:6e400
+104,96,64,16	冒険状況	Adventure Log	log
+104,112,48,16	同行者	Companions	log
+
+# title menu: the selected copies are one pixel wider, so their widest rects take one column more
+@image	5:1c8300
+0,24,56,16	はじめから	New Game	menu
+0,40,48,16	続きから	Continue	menu
+0,56,64,16	ゲームデータ	Game Data	menu
+0,104,64,16	データ整理	Manage Data	menu
+0,120,88,16	データインストール	Install Data	menu
+124,24,56,16	はじめから	New Game	menusel
+124,40,48,16	続きから	Continue	menusel
+124,56,65,16	ゲームデータ	Game Data	menusel
+124,104,64,16	データ整理	Manage Data	menusel
+124,120,89,16	データインストール	Install Data	menusel
+
+@image	11:0
+5,4,62,15	ひらがな	Hiragana	key
+77,4,62,15	カタカナ	Katakana	key
+5,28,62,15	英数記号	ABC 123	key
+77,28,62,15	決定	OK	key
+5,52,62,15	ひらがな	Hiragana	key
+77,52,62,15	カタカナ	Katakana	key
+5,76,62,15	英数記号	ABC 123	key
+77,76,62,15	決定	OK	key

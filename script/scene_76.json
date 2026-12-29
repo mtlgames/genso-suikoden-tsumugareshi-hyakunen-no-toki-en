@@ -6,7 +6,7 @@
    3676
   ],
   "jp": "気持ちい～なあっ！",
-  "en": "",
+  "en": "This feels greaaat!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19,7 +19,7 @@
    3680
   ],
   "jp": "おーい、ムーイーーー！\n早く来いよー!!",
-  "en": "",
+  "en": "Heeey, Muiiii! Hurry up, come on!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -32,7 +32,7 @@
    3684
   ],
   "jp": "ま、ま、待って下さいよお！",
-  "en": "",
+  "en": "W-W-Wait for me, please!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -45,7 +45,7 @@
    3688
   ],
   "jp": "あははははははは！",
-  "en": "",
+  "en": "Ahahahahaha!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -58,7 +58,7 @@
    3692
   ],
   "jp": "何をそんなに急いでるんだか。\n目的地が決まってるわけでもないのに。",
-  "en": "",
+  "en": "I wonder what the big hurry is. It's not as if we've even decided where we're going.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -71,7 +71,7 @@
    3696
   ],
   "jp": "嬉しくてじっとしていられないんだろう。\n俺もそうだからな。",
-  "en": "",
+  "en": "He's so happy he can't keep still, I expect. I'm the same.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -84,7 +84,7 @@
    3700
   ],
   "jp": "ぼくだって同じだよ。",
-  "en": "",
+  "en": "So am I, you know.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -97,7 +97,7 @@
    3704
   ],
   "jp": "結界の中にいた時は感じなかったけど\nこうして外の風に吹かれてみるとわかるよ。",
-  "en": "",
+  "en": "I never noticed it while we were inside the barrier, but standing out here with the wind blowing on me, I can tell.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -110,7 +110,7 @@
    3708
   ],
   "jp": "あそこは空気が淀んでたんだってね。",
-  "en": "",
+  "en": "The air in there was stagnant.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -123,7 +123,7 @@
    3712
   ],
   "jp": "空気だけじゃない。",
-  "en": "",
+  "en": "It wasn't only the air.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -136,7 +136,7 @@
    3716
   ],
   "jp": "ずっと閉じていた世界だ。\nいろんなものが淀んでいた。\n人の心もな。",
-  "en": "",
+  "en": "That world had been closed off for so long. All sorts of things had gone stagnant. People's hearts, too.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -149,7 +149,7 @@
    3720
   ],
   "jp": "その淀みを吹き払えたのも\n@PLYER@PLYER君たちのおかげ、か。",
-  "en": "",
+  "en": "And we have @PLYER@PLYER-kun and the others to thank for blowing all that away, hm?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -162,7 +162,7 @@
    3724
   ],
   "jp": "考えてみれば不思議なものだね。",
-  "en": "",
+  "en": "It's a strange thing, when you think about it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -175,7 +175,7 @@
    3728
   ],
   "jp": "ひとつの歴史だったはずの世界が枝分かれして\nそれぞれ別の未来へ向かい始めた。",
-  "en": "",
+  "en": "A world that was supposed to have a single history has branched, and each branch has set off toward a future of its own.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -188,7 +188,7 @@
    3732
   ],
   "jp": "だからたぶん、アストリッドさんの世界の未来に\nぼくたちは生まれないし、この世界の未来にも\n@PLYER@PLYER君たちは生まれない。",
-  "en": "",
+  "en": "So we'll probably never be born in the future of Astrid-san's world, and @PLYER@PLYER-kun and the others will never be born in the future of this one.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -201,7 +201,7 @@
    3736
   ],
   "jp": "それでも、ぼくたちは彼等と出会い\n助けたり助けられたりして、最後は共に戦った。\nその事実は変わらないんだ。",
-  "en": "",
+  "en": "Even so, we met them. We helped them and they helped us, and in the end we all fought together. That fact won't change.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -214,7 +214,7 @@
    3740
   ],
   "jp": "・・・いや、\n変わっちゃったことになるのかな？",
-  "en": "",
+  "en": "...Or wait, would we have to say it has changed?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -227,7 +227,7 @@
    3744
   ],
   "jp": "変わらないさ。\n俺たちにとってはな。",
-  "en": "",
+  "en": "It hasn't. Not for us.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -240,7 +240,7 @@
    3748
   ],
   "jp": "それでいいじゃないか。",
-  "en": "",
+  "en": "And isn't that enough?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -253,7 +253,7 @@
    3752
   ],
   "jp": "トルワド・・・",
-  "en": "",
+  "en": "Thorwad...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -266,7 +266,7 @@
    3756
   ],
   "jp": "なあ、@PLYER@PLYER。",
-  "en": "",
+  "en": "Isn't that right, @PLYER@PLYER?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -279,7 +279,7 @@
    3760
   ],
   "jp": "start event!!\nダミー590!!",
-  "en": "",
+  "en": "start event!!\nDummy 590!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -292,7 +292,7 @@
    3764
   ],
   "jp": "start event!!\nダミー591!!",
-  "en": "",
+  "en": "start event!!\nDummy 591!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -305,7 +305,7 @@
    3768
   ],
   "jp": "start event!!\nダミー592!!",
-  "en": "",
+  "en": "start event!!\nDummy 592!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -318,7 +318,7 @@
    3772
   ],
   "jp": "start event!!\nダミー593!!",
-  "en": "",
+  "en": "start event!!\nDummy 593!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -331,7 +331,7 @@
    3776
   ],
   "jp": "start event!!\nダミー594!!",
-  "en": "",
+  "en": "start event!!\nDummy 594!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -344,7 +344,7 @@
    3780
   ],
   "jp": "start event!!\nダミー595!!",
-  "en": "",
+  "en": "start event!!\nDummy 595!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -357,7 +357,7 @@
    3784
   ],
   "jp": "start event!!\nダミー596!!",
-  "en": "",
+  "en": "start event!!\nDummy 596!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -370,7 +370,7 @@
    3788
   ],
   "jp": "start event!!\nダミー597!!",
-  "en": "",
+  "en": "start event!!\nDummy 597!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -383,7 +383,7 @@
    3792
   ],
   "jp": "start event!!\nダミー598!!",
-  "en": "",
+  "en": "start event!!\nDummy 598!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -396,7 +396,7 @@
    3796
   ],
   "jp": "start event!!\nダミー599!!",
-  "en": "",
+  "en": "start event!!\nDummy 599!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

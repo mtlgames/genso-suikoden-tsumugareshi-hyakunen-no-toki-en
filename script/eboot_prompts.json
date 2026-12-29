@@ -6,7 +6,7 @@
    2476028
   ],
   "jp": "聖皇暦３００年から移動します",
-  "en": "",
+  "en": "Traveling from HIY 300",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -19,7 +19,7 @@
    2476032
   ],
   "jp": "聖皇暦２００年から移動します",
-  "en": "",
+  "en": "Traveling from HIY 200",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -32,7 +32,7 @@
    2476036
   ],
   "jp": "聖皇暦１００年から移動します",
-  "en": "",
+  "en": "Traveling from HIY 100",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -45,7 +45,7 @@
    2476040
   ],
   "jp": "本拠地に移動しますか？",
-  "en": "",
+  "en": "Go to Headquarters?",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -58,7 +58,7 @@
    2476044
   ],
   "jp": "%sから出て\n他のエリアに移動しますか？",
-  "en": "",
+  "en": "Leave %s and go to another area?",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -71,7 +71,7 @@
    2476048
   ],
   "jp": "この先のエリアに移動しますか？",
-  "en": "",
+  "en": "Go to the area ahead?",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -84,7 +84,7 @@
    2476052
   ],
   "jp": "これ以上時代樹から離れると\n現代に戻されてしまいますが\nよろしいですか？",
-  "en": "",
+  "en": "If you go any farther from the Era Tree, you will be sent back to the present. Is this OK?",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -97,7 +97,7 @@
    2476056
   ],
   "jp": "FLG_DB_MAPOBJ_OFFがONです。\nゲーム進行に影響を与えますがよろしいですか？",
-  "en": "",
+  "en": "FLG_DB_MAPOBJ_OFF is ON. This will affect the progress of the game. Is this OK?",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -110,7 +110,7 @@
    2476060
   ],
   "jp": "過去の世界では\n時代樹から離れることはできません。　@BB",
-  "en": "",
+  "en": "In the past, you can't stray far from the Era Tree. @BB",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -123,7 +123,7 @@
    2476064
   ],
   "jp": "フィールドから移行できません。　@BB",
-  "en": "",
+  "en": "You can't do that from the field. @BB",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -136,7 +136,7 @@
    2476068
   ],
   "jp": "武具を持ちきれません。\n%sを入手できません。　@BB",
-  "en": "",
+  "en": "You can't carry any more equipment. You can't obtain %s. @BB",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -149,7 +149,7 @@
    2476072
   ],
   "jp": "戦闘から離脱しますか？",
-  "en": "",
+  "en": "Flee from battle?",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -162,7 +162,7 @@
    2476076
   ],
   "jp": "戦闘をあきらめて前のシーンからやり直しますか？",
-  "en": "",
+  "en": "Give up the battle and start again from the previous scene?",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -175,7 +175,7 @@
    2476080
   ],
   "jp": "逃げる",
-  "en": "",
+  "en": "Flee",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -188,7 +188,7 @@
    2476084
   ],
   "jp": "キャンセル",
-  "en": "",
+  "en": "Cancel",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -201,7 +201,7 @@
    2476088
   ],
   "jp": "あきらめる",
-  "en": "",
+  "en": "Give Up",
   "max": null,
   "box": "prompts",
   "status": "todo",
@@ -214,7 +214,7 @@
    2476092
   ],
   "jp": "あきらめない",
-  "en": "",
+  "en": "Fight On",
   "max": null,
   "box": "prompts",
   "status": "todo",

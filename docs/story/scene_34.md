@@ -1,0 +1,12 @@
+# scene_34 - Hioni Village (ヒオニ村), snowy mountain; present, -100, -200
+- s34_0000-0017 (present, version A): party with Ducas, Myra, Ilia, Meamei, Boldon finds the village in ruins. Vermilion Axe not visible.
+- s34_0018-0079: hunter Luseri appears. Her ancestor survived the village; she knows something but will not help Ionia. Myra dares: "if we show you the village before Ionia crushed it, will you talk?" Ducas goes back to the fortress (his Ionian uniform would cause trouble in the past). Sapling obtained.
+- s34_0080-0118 (-100): intact village. Ionia will attack over a "forbidden book"; villager chatter has before / after-battle / later-visit variants in one block.
+- s34_0119-0204: Heidrake, comrade of Thorwad, defends the village alone. Luseri knows from history that he died here. He got the sapling from Badamhatan. Plan: go down the mountain and beat the troops. He explains Ionia seizes ALL old books, reason unknown. Luseri joins (0205).
+- s34_0207-0246: fights with an Ionian officer of the 3rd Branch. Instead of killing him they make him search the village; he finds nothing and leaves. HISTORY CHANGED: village survives, Heidrake lives.
+- s34_0247-0285: thanks. Heidrake guesses that he died in their history. Theory: changing the past makes a new stream, the old history also remains.
+- s34_0286-0338 (present, version B): the village now exists, but was robbed and beaten up yesterday by the Vermilion Axe. (0309-0324 later chatter: the raid was bait for the Ionian army; Vermilion Axe kept monsters in a cave.) Luseri decides to help of her own will.
+- s34_0339-0362: Luseri leads north; Boldon smashes the magic ice wall hiding the cave; she stays with the party.
+- s34_0363-0371: ask Heidrake to plant a sapling at Hodos Village. 0372-0380, 0399-0403, 0521-0523: Boldon inherits Heidrake's skill (training). 0381-0398: Heidrake tells of Beaga and plants a sapling in west Mt. Hioni.
+- s34_0404-0525 (-200, side event): Hortensius, "emperor of meat cooking" from Thaksis, cannot cook meat since seeing Teras Pharma die. Bring Bjorn (0411-0451) or Numistro (0452-0476; shares many lines with the Bjorn route), 10 beasts' worth of meat, bury it in snow; he recovers and passes on his recipe (0515).
+- s34_0526-0534 dummies.

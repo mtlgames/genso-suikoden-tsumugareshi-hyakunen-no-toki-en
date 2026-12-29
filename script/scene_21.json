@@ -6,7 +6,7 @@
    15100
   ],
   "jp": "こ・・・ここが・・・\nマルティリオン・・・？",
-  "en": "",
+  "en": "Th... This is... Martylion...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19,7 +19,7 @@
    15104
   ],
   "jp": "はい。",
-  "en": "",
+  "en": "Yes.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -32,7 +32,7 @@
    15108
   ],
   "jp": "かつては北部地方の中心都市であり、\n堅固な城壁で囲まれた城塞都市でも\nありましたが・・・",
-  "en": "",
+  "en": "It was once the chief city of the northern region, and a fortified one, enclosed by stout walls...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -45,7 +45,7 @@
    15112
   ],
   "jp": "20年前はその城壁が仇となり、\n多くの住民が燃え盛る町から脱出できずに\n焼死したそうです。",
-  "en": "",
+  "en": "But 20 years ago, those very walls proved its undoing. I am told that many of its people could not escape the blazing city, and burned to death.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -58,7 +58,7 @@
    15116
   ],
   "jp": "わ・・・わたしも・・・",
-  "en": "",
+  "en": "I... I was...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -71,7 +71,7 @@
    15120
   ],
   "jp": "たまたま・・・フェアピークの親戚のおうちに\n行ってたから、助かりましたけど・・・\nここにいた家族は、みんな・・・",
-  "en": "",
+  "en": "I just happened... to be visiting relatives in Fairpeak, so I was spared... But my family was here, and they all...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -84,7 +84,7 @@
    15124
   ],
   "jp": "・・・・・・・・・",
-  "en": "",
+  "en": ".........",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -97,7 +97,7 @@
    15128
   ],
   "jp": "第３枝団は廃墟の中央あたりに\n陣を構えているようですね。",
-  "en": "",
+  "en": "The 3rd Branch appears to have made its camp near the center of the ruins.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -110,7 +110,7 @@
    15132
   ],
   "jp": "と言うことは、まだ朱キ斧の本隊を\n発見できていないのでしょう。",
-  "en": "",
+  "en": "Which suggests that they have yet to find the main force of the Vermilion Axe.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -123,7 +123,7 @@
    15136
   ],
   "jp": "天幕がこんなにたくさん・・・\nすごいな。",
-  "en": "",
+  "en": "Look at all these tents... It's incredible.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -136,7 +136,7 @@
    15140
   ],
   "jp": "第３枝団の規模からすると、小さな町が\n丸ごと移動して来たようなものですから。",
-  "en": "",
+  "en": "Given the size of the 3rd Branch, it is as though an entire small town had picked itself up and moved here.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -149,7 +149,7 @@
    15144
   ],
   "jp": "兵隊じゃない人もけっこういるね。",
-  "en": "",
+  "en": "There are quite a few people who aren't soldiers, too.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -162,7 +162,7 @@
    15148
   ],
   "jp": "これだけの規模の軍隊が長期にわたって\n行動するには、兵員以外の支援が必要です。",
-  "en": "",
+  "en": "For an army of this size to operate over a long period, it needs support from more than its troops.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -175,7 +175,7 @@
    15152
   ],
   "jp": "輸送、食料調達、医療、武器や鎧の整備、\n馬の世話から娯楽の提供まで、\n多くを民間人に頼らなければなりません。",
-  "en": "",
+  "en": "Transport, provisions, medical care, the upkeep of weapons and armor, the care of horses, even entertainment. For much of it, they must rely on civilians.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -188,7 +188,7 @@
    15156
   ],
   "jp": "加えて、第３枝団は補助兵力として\n傭兵も集めていますし。",
-  "en": "",
+  "en": "In addition, the 3rd Branch has been hiring mercenaries as auxiliaries.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -201,7 +201,7 @@
    15160
   ],
   "jp": "おかげで部外者の我々もこうして陣地の中を\n怪しまれずに歩き回れるわけですが。",
-  "en": "",
+  "en": "That is why outsiders such as ourselves can walk about the camp like this without arousing suspicion.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -214,7 +214,7 @@
    15164
   ],
   "jp": "そうか・・・",
-  "en": "",
+  "en": "I see...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -227,7 +227,7 @@
    15168
   ],
   "jp": "でも、ぼくはフェアピークでディロム将軍と\n顔を合わせてるからなあ。\n見つかったらやっぱり追い出されるかな。",
-  "en": "",
+  "en": "But I've already met General Dilom in Fairpeak. I wonder if he'll throw us out if he spots me.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -240,7 +240,7 @@
    15172
   ],
   "jp": "良いか、諸君！\n心して聞くがいい！",
-  "en": "",
+  "en": "Hear me, all of you! Listen, and listen well!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -253,7 +253,7 @@
    15176
   ],
   "jp": "この声・・・\nディロム将軍!?",
-  "en": "",
+  "en": "That voice... Is that General Dilom!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -266,7 +266,7 @@
    15180
   ],
   "jp": "一番大きな天幕の前あたりですね。\n演説か訓辞でもしているようですが・・・",
-  "en": "",
+  "en": "It is coming from in front of the largest tent. He seems to be giving a speech, or an address to his troops...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -279,7 +279,7 @@
    15184
   ],
   "jp": "近づかない方がいいかな？",
-  "en": "",
+  "en": "Should we keep our distance?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -292,7 +292,7 @@
    15188
   ],
   "jp": "いえ、大丈夫でしょう。\n何を話しているのか興味もあります。",
-  "en": "",
+  "en": "No, I expect we will be fine. I am also curious to hear what he has to say.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -305,7 +305,7 @@
    15192
   ],
   "jp": "朱キ斧の主力は未だ発見できておらん！\nこれは由々しき事態と言わねばならない！",
-  "en": "",
+  "en": "The main force of the Vermilion Axe has yet to be found! I can only call this a grave state of affairs!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -318,7 +318,7 @@
    15196
   ],
   "jp": "捜索に当たる各隊には\nより一層の奮起を期待する！",
-  "en": "",
+  "en": "I expect every unit engaged in the search to redouble its efforts!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -331,7 +331,7 @@
    15200
   ],
   "jp": "はっ！",
-  "en": "",
+  "en": "Yes, sir!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -344,7 +344,7 @@
    15204
   ],
   "jp": "しかし、焦る必要はない！",
-  "en": "",
+  "en": "However, there is no need for haste!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -357,7 +357,7 @@
    15208
   ],
   "jp": "奴等はこのまま逃げ去ることも、\nまた我等をかわしてアイオニア本国に\n攻め込むことも決してないのだからな！",
-  "en": "",
+  "en": "For they will never simply flee, nor will they ever slip past us to attack the Ionian homeland!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -370,7 +370,7 @@
    15212
   ],
   "jp": "なぜならば、ここマルティリオンこそ朱キ斧の原点！\n20年前の粛清に対する怨恨が奴等の原動力なのだ！",
-  "en": "",
+  "en": "And why? Because this place, Martylion, is where the Vermilion Axe began! It is their grudge over the purge of 20 years ago that drives them!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -383,7 +383,7 @@
    15216
   ],
   "jp": "ゆえに奴等は、アイオニア軍が今またこの地を\n制圧しているという事実に耐えられぬはず！",
-  "en": "",
+  "en": "They cannot possibly endure the fact that the Ionian army has once again taken control of this land!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -396,7 +396,7 @@
    15220
   ],
   "jp": "愚かしい怒りに駆られ、\n無謀にも我等に挑んで来るに違いない！\nそれこそがこちらの策であるとも知らずにな！",
-  "en": "",
+  "en": "Driven by their foolish rage, they are certain to make a reckless attack on us! Little knowing that this is precisely our plan!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -409,7 +409,7 @@
    15224
   ],
   "jp": "おお、なるほど！",
-  "en": "",
+  "en": "Oh, I see!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -422,7 +422,7 @@
    15228
   ],
   "jp": "さすがはディロム閣下！",
-  "en": "",
+  "en": "That's His Excellency Dilom for you!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -435,7 +435,7 @@
    15232
   ],
   "jp": "奴等がこの陣に攻め寄せる時が、\nすなわち朱キ斧を根絶やしにする絶好の機会！",
-  "en": "",
+  "en": "The moment they descend upon this camp will be our finest chance to root out the Vermilion Axe for good!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -448,7 +448,7 @@
    15236
   ],
   "jp": "各隊、警戒を密にし\n敵襲あらば直ちに迎撃できるよう\n準戦闘待機を維持せよ！",
-  "en": "",
+  "en": "All units, keep a sharp lookout! Remain on combat standby, ready to repel an enemy attack at a moment's notice!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -461,7 +461,7 @@
    15240
   ],
   "jp": "はっ！　了解いたしました！",
-  "en": "",
+  "en": "Yes, sir! Understood, sir!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -474,7 +474,7 @@
    15244
   ],
   "jp": "奴等がテラスファルマを持ち出そうとも、\n戦力はこちらの方が遙かに上だ！",
-  "en": "",
+  "en": "Even should they bring out their Teras Pharma, our strength is far superior to theirs!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -487,7 +487,7 @@
    15248
   ],
   "jp": "臆することなく各自の任務を果たせと\n兵どもに伝えよ!!",
-  "en": "",
+  "en": "Tell the men that each of them is to carry out his duty without fear!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -500,7 +500,7 @@
    15252
   ],
   "jp": "鋼の枝は奴等の斧ごときでは\nびくともせんことを教えてやるのだ!!",
-  "en": "",
+  "en": "We will teach them that the Branches of Steel do not so much as quiver before that paltry axe of theirs!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -513,7 +513,7 @@
    15256
   ],
   "jp": "ははっ!!",
-  "en": "",
+  "en": "Yes, sir!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -526,7 +526,7 @@
    15260
   ],
   "jp": "なるほど。",
-  "en": "",
+  "en": "I see.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -539,7 +539,7 @@
    15264
   ],
   "jp": "わざわざマルティリオンの廃墟に布陣したのは\nやはりそういう意図でしたか。",
-  "en": "",
+  "en": "So that is indeed why he went to the trouble of making camp in the ruins of Martylion.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -552,7 +552,7 @@
    15268
   ],
   "jp": "そんなにうまく行くかな・・・",
-  "en": "",
+  "en": "I wonder if it'll really go that smoothly...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -565,7 +565,7 @@
    15272
   ],
   "jp": "私も疑問だと思いますが・・・\nもう少し情報を集めてみましょう。",
-  "en": "",
+  "en": "I have my doubts as well... Let us gather a little more information.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -578,7 +578,7 @@
    15276
   ],
   "jp": "もう少しここで情報を集めてみましょう。",
-  "en": "",
+  "en": "Let us gather a little more information here.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -591,7 +591,7 @@
    15280
   ],
   "jp": "あん？　なんだてめえ。\n傭兵か？",
-  "en": "",
+  "en": "Huh? Who the hell are you? A mercenary?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -604,7 +604,7 @@
    15284
   ],
   "jp": "!?",
-  "en": "",
+  "en": "!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -617,7 +617,7 @@
    15288
   ],
   "jp": "けっ！　そんな格好で一人前のつもりか？\n朱キ斧は俺たちアイオニア軍が叩きつぶす！\n傭兵なんぞの出番はねえ！",
-  "en": "",
+  "en": "Hah! You think you're a real fighter in that getup? We Ionian soldiers are gonna crush the Vermilion Axe! We don't need any damn mercenaries!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -630,7 +630,7 @@
    15292
   ],
   "jp": "だいたいてめえら田舎もんは這いつくばって\nアイオニアの言うとおりにしてりゃいいんだよ！",
-  "en": "",
+  "en": "You backwoods hicks oughta just get down on your bellies and do what Ionia tells you!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -643,7 +643,7 @@
    15296
   ],
   "jp": "この町だって生意気に逆らいやがったから\nお仕置きされたんだろうが！",
-  "en": "",
+  "en": "Same with this town! It got uppity and talked back, so it got taught a lesson!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -656,7 +656,7 @@
    15300
   ],
   "jp": "それを、朱キ斧だか何だか知らねえが\n逆恨みしやがって・・・",
-  "en": "",
+  "en": "And now this Vermilion Axe or whatever it is goes and holds a grudge over it...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -669,7 +669,7 @@
    15304
   ],
   "jp": "なんだ、騒がしい。",
-  "en": "",
+  "en": "What's all this racket?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -682,7 +682,7 @@
    15308
   ],
   "jp": "酔っ払いか？\nそのへんにしておいたらどうだ。",
-  "en": "",
+  "en": "A drunk, is it? How about you leave it at that?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -695,7 +695,7 @@
    15312
   ],
   "jp": "なんだおい！　てめえもアイオニア人だろ！\n田舎もんの味方すんのか!?",
-  "en": "",
+  "en": "What's it to you!? You're Ionian too, ain't ya!? You taking these hicks' side!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -708,7 +708,7 @@
    15316
   ],
   "jp": "あんまり騒いでいると、\n隊長さんにどやされるんじゃねえか？",
-  "en": "",
+  "en": "Keep up that racket and you'll have your captain chewing you out, won't you?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -721,7 +721,7 @@
    15320
   ],
   "jp": "んだよぉ・・・\nちっ・・・面白くねえ!!\n今日のところは見逃してやらあ！",
-  "en": "",
+  "en": "Aw, come onnn... Tch... You're no fun!! Fine, I'll let you off for today!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -734,7 +734,7 @@
    15324
   ],
   "jp": "ふん。",
-  "en": "",
+  "en": "Hmph.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -747,7 +747,7 @@
    15328
   ],
   "jp": "ああ？　武器の手入れか？",
-  "en": "",
+  "en": "Yeah? Got a weapon needs seeing to?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -760,7 +760,7 @@
    15332
   ],
   "jp": "ならそのへんに置いといてくれ。\n順番にやっとく・・・",
-  "en": "",
+  "en": "Then leave it over there someplace. I'll get to it when its turn comes...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -773,7 +773,7 @@
    15336
   ],
   "jp": "おっと、兵隊じゃねえのか。\nしかし職人にゃ見えねえな・・・\n傭兵か？",
-  "en": "",
+  "en": "Whoa, you're no soldier. Don't look like a craftsman to me either, though... Mercenary?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -786,7 +786,7 @@
    15340
   ],
   "jp": "えっと・・・",
-  "en": "",
+  "en": "Um...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -799,7 +799,7 @@
    15344
   ],
   "jp": "そのようなものです。",
-  "en": "",
+  "en": "Something of that nature.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -812,7 +812,7 @@
    15348
   ],
   "jp": "ふん・・・\nアイオニアの兵隊じゃねえならちょうどいい。",
-  "en": "",
+  "en": "Hmph... Well, if you ain't Ionian soldiers, all the better.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -825,7 +825,7 @@
    15352
   ],
   "jp": "ちょっと聞きてえんだが・・・\nディロム将軍のやり方、どう思う？",
-  "en": "",
+  "en": "Got something I want to ask you... What do you make of the way General Dilom's going about things?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -838,7 +838,7 @@
    15356
   ],
   "jp": "将軍のやり方、ですか？",
-  "en": "",
+  "en": "The way the General's going about things?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -851,7 +851,7 @@
    15360
   ],
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -864,7 +864,7 @@
    15364
   ],
   "jp": "朱キ斧って奴等を\nブチのめさなきゃならねえのはわかる。\n俺だってアイオニア人だからな。",
-  "en": "",
+  "en": "I get that this Vermilion Axe has got to be knocked flat. I'm an Ionian myself, after all.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -877,7 +877,7 @@
    15368
   ],
   "jp": "けどよ、ここじゃ昔、何百何千って人間が\n無念を遺して死んでいったんだ。",
-  "en": "",
+  "en": "But years back, folks died here by the hundreds, by the thousands, and not one of 'em went in peace.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -890,7 +890,7 @@
    15372
   ],
   "jp": "そんな土地をわざわざ踏みつけにするような作戦は\nバチ当たりが過ぎやしねえかって思ってよ。",
-  "en": "",
+  "en": "But a plan that has us go out of our way to trample all over that ground? Seems to me we're just asking for a curse.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -903,7 +903,7 @@
    15376
   ],
   "jp": "・・・・・・・",
-  "en": "",
+  "en": ".......",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -916,7 +916,7 @@
    15380
   ],
   "jp": "◆そうですね…",
-  "en": "",
+  "en": "◆You have a point...",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -929,7 +929,7 @@
    15384
   ],
   "jp": "◆よくわかりません。",
-  "en": "",
+  "en": "◆I'm not really sure.",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -942,7 +942,7 @@
    15388
   ],
   "jp": "おめえさんもそう思うか。",
-  "en": "",
+  "en": "So you think so too, do you?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -955,7 +955,7 @@
    15392
   ],
   "jp": "・・・そうか。",
-  "en": "",
+  "en": "...That right?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -968,7 +968,7 @@
    15396
   ],
   "jp": "若いモンにゃバチ当たりなんて言っても\nわかんねえかもしれねえな。\n・・・けどよ・・・",
-  "en": "",
+  "en": "Guess talk of curses doesn't mean much to you young folks. ...But still...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -981,7 +981,7 @@
    15400
   ],
   "jp": "こんなマネしてたら、\nロクな死に方しねえんじゃねえかって気がするぜ。",
-  "en": "",
+  "en": "Carry on like this, and I've got a feeling we won't be dying in our beds.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -994,7 +994,7 @@
    15404
   ],
   "jp": "おっと、無駄話が過ぎたな。\n仕事の話があるなら聞くぜ。",
-  "en": "",
+  "en": "Whoa, I've been running my mouth. If you've got work for me, let's hear it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1007,7 +1007,7 @@
    15408
   ],
   "jp": "ああ、いらっしゃい・・・",
-  "en": "",
+  "en": "Ah, welcome...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1020,7 +1020,7 @@
    15412
   ],
   "jp": "ふう・・・疲れたのう・・・\n朱キ斧とかいう連中は\nまだ見つからんのじゃろうか・・・",
-  "en": "",
+  "en": "Phew... I'm worn out, I am... Haven't they found that Vermilion Axe lot yet, I wonder...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1033,7 +1033,7 @@
    15416
   ],
   "jp": "こんだけ捜してもラチがあかんのは\nもうこのあたりには\nおらんからじゃなかろうか・・・",
-  "en": "",
+  "en": "All this searching, and nothing to show for it. If you ask me, they're not even around here anymore...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1046,7 +1046,7 @@
    15420
   ],
   "jp": "アイオニア本国には\nいつ帰れるんじゃろうか・・・",
-  "en": "",
+  "en": "When will we ever get to go home to Ionia, I wonder...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1059,7 +1059,7 @@
    15424
   ],
   "jp": "あ？　ああ、気にせんで下さい。\n年寄りの繰り言じゃから。",
-  "en": "",
+  "en": "Hm? Oh, don't you mind me, dear. Just an old woman grumbling away.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1072,7 +1072,7 @@
    15428
   ],
   "jp": "おお・・・\nこんなところまでよくきなさったのう・・・",
-  "en": "",
+  "en": "Ohh... Fancy you coming all the way out to a place like this...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1085,7 +1085,7 @@
    15432
   ],
   "jp": "あんまり役に立ちそうな情報は\nないみたいだね。",
-  "en": "",
+  "en": "It doesn't look like we're going to find out much that's useful.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1098,7 +1098,7 @@
    15436
   ],
   "jp": "ええ・・・わかったのは、\n今の状況が非常に悪いということだけです。",
-  "en": "",
+  "en": "No... All we have learned is that the present situation is extremely bad.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1111,7 +1111,7 @@
    15440
   ],
   "jp": "悪い？",
-  "en": "",
+  "en": "Bad?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1124,7 +1124,7 @@
    15444
   ],
   "jp": "ディロム将軍は、朱キ斧をおびき出すために\nここを選んだようなことを言っていましたが・・・",
-  "en": "",
+  "en": "General Dilom spoke as though he had chosen this place in order to lure out the Vermilion Axe...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1137,7 +1137,7 @@
    15448
   ],
   "jp": "真相は全く逆の可能性が高い。",
-  "en": "",
+  "en": "In all likelihood, the truth is the exact opposite.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1150,7 +1150,7 @@
    15452
   ],
   "jp": "逆って・・・",
-  "en": "",
+  "en": "The opposite...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1163,7 +1163,7 @@
    15456
   ],
   "jp": "第３枝団がマルティリオンに陣地を作るように\n朱キ斧の方が仕組んだ、ってこと？",
-  "en": "",
+  "en": "You mean the Vermilion Axe set things up so that the 3rd Branch would make its camp in Martylion?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1176,7 +1176,7 @@
    15460
   ],
   "jp": "ディロム将軍の性格を考えれば、\nマルティリオンに布陣するよう仕向けるのは\n容易です。",
-  "en": "",
+  "en": "Considering General Dilom's character, it would be a simple matter to induce him to make camp in Martylion.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1189,7 +1189,7 @@
    15464
   ],
   "jp": "何のために・・・なんてことは\n考えるまでもないか。",
-  "en": "",
+  "en": "But what would they... No, I don't even need to ask, do I?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1202,7 +1202,7 @@
    15468
   ],
   "jp": "ここに奇襲をかけて\n第３枝団を一気につぶすつもりなんだ。",
-  "en": "",
+  "en": "They're going to launch a surprise attack on this place and crush the 3rd Branch in one blow.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1215,7 +1215,7 @@
    15472
   ],
   "jp": "そのとおりです。",
-  "en": "",
+  "en": "Precisely.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1228,7 +1228,7 @@
    15476
   ],
   "jp": "とすると、朱キ斧の本隊は\nここを奇襲するのに適した位置に\n潜んでいるはず。",
-  "en": "",
+  "en": "In that case, the main force of the Vermilion Axe should be hiding in a position well suited to a surprise attack on this camp.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1241,7 +1241,7 @@
    15480
   ],
   "jp": "おそらくは、ここから少し北のどこか。",
-  "en": "",
+  "en": "Most likely somewhere a little to the north of here.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1254,7 +1254,7 @@
    15484
   ],
   "jp": "・・・・・・・・",
-  "en": "",
+  "en": "........",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1267,7 +1267,7 @@
    15488
   ],
   "jp": "◆ぼくたちで捜そう！",
-  "en": "",
+  "en": "◆Let's go find them ourselves!",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -1280,7 +1280,7 @@
    15492
   ],
   "jp": "◆第３枝団に教えないと！",
-  "en": "",
+  "en": "◆We have to tell the 3rd Branch!",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -1293,7 +1293,7 @@
    15496
   ],
   "jp": "いえ、それはやめておきましょう。",
-  "en": "",
+  "en": "No, I would advise against that.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1306,7 +1306,7 @@
    15500
   ],
   "jp": "どうして!?",
-  "en": "",
+  "en": "Why!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1319,7 +1319,7 @@
    15504
   ],
   "jp": "これはひとつの仮説にすぎません。\n証拠は何もないのです。",
-  "en": "",
+  "en": "This is nothing more than a hypothesis. We have no proof whatsoever.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1332,7 +1332,7 @@
    15508
   ],
   "jp": "そんな段階で話をして、\n第３枝団がまともに聞き入れると思いますか？",
-  "en": "",
+  "en": "If we go to the 3rd Branch at this stage, do you believe they would take us seriously?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1345,7 +1345,7 @@
    15512
   ],
   "jp": "それは・・・",
-  "en": "",
+  "en": "Well...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1358,7 +1358,7 @@
    15516
   ],
   "jp": "下手をすると痛くもない腹を\n探られることにもなりかねない。",
-  "en": "",
+  "en": "If we handle it badly, we may even find ourselves under suspicion for no reason at all.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1371,7 +1371,7 @@
    15520
   ],
   "jp": "まずは我々自身で仮説の妥当性を\n確かめてみるべきでしょう。",
-  "en": "",
+  "en": "We should first determine for ourselves whether the hypothesis is sound.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1384,7 +1384,7 @@
    15524
   ],
   "jp": "そう・・・だね。\nわかった。",
-  "en": "",
+  "en": "You're... right. Okay.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1397,7 +1397,7 @@
    15528
   ],
   "jp": "北には川と、\n数十年前に水没した@22ホドス村跡地@20があります。",
-  "en": "",
+  "en": "To the north there is a river, and the @22Hodos Village Ruins@20, which were submerged several decades ago.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1410,7 +1410,7 @@
    15532
   ],
   "jp": "そのあたりを探索してみましょう。",
-  "en": "",
+  "en": "Let us search that area.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1423,7 +1423,7 @@
    15536
   ],
   "jp": "閣下ーーーっ!!\nディロム閣下!!",
-  "en": "",
+  "en": "Your Excellency!! General Dilom, Your Excellency!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1436,7 +1436,7 @@
    15540
   ],
   "jp": "なにごとだ!?\n騒々しい！",
-  "en": "",
+  "en": "What is it!? Stop that racket!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1449,7 +1449,7 @@
    15544
   ],
   "jp": "そ、それが！",
-  "en": "",
+  "en": "Th-The thing is, sir!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1462,7 +1462,7 @@
    15548
   ],
   "jp": "ホドス村北方の丘陵地帯に\n突如として朱キ斧の軍勢が\n出現したとのことでありますっ!!",
-  "en": "",
+  "en": "Reports say Vermilion Axe forces have suddenly appeared in the hills north of Hodos Village, sir!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1475,7 +1475,7 @@
    15552
   ],
   "jp": "な・・・なにいっ!?",
-  "en": "",
+  "en": "Wh... Whaaat!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1488,7 +1488,7 @@
    15556
   ],
   "jp": "馬鹿なっ!!\nあのあたりはすでに捜索したはずではないか!!",
-  "en": "",
+  "en": "Impossible!! Surely that area has already been searched!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1501,7 +1501,7 @@
    15560
   ],
   "jp": "は、はい！\n確かに捜索はいたしました！",
-  "en": "",
+  "en": "Y-Yes, sir! We did search it, sir!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1514,7 +1514,7 @@
    15564
   ],
   "jp": "その時には何も発見できませんでしたが！\n現に今、奴等があの丘陵からこちらに向かって\n進撃しておりますっ!!",
-  "en": "",
+  "en": "We found nothing there at the time, sir! But at this very moment, they are advancing on us from those hills!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1527,7 +1527,7 @@
    15568
   ],
   "jp": "見落としたと言うのかっ！\nなんたる無能！",
-  "en": "",
+  "en": "Are you telling me you overlooked them!? What utter incompetence!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1540,7 +1540,7 @@
    15572
   ],
   "jp": "それで、奴等の兵力は!?",
-  "en": "",
+  "en": "Well, what is their strength!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1553,7 +1553,7 @@
    15576
   ],
   "jp": "はっ！\n兵員数はおおよそ大隊規模！",
-  "en": "",
+  "en": "Sir! Their troops number roughly one battalion!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1566,7 +1566,7 @@
    15580
   ],
   "jp": "しかしながら、\nテラスファルマ数十体が\n先行しているとの報告です！",
-  "en": "",
+  "en": "However, we have reports of several dozen Teras Pharma advancing ahead of them!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1579,7 +1579,7 @@
    15584
   ],
   "jp": "数十体っ!?\nあのバケモノが数十体だと!?",
-  "en": "",
+  "en": "Several dozen!? Several dozen of those monsters!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1592,7 +1592,7 @@
    15588
   ],
   "jp": "な・・・なんということだ・・・",
-  "en": "",
+  "en": "This... This cannot be...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1605,7 +1605,7 @@
    15592
   ],
   "jp": "ディロム閣下・・・\nい、いかがいたしましょう・・・？",
-  "en": "",
+  "en": "General Dilom, Your Excellency... Wh-What are your orders...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1618,7 +1618,7 @@
    15596
   ],
   "jp": "え、ええい！\n全軍に出撃命令を出せ!!",
-  "en": "",
+  "en": "D-Damn it all! Order the entire army to sortie!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1631,7 +1631,7 @@
    15600
   ],
   "jp": "今すぐだっ!!",
-  "en": "",
+  "en": "This instant!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1644,7 +1644,7 @@
    15604
   ],
   "jp": "は、ははっ!!",
-  "en": "",
+  "en": "Y-Yes, sir!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1657,7 +1657,7 @@
    15608
   ],
   "jp": "こ、こんなことで鋼の枝は折れはせん！\n折れはせんぞっ!!",
-  "en": "",
+  "en": "Th-The Branches of Steel will not break over something like this! They will not break!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1670,7 +1670,7 @@
    15612
   ],
   "jp": "誰も・・・いない・・・\n第３枝団は・・・？",
-  "en": "",
+  "en": "There's... nobody here... What happened to the 3rd Branch...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1683,7 +1683,7 @@
    15616
   ],
   "jp": "この様子では・・・",
-  "en": "",
+  "en": "By the look of things...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1696,7 +1696,7 @@
    15620
   ],
   "jp": "待って下さい。\n近くに人がいます。",
-  "en": "",
+  "en": "Wait. There is someone nearby.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1709,7 +1709,7 @@
    15624
   ],
   "jp": "ああ・・・なんだ、おめえらか。\n朱キ斧かと思ったぜ。",
-  "en": "",
+  "en": "Oh... It's just you lot. Thought you were the Vermilion Axe.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1722,7 +1722,7 @@
    15628
   ],
   "jp": "あなたは、鍛冶屋の・・・",
-  "en": "",
+  "en": "You're the blacksmith...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1735,7 +1735,7 @@
    15632
   ],
   "jp": "朱キ斧が来るってんで\n俺らは避難してたんだが・・・",
-  "en": "",
+  "en": "Word came the Vermilion Axe was on its way, so the likes of us cleared out, but...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1748,7 +1748,7 @@
    15636
   ],
   "jp": "まさかアイオニアの第３枝団が\nここまでボロ負けするとはな。",
-  "en": "",
+  "en": "Never figured Ionia's own 3rd Branch would get thrashed this bad.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1761,7 +1761,7 @@
    15640
   ],
   "jp": "ボロ負け・・・ですか。",
-  "en": "",
+  "en": "Thrashed... you say.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1774,7 +1774,7 @@
    15644
   ],
   "jp": "朱キ斧も半分くらいに減ったらしいが、\n第３枝団の方はほとんど全滅だってよ。",
-  "en": "",
+  "en": "Seems the Vermilion Axe got cut down by about half, but the 3rd Branch is as good as wiped out.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1787,7 +1787,7 @@
    15648
   ],
   "jp": "ディロム将軍も戦死したそうだぜ。\n逃げて来た兵隊から聞いた話なんで\n本当かどうかわからねえが・・・",
-  "en": "",
+  "en": "They say General Dilom died in the fighting, too. I got that off a soldier who came running back, so I couldn't swear to it, but...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1800,7 +1800,7 @@
    15652
   ],
   "jp": "この本陣のありさまじゃあ・・・\nたぶん本当だろうな。",
-  "en": "",
+  "en": "Seeing the state of headquarters here... I'd say it's most likely true.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1813,7 +1813,7 @@
    15656
   ],
   "jp": "死人を踏みつけるようなマネしてちゃ\nロクな死に方はしねえって心配してたが・・・\nそのとおりになりやがった。",
-  "en": "",
+  "en": "I was afraid they'd come to a bad end, trampling on the dead like that... And damned if they didn't.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1826,7 +1826,7 @@
    15660
   ],
   "jp": "鋼の枝４本のうち２本が折れちまったな・・・",
-  "en": "",
+  "en": "Four Branches of Steel, and two of 'em snapped clean off...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1839,7 +1839,7 @@
    15664
   ],
   "jp": "そう・・・ですか・・・",
-  "en": "",
+  "en": "I... see...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1852,7 +1852,7 @@
    15668
   ],
   "jp": "朱キ斧の残存兵力は\nどこにいるかご存知ですか？",
-  "en": "",
+  "en": "Do you know where the surviving forces of the Vermilion Axe are now?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1865,7 +1865,7 @@
    15672
   ],
   "jp": "南西に向かったって話だ。\nアイオニア本国に攻め込むつもりだろうぜ。",
-  "en": "",
+  "en": "Headed southwest, from what I hear. I'd say they mean to march on the Ionian homeland.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1878,7 +1878,7 @@
    15676
   ],
   "jp": "奴等も相当なケガ人抱えてるはずだが\n元気なこった。",
-  "en": "",
+  "en": "They must have a whole heap of wounded with 'em, too. You've got to hand it to 'em for spirit.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1891,7 +1891,7 @@
    15680
   ],
   "jp": "やはり・・・",
-  "en": "",
+  "en": "As I thought...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1904,7 +1904,7 @@
    15684
   ],
   "jp": "おめえらは何してたんだ？\n第３枝団と一緒だったんじゃねえのか？",
-  "en": "",
+  "en": "So what were you lot up to? Weren't you with the 3rd Branch?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1917,7 +1917,7 @@
    15688
   ],
   "jp": "ぼくたちは・・・",
-  "en": "",
+  "en": "We were...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1930,7 +1930,7 @@
    15692
   ],
   "jp": "北の丘陵地帯にあった朱キ斧の拠点を制圧しました。",
-  "en": "",
+  "en": "We captured the Vermilion Axe's base in the hills to the north.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1943,7 +1943,7 @@
    15696
   ],
   "jp": "少なくともこのあたりに\n朱キ斧のテラスファルマが現れることは\nもうないと言っていいでしょう。",
-  "en": "",
+  "en": "I believe we can say that the Vermilion Axe's Teras Pharma will not be appearing again, at least not in this area.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1956,7 +1956,7 @@
    15700
   ],
   "jp": "そう・・・か。\n奴等、そんなところに・・・",
-  "en": "",
+  "en": "That... so? So that's where they were holed up...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1969,7 +1969,7 @@
    15704
   ],
   "jp": "なんだ、おめえらの方が\nよっぽどちゃんと戦ってるじゃねえか。",
-  "en": "",
+  "en": "Well, how about that. You lot are putting up a better fight than the army ever did.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1982,7 +1982,7 @@
    15708
   ],
   "jp": "あの、鍛冶屋さん・・・\nこれから、どうするんですか？",
-  "en": "",
+  "en": "Um, sir... What are you going to do now?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1995,7 +1995,7 @@
    15712
   ],
   "jp": "さて・・・どうしたもんかな。",
-  "en": "",
+  "en": "Now, there's a question... What am I going to do?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2008,7 +2008,7 @@
    15716
   ],
   "jp": "このままスゴスゴと本国に帰るんじゃ\nどうにもやりきれねえしな・・・",
-  "en": "",
+  "en": "Slinking on home to Ionia like this just wouldn't sit right with me...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2021,7 +2021,7 @@
    15720
   ],
   "jp": "良かったら、ぼくたちのところに\n来てくれませんか？",
-  "en": "",
+  "en": "If you'd like, would you come and join us?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2034,7 +2034,7 @@
    15724
   ],
   "jp": "ふん・・・その手もあるか。",
-  "en": "",
+  "en": "Hmph... I suppose there's always that.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2047,7 +2047,7 @@
    15728
   ],
   "jp": "おめえらのこと、少しは聞いてるぜ。\nただの傭兵じゃねえんだろ？",
-  "en": "",
+  "en": "I've heard a thing or two about you lot. You're not just any mercenaries, are you?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2060,7 +2060,7 @@
    15732
   ],
   "jp": "@MYGROUP@MYGROUPとか言ったか。\nずっと朱キ斧と戦って来たんだってな。",
-  "en": "",
+  "en": "@MYGROUP@MYGROUP, wasn't it? They say you've been fighting the Vermilion Axe all this time.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2073,7 +2073,7 @@
    15736
   ],
   "jp": "はい。",
-  "en": "",
+  "en": "Yes, we have.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2086,7 +2086,7 @@
    15740
   ],
   "jp": "・・・わかった。\nその話、乗ったぜ。",
-  "en": "",
+  "en": "...All right. Count me in.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2099,7 +2099,7 @@
    15744
   ],
   "jp": "そうですか！　ありがとうございます。",
-  "en": "",
+  "en": "Really? Thank you very much.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2112,7 +2112,7 @@
    15748
   ],
   "jp": "礼を言うのはこっちの方だ。",
-  "en": "",
+  "en": "I'm the one who ought to be thanking you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2125,7 +2125,7 @@
    15752
   ],
   "jp": "朱キ斧はどうにかしなきゃならねえが、\n俺にできることはひとつしかねえ。\nそのひとつが活かせる場所をくれるってんだからよ。",
-  "en": "",
+  "en": "Somebody's got to do something about the Vermilion Axe, but there's only the one thing I'm good for. And here you are, giving me a place to put it to use.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2138,7 +2138,7 @@
    15756
   ],
   "jp": "俺は@21カドモス@20ってんだ。\nよろしく頼むぜ！",
-  "en": "",
+  "en": "Name's @21Cadmus@20. Good to be working with you!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2151,7 +2151,7 @@
    15760
   ],
   "jp": "『カドモス』が仲間になった。",
-  "en": "",
+  "en": "Cadmus joined your party!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2164,7 +2164,7 @@
    15764
   ],
   "jp": "ここから移動する事はできません",
-  "en": "",
+  "en": "You can't go that way.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2177,7 +2177,7 @@
    15768
   ],
   "jp": "ここは武具屋だったのかな・・・？\n店の人、ちゃんと逃げられてると\nいいけど・・・",
-  "en": "",
+  "en": "Was this the armory...? I hope whoever ran it got away safely...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2190,7 +2190,7 @@
    15772
   ],
   "jp": "お店の跡みたいだ。\nでも、なんの店だったかわからないくらい\nめちゃくちゃになってる・・・",
-  "en": "",
+  "en": "It looks like there was a shop here. But it's such a wreck that I can't even tell what kind...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2203,7 +2203,7 @@
    15776
   ],
   "jp": "どこもかしこも瓦礫の山だ・・・",
-  "en": "",
+  "en": "There's nothing but heaps of rubble everywhere...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2216,7 +2216,7 @@
    15780
   ],
   "jp": "めちゃくちゃだ・・・\n激しい戦闘だったんだな・・・",
-  "en": "",
+  "en": "What a mess... It must have been a fierce battle...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2229,7 +2229,7 @@
    15784
   ],
   "jp": "@PLYER@PLYER。\n今後の方針について、ひとつ提案があります。",
-  "en": "",
+  "en": "@PLYER@PLYER. I have a proposal regarding our next course of action.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2242,7 +2242,7 @@
    15788
   ],
   "jp": "え？\nぼくは朱キ斧を追うつもりだけど。",
-  "en": "",
+  "en": "Huh? I was planning to go after the Vermilion Axe.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2255,7 +2255,7 @@
    15792
   ],
   "jp": "その前に、ある場所へ行っておいた方がいいと\n私は考えます。",
-  "en": "",
+  "en": "Before that, I believe there is a certain place we ought to visit.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2268,7 +2268,7 @@
    15796
   ],
   "jp": "ある場所って？",
-  "en": "",
+  "en": "What place?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2281,7 +2281,7 @@
    15800
   ],
   "jp": "ここから西の@22ペリエの森@20を抜けた先に\n@22ティオス砦の跡地@20があります。",
-  "en": "",
+  "en": "West of here, on the far side of @22Perie Forest@20, lie the @22Tios Fortress Ruins@20.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2294,7 +2294,7 @@
    15804
   ],
   "jp": "今でこそ廃墟も同然ですが、100年前には\n湖の砦と肩を並べるほどの精鋭部隊が駐留し\nテラスファルマと戦っていました。",
-  "en": "",
+  "en": "It is little more than rubble now, but 100 years ago an elite force to rival that of the Lake Fortress was stationed there, and fought the Teras Pharma.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2307,7 +2307,7 @@
    15808
   ],
   "jp": "しかも、その部隊はアイオニア軍と\nマルティリオンやフェアピークの義勇兵との\n連合部隊だったとか。",
-  "en": "",
+  "en": "What is more, I understand it was a combined force of the Ionian army and volunteers from Martylion and Fairpeak.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2320,7 +2320,7 @@
    15812
   ],
   "jp": "記録によれば、聖都タクシスから派遣された\nアイオニア屈指の上級魔術師もいたようです。",
-  "en": "",
+  "en": "According to the records, there was even a high-ranking mage, one of the finest in Ionia, sent there from the Holy City of Thaksis.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2333,7 +2333,7 @@
    15816
   ],
   "jp": "◆それは行ってみたい！",
-  "en": "",
+  "en": "◆I'd love to go there!",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -2346,7 +2346,7 @@
    15820
   ],
   "jp": "◆行ってどうするの？",
-  "en": "",
+  "en": "◆What would we do there?",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -2359,7 +2359,7 @@
    15824
   ],
   "jp": "アイオニアの上級魔術師なら\nテラスファルマをよく知ってるはずだよね。",
-  "en": "",
+  "en": "A high-ranking Ionian mage ought to know a lot about Teras Pharma, right?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2372,7 +2372,7 @@
    15828
   ],
   "jp": "はい。\n話を聞くことができれば非常に有益です。",
-  "en": "",
+  "en": "Yes. It would be of immense value if we could speak with that mage.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2385,7 +2385,7 @@
    15832
   ],
   "jp": "当時のアイオニアはテラスファルマについて\n我々よりも多くの情報を持っているはずです。",
-  "en": "",
+  "en": "The Ionia of that time should possess far more information about the Teras Pharma than we do.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2398,7 +2398,7 @@
    15836
   ],
   "jp": "まして聖都の上級魔術師ともなれば\n専門家中の専門家と言えます。",
-  "en": "",
+  "en": "And a high-ranking mage from the Holy City would be an expert among experts.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2411,7 +2411,7 @@
    15840
   ],
   "jp": "彼等から話を聞くことができれば\n非常に有益だと思いますが。",
-  "en": "",
+  "en": "I believe it would be of immense value if we could speak with them.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2424,7 +2424,7 @@
    15844
   ],
   "jp": "そうか・・・うん、確かに。",
-  "en": "",
+  "en": "I see... Yeah, that makes sense.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2437,7 +2437,7 @@
    15848
   ],
   "jp": "それなら、誰かに時代樹の苗木を\n頼まないと。",
-  "en": "",
+  "en": "Then we need to ask someone to plant an Era Tree sapling for us.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2450,7 +2450,7 @@
    15852
   ],
   "jp": "ワフディさんがいいでしょう。",
-  "en": "",
+  "en": "Wafdi-san would be a good choice.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2463,7 +2463,7 @@
    15856
   ],
   "jp": "そうだね。",
-  "en": "",
+  "en": "Yeah, he would.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2476,7 +2476,7 @@
    15860
   ],
   "jp": "おう・・・\n何が欲しいんだ？",
-  "en": "",
+  "en": "Yeah... What do you want?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2489,7 +2489,7 @@
    15864
   ],
   "jp": "まぁ、また来いや。",
-  "en": "",
+  "en": "Well, come by again.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2502,7 +2502,7 @@
    15868
   ],
   "jp": "いらっしゃい。\n今日は何を買ってくれるんじゃ？",
-  "en": "",
+  "en": "Welcome, dear. What'll you be buying from me today?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2515,7 +2515,7 @@
    15872
   ],
   "jp": "また来ておくれ。",
-  "en": "",
+  "en": "Do come again, dear.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2528,7 +2528,7 @@
    15876
   ],
   "jp": "いらっしゃい。\n何をお探しで？",
-  "en": "",
+  "en": "Welcome. What might you be looking for?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2541,7 +2541,7 @@
    15880
   ],
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you kindly.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2554,7 +2554,7 @@
    15884
   ],
   "jp": "ディロム将軍は自分の天幕に戻ったようです。\n他に見るべきものもないでしょう。",
-  "en": "",
+  "en": "General Dilom appears to have returned to his tent. I doubt there is anything further to see.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2567,7 +2567,7 @@
    15888
   ],
   "jp": "start event!!\nダミー70!!",
-  "en": "",
+  "en": "start event!!\nDummy 70!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2580,7 +2580,7 @@
    15892
   ],
   "jp": "start event!!\nダミー71!!",
-  "en": "",
+  "en": "start event!!\nDummy 71!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2593,7 +2593,7 @@
    15896
   ],
   "jp": "start event!!\nダミー72!!",
-  "en": "",
+  "en": "start event!!\nDummy 72!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2606,7 +2606,7 @@
    15900
   ],
   "jp": "start event!!\nダミー73!!",
-  "en": "",
+  "en": "start event!!\nDummy 73!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2619,7 +2619,7 @@
    15904
   ],
   "jp": "start event!!\nダミー74!!",
-  "en": "",
+  "en": "start event!!\nDummy 74!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2632,7 +2632,7 @@
    15908
   ],
   "jp": "start event!!\nダミー75!!",
-  "en": "",
+  "en": "start event!!\nDummy 75!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2645,7 +2645,7 @@
    15912
   ],
   "jp": "start event!!\nダミー76!!",
-  "en": "",
+  "en": "start event!!\nDummy 76!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2658,7 +2658,7 @@
    15916
   ],
   "jp": "start event!!\nダミー77!!",
-  "en": "",
+  "en": "start event!!\nDummy 77!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2671,7 +2671,7 @@
    15920
   ],
   "jp": "start event!!\nダミー78!!",
-  "en": "",
+  "en": "start event!!\nDummy 78!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2684,7 +2684,7 @@
    15924
   ],
   "jp": "start event!!\nダミー79!!",
-  "en": "",
+  "en": "start event!!\nDummy 79!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

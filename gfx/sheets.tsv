@@ -1,0 +1,354 @@
+# Brush-lettered name sheets: star titles, skill, production, smithing and cooking names
+# Written by work/gfx/make_sheets.py
+@style	star	font=Almendra-Bold size=13.5 min=0.6 align=center fill=#f8ce89:#e9b368:#b37b3e edge=#43241a:1 shadow=#260703cc:1,1 pad=0
+@style	starflat	font=Almendra-Bold size=13.5 min=0.6 align=center fill=#f8ce89:#ddA456:#b77c3c edge=#4a2515:1 pad=0
+@style	skill	font=Almendra-Bold size=13.5 min=0.6 fill=#cee6ed:#99b7c4:#5d8193 edge=#061017:1 shadow=#0b1c28cc:1,1 pad=0
+@style	craft	font=Almendra-Bold size=12.75 min=0.6 fill=#dff6c4:#bbdb9e:#7aa65d edge=#0d1b07:1 shadow=#0d1b07cc:1,1 pad=0
+@style	smith	font=Almendra-Bold size=13.5 min=0.6 fill=#fabcc4:#e1999c:#a45350 edge=#1f0804:1 shadow=#1f0804cc:1,1 pad=0
+@style	cook	font=Almendra-Bold size=13.5 min=0.6 fill=#f5b8ab:#d78d77:#a2654e edge=#2b1003:1 shadow=#2b1003cc:1,1 pad=0
+@image	7:3ab80
+0,0,64,24	天魁星	Tenkai Star	starflat	dy=1
+64,0,64,24	天罡星	Tengou Star	starflat	dy=1
+128,0,64,24	天機星	Tenki Star	starflat	dy=1
+192,0,64,24	天間星	Tenkan Star	starflat	dy=1
+256,0,64,24	天勇星	Tenyu Star	starflat	dy=1
+320,0,64,24	天雄星	Tenyu Star	starflat	dy=1
+0,24,64,24	天猛星	Tenmou Star	starflat	dy=1
+64,24,64,24	天威星	Teni Star	starflat	dy=1
+128,24,64,24	天英星	Tenei Star	starflat	dy=1
+192,24,64,24	天貴星	Tenki Star	starflat	dy=1
+256,24,64,24	天富星	Tenfu Star	starflat	dy=1
+320,24,64,24	天満星	Tenman Star	starflat	dy=1
+0,48,64,24	天孤星	Tenko Star	starflat	dy=1
+64,48,64,24	天傷星	Tensyo Star	starflat	dy=1
+128,48,64,24	天立星	Tenritsu Star	starflat	dy=1
+192,48,64,24	天捷星	Tensyo Star	starflat	dy=1
+256,48,64,24	天暗星	Tenan Star	starflat	dy=1
+320,48,64,24	天祐星	Tenyu Star	starflat	dy=1
+0,72,64,24	天空星	Tenku Star	starflat	dy=1
+64,72,64,24	天速星	Tensoku Star	starflat	dy=1
+128,72,64,24	天異星	Teni Star	starflat	dy=1
+192,72,64,24	天殺星	Tensatsu Star	starflat	dy=1
+256,72,64,24	天微星	Tenbi Star	starflat	dy=1
+320,72,64,24	天究星	Tenkyu Star	starflat	dy=1
+0,96,64,24	天退星	Tentai Star	starflat	dy=1
+64,96,64,24	天寿星	Tenjyu Star	starflat	dy=1
+128,96,64,24	天剣星	Tenken Star	starflat	dy=1
+192,96,64,24	天平星	Tenhei Star	starflat	dy=1
+256,96,64,24	天罪星	Tenzai Star	starflat	dy=1
+320,96,64,24	天損星	Tenson Star	starflat	dy=1
+0,120,64,24	天敗星	Tenpai Star	starflat	dy=1
+64,120,64,24	天牢星	Tenrou Star	starflat	dy=1
+128,120,64,24	天慧星	Tensui Star	starflat	dy=1
+192,120,64,24	天暴星	Tenbou Star	starflat	dy=1
+256,120,64,24	天哭星	Tenkoku Star	starflat	dy=1
+320,120,64,24	天巧星	Tenkou Star	starflat	dy=1
+0,144,64,24	地魁星	Chikai Star	starflat	dy=1
+64,144,64,24	地煞星	Chisatsu Star	starflat	dy=1
+128,144,64,24	地勇星	Chiyu Star	starflat	dy=1
+192,144,64,24	地傑星	Chiketsu Star	starflat	dy=1
+256,144,64,24	地雄星	Chiyu Star	starflat	dy=1
+320,144,64,24	地威星	Chii Star	starflat	dy=1
+0,168,64,24	地英星	Chiei Star	starflat	dy=1
+64,168,64,24	地奇星	Chiki Star	starflat	dy=1
+128,168,64,24	地猛星	Chimou Star	starflat	dy=1
+192,168,64,24	地文星	Chibun Star	starflat	dy=1
+256,168,64,24	地正星	Chisei Star	starflat	dy=1
+320,168,64,24	地闊星	Chikatsu Star	starflat	dy=1
+0,192,64,24	地闘星	Chitou Star	starflat	dy=1
+64,192,64,24	地強星	Chikyou Star	starflat	dy=1
+128,192,64,24	地暗星	Chian Star	starflat	dy=1
+192,192,64,24	地軸星	Chijiku Star	starflat	dy=1
+256,192,64,24	地会星	Chikai Star	starflat	dy=1
+320,192,64,24	地佐星	Chisa Star	starflat	dy=1
+0,216,64,24	地祐星	Chiyu Star	starflat	dy=1
+64,216,64,24	地霊星	Chirei Star	starflat	dy=1
+128,216,64,24	地獣星	Chijyu Star	starflat	dy=1
+192,216,64,24	地微星	Chibi Star	starflat	dy=1
+256,216,64,24	地急星	Chikyu Star	starflat	dy=1
+320,216,64,24	地暴星	Chibaku Star	starflat	dy=1
+0,240,64,24	地然星	Chizen Star	starflat	dy=1
+64,240,64,24	地好星	Chikou Star	starflat	dy=1
+128,240,64,24	地狂星	Chikyou Star	starflat	dy=1
+192,240,64,24	地飛星	Chihi Star	starflat	dy=1
+256,240,64,24	地走星	Chisou Star	starflat	dy=1
+320,240,64,24	地巧星	Chikou Star	starflat	dy=1
+0,264,64,24	地明星	Chimei Star	starflat	dy=1
+64,264,64,24	地進星	Chisin Star	starflat	dy=1
+128,264,64,24	地退星	Chitai Star	starflat	dy=1
+192,264,64,24	地満星	Chiman Star	starflat	dy=1
+256,264,64,24	地遂星	Chisui Star	starflat	dy=1
+320,264,64,24	地周星	Chisyu Star	starflat	dy=1
+0,288,64,24	地隠星	Chiin Star	starflat	dy=1
+64,288,64,24	地異星	Chii Star	starflat	dy=1
+128,288,64,24	地理星	Chiri Star	starflat	dy=1
+192,288,64,24	地俊星	Chisyun Star	starflat	dy=1
+256,288,64,24	地楽星	Chiraku Star	starflat	dy=1
+320,288,64,24	地撻星	Chitatsu Star	starflat	dy=1
+0,312,64,24	地速星	Chisoku Star	starflat	dy=1
+64,312,64,24	地鎮星	Chichin Star	starflat	dy=1
+128,312,64,24	地稽星	Chikei Star	starflat	dy=1
+192,312,64,24	地魔星	Chima Star	starflat	dy=1
+256,312,64,24	地妖星	Chiyou Star	starflat	dy=1
+320,312,64,24	地幽星	Chiyu Star	starflat	dy=1
+0,336,64,24	地伏星	Chifuku Star	starflat	dy=1
+64,336,64,24	地僻星	Chihi Star	starflat	dy=1
+128,336,64,24	地空星	Chiku Star	starflat	dy=1
+192,336,64,24	地孤星	Chiko Star	starflat	dy=1
+256,336,64,24	地全星	Chizen Star	starflat	dy=1
+320,336,64,24	地短星	Chitan Star	starflat	dy=1
+0,360,64,24	地角星	Chikaku Star	starflat	dy=1
+64,360,64,24	地囚星	Chisyu Star	starflat	dy=1
+128,360,64,24	地蔵星	Chizou Star	starflat	dy=1
+192,360,64,24	地平星	Chihei Star	starflat	dy=1
+256,360,64,24	地損星	Chison Star	starflat	dy=1
+320,360,64,24	地奴星	Chido Star	starflat	dy=1
+0,384,64,24	地察星	Chisatsu Star	starflat	dy=1
+64,384,64,24	地悪星	Chiaku Star	starflat	dy=1
+128,384,64,24	地醜星	Chisyu Star	starflat	dy=1
+192,384,64,24	地数星	Chisu Star	starflat	dy=1
+256,384,64,24	地陰星	Chiin Star	starflat	dy=1
+320,384,64,24	地刑星	Chikei Star	starflat	dy=1
+0,408,64,24	地壮星	Chisou Star	starflat	dy=1
+64,408,64,24	地劣星	Chiretsu Star	starflat	dy=1
+128,408,64,24	地健星	Chiken Star	starflat	dy=1
+192,408,64,24	地耗星	Chimou Star	starflat	dy=1
+256,408,64,24	地賊星	Chizoku Star	starflat	dy=1
+320,408,64,24	地狗星	Chikou Star	starflat	dy=1
+0,432,24,24	技	Skill	starflat	dy=1
+64,432,48,24	伝承	Legacy	starflat	dy=1
+@image	12:0
+0,0,64,24	天魁星	Tenkai Star	star	dy=1
+64,0,64,24	天罡星	Tengou Star	star	dy=1
+128,0,64,24	天機星	Tenki Star	star	dy=1
+192,0,64,24	天間星	Tenkan Star	star	dy=1
+256,0,64,24	天勇星	Tenyu Star	star	dy=1
+320,0,64,24	天雄星	Tenyu Star	star	dy=1
+0,24,64,24	天猛星	Tenmou Star	star	dy=1
+64,24,64,24	天威星	Teni Star	star	dy=1
+128,24,64,24	天英星	Tenei Star	star	dy=1
+192,24,64,24	天貴星	Tenki Star	star	dy=1
+256,24,64,24	天富星	Tenfu Star	star	dy=1
+320,24,64,24	天満星	Tenman Star	star	dy=1
+0,48,64,24	天孤星	Tenko Star	star	dy=1
+64,48,64,24	天傷星	Tensyo Star	star	dy=1
+128,48,64,24	天立星	Tenritsu Star	star	dy=1
+192,48,64,24	天捷星	Tensyo Star	star	dy=1
+256,48,64,24	天暗星	Tenan Star	star	dy=1
+320,48,64,24	天祐星	Tenyu Star	star	dy=1
+0,72,64,24	天空星	Tenku Star	star	dy=1
+64,72,64,24	天速星	Tensoku Star	star	dy=1
+128,72,64,24	天異星	Teni Star	star	dy=1
+192,72,64,24	天殺星	Tensatsu Star	star	dy=1
+256,72,64,24	天微星	Tenbi Star	star	dy=1
+320,72,64,24	天究星	Tenkyu Star	star	dy=1
+0,96,64,24	天退星	Tentai Star	star	dy=1
+64,96,64,24	天寿星	Tenjyu Star	star	dy=1
+128,96,64,24	天剣星	Tenken Star	star	dy=1
+192,96,64,24	天平星	Tenhei Star	star	dy=1
+256,96,64,24	天罪星	Tenzai Star	star	dy=1
+320,96,64,24	天損星	Tenson Star	star	dy=1
+0,120,64,24	天敗星	Tenpai Star	star	dy=1
+64,120,64,24	天牢星	Tenrou Star	star	dy=1
+128,120,64,24	天慧星	Tensui Star	star	dy=1
+192,120,64,24	天暴星	Tenbou Star	star	dy=1
+256,120,64,24	天哭星	Tenkoku Star	star	dy=1
+320,120,64,24	天巧星	Tenkou Star	star	dy=1
+0,144,64,24	地魁星	Chikai Star	star	dy=1
+64,144,64,24	地煞星	Chisatsu Star	star	dy=1
+128,144,64,24	地勇星	Chiyu Star	star	dy=1
+192,144,64,24	地傑星	Chiketsu Star	star	dy=1
+256,144,64,24	地雄星	Chiyu Star	star	dy=1
+320,144,64,24	地威星	Chii Star	star	dy=1
+0,168,64,24	地英星	Chiei Star	star	dy=1
+64,168,64,24	地奇星	Chiki Star	star	dy=1
+128,168,64,24	地猛星	Chimou Star	star	dy=1
+192,168,64,24	地文星	Chibun Star	star	dy=1
+256,168,64,24	地正星	Chisei Star	star	dy=1
+320,168,64,24	地闊星	Chikatsu Star	star	dy=1
+0,192,64,24	地闘星	Chitou Star	star	dy=1
+64,192,64,24	地強星	Chikyou Star	star	dy=1
+128,192,64,24	地暗星	Chian Star	star	dy=1
+192,192,64,24	地軸星	Chijiku Star	star	dy=1
+256,192,64,24	地会星	Chikai Star	star	dy=1
+320,192,64,24	地佐星	Chisa Star	star	dy=1
+0,216,64,24	地祐星	Chiyu Star	star	dy=1
+64,216,64,24	地霊星	Chirei Star	star	dy=1
+128,216,64,24	地獣星	Chijyu Star	star	dy=1
+192,216,64,24	地微星	Chibi Star	star	dy=1
+256,216,64,24	地急星	Chikyu Star	star	dy=1
+320,216,64,24	地暴星	Chibaku Star	star	dy=1
+0,240,64,24	地然星	Chizen Star	star	dy=1
+64,240,64,24	地好星	Chikou Star	star	dy=1
+128,240,64,24	地狂星	Chikyou Star	star	dy=1
+192,240,64,24	地飛星	Chihi Star	star	dy=1
+256,240,64,24	地走星	Chisou Star	star	dy=1
+320,240,64,24	地巧星	Chikou Star	star	dy=1
+0,264,64,24	地明星	Chimei Star	star	dy=1
+64,264,64,24	地進星	Chisin Star	star	dy=1
+128,264,64,24	地退星	Chitai Star	star	dy=1
+192,264,64,24	地満星	Chiman Star	star	dy=1
+256,264,64,24	地遂星	Chisui Star	star	dy=1
+320,264,64,24	地周星	Chisyu Star	star	dy=1
+0,288,64,24	地隠星	Chiin Star	star	dy=1
+64,288,64,24	地異星	Chii Star	star	dy=1
+128,288,64,24	地理星	Chiri Star	star	dy=1
+192,288,64,24	地俊星	Chisyun Star	star	dy=1
+256,288,64,24	地楽星	Chiraku Star	star	dy=1
+320,288,64,24	地撻星	Chitatsu Star	star	dy=1
+0,312,64,24	地速星	Chisoku Star	star	dy=1
+64,312,64,24	地鎮星	Chichin Star	star	dy=1
+128,312,64,24	地稽星	Chikei Star	star	dy=1
+192,312,64,24	地魔星	Chima Star	star	dy=1
+256,312,64,24	地妖星	Chiyou Star	star	dy=1
+320,312,64,24	地幽星	Chiyu Star	star	dy=1
+0,336,64,24	地伏星	Chifuku Star	star	dy=1
+64,336,64,24	地僻星	Chihi Star	star	dy=1
+128,336,64,24	地空星	Chiku Star	star	dy=1
+192,336,64,24	地孤星	Chiko Star	star	dy=1
+256,336,64,24	地全星	Chizen Star	star	dy=1
+320,336,64,24	地短星	Chitan Star	star	dy=1
+0,360,64,24	地角星	Chikaku Star	star	dy=1
+64,360,64,24	地囚星	Chisyu Star	star	dy=1
+128,360,64,24	地蔵星	Chizou Star	star	dy=1
+192,360,64,24	地平星	Chihei Star	star	dy=1
+256,360,64,24	地損星	Chison Star	star	dy=1
+320,360,64,24	地奴星	Chido Star	star	dy=1
+0,384,64,24	地察星	Chisatsu Star	star	dy=1
+64,384,64,24	地悪星	Chiaku Star	star	dy=1
+128,384,64,24	地醜星	Chisyu Star	star	dy=1
+192,384,64,24	地数星	Chisu Star	star	dy=1
+256,384,64,24	地陰星	Chiin Star	star	dy=1
+320,384,64,24	地刑星	Chikei Star	star	dy=1
+0,408,64,24	地壮星	Chisou Star	star	dy=1
+64,408,64,24	地劣星	Chiretsu Star	star	dy=1
+128,408,64,24	地健星	Chiken Star	star	dy=1
+192,408,64,24	地耗星	Chimou Star	star	dy=1
+256,408,64,24	地賊星	Chizoku Star	star	dy=1
+320,408,64,24	地狗星	Chikou Star	star	dy=1
+0,432,24,24	技	Skill	star	dy=1
+64,432,48,24	伝承	Legacy	star	dy=1
+@image	12:15700
+0,0,48,24	剣術	Swords	skill
+0,24,48,24	拳法	Fists	skill
+0,48,48,24	槍術	Spears	skill
+0,72,48,24	弓術	Bows	skill
+0,96,48,24	忍術	Ninjutsu	skill
+0,120,48,24	魔術	Magic	skill
+0,144,48,24	呪術	Hexcraft	skill
+0,168,48,24	薬術	Medicine	skill
+0,192,48,24	音楽	Music	skill
+48,0,96,24	始之型・断	Form 1: Sever	skill
+48,24,96,24	弐之型・波	Form 2: Wave	skill
+48,48,96,24	烈波鳳凰斬	Phoenix Slash	skill
+48,72,96,24	参之型・旋	Form 3: Whirl	skill
+48,96,112,24	四之型・朱雀	Form 4: Suzaku	skill
+48,120,96,24	終之型・斬	Final Form: Slay	skill
+48,144,64,24	蛇閃脚	Serpent Kick	skill
+48,168,80,24	神仙一撃	Immortal Blow	skill
+48,192,64,24	龍月脚	Dragon Kick	skill
+48,216,64,24	塔破脚	Tower Breaker	skill
+48,240,80,24	大地活殺	Earth Upheaval	skill
+48,264,80,24	武神乱舞	War God Dance	skill
+48,288,64,24	突き通し	Pierce	skill
+48,312,80,24	猛虎牙突	Tiger Fang	skill
+48,336,64,24	破砕槍	Crushing Spear	skill
+48,360,64,24	竜巻槍	Cyclone Spear	skill
+48,384,80,24	天地鳴動	World Shaker	skill
+48,408,64,24	神閃槍	Divine Spear	skill
+160,0,56,24	影縫い	Shadow Stitch	skill
+160,24,80,24	破命の矢	Doom Arrow	skill
+160,48,80,24	波動の矢	Surge Arrows	skill
+160,72,112,24	ハヤブサの矢	Falcon Arrow	skill
+160,96,112,24	オオタカの舞	Goshawk Dance	skill
+160,120,80,24	心眼の矢	Mind's Eye	skill
+160,144,56,24	手裏剣	Shuriken	skill
+160,168,64,24	桜花殺	Deadly Blossom	skill
+160,192,96,24	空破手裏剣	Sky Shuriken	skill
+160,216,56,24	雷鳴剣	Thunder Blade	skill
+160,240,56,24	鬼神剣	Demon Blade	skill
+160,264,64,24	地獄殺	Infernal Death	skill
+160,288,64,24	魔法弾	Magic Bolt	skill
+160,312,96,24	精霊の戯れ	Spirit Frolic	skill
+160,336,80,24	精霊の舞	Spirit Dance	skill
+160,360,88,24	精霊の怒り	Spirit Wrath	skill
+160,384,80,24	真理の雷	Bolt of Truth	skill
+160,408,64,24	大爆発	Great Blast	skill
+272,0,80,24	闇の魔弾	Dark Bolt	skill
+272,24,80,24	闇の波動	Dark Surge	skill
+272,48,96,24	悪魔の吐息	Devil's Breath	skill
+272,72,80,24	漆黒の霧	Jet-Black Mist	skill
+272,96,80,24	終焉の炎	Final Flames	skill
+272,120,80,24	永久の闇	Eternal Dark	skill
+272,144,72,24	癒しの雫	Healing Drop	skill
+272,168,72,24	癒しの雨	Healing Rain	skill
+272,192,72,24	母なる海	Mother Sea	skill
+272,216,80,24	女神の涙	Goddess Tears	skill
+272,240,64,24	優しき風	Gentle Wind	skill
+272,264,80,24	慈愛の光	Loving Light	skill
+272,288,112,24	夢幻の小夜曲	Bliss Serenade	skill
+272,312,96,24	風の輪舞曲	Wind Rondo	skill
+272,336,112,24	安寧の夜想曲	Calm Nocturne	skill
+272,360,96,24	盾の静想曲	Shield Reverie	skill
+272,384,96,24	剣の奇想曲	Sword Caprice	skill
+272,408,112,24	知恵の諧謔曲	Wise Scherzo	skill
+@image	12:29c00
+0,0,48,24	生産	Craft	craft
+48,0,96,24	火炎の魔石	Flame Magicite	craft
+48,24,96,24	氷雪の魔石	Ice Magicite	craft
+48,48,96,24	烈風の魔石	Gale Magicite	craft
+48,72,96,24	光明の魔石	Light Magicite	craft
+48,96,96,24	命終の魔石	Death Magicite	craft
+48,120,96,24	凶刃の魔石	Vicious Blade Magicite	craft
+160,0,96,24	蛇蝎の呪石	Serpent Malicite	craft
+160,24,96,24	鈍重の呪石	Sluggish Malicite	craft
+160,48,96,24	辛酸の呪石	Hardship Malicite	craft
+160,72,96,24	膠着の呪石	Standstill Malicite	craft
+160,96,96,24	愚者の呪石	Fool's Malicite	craft
+160,120,96,24	弱者の呪石	Weakling's Malicite	craft
+272,0,64,24	鉄の矢	Iron Arrow	craft
+272,24,64,24	炎の矢	Fire Arrow	craft
+272,48,64,24	氷の矢	Ice Arrow	craft
+272,72,48,24	毒矢	Poison Arrow	craft
+272,96,80,24	致命の矢	Fatal Arrow	craft
+272,120,64,24	光の矢	Light Arrow	craft
+384,0,104,24	体力回復薬	Healing Medicine	craft
+384,24,64,24	解毒剤	Antidote	craft
+384,48,80,24	復活の薬	Revival Medicine	craft
+384,72,80,24	気付け薬	Smelling Salts	craft
+384,96,104,24	気力充実薬	Spirit Tonic	craft
+384,120,64,24	万能薬	Panacea	craft
+@image	12:32d00
+0,0,48,24	鍛冶	Smith	smith
+48,0,112,24	切れ味の冴え	Keen Edge	smith
+48,24,56,24	炎の刃	Fire Edge	smith
+48,48,64,24	氷の刃	Ice Edge	smith
+48,72,64,24	毒の刃	Poison Edge	smith
+48,96,80,24	致命の刃	Fatal Edge	smith
+48,120,56,24	光の刃	Radiant Edge	smith
+160,0,80,24	鎧の硬化	Harden Armor	smith
+160,24,64,24	防寒鎧	Cold Ward	smith
+160,48,64,24	防火鎧	Fire Ward	smith
+160,72,64,24	防毒鎧	Poison Ward	smith
+160,96,112,24	マヒ封じの鎧	Paralysis Ward	smith
+160,120,64,24	光の鎧	Radiant Armor	smith
+272,0,96,24	守りの研磨	Guard Polish	smith
+272,24,104,24	巧みの研磨	Deft Polish	smith
+272,48,104,24	聡明の研磨	Wise Polish	smith
+272,72,104,24	疾風の研磨	Gale Polish	smith
+272,96,104,24	体力の研磨	Health Polish	smith
+272,120,80,24	力の研磨	Power Polish	smith
+@image	12:39a00
+0,0,48,24	料理	Cook	cook
+48,0,112,24	妖精のスープ	Fairy Soup	cook
+48,24,96,24	森のサラダ	Forest Salad	cook
+48,48,112,24	隠者のサンド	Sage Sandwich	cook
+48,72,104,24	盗賊シチュー	Thief's Stew	cook
+48,96,104,24	僧侶のちまき	Monk's Chimaki	cook
+48,120,104,24	女王のポトフ	Queen's Hotpot	cook
+160,0,96,24	戦士の焼肉	Warrior's Grill	cook
+160,24,88,24	巨人のハム	Giant's Ham	cook
+160,48,112,24	忍者の肉団子	Ninja Meatballs	cook
+160,72,112,24	狩人の唐揚げ	Hunter Karaage	cook
+160,96,104,24	騎士のフライ	Knight Fritters	cook
+160,120,104,24	王のステーキ	King's Steak	cook

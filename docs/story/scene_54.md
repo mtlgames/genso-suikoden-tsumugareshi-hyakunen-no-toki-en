@@ -1,0 +1,17 @@
+# scene_54 - Lake Fortress, present (prologue) and 100y (hub for Thorwad and Rolf)
+- s54_0000-0062 (present): prologue. Hero, Myra, Gino hunt Soldier Boars; Hero's late mother Syggni taught him; the never-blooming tree.
+- s54_0063-0134: Hero and Myra are trapped by the monsters, worried about Gino (sent home); the tree blooms, monsters keep away. Boy Zephon gives Hero an orb, tells him to touch the tree.
+- s54_0135-0238 (100y): the walls are whole. Hero meets the hero Thorwad Albreck, his ancestor; the same dagger proves it.
+- s54_0239-0350: people and things cannot be brought forward; Thorwad instead teaches Blue Flash Style in one day. Farewell.
+- s54_0351-0415: they come back with a sapling; far from the tree you are pulled home, so Thorwad plants it at Therbe. Zephon warns against planting many.
+- s54_0416-0482: Ilia and Ducas see 100y. Rolf Laug (mage, tactician) says rabbits ruined Lucil Plains; asked to have herbs sown there.
+- s54_0483-0522: Hero tells them the world beyond the barrier is dead. Rolf sends them to Nelvan in the desert.
+- s54_0523-0550: warning: the Vermilion Axe was Ionia's own creation and Ionia may attack the past to erase the Hero.
+- s54_0551-0567: part of the 4th Branch attacks Thorwad (0551-0552 if Beaga is known, 0553-0554 if not; both are Beaga). s54_0568-0580: repelled.
+- s54_0581-0594: Teras Pharma died out earlier than history says; the Palace restocks them by time travel.
+- s54_0595-0613: asks about the Stars of Destiny. Variant answers: 0614-0618 (Hero already met the document's author) or 0619-0646 (Rolf explains: the Palace made Era Trees to scatter the Stars across eras; it backfired).
+- s54_0647-0655: farewell before the final assault. s54_0656-0659: Thorwad and Rolf plan their own strike.
+- s54_0660-0717 (side): Rolf trains Myra; asks them to see his grieving uncle Ingolf (magicite crafter, son killed) in Laros Forest. s54_0711-0712: Ingolf recovers.
+- s54_0718-0774 (side): giant cook Gerel, vegetable specialist who faints at blood; skill to Lulusa (0738-0758) or Scharff (0759-0774).
+- s54_0775-0835: chapter chatter by Thorwad, Rolf, Gerel, Ingolf; it recaps the whole plot in order.
+- s54_0843-0890: DEBUG portrait viewer (era / character number / expression). Not player-facing.

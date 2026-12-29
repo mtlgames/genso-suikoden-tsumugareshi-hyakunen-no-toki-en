@@ -1,0 +1,13 @@
+# scene_60 - Yggdrasilian Palace, Thaksis, all eras
+- s60_0000-0076 (present, early): audience with Holy Emperor Renefarious XIII; monsters named Teras Pharma; Ionia founded 300 years ago to fight them. Hero duels Machia, loses with honour.
+- s60_0077-0084 (present, final assault): soldiers, then a Teras Pharma.
+- s60_0085-0105: Machia dies defending the Emperor, who "suffered most".
+- s60_0106-0114: the First Era Tree; trip to 300 years ago.
+- s60_0115-0166 (300y; [no name] 0115 = Renefarious): Renefarious I is the same man. Truth: a great empire fought the Stars of Destiny, tapped the True Era Tree and created Teras Pharma; he raised the barrier and made himself ageless, bound to the tree. Zephon is his old acquaintance. Hero is the Tenkai Star.
+- s60_0167-0201 (present; 0167 = Renefarious): he keeps the barrier although Teras Pharma are extinct, to stop humanity repeating its error.
+- s60_0202-0219: he merges with the First Era Tree and a Teras Pharma; final boss.
+- s60_0220-0239 (200y): Astrid, Maximus, Radnin, Fridika destroy the Palace's Teras Pharma ("grounds for divorce"). s60_0240-0254 (100y): Thorwad and Rolf do the same.
+- s60_0255-0262: the boss turns partly to stone thanks to all three eras.
+- s60_0263-0281: Astrid (200y; 0265 = Renefarious, her husband) and Thorwad (0279, 100y) each spare him so the future can happen.
+- s60_0282-0296 (200y epilogue): Astrid is regent, builds survey and migration ships.
+- s60_0297-0300: lock text. s60_0311-0344: DEBUG menu (movies, levels, names).

@@ -52,6 +52,50 @@ def decode(p, swizzled=True):
     return image.crop((0, 0, width, height))
 
 
+def palette(p):
+    fmt, *_, clut = header(p)
+    return [tuple(p[clut + i * 4:clut + i * 4 + 4].ljust(4, b"\0")) for i in range({4: 16, 5: 256}[fmt])]
+
+
+def quantize(image, colours):
+    """The image in at most `colours` RGBA colours, for a texture that gets a new palette."""
+    return image.quantize(colours, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).convert("RGBA")
+
+
+def encode(p, image):
+    """The texture bytes `p` (header first, swizzled) showing `image`: pixels that did not change keep their index. The
+    palette is replaced only when the image has a colour outside it."""
+    fmt, _, _, width, height, data, clut = header(p)
+    if image.size != (width, height):
+        raise ValueError(f"{image.size} image for a {width}x{height} texture")
+    colours, new, old = palette(p), list(image.getdata()), list(decode(p).getdata())
+    used = sorted(set(new))
+    keep = set(used) <= set(colours)
+    if not keep:
+        if len(used) > len(colours):
+            raise ValueError(f"{len(used)} colours in a {len(colours)}-colour texture")
+        colours = used + [(0, 0, 0, 0)] * (len(colours) - len(used))
+    index = {c: i for i, c in reversed(list(enumerate(colours)))}
+    bits = {4: 4, 5: 8}[fmt]
+    pitch = (width * bits // 8 + 15) // 16 * 16
+    result = bytearray(p)
+    for n, (a, b) in enumerate(zip(old, new)):
+        if a == b and keep:
+            continue
+        y, x = divmod(n, width)
+        by = x * bits // 8
+        pos = data + (y // 8 * (pitch // 16) + by // 16) * 128 + y % 8 * 16 + by % 16
+        if bits == 8:
+            result[pos] = index[b]
+        elif x % 2:
+            result[pos] = result[pos] & 0x0F | index[b] << 4
+        else:
+            result[pos] = result[pos] & 0xF0 | index[b]
+    if not keep:
+        result[clut:clut + 4 * len(colours)] = b"".join(map(bytes, colours))
+    return bytes(result)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("ids", nargs="+", type=int)

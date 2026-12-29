@@ -1,0 +1,135 @@
+# Party screen parts, Unite group names, stat and option labels, production badges
+@style	stat font=FiraSansCondensed-Bold size=12 fill=#fefefd:#dae6ef:#a5becd edge=#101c24:1 pad=0 min=0.6
+@style	tab font=FiraSansCondensed-BoldItalic size=14 fill=#f4f7f9:#ccd8e1:#6f8d9c edge=#03090c:1 shadow=#03090c99:1,1 pad=0 min=0.6
+@style	tabred font=FiraSansCondensed-BoldItalic size=14 fill=#f4f7f9:#e8a6a7:#d75d64 edge=#2e0705:1 shadow=#2e070599:1,1 pad=0 min=0.6
+@style	grey font=FiraSansExtraCondensed-Bold size=10.5 shear=0.18 fill=#e2dfde:#b7bbbd:#6c6c6c edge=#2a2a2a:0.75 pad=0 min=0.6 align=center
+@style	orange font=FiraSansExtraCondensed-Bold size=10.5 shear=0.18 fill=#fee89c:#f9ce5b:#dca223 edge=#64330b:0.75 pad=0 min=0.6 align=center
+@style	bannerm font=FiraSansCondensed-BoldItalic size=11.5 fill=#f0ebe9:#e8a6a7:#bd6161 edge=#3a0707:1 pad=0 min=0.6 align=center
+@style	banners font=FiraSansCondensed-BoldItalic size=11.5 fill=#f0ebe9:#d9bf94:#cea755 edge=#3a0707:1 pad=0 min=0.6 align=center
+@style	mark font=FiraSansCondensed-Bold size=13 fill=#fefefd:#fee89c:#f0c559 edge=#041924:1 pad=0 align=center
+@style	unite font=FiraSansCondensed-BoldItalic size=13.5 fill=#fffdf3:#fcf3c0:#f0e095 edge=#412008:1 shadow=#41200899:1,1 pad=2
+@style	white font=FiraSansCondensed-Bold size=12 fill=#ffffff edge=#020202:1 shadow=#00000099:1,1 pad=1 min=0.6
+@style	got font=FiraSansCondensed-Bold size=11 fill=#f1f1f0:#c8cad1:#7e97b0 edge=#170a0a:1 pad=0 min=0.6 align=center
+@style	prod font=FiraSansCondensed-Bold size=11 fill=#f7f5f3:#bac5cd:#718aa5 edge=#0f2128:1 pad=0 min=0.6 align=center
+@style	order font=FiraSansCondensed-Bold size=11 fill=#f7f5f3:#f8c687:#d88b1f edge=#0f2128:1 pad=0 min=0.6 align=center
+@style	stop font=FiraSansCondensed-Bold size=11 fill=#f7f5f3:#f2929d:#b24845 edge=#0f2128:1 pad=0 min=0.6 align=center
+
+@image	5:12c6c0
+# tabs: repaint the tab strip from its clean part, then letter over it
+4,0,40,19	連携		tab	clear=40,0
+4,3,44,16	連携	Unite	tab	clear=none
+4,40,40,19	師弟		tabred	clear=40,40
+4,42,44,16	師弟	Bond	tabred	clear=none
+# small master / student, grey and orange
+104,32,24,16	師匠	Master	grey	dy=-2
+128,32,24,16	師匠	Master	orange	dy=-2
+104,48,24,16	弟子	Student	grey	dy=-3
+128,48,24,16	弟子	Student	orange	dy=-3
+# banner versions
+167,33,31,15	師匠	Master	bannerm	clear=lerp
+167,48,31,16	弟子	Student	banners	clear=lerp dy=1
+# learner / teacher badges: clear above and below the badge, blend its body, then the letter
+108,65,11,3	覚		mark
+108,68,12,8	覚		mark	clear=lerp
+108,76,11,3	覚		mark
+106,64,16,16	覚	L	mark	clear=none
+132,65,11,3	伝		mark
+132,68,12,8	伝		mark	clear=lerp
+132,76,11,3	伝		mark
+130,64,16,16	伝	T	mark	clear=none
+# stat names on the teal bars
+5,104,69,16	強さ	Strength	stat	clear=lerp
+85,104,68,16	丈夫さ	Toughness	stat	clear=lerp
+5,120,69,16	賢さ	Intelligence	stat	clear=lerp
+85,120,68,16	すばやさ	Speed	stat	clear=lerp
+5,136,69,16	器用さ	Dexterity	stat	clear=lerp
+85,136,68,16	命中率	Accuracy	stat	clear=lerp
+5,152,69,16	HP自動回復	HP Regen	stat	clear=lerp align=center
+85,152,68,16	気力回復量	Spirit Regen	stat	clear=lerp
+
+@image	5:135400
+0,0,136,16	テルベの里魂	Therbe Spirit	unite
+0,16,136,16	魔術師の連携	Mage Attack	unite
+0,32,136,16	槍兵隊	Lancer Attack	unite
+0,48,136,16	リウイス家の絆	Liuis Bond	unite
+0,64,136,16	師弟忍者	Ninja Lesson	unite
+0,80,136,16	美青年2人組	Hunk Duo	unite
+0,96,136,16	美女3人組	Beauty Trio	unite
+0,112,136,16	美中年3人組	Dandy Trio	unite
+0,128,136,16	もう爺さんたち	Grandpa Attack	unite
+0,144,136,16	親衛隊	Elite Guard	unite
+0,160,136,16	仲良し2人組	Buddy Attack	unite
+0,176,136,16	魔術乙女	Magic Maidens	unite
+0,192,136,16	過去の英雄	Past Heroes	unite
+0,208,136,16	強靭な一同	Tough Attack	unite
+136,0,136,16	Wリーダー	Double Leader	unite
+136,16,136,16	アイオニア枝団連携	Ionia Branches	unite
+136,32,136,16	弓使いの集い	Archer Attack	unite
+136,48,136,16	蒼閃流勇士	Blue Flash Aces	unite
+136,64,136,16	美少年3人組	Pretty Boy Trio	unite
+136,80,136,16	裏美青年3人組	Dark Hunk Trio	unite
+136,96,136,16	裏美少女2人組	Dark Cutie Duo	unite
+136,112,136,16	ザ・おやじ	Old Man Attack	unite
+136,128,136,16	熱き拳の達人	Burning Fists	unite
+136,144,136,16	呪術の世界	World of Hexes	unite
+136,160,136,16	豊かな2人組	Ample Duo	unite
+136,176,136,16	癒し楽団	Healing Band	unite
+136,192,136,16	小柄な一同	Pint-Size Attack	unite
+136,208,136,16	裏美青年2人組	Dark Hunk Duo	unite
+
+@image	5:15b140
+32,0,32,16	対象	Target	white
+32,16,32,16	威力	Power	white
+0,32,32,16	強さ	Str	white
+32,32,32,16	回避	Evasion	white
+0,48,32,16	賢さ	Int	white
+32,48,32,16	耐性	Resist	white
+0,64,32,16	剣士	Blade	white
+32,64,32,16	効果	Effect	white
+0,80,32,16	槍兵	Lancer	white
+32,80,32,16	効力	Potency	white
+0,96,32,16	狩人	Hunter	white
+32,96,32,16	命中	Accuracy	white
+0,112,32,16	忍者	Ninja	white
+32,112,32,16	急所	Critical	white
+0,128,32,16	消費	Cost	white
+64,16,48,16	丈夫さ	Toughness	white
+64,32,48,16	器用さ	Dexterity	white
+64,48,48,16	拳法家	Fighter	white
+64,64,48,16	魔術師	Mage	white
+64,80,48,16	呪術師	Hexer	white
+64,96,48,16	薬使い	Medic	white
+64,112,48,16	音楽家	Bard	white
+64,128,48,16	防御力	Defense	white
+112,0,80,16	すばやさ	Speed	white
+112,16,80,16	鍛冶上限	Smithing Limit	white
+112,48,80,16	BGM音量	BGM Volume	white
+112,64,80,16	SE音量	SFX Volume	white
+112,80,80,16	戦闘時ボイス	Battle Voices	white
+112,96,80,16	カメラ感度	Camera Speed	white
+112,112,80,16	ミニマップ表示	Show Minimap	white
+112,128,80,16	バトルコマンド	Battle Commands	white
+112,144,80,16	入手金	Potch Gained	white
+112,160,80,16	所持金	Potch Held	white
+112,176,80,16	ボーナスEXP	Bonus EXP	white
+112,192,80,16	ノーダメージ	No Damage	white
+112,208,80,16	入手アイテム	Items Gained	white
+112,224,80,16	バトルログ	Battle Log	white
+112,240,80,16	生産数	Produced	white
+112,256,80,16	所持	Held	white
+112,272,80,16	弓使い	Archer	white
+0,144,112,16	移動操作タイプ	Movement Controls	white
+0,160,112,16	カメラ操作上下反転	Invert Camera Up/Down	white
+0,176,112,16	カメラ操作左右反転	Invert Camera Left/Right	white
+0,192,112,16	2体同時に倒す	Double Kill	white
+0,208,112,16	習得中の技で倒す	Kill with a Skill in Training	white
+0,224,112,16	空き	Free	white
+0,240,112,16	所持数	Held	white
+0,256,112,16	素材	Material	white
+0,272,112,16	全体消費	Total Cost	white
+
+@image	5:14a780
+19,106,31,14	習得済	Learned	got	clear=lerp
+6,272,44,16	生産中	Producing	prod	clear=lerp
+60,272,48,16	生産予約中	Ordered	order	clear=lerp
+4,288,48,16	生産停止中	Stopped	stop	clear=lerp

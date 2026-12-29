@@ -6,7 +6,7 @@
    3772
   ],
   "jp": "これが・・・船・・・！",
-  "en": "",
+  "en": "So this... is a ship...!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19,7 +19,7 @@
    3776
   ],
   "jp": "どうやって動いてんだ？\n風・・・じゃねえよな？",
-  "en": "",
+  "en": "What the hell's makin' it move? It ain't... the wind, is it?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -32,7 +32,7 @@
    3780
   ],
   "jp": "300年以上前の失われた技術だよ！\n私も詳しくは知らんがね。",
-  "en": "",
+  "en": "A lost technology from over 300 years ago! Not that I know the details myself.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -45,7 +45,7 @@
    3784
   ],
   "jp": "知らんがねって、てめえ・・・",
-  "en": "",
+  "en": "\"Not that I know,\" he says. Why, you...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -58,7 +58,7 @@
    3788
   ],
   "jp": "ああ・・・私は今、海の上にいる！\n愛してやまぬ海の上に！",
-  "en": "",
+  "en": "Aah... At this very moment, I am upon the sea! Upon the sea I love without end!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -71,7 +71,7 @@
    3792
   ],
   "jp": "なんたる感動！　なんたる至福っ!!",
-  "en": "",
+  "en": "What rapture! What bliss!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -84,7 +84,7 @@
    3796
   ],
   "jp": "・・・聞いちゃいねえ。",
-  "en": "",
+  "en": "...He ain't even listenin'.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -97,7 +97,7 @@
    3800
   ],
   "jp": "船を北へ。\nシュラートを目指して下さい。",
-  "en": "",
+  "en": "Take the ship north. Please make for Schradt.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -110,7 +110,7 @@
    3804
   ],
   "jp": "第１枝団が@MYHOMENM@MYHOMENMを攻めるとしたら\nまずトルギアの浮城でシュラートを\n制圧するはずです。",
-  "en": "",
+  "en": "If the 1st Branch intends to attack @MYHOMENM@MYHOMENM, I expect it will first seize Schradt with the Floating Fortress of Torgia.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -123,7 +123,7 @@
    3808
   ],
   "jp": "うむ、わかった!!",
-  "en": "",
+  "en": "Very well, understood!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -136,7 +136,7 @@
    3812
   ],
   "jp": "・・・って、トルギアの浮城!?\nどういうことだ!?",
-  "en": "",
+  "en": "...Wait, the Floating Fortress of Torgia!? What is the meaning of this!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -149,7 +149,7 @@
    3816
   ],
   "jp": "君たちは朱キ斧と戦っているのでは\nなかったのかね!?",
-  "en": "",
+  "en": "Were you people not fighting the Vermilion Axe!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -162,7 +162,7 @@
    3820
   ],
   "jp": "詳しく話すと長くなりますけど・・・\n朱キ斧の黒幕は森羅宮だったんです。",
-  "en": "",
+  "en": "It's a long story, but... the Yggdrasilian Palace was behind the Vermilion Axe all along.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -175,7 +175,7 @@
    3824
   ],
   "jp": "なにっ!?",
-  "en": "",
+  "en": "What!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -188,7 +188,7 @@
    3828
   ],
   "jp": "彼等は、真実を知った我々を葬り去ろうと\n鋼の枝を差し向けて来ました。",
-  "en": "",
+  "en": "We learned the truth, and so they have sent the Steel Branches to bury us.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -201,7 +201,7 @@
    3832
   ],
   "jp": "我々はトルギアの浮城に対抗するためにも\n船が必要だったのです。",
-  "en": "",
+  "en": "We needed a ship in order to stand against the Floating Fortress of Torgia, among other things.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -214,7 +214,7 @@
    3836
   ],
   "jp": "な、なんと・・・!!",
-  "en": "",
+  "en": "G-Good heavens...!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -227,7 +227,7 @@
    3840
   ],
   "jp": "わかった！\nそういうことなら、急ごうではないか!!",
-  "en": "",
+  "en": "I understand! In that case, let us make all haste!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -240,7 +240,7 @@
    3844
   ],
   "jp": "信じてくれるんですか？",
-  "en": "",
+  "en": "You believe us?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -253,7 +253,7 @@
    3848
   ],
   "jp": "当然だとも！",
-  "en": "",
+  "en": "But of course!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -266,7 +266,7 @@
    3852
   ],
   "jp": "歴史から船を消し去ろうとした森羅宮と\n船を残してくれた君たち！\nどちらを信じるかなど、愚問だよ！",
-  "en": "",
+  "en": "The Palace, which tried to erase ships from history, and you, who saved this ship for us! Which of the two do I believe? What a foolish question!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -279,7 +279,7 @@
    3856
   ],
   "jp": "そうですか・・・",
-  "en": "",
+  "en": "I see...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -292,7 +292,7 @@
    3860
   ],
   "jp": "しっかりつかまっていたまえ！\n飛ばすぞっ!!",
-  "en": "",
+  "en": "Hold on tight, my friends! Full speed ahead!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -305,7 +305,7 @@
    3864
   ],
   "jp": "start event!!\nダミー540!!",
-  "en": "",
+  "en": "start event!!\nDummy 540!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -318,7 +318,7 @@
    3868
   ],
   "jp": "start event!!\nダミー541!!",
-  "en": "",
+  "en": "start event!!\nDummy 541!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -331,7 +331,7 @@
    3872
   ],
   "jp": "start event!!\nダミー542!!",
-  "en": "",
+  "en": "start event!!\nDummy 542!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -344,7 +344,7 @@
    3876
   ],
   "jp": "start event!!\nダミー543!!",
-  "en": "",
+  "en": "start event!!\nDummy 543!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -357,7 +357,7 @@
    3880
   ],
   "jp": "start event!!\nダミー544!!",
-  "en": "",
+  "en": "start event!!\nDummy 544!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -370,7 +370,7 @@
    3884
   ],
   "jp": "start event!!\nダミー545!!",
-  "en": "",
+  "en": "start event!!\nDummy 545!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -383,7 +383,7 @@
    3888
   ],
   "jp": "start event!!\nダミー546!!",
-  "en": "",
+  "en": "start event!!\nDummy 546!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -396,7 +396,7 @@
    3892
   ],
   "jp": "start event!!\nダミー547!!",
-  "en": "",
+  "en": "start event!!\nDummy 547!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -409,7 +409,7 @@
    3896
   ],
   "jp": "start event!!\nダミー548!!",
-  "en": "",
+  "en": "start event!!\nDummy 548!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -422,7 +422,7 @@
    3900
   ],
   "jp": "start event!!\nダミー549!!",
-  "en": "",
+  "en": "start event!!\nDummy 549!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

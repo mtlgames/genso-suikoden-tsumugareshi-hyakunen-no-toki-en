@@ -1,0 +1,11 @@
+# scene_36 - Mt. Hioni west (ヒオニ山): hidden library and looping path; present, -200, -100
+- s36_0000-0097 (present): walking west always returns to the same place (as at the Wyvern Nest). Hidden library of forbidden books. Regius introduces himself, had Utze bait them as a test. Offers all his knowledge, wants "the truth of the world": why nothing is known before Ionia's founding 300 years ago, why books are seized, what Teras Pharma are. He once worked in Ionia's civil service, Mountain Roots, under Prime Minister Lugat Lugam. He explains ships: forgotten by everyone, used by the Vermilion Axe. Joins (0090), asks to be addressed without honorifics.
+- s36_0098-0128: split/alternate copies of the same lines, looping path hints, "back to the fortress" choice.
+- s36_0129-0177 (-200, cutscene without hero): Bazarte Lugam, chief of the Grubs, is about to open the barrier and release Teras Pharma kept at the House of Wisdom. Empress Astrid stops him with Maximus and Radnin. Bazarte: Holy Emperor Renefarious IV, her husband, knows and approves. REVEAL: the Holy Emperor's side releases the monsters itself. Only Astrid, Bazarte and the Emperor can open the barrier. She will confront him later; withdraws to Zephtelos Fortress.
+- s36_0178-0227, 0470-0472 (-100): Beaga, hero of the Featherfolk, lives alone as penance for killing what he did not eat. Teaches Luseri after 10 Baihu meats eaten, not wasted (skill 0225).
+- s36_0228-0258: Beaga plants saplings at Tolmary (for Mudogara) and at Sidas Forest (for Olmar, very old and dying). 0472: Olmar's rings.
+- s36_0259-0290, 0461-0469 (-200): Yuga ninja Satiyaka, ordered by Astrid to pass on ninjutsu to Regius or Guilleriga. Vanishes when done.
+- s36_0291-0333 (-200): Yuga malicite mage Narishuya and Ionian official Domitia (malicite maker). Ionia tried for decades to learn Yuga arts, almost nobody can. They do not believe the party has mages. 0333-0367 Zaveed, or 0368-0385 Bhutruga: proves it, inherits the secret art (0367).
+- s36_0386-0444 (-200): Domitia wants 5 kinds of malicite from Utze (0392-0431) or Guwaini (0401-0409, 0432-0444).
+- s36_0445-0460, 0473-0475: Domitia plants a sapling at Hioni Village (-200) to meet Hortensius; she says she does not care, but is plainly envious.
+- s36_0477-0484 dummies.

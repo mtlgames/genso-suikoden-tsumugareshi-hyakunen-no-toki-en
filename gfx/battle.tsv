@@ -1,0 +1,60 @@
+# Battle result lettering, bonus conditions, banners and small battle words
+@style	result font=FiraSansCondensed-BoldItalic size=12.5 fill=#fef5d5:#f3dc80:#ac882c edge=#3c1e06:1 shadow=#34150299:1,1 pad=0 min=0.6
+@style	bonus font=FiraSansCondensed-BoldItalic size=13 fill=#f4e29a:#eedb90:#c3a13e edge=#3e1f07:1 shadow=#36170299:1,1 pad=0 min=0.6
+@style	got font=FiraSansCondensed-BoldItalic size=12.5 fill=#fffdf2:#fdee9e:#eede93 edge=#452409:1 shadow=#31110099:1,1 pad=0 min=0.6 align=center
+@style	hit font=FiraSansCondensed-BoldItalic size=12 fill=#efd117:#e9c41d:#d3a427 edge=#1e1616:1 pad=0 min=0.6
+@style	up font=FiraSansCondensed-BoldItalic size=19 fill=#fffefa:#fff7c4:#eedf94 edge=#5b3f1a:1.25 shadow=#361b0d99:1,1 pad=0 min=0.6
+# the banner's own navy, grown round the letters, stands for the original glow
+@style	lost font=Almendra-Bold size=22 fill=#f6f4fb:#d0c8f0:#8384d8 edge=#0e0a35:4 edge2=#1b205ea0:1.5 pad=0 min=0.6 align=center
+
+@image	8:1a5c40
+0,0,112,24	習得中の技で倒す	Kill with a Skill in Training	result	dy=-1
+0,24,112,24	ノーダメージ	No Damage	result	dy=-1
+0,48,112,24	2体同時に倒す	Double Kill	result	dy=-1
+0,72,112,24	ボーナスExp	Bonus Exp	result	dy=-1
+120,0,88,24	入手金	Potch Gained	result	dy=-1
+120,24,88,24	所持金	Potch Held	result	dy=-1
+120,48,88,24	入手アイテム	Items Gained	result	dy=-1
+
+@image	8:1aa580
+# clear the letters by running the glow across; the swirl to the right stays
+6,0,94,24	習得度UP!	Mastery UP!	up	clear=lerp
+
+@image	8:1ab940
+58,19,72,31	全滅		lost
+130,19,4,9	全滅		lost
+# a stepped, rounded navy plate under the letters, inside their outline
+64,30,60,18	全滅		lost	clear=#0e0a35
+61,33,66,12	全滅		lost	clear=#0e0a35
+68,27,52,24	全滅		lost	clear=#0e0a35
+54,19,80,38	全滅	Defeated	lost	clear=none
+
+@image	8:1b0000
+0,0,128,16	ノーダメージで勝利	Win without damage	bonus
+0,16,160,16	2体同時に敵を倒して勝利	Win by felling 2 foes at once	bonus
+0,32,160,16	3体同時に敵を倒して勝利	Win by felling 3 foes at once	bonus
+0,48,160,16	4体同時に敵を倒して勝利	Win by felling 4 foes at once	bonus
+0,64,160,16	5体同時に敵を倒して勝利	Win by felling 5 foes at once	bonus
+0,80,160,16	6体同時に敵を倒して勝利	Win by felling 6 foes at once	bonus
+0,96,152,16	2連携で最後の敵を撃破	Fell last foe with a 2-person Unite	bonus
+0,112,152,16	3連携で最後の敵を撃破	Fell last foe with a 3-person Unite	bonus
+0,128,152,16	4連携で最後の敵を撃破	Fell last foe with a 4-person Unite	bonus
+0,144,152,16	5連携で最後の敵を撃破	Fell last foe with a 5-person Unite	bonus
+0,160,152,16	6連携で最後の敵を撃破	Fell last foe with a 6-person Unite	bonus
+0,176,136,16	6人1行動だけで勝利	Win with 6 members, 1 action each	bonus
+0,192,136,16	5人1行動だけで勝利	Win with 5 members, 1 action each	bonus
+0,208,136,16	4人1行動だけで勝利	Win with 4 members, 1 action each	bonus
+0,224,136,16	3人1行動だけで勝利	Win with 3 members, 1 action each	bonus
+0,240,136,16	2人1行動だけで勝利	Win with 2 members, 1 action each	bonus
+0,256,136,16	1人1行動だけで勝利	Win with 1 member, 1 action	bonus
+0,272,200,16	音楽家の攻撃で最後の敵を撃破	Fell last foe with a Bard's attack	bonus
+0,288,192,16	薬使いの攻撃で最後の敵を撃破	Fell last foe with a Medic's attack	bonus
+0,304,216,16	最後の敵を状態異常ダメージで撃破	Fell last foe with ailment damage	bonus
+0,320,176,16	カウンターで最後の敵を撃破	Fell last foe with a Counter	bonus
+
+@image	8:1ca0c0
+172,120,36,18	習得	Learned	got
+
+@image	8:1d6980
+0,16,31,14	連携	Unite	hit
+31,16,49,14	ダメージ	Damage	hit

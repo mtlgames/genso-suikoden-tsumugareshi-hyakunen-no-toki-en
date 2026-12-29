@@ -1,0 +1,11 @@
+# scene_40 - Hodos Village (ホドス村); present, -100, -200
+- s40_0000-0055 (present, version A): village sunk by a flood 60 years ago. Regius deduces that the Vermilion Axe is across the river with ships and will slaughter the 3rd Branch. Decide to change the past. (0042-0045: one sentence is split over 0043/0044.)
+- s40_0056-0178 (-100): arrow maker Wafdi and Heidrake. Villagers blame a river monster for not repairing the levee; monster killed, it turns out it was also an excuse. They set to work. Before/after chatter 0099-0117, 0632-0640.
+- s40_0179-0355 (present, version B): stone levee, village and bridge exist. Moudi, medicine user, throws Ionian soldiers out ("20 years ago and 3 years ago you killed our people"). His young apothecary partner was killed 3 years ago at Martylion while bringing medicine; a beautiful widow is left (inf.: a later recruit). Moudi reveres the "saviours" of village legend = the hero's party. Taken to -100 he meets his grandfather Wafdi, believes, and evacuates the village.
+- s40_0356-0395 (present): Vermilion Axe army comes out of unknown underground ruins to the north. The Era Tree does NOT stop its Teras Pharma. Regius stops the hero from joining the battle; attack the ruins instead.
+- s40_0396-0411 (-100): Wafdi plants a sapling at Tios Fortress (Yuyudraya, "the old woman").
+- s40_0412-0449: Wafdi gets a medicine manual from Mezwar; 100 years later it is in Moudi's house, Moudi inherits Mezwar's skill (0446).
+- s40_0450-0508, 0607-0620 (-200): Ufred plans independence from the Yggdrasilian Palace; sees from the party's clothes that it will succeed. Clears river monsters with Boldon or Jagwan; skill 0607.
+- s40_0509-0568 (-100): Wafdi teaches Ouya (0516-0548) or Ephil (0549-0568, he is smitten).
+- s40_0569-0606 (-100): Yowinn's 100-year-old arrow found in the storehouse, skill to Ouya or Ephil (0594).
+- s40_0621-0626: Ducas excuses himself. 0627-0631 optional strong enemy.

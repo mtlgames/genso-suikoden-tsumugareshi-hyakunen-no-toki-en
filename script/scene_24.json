@@ -6,7 +6,7 @@
    7628
   ],
   "jp": "ここがナヴァレか・・・",
-  "en": "",
+  "en": "So this is Navarre...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19,7 +19,7 @@
    7632
   ],
   "jp": "ナヴァレの東海岸と言っても\n漠然と探して回るには範囲が広いですね。",
-  "en": "",
+  "en": "The east coast of Navarre is still too wide an area to search without something to go on.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -32,7 +32,7 @@
    7636
   ],
   "jp": "ネルヴァン氏が依頼を果たしてくれていれば\n時代樹が出現しているはずです。",
-  "en": "",
+  "en": "If Nelvan carried out our request, an Era Tree should have appeared.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -45,7 +45,7 @@
    7640
   ],
   "jp": "それらしい木を知っている人がいないか\n聞き込んでみましょう。",
-  "en": "",
+  "en": "Let us ask around and see whether anyone knows of a tree that fits.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -58,7 +58,7 @@
    7644
   ],
   "jp": "ここから移動する事はできません",
-  "en": "",
+  "en": "You can't go that way.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -71,7 +71,7 @@
    7648
   ],
   "jp": "あ、音楽・・・",
-  "en": "",
+  "en": "Oh, music...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -84,7 +84,7 @@
    7652
   ],
   "jp": "おお海よ～♪　果てなき海よ～～～♪",
-  "en": "",
+  "en": "O seaaa~♪ O boundless seaaaaa~~~♪",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -97,7 +97,7 @@
    7656
   ],
   "jp": "あの人、音楽家かな・・・",
-  "en": "",
+  "en": "I wonder if he's a musician...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -110,7 +110,7 @@
    7660
   ],
   "jp": "ふう・・・",
-  "en": "",
+  "en": "Haah...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -123,7 +123,7 @@
    7664
   ],
   "jp": "ああ・・・足りん！\nまだまだ足りん！",
-  "en": "",
+  "en": "Ah... It is not enough! It is still not nearly enough!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -136,7 +136,7 @@
    7668
   ],
   "jp": "我が魂の旋律をどれほど捧げようとも\n海の素晴らしさを称え尽くすには\nとうてい足りんのだ！",
-  "en": "",
+  "en": "However many melodies of my soul I offer up, they can never be enough to sing all the glories of the sea!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -149,7 +149,7 @@
    7672
   ],
   "jp": "ああ！　海はいい！\n時に深く美しく！　時に荒々しく力に満ち！\n人の心をとらえ、ゆさぶる！",
-  "en": "",
+  "en": "Ah! The sea is sublime! Now deep and beautiful! Now wild and brimming with power! It captures the heart and stirs the soul!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -162,7 +162,7 @@
    7676
   ],
   "jp": "そうは思わないかね!?\n海色の服を着たそこの若者っ！",
-  "en": "",
+  "en": "Do you not agree!? You there, young man in the sea-blue clothes!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -175,7 +175,7 @@
    7680
   ],
   "jp": "えっ？　ぼくですか？",
-  "en": "",
+  "en": "Huh? Do you mean me?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -188,7 +188,7 @@
    7684
   ],
   "jp": "・・・・・・・",
-  "en": "",
+  "en": ".......",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -201,7 +201,7 @@
    7688
   ],
   "jp": "◆海はいいですよね！",
-  "en": "",
+  "en": "◆The sea's wonderful, isn't it!",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -214,7 +214,7 @@
    7692
   ],
   "jp": "◆あまり考えたことが…",
-  "en": "",
+  "en": "◆I've never really thought about it...",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -227,7 +227,7 @@
    7696
   ],
   "jp": "そうだろう！\nそうだろうともっ!!",
-  "en": "",
+  "en": "Is it not! Indeed it is!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -240,7 +240,7 @@
    7700
   ],
   "jp": "なにっ!?　それはいかん！\n君は人生において大きな損をしているぞ！",
-  "en": "",
+  "en": "What!? But that will never do! You are missing out on one of the great joys of life!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -253,7 +253,7 @@
    7704
   ],
   "jp": "素直な心でこの広く美しい海を眺めてみたまえ！\n魂の奥底に響く何かを感じ取れるはずだっ!!",
-  "en": "",
+  "en": "Gaze upon this vast and beautiful sea with an open heart! You will surely feel something resound in the very depths of your soul!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -266,7 +266,7 @@
    7708
   ],
   "jp": "海がお好きなんですね。",
-  "en": "",
+  "en": "You really love the sea, don't you?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -279,7 +279,7 @@
    7712
   ],
   "jp": "好きなどという言葉では言い尽くせんよ！\n海は私の全て！　そう、全てだ！",
-  "en": "",
+  "en": "Love? The word does not begin to express it! The sea is my all! Yes, my all!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -292,7 +292,7 @@
    7716
   ],
   "jp": "ナヴァレに住んでいるのも毎日海を見るため！\n音楽家になったのも\n海に我が魂の旋律を捧げるため！",
-  "en": "",
+  "en": "I live in Navarre so that I may see the sea every day! I became a musician so that I might offer it the melodies of my soul!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -305,7 +305,7 @@
    7720
   ],
   "jp": "・・・しかし、まだ足りん！\nもっと海と一体になる方法は\nないものだろうか！",
-  "en": "",
+  "en": "...And yet, it is not enough! Is there no way for me to become more truly one with the sea!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -318,7 +318,7 @@
    7724
   ],
   "jp": "かつては船という乗り物があり\n海の上を往くことができたと聞く。",
-  "en": "",
+  "en": "They say that long ago there were vehicles called \"ships\", and that people could travel upon the sea in them.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -331,7 +331,7 @@
    7728
   ],
   "jp": "今は釣り場として使われているこの桟橋も\n本来は船を着けるための設備だという説も\nあるそうだ。",
-  "en": "",
+  "en": "This pier is only a place to fish from nowadays, but there is even a theory that it was built for ships to pull up to.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -344,7 +344,7 @@
    7732
   ],
   "jp": "まるでおとぎ話のようだが・・・\n本当にそんな乗り物があれば\n私の夢もかなうような気がする！",
-  "en": "",
+  "en": "It sounds like a fairy tale, I know... But if such a vehicle truly existed, I feel that even my dream might come true!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -357,7 +357,7 @@
    7736
   ],
   "jp": "船・・・ですか。",
-  "en": "",
+  "en": "\"Ships\"... you say?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -370,7 +370,7 @@
    7740
   ],
   "jp": "いや、初対面の相手に\nいきなり深い話をしてしまったな！",
-  "en": "",
+  "en": "But here I am, baring my soul to someone I have only just met!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -383,7 +383,7 @@
    7744
   ],
   "jp": "しかしこれも君の服が海色だからなのだ！\n変人などとは思わないでくれたまえ！",
-  "en": "",
+  "en": "Yet that, too, is because your clothes are the color of the sea! Pray do not take me for some kind of eccentric!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -396,7 +396,7 @@
    7748
   ],
   "jp": "はあ・・・",
-  "en": "",
+  "en": "Right...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -409,7 +409,7 @@
    7752
   ],
   "jp": "で、私に何か用かね？",
-  "en": "",
+  "en": "So, was there something you wanted of me?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -422,7 +422,7 @@
    7756
   ],
   "jp": "このあたりに少し変わった花をつける珍しい木が\nあるはずなのですが、ご存知ありませんか？",
-  "en": "",
+  "en": "There should be an unusual tree with rather strange flowers somewhere in this area. Would you happen to know of it?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -435,7 +435,7 @@
    7760
   ],
   "jp": "変わった花をつける珍しい木・・・か。",
-  "en": "",
+  "en": "An unusual tree with strange flowers... Hmm.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -448,7 +448,7 @@
    7764
   ],
   "jp": "おお、アレのことかな。\n確かに他では見かけんし、\n考えてみれば名前もわからん。",
-  "en": "",
+  "en": "Oh, perhaps you mean that one. True, I have never seen its like elsewhere, and come to think of it, I do not even know its name.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -461,7 +461,7 @@
    7768
   ],
   "jp": "たぶんそれです！\nどこにあるんですか？",
-  "en": "",
+  "en": "That's probably the one! Where is it?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -474,7 +474,7 @@
    7772
   ],
   "jp": "ここから東に行くと、岩場が深く\n切れ込んでいるところがある。",
-  "en": "",
+  "en": "Go east from here, and you will come to a place where the sea has carved a deep cleft into the rocks.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -487,7 +487,7 @@
    7776
   ],
   "jp": "そのすぐ近くだったはずだ。",
-  "en": "",
+  "en": "It stood very near there, if memory serves me.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -500,7 +500,7 @@
    7780
   ],
   "jp": "わかりました！\nありがとうございます！",
-  "en": "",
+  "en": "All right! Thank you very much!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -513,7 +513,7 @@
    7784
   ],
   "jp": "なに、礼には及ばんとも。\n海色の服の若者よ！",
-  "en": "",
+  "en": "Ah, think nothing of it! Farewell, O youth in the sea-blue clothes!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -526,7 +526,7 @@
    7788
   ],
   "jp": "・・・変わった花をつける珍しい木？\nさあねえ。\nこのへんには、ありふれた木しかないと思うけど。",
-  "en": "",
+  "en": "...An unusual tree with strange flowers? I couldn't tell you, dear. We've only got ordinary trees around here, I think.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -539,7 +539,7 @@
    7792
   ],
   "jp": "あらいらっしゃい。\nこの町は潮風がきもちいいでしょ。",
-  "en": "",
+  "en": "Oh, welcome! The sea breeze feels lovely in this town, doesn't it?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -552,7 +552,7 @@
    7796
   ],
   "jp": "いらっしゃいませ。\n今日は何をお求めで？",
-  "en": "",
+  "en": "Welcome. What can I get for you today?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -565,7 +565,7 @@
    7800
   ],
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -578,7 +578,7 @@
    7804
   ],
   "jp": "いらっしゃいませ。",
-  "en": "",
+  "en": "Welcome.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -591,7 +591,7 @@
    7808
   ],
   "jp": "・・・じーーーっ・・・",
-  "en": "",
+  "en": "...Staaare...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -604,7 +604,7 @@
    7812
   ],
   "jp": "@MYGROUP@MYGROUPっていうのが\n朱キ斧の跡目を継いだらしいんで\n気をつけろって回状が来てるんですけど・・・",
-  "en": "",
+  "en": "We've had a notice sent round saying a group called @MYGROUP@MYGROUP has taken over from the Vermilion Axe, and we should be on our guard...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -617,7 +617,7 @@
    7816
   ],
   "jp": "お客さん、違いますよね？\nすごいお人好しっぽいし。",
-  "en": "",
+  "en": "That's not you, is it, sir? I mean, you look like a real soft touch.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -630,7 +630,7 @@
    7820
   ],
   "jp": "お客さん、見ました？\nこの間、何か大きなモノが目の前の海を\n横切って行ったそうなんですけど。",
-  "en": "",
+  "en": "Did you see it, sir? They say something huge went right across the sea out front the other day.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -643,7 +643,7 @@
    7824
   ],
   "jp": "わたし、ちょうど居眠りしてて\n見損ねたんですよね・・・",
-  "en": "",
+  "en": "I just happened to be dozing at the time, so I missed the whole thing...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -656,7 +656,7 @@
    7828
   ],
   "jp": "お客さん、どう思います？\n森羅宮がテラスファルマを作って\nバラまいてたって話。",
-  "en": "",
+  "en": "What do you make of it, sir? This story that the Palace was making Teras Pharma and setting them loose everywhere.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -669,7 +669,7 @@
    7832
   ],
   "jp": "わたしは、なるほどって気がするんですけど。",
-  "en": "",
+  "en": "Me, I can't help thinking it makes a lot of sense.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -682,7 +682,7 @@
    7836
   ],
   "jp": "いらっしゃい！\n港町ナヴァレの雑貨屋へようこそ。",
-  "en": "",
+  "en": "Welcome! This is the general store of the Port Town of Navarre!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -695,7 +695,7 @@
    7840
   ],
   "jp": "ありがとうございました！\nまたのお越しを！",
-  "en": "",
+  "en": "Thank you very much! Come again!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -708,7 +708,7 @@
    7844
   ],
   "jp": "いらっしゃい。\n港町ナヴァレの雑貨屋へようこそ。",
-  "en": "",
+  "en": "Welcome. This is the general store of the Port Town of Navarre.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -721,7 +721,7 @@
    7848
   ],
   "jp": "ところで、この町は昔っから\n港町って呼ばれてるんですけど\nミナトって何なんでしょうねえ。",
-  "en": "",
+  "en": "You know, this place has been called a \"port town\" since forever, but what do you suppose a \"port\" is?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -734,7 +734,7 @@
    7852
   ],
   "jp": "誰に聞いても知らないんですよねえ。\nお客さん、知ってます？",
-  "en": "",
+  "en": "I've asked everyone, and nobody knows. Do you, sir?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -747,7 +747,7 @@
    7856
   ],
   "jp": "この間、海の上を大きな何かが\n北上して行くのを目撃しました！",
-  "en": "",
+  "en": "The other day, I saw something huge heading north across the sea! With my own eyes!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -760,7 +760,7 @@
    7860
   ],
   "jp": "それがトルギアの浮城と戦ったって話なんですが\nどういうことなんでしょうね！\nお客さん、知ってます？",
-  "en": "",
+  "en": "And they say it fought the Floating Fortress of Torgia! What can it all mean? Do you know, sir?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -773,7 +773,7 @@
    7864
   ],
   "jp": "朱キ斧もテラスファルマも\n森羅宮のせいだったなんて言われてもねえ・・・",
-  "en": "",
+  "en": "So the Vermilion Axe and the Teras Pharma were both the Palace's doing? Well, it's all very well telling us that now...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -786,7 +786,7 @@
    7868
   ],
   "jp": "アイオニア人の私らは\nどうすればいいんでしょうねえ。\nお客さん、どう思います？",
-  "en": "",
+  "en": "But what are we Ionians supposed to do about it? What do you think, sir?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -799,7 +799,7 @@
    7872
   ],
   "jp": "・・・変わった花をつける珍しい木？\nさあてのう。\nこの町にはそんな木はないが。",
-  "en": "",
+  "en": "...An unusual tree with strange flowers? Well now, let me see. No, we've no tree like that in this town.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -812,7 +812,7 @@
    7876
   ],
   "jp": "海はいい。この美しい景色は\n１００年目の怪物などというおぞましいものが\n存在することを忘れさせてくれるわい。",
-  "en": "",
+  "en": "Ah, the sea is a fine thing. A view this beautiful lets an old man forget that horrors like the centennial monsters even exist.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -825,7 +825,7 @@
    7880
   ],
   "jp": "・・・変わった花をつける珍しい木？\nうーん。\nヤンセンさんなら知っているかしら。",
-  "en": "",
+  "en": "...An unusual tree with strange flowers? Hmm. I wonder if Jansen-san would know.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -838,7 +838,7 @@
    7884
   ],
   "jp": "ヤンセンさんって\n海が好きでよく歩き回っているから\nこのへんのこともわりと詳しいの。",
-  "en": "",
+  "en": "Jansen-san loves the sea, and he's always out walking, so he knows this area pretty well.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -851,7 +851,7 @@
    7888
   ],
   "jp": "海がよく見える場所にいることが多いから\n探してみたら？",
-  "en": "",
+  "en": "He's usually somewhere with a good view of the sea. Why don't you go and look for him?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -864,7 +864,7 @@
    7892
   ],
   "jp": "ナヴァレの魚は食べた？\nこの町の魚の味は、国一番よ！",
-  "en": "",
+  "en": "Have you tried Navarre's fish yet? The fish in this town is the tastiest in the whole country!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -877,7 +877,7 @@
    7896
   ],
   "jp": "・・・変わった花をつける珍しい木？\nさあ。花にはあんまり興味ないからなあ。",
-  "en": "",
+  "en": "...An unusual tree with strange flowers? No idea. I'm not all that interested in flowers.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -890,7 +890,7 @@
    7900
   ],
   "jp": "テラスファルマって泳げるのかな？\nいざとなったら泳いで逃げられたらなって\n思うんだけど・・・",
-  "en": "",
+  "en": "Can Teras Pharma swim, do you think? I was kind of hoping I could swim for it if the worst came to the worst...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -903,7 +903,7 @@
    7904
   ],
   "jp": "おお海よ～♪　果てなき海よ～～～♪",
-  "en": "",
+  "en": "O seaaa~♪ O boundless seaaaaa~~~♪",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -916,7 +916,7 @@
    7908
   ],
   "jp": "しーっ!!\n騒ぐなよ、魚が逃げちゃうじゃないか！",
-  "en": "",
+  "en": "Shhh!! Keep it down, will you? You'll scare the fish away!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -929,7 +929,7 @@
    7912
   ],
   "jp": "start event!!\nダミー100!!",
-  "en": "",
+  "en": "start event!!\nDummy 100!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -942,7 +942,7 @@
    7916
   ],
   "jp": "start event!!\nダミー101!!",
-  "en": "",
+  "en": "start event!!\nDummy 101!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -955,7 +955,7 @@
    7920
   ],
   "jp": "start event!!\nダミー102!!",
-  "en": "",
+  "en": "start event!!\nDummy 102!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -968,7 +968,7 @@
    7924
   ],
   "jp": "start event!!\nダミー103!!",
-  "en": "",
+  "en": "start event!!\nDummy 103!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -981,7 +981,7 @@
    7928
   ],
   "jp": "start event!!\nダミー104!!",
-  "en": "",
+  "en": "start event!!\nDummy 104!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -994,7 +994,7 @@
    7932
   ],
   "jp": "start event!!\nダミー105!!",
-  "en": "",
+  "en": "start event!!\nDummy 105!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1007,7 +1007,7 @@
    7936
   ],
   "jp": "start event!!\nダミー106!!",
-  "en": "",
+  "en": "start event!!\nDummy 106!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1020,7 +1020,7 @@
    7940
   ],
   "jp": "start event!!\nダミー107!!",
-  "en": "",
+  "en": "start event!!\nDummy 107!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1033,7 +1033,7 @@
    7944
   ],
   "jp": "start event!!\nダミー108!!",
-  "en": "",
+  "en": "start event!!\nDummy 108!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1046,7 +1046,7 @@
    7948
   ],
   "jp": "start event!!\nダミー109!!",
-  "en": "",
+  "en": "start event!!\nDummy 109!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

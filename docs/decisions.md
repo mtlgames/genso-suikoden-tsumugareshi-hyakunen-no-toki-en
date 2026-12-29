@@ -17,3 +17,7 @@ D1-D9 come from the owner's standing answers for unattended runs (2026-12-27).
 | D7 | 2026-12-27 | Existing saves | user's saves, none | None provided: build the debug tool as usual |
 | D8 | 2026-12-27 | Review agent | claude, codex, opencode, antigravity | codex, through `review_agent.py` / `vqa.py` |
 | D9 | 2026-12-27 | Publishing | publish, stop at the zip | Commit and push to main; never create a GitHub release or change the repo's visibility. The run ends at a built and verified release zip |
+| D10 | 2026-12-29 | Latin font of the English build (default taken, D6) | original wide font, condensed font | Fira Sans Condensed: the original letters average 8 px, so skill names held ten of them and full names (D4) would not fit |
+| D11 | 2026-12-29 | Line breaks in `script/*.json` (default taken) | store wrapped text, wrap in the build | English is stored unwrapped; `tools/layout.py` wraps it in the build, so an edited line never keeps old breaks |
+| D12 | 2026-12-29 | Terms with no official English (defaults taken) | - | `glossary.md`; the main ones: Vermilion Axe, Steel Branch, Mountain Roots, Grubs, Featherfolk, Scalehorde, Tablet of Stars, Unite, HIY |
+| D13 | 2026-12-29 | Star titles | translate the meaning, keep the romaji | Romaji ("Tenkai Star"), as every English Suikoden release does |

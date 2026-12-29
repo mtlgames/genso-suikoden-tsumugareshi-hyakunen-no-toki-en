@@ -6,7 +6,7 @@
    17216
   ],
   "jp": "これは・・・",
-  "en": "",
+  "en": "This is...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19,7 +19,7 @@
    17220
   ],
   "jp": "かつてはこのあたりも豊かな農地でした。",
-  "en": "",
+  "en": "This area, too, was once rich farmland.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -32,7 +32,7 @@
    17224
   ],
   "jp": "しかし20年前、マルティリオンを焼き尽くした炎は\n周囲にも燃え広がり、緑あふれる土地を\nこんな無惨な光景に変えてしまいました。",
-  "en": "",
+  "en": "But 20 years ago, the flames that burned Martylion to the ground spread to the surrounding countryside, reducing this once lush land to the wasteland you see today.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -45,7 +45,7 @@
    17228
   ],
   "jp": "それ以来、この一帯はずっとこうです。\n作物はおろか雑草１本さえ生えません。",
-  "en": "",
+  "en": "It has been like this ever since. Not a single weed will grow here, let alone crops.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -58,7 +58,7 @@
    17232
   ],
   "jp": "20年も・・・経ってるのに？",
-  "en": "",
+  "en": "Even though... it's been 20 years?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -71,7 +71,7 @@
    17236
   ],
   "jp": "はい。",
-  "en": "",
+  "en": "Yes.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -84,7 +84,7 @@
    17240
   ],
   "jp": "焼き殺された人々の無念の想いがこの地に残り\n新たな命が芽生えることを許さないのだと\n言う人もいます。",
-  "en": "",
+  "en": "Some say that the bitter regret of those who burned to death still lingers in this land, and will not allow new life to take root.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -97,7 +97,7 @@
    17244
   ],
   "jp": "・・・・・・・・・",
-  "en": "",
+  "en": ".........",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -110,7 +110,7 @@
    17248
   ],
   "jp": "あ・・・誰かいる。",
-  "en": "",
+  "en": "Ah... There's someone there.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -123,7 +123,7 @@
    17252
   ],
   "jp": "スケイルホードのようですね。",
-  "en": "",
+  "en": "One of the Scalehorde, it would seem.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -136,7 +136,7 @@
    17256
   ],
   "jp": "何者だ？\nアイオニアの兵隊ではないな。",
-  "en": "",
+  "en": "Who goes there? You are no Ionian soldiers.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -149,7 +149,7 @@
    17260
   ],
   "jp": "あ、ぼくたちは・・・",
-  "en": "",
+  "en": "Oh, we're...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -162,7 +162,7 @@
    17264
   ],
   "jp": "むっ!?",
-  "en": "",
+  "en": "Hm!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -175,7 +175,7 @@
    17268
   ],
   "jp": "えっ!?\nな、なにか？",
-  "en": "",
+  "en": "Huh!? Wh-What is it?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -188,7 +188,7 @@
    17272
   ],
   "jp": "その目、その顔立ち、その短剣・・・",
-  "en": "",
+  "en": "Those eyes, that face, that dagger...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -201,7 +201,7 @@
    17276
   ],
   "jp": "おまえ、シグニイ・アルブレクに\nゆかりの者か？",
-  "en": "",
+  "en": "What ties have you to Syggni Albreck?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -214,7 +214,7 @@
    17280
   ],
   "jp": "母を知っているんですか!?",
-  "en": "",
+  "en": "You knew my mother!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -227,7 +227,7 @@
    17284
   ],
   "jp": "そうか・・・\nではおまえが@PLYER@PLYERか。",
-  "en": "",
+  "en": "I see... Then you must be @PLYER@PLYER.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -240,7 +240,7 @@
    17288
   ],
   "jp": "はい。\n・・・あなたは？",
-  "en": "",
+  "en": "Yes. ...And you are?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -253,7 +253,7 @@
    17292
   ],
   "jp": "私は@21ツェレンドラム@20。\n見てのとおり剣士だ。",
-  "en": "",
+  "en": "I am @21Tserendrum@20. A swordswoman, as you can see.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -266,7 +266,7 @@
    17296
   ],
   "jp": "シグニイとはかつて\n剣を競ったことがある。",
-  "en": "",
+  "en": "Syggni and I once matched blades.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -279,7 +279,7 @@
    17300
   ],
   "jp": "母と、剣を・・・",
-  "en": "",
+  "en": "You crossed swords with my mother...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -292,7 +292,7 @@
    17304
   ],
   "jp": "ああ。\nもうずいぶん昔の話だがな。",
-  "en": "",
+  "en": "Yes. Though that was a long time ago now.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -305,7 +305,7 @@
    17308
   ],
   "jp": "その剣は吹き渡る風のごとく、\nその心根は澄み渡る水のごとし。",
-  "en": "",
+  "en": "Her sword was like the wind that sweeps the plains, and her heart like the clearest water.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -318,7 +318,7 @@
    17312
   ],
   "jp": "私は未だ彼女以上の剣士を知らん。\n友であり、好敵手であり、目標だった。",
-  "en": "",
+  "en": "I have yet to meet anyone who could surpass her with a blade. She was my friend, my rival, and the one I strove to match.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -331,7 +331,7 @@
    17316
   ],
   "jp": "こんなところで死んでいい女では\nなかったのだが・・・",
-  "en": "",
+  "en": "She was not a woman who should have died in a place like this...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -344,7 +344,7 @@
    17320
   ],
   "jp": "母は、ここで!?",
-  "en": "",
+  "en": "My mother died here!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -357,7 +357,7 @@
    17324
   ],
   "jp": "なんだ、\n知っていて来たのではないのか？",
-  "en": "",
+  "en": "What, did you not come here because you knew?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -370,7 +370,7 @@
    17328
   ],
   "jp": "いえ・・・",
-  "en": "",
+  "en": "No...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -383,7 +383,7 @@
    17332
   ],
   "jp": "西の方で地元の群衆とアイオニア軍の戦いに\n巻き込まれた、としか\n聞かされませんでしたから・・・",
-  "en": "",
+  "en": "All they ever told me was that she got caught up in a fight between a crowd of local people and the Ionian army, somewhere in the west...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -396,7 +396,7 @@
    17336
   ],
   "jp": "そうか・・・アイオニアはあの事件を\nひた隠しにしようとしていたからな。",
-  "en": "",
+  "en": "I see... Ionia did try its utmost to keep that incident hidden.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -409,7 +409,7 @@
    17340
   ],
   "jp": "私も、事件のことはあとで知った。\nゆえに詳しい事情はわからん。",
-  "en": "",
+  "en": "I only learned of it afterward myself. So I do not know the details.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -422,7 +422,7 @@
    17344
   ],
   "jp": "ここで倒れたらしいと聞いたので\nあんな、墓標とも言えんモノを作ってはみたが\nあの下に彼女の遺体があるわけでもない。",
-  "en": "",
+  "en": "I heard that she fell somewhere here, so I made that thing, though you could hardly call it a grave marker. It is not as if her body lies beneath it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -435,7 +435,7 @@
    17348
   ],
   "jp": "あれを・・・あなたが？\nありがとう・・・ございます。",
-  "en": "",
+  "en": "You made that...? Thank you... Thank you very much.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -448,7 +448,7 @@
    17352
   ],
   "jp": "いや。",
-  "en": "",
+  "en": "It was nothing.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -461,7 +461,7 @@
    17356
   ],
   "jp": "しかし、母の弔いでないなら\nなぜこんなところにいる？",
-  "en": "",
+  "en": "But if you are not here to mourn your mother, what are you doing in such a place?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -474,7 +474,7 @@
    17360
   ],
   "jp": "それは・・・",
-  "en": "",
+  "en": "Well, you see...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -487,7 +487,7 @@
    17364
   ],
   "jp": "ほう・・・朱キ斧を、か。",
-  "en": "",
+  "en": "Oh...? The Vermilion Axe, is it?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -500,7 +500,7 @@
    17368
   ],
   "jp": "はい。",
-  "en": "",
+  "en": "Yes.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -513,7 +513,7 @@
    17372
   ],
   "jp": "@PLYER@PLYER、抜け。",
-  "en": "",
+  "en": "@PLYER@PLYER, draw your sword.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -526,7 +526,7 @@
    17376
   ],
   "jp": "えっ!?",
-  "en": "",
+  "en": "What!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -539,7 +539,7 @@
    17380
   ],
   "jp": "おまえの心根のありようは確かに\nシグニイに通じるもののように思える。",
-  "en": "",
+  "en": "I can see something of Syggni in your heart.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -552,7 +552,7 @@
    17384
   ],
   "jp": "だが、その剣はどうか？\n母であり師であるシグニイ、\nそして蒼閃流の名に恥じぬだけの腕か！",
-  "en": "",
+  "en": "But what of your sword? Are you skilled enough not to shame Syggni, your mother and your teacher, and the name of the Blue Flash Style!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -565,7 +565,7 @@
    17388
   ],
   "jp": "それを私に見せてみろ！",
-  "en": "",
+  "en": "Show me!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -578,7 +578,7 @@
    17392
   ],
   "jp": "・・・・・・・",
-  "en": "",
+  "en": ".......",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -591,7 +591,7 @@
    17396
   ],
   "jp": "◆ま、待って下さい！",
-  "en": "",
+  "en": "◆P-Please wait!",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -604,7 +604,7 @@
    17400
   ],
   "jp": "◆・・・わかりました！",
-  "en": "",
+  "en": "◆...All right!",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -617,7 +617,7 @@
    17404
   ],
   "jp": "何を臆する!?",
-  "en": "",
+  "en": "What are you afraid of!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -630,7 +630,7 @@
    17408
   ],
   "jp": "テラスファルマを何匹も倒したというのは虚言か!?\nおまえがやろうとしているのは子供の英雄ゴッコか!?",
-  "en": "",
+  "en": "Did you lie about slaying so many Teras Pharma!? Are you just a child playing at being a hero!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -643,7 +643,7 @@
    17412
   ],
   "jp": "そうでないのなら\n証を見せろと言っているのだ!!",
-  "en": "",
+  "en": "If not, then prove it to me!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -656,7 +656,7 @@
    17416
   ],
   "jp": "ふっ・・・そうでなくてはな！",
-  "en": "",
+  "en": "Heh... That is more like it!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -669,7 +669,7 @@
    17420
   ],
   "jp": "参るっ!!",
-  "en": "",
+  "en": "Have at you!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -682,7 +682,7 @@
    17424
   ],
   "jp": "どうした？\n戻って修行しろと言ったはずだが。",
-  "en": "",
+  "en": "What is it? I believe I told you to go back and train.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -695,7 +695,7 @@
    17428
   ],
   "jp": "◆何でもありません。",
-  "en": "",
+  "en": "◆It's nothing.",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -708,7 +708,7 @@
    17432
   ],
   "jp": "◆もう一手！",
-  "en": "",
+  "en": "◆One more bout!",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -721,7 +721,7 @@
    17436
   ],
   "jp": "そうか。\nならば早く帰れ。",
-  "en": "",
+  "en": "I see. Then hurry on home.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -734,7 +734,7 @@
    17440
   ],
   "jp": "・・・いいだろう。\n本気の剣を見せてみろ！",
-  "en": "",
+  "en": "...Very well. Show me what you can do when you fight in earnest!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -747,7 +747,7 @@
    17444
   ],
   "jp": "はぁ、はぁ・・・",
-  "en": "",
+  "en": "Hah, hah...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -760,7 +760,7 @@
    17448
   ],
   "jp": "若さのわりにはなかなかやる、と\n言ってやりたいところだが・・・",
-  "en": "",
+  "en": "I would like to tell you that you do rather well for your age, but...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -773,7 +773,7 @@
    17452
   ],
   "jp": "その程度の腕では\nこの先に行かせるわけにはいかんな。",
-  "en": "",
+  "en": "With no more skill than that, I cannot let you go on from here.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -786,7 +786,7 @@
    17456
   ],
   "jp": "おまえはシグニイの忘れ形見なのだ。\n犬死にされては困る。",
-  "en": "",
+  "en": "You are all that Syggni left behind. I will not have you throw your life away.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -799,7 +799,7 @@
    17460
   ],
   "jp": "悪いことは言わん。\n里に戻って修行をやり直せ。",
-  "en": "",
+  "en": "Take my advice. Go back to your village, and train all over again.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -812,7 +812,7 @@
    17464
   ],
   "jp": "・・・くっ・・・！",
-  "en": "",
+  "en": "...Ngh...!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -825,7 +825,7 @@
    17468
   ],
   "jp": "だから言っただろう、修行をやり直せと。\nこれ以上私を失望させるな。",
-  "en": "",
+  "en": "I told you, did I not? Train all over again. Do not disappoint me any further.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -838,7 +838,7 @@
    17472
   ],
   "jp": "その程度の腕でどこへ行く気だ？\nおとなしく戻って修行しろ。",
-  "en": "",
+  "en": "Where do you think you are going with no more skill than that? Be good, go back, and train.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -851,7 +851,7 @@
    17476
   ],
   "jp": "（・・・ここを通るには、ツェレンドラムさんに\n　勝って実力を示さなきゃ・・・!!）",
-  "en": "",
+  "en": "(...If I want to get through here, I have to beat Tserendrum-san and show her what I can do...!!)",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -864,7 +864,7 @@
    17480
   ],
   "jp": "はあ、はあ・・・見事だ、@PLYER@PLYER！",
-  "en": "",
+  "en": "Hah, hah... Splendid, @PLYER@PLYER!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -877,7 +877,7 @@
    17484
   ],
   "jp": "すみません、大丈夫ですか？",
-  "en": "",
+  "en": "I'm sorry, are you all right?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -890,7 +890,7 @@
    17488
   ],
   "jp": "ふ・・・ははははは！\n確かにおまえはシグニイの子だな！",
-  "en": "",
+  "en": "Heh... Ha ha ha ha ha! You are Syggni's child, no doubt about it!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -903,7 +903,7 @@
    17492
   ],
   "jp": "いや、もしかしたらシグニイをも\n超える器かもしれん！",
-  "en": "",
+  "en": "No, you may even have it in you to surpass Syggni!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -916,7 +916,7 @@
    17496
   ],
   "jp": "いえ・・・ぼくはまだまだです。",
-  "en": "",
+  "en": "No... I still have a long way to go.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -929,7 +929,7 @@
    17500
   ],
   "jp": "ツェレンドラムさん。\nぼくたち@MYGROUP@MYGROUPに\n力を貸してくれませんか？",
-  "en": "",
+  "en": "Tserendrum-san. Would you lend your strength to us, to @MYGROUP@MYGROUP?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -942,7 +942,7 @@
    17504
   ],
   "jp": "ほう？",
-  "en": "",
+  "en": "Oh?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -955,7 +955,7 @@
    17508
   ],
   "jp": "私はおまえに負けたのだぞ。\n自分より弱い者に助力を請うのか？",
-  "en": "",
+  "en": "I lost to you, remember. Would you ask for help from someone weaker than yourself?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -968,7 +968,7 @@
    17512
   ],
   "jp": "今はぼくが勝ちましたけど、別の状況では\nあなたの方が強いかもしれない。",
-  "en": "",
+  "en": "I won this time, but in a different situation, you might be the stronger one.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -981,7 +981,7 @@
    17516
   ],
   "jp": "それぞれ違う強みを持った仲間と協力しないと\n朱キ斧は止められません。\nだからあなたにも加わってほしいんですよ。",
-  "en": "",
+  "en": "We can't stop the Vermilion Axe unless we work together with friends who each have different strengths. That's why I want you to join us, too.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -994,7 +994,7 @@
    17520
   ],
   "jp": "ふむ・・・",
-  "en": "",
+  "en": "Hmm...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1007,7 +1007,7 @@
    17524
   ],
   "jp": "それに、ツェレンドラムさんの剣は\n蒼閃流とは違うけれど、同じ特徴がある。",
-  "en": "",
+  "en": "Besides, your swordsmanship isn't the Blue Flash Style, Tserendrum-san, but it has something in common with it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1020,7 +1020,7 @@
    17528
   ],
   "jp": "人間よりもテラスファルマみたいな怪物を\n相手にするのに向いた剣だ。\n違いますか？",
-  "en": "",
+  "en": "It's better suited to fighting monsters like the Teras Pharma than to fighting people. Am I wrong?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1033,7 +1033,7 @@
    17532
   ],
   "jp": "はははは！\n今の立ち合いでそこまで見抜いたか！",
-  "en": "",
+  "en": "Ha ha ha ha! You saw all that from this one bout!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1046,7 +1046,7 @@
    17536
   ],
   "jp": "いいだろう。\n私も@MYGROUP@MYGROUPに入れてくれ。",
-  "en": "",
+  "en": "Very well. Let me join @MYGROUP@MYGROUP.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1059,7 +1059,7 @@
    17540
   ],
   "jp": "本当ですか!?",
-  "en": "",
+  "en": "Do you mean it!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1072,7 +1072,7 @@
    17544
   ],
   "jp": "ああ。",
-  "en": "",
+  "en": "Yes.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1085,7 +1085,7 @@
    17548
   ],
   "jp": "実はな、私も朱キ斧には我慢がならんので\n傭兵として参戦するつもりだったのだ。",
-  "en": "",
+  "en": "The truth is, I cannot stomach the Vermilion Axe either. I had meant to join the war as a mercenary.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1098,7 +1098,7 @@
    17552
   ],
   "jp": "しかし、あの第３枝団の配下に入るのは\nどうにも気が進まん。\nそれで、どうしたものかと迷っていたのだが。",
-  "en": "",
+  "en": "But I could not bring myself to serve under that 3rd Branch, of all things. So I was at a loss as to what to do.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1111,7 +1111,7 @@
    17556
   ],
   "jp": "おまえの@MYGROUP@MYGROUPならば\n何の不満もない！\n思う存分、剣を振るわせてもらおう！",
-  "en": "",
+  "en": "With your @MYGROUP@MYGROUP, I have no complaints whatsoever! I shall swing my sword to my heart's content!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1124,7 +1124,7 @@
    17560
   ],
   "jp": "ありがとうございます！",
-  "en": "",
+  "en": "Thank you very much!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1137,7 +1137,7 @@
    17564
   ],
   "jp": "いやいや、礼には及ばん。",
-  "en": "",
+  "en": "No, no, there is no need for thanks.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1150,7 +1150,7 @@
    17568
   ],
   "jp": "シグニイの息子がどこまでやるか、\nそばでじっくり見てみたいからな！\nよろしく頼むぞ、団長どの！",
-  "en": "",
+  "en": "I want a good close look at how far Syggni's son will go! I look forward to serving with you, Commander!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1163,7 +1163,7 @@
    17572
   ],
   "jp": "はい！\nよろしくお願いします！",
-  "en": "",
+  "en": "Yes! And I with you!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1176,7 +1176,7 @@
    17576
   ],
   "jp": "『ツェレンドラム』が仲間になった。",
-  "en": "",
+  "en": "Tserendrum joined your party!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1189,7 +1189,7 @@
    17580
   ],
   "jp": "@PLYER@PLYER、よろしいですか？",
-  "en": "",
+  "en": "@PLYER@PLYER, may I?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1202,7 +1202,7 @@
    17584
   ],
   "jp": "ああ、ごめんレギウス。\nほったらかしで・・・",
-  "en": "",
+  "en": "Oh, sorry, Regius. We left you standing there...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1215,7 +1215,7 @@
    17588
   ],
   "jp": "いえ、私が口を挟むべき事情では\nないと思いましたので。",
-  "en": "",
+  "en": "Not at all. I did not think it was a matter for me to intrude upon.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1228,7 +1228,7 @@
    17592
   ],
   "jp": "そう言えば、レギウスは知らないかな？\n３年前、ここで何があったか・・・",
-  "en": "",
+  "en": "Come to think of it, Regius, would you know anything? About what happened here, 3 years ago...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1241,7 +1241,7 @@
    17596
   ],
   "jp": "シグニイ・アルブレクという方、個人のことは\n残念ながら何も。",
-  "en": "",
+  "en": "I regret that I know nothing about Syggni Albreck herself.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1254,7 +1254,7 @@
    17600
   ],
   "jp": "ですが、事件の概要は承知しています。",
-  "en": "",
+  "en": "I am, however, aware of the general outline of the incident.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1267,7 +1267,7 @@
    17604
   ],
   "jp": "あの時、アイオニアに反感を持つ人々が\nマルティリオンの廃墟に密かに結集し\n暴動を起こそうとしていたようです。",
-  "en": "",
+  "en": "It appears that people with ill feeling toward Ionia had secretly gathered in the ruins of Martylion at the time, and were about to start a riot.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1280,7 +1280,7 @@
    17608
   ],
   "jp": "その数、数百人とも千人以上とも\n言われていますが・・・",
-  "en": "",
+  "en": "Their number is variously put at several hundred, or at over a thousand...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1293,7 +1293,7 @@
    17612
   ],
   "jp": "しかし行動を起こす前に発覚し\nアイオニア軍の急襲を受けてほぼ壊滅しました。",
-  "en": "",
+  "en": "However, they were discovered before they could act. The Ionian army made a surprise attack, and they were all but wiped out.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1306,7 +1306,7 @@
    17616
   ],
   "jp": "・・・そこに、母さんも・・・？",
-  "en": "",
+  "en": "...And my mother was there, too...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1319,7 +1319,7 @@
    17620
   ],
   "jp": "その程度のことは私も知っている。\n他にはないのか？",
-  "en": "",
+  "en": "I know that much myself. Is there nothing else?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1332,7 +1332,7 @@
    17624
   ],
   "jp": "確証のない話でよろしければ。",
-  "en": "",
+  "en": "If you do not mind hearing something unconfirmed.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1345,7 +1345,7 @@
    17628
   ],
   "jp": "マルティリオンに集まっていたのは\nただアイオニアに恨みがあるだけの、\n普通の人々だとされていましたが・・・",
-  "en": "",
+  "en": "Those who gathered in Martylion were said to be ordinary people, who merely bore a grudge against Ionia...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1358,7 +1358,7 @@
    17632
   ],
   "jp": "実は事前に組織化されていたのではないかと\n考える向きもあるようです。",
-  "en": "",
+  "en": "But there are apparently some who suspect that they had, in fact, been organized beforehand.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1371,7 +1371,7 @@
    17636
   ],
   "jp": "つまり・・・朱キ斧の前身とも呼ぶべき\n組織だったのではないか、と。",
-  "en": "",
+  "en": "In other words... that it was an organization one might call the forerunner of the Vermilion Axe.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1384,7 +1384,7 @@
    17640
   ],
   "jp": "な・・・!?",
-  "en": "",
+  "en": "Wha...!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1397,7 +1397,7 @@
    17644
   ],
   "jp": "朱キ斧の前身、だと・・・!?",
-  "en": "",
+  "en": "The forerunner of the Vermilion Axe...!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1410,7 +1410,7 @@
    17648
   ],
   "jp": "それじゃ・・・朱キ斧の連中が\n母さんも同志だったって言ってたのは・・・",
-  "en": "",
+  "en": "Then... when the Vermilion Axe said that my mother was their comrade, too...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1423,7 +1423,7 @@
    17652
   ],
   "jp": "バカを言うな！\nそんなことがあるものか!!",
-  "en": "",
+  "en": "Do not be absurd! That could never be!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1436,7 +1436,7 @@
    17656
   ],
   "jp": "私の知るシグニイならば\n朱キ斧に加わることなど絶対にない！",
-  "en": "",
+  "en": "The Syggni I knew would never have joined the Vermilion Axe!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1449,7 +1449,7 @@
    17660
   ],
   "jp": "何かの事情で巻き込まれただけだ！\n息子のおまえが惑わされてどうする!!",
-  "en": "",
+  "en": "She must have been caught up in it somehow, that is all! You are her son! How can you let them make you doubt her!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1462,7 +1462,7 @@
    17664
   ],
   "jp": "・・・そう・・・ですね。\nそんなはず、ない・・・",
-  "en": "",
+  "en": "...You're... right. There's no way she would...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1475,7 +1475,7 @@
    17668
   ],
   "jp": "ありがとう、レギウス。\n包み隠さず教えてくれて。",
-  "en": "",
+  "en": "Thank you, Regius. For telling me everything, without hiding any of it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1488,7 +1488,7 @@
    17672
   ],
   "jp": "いえ。\n配慮を欠いた物言いでした。",
-  "en": "",
+  "en": "No. I should have chosen my words with greater care.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1501,7 +1501,7 @@
    17676
   ],
   "jp": "いいんだ。\n気を遣われて隠しごとされるよりはずっといい。",
-  "en": "",
+  "en": "It's all right. It's much better than having people keep things from me to spare my feelings.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1514,7 +1514,7 @@
    17680
   ],
   "jp": "ほう・・・",
-  "en": "",
+  "en": "Well now...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1527,7 +1527,7 @@
    17684
   ],
   "jp": "行こうか。\nマルティリオンはすぐそこだ。",
-  "en": "",
+  "en": "Let's go. Martylion is just ahead.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1540,7 +1540,7 @@
    17688
   ],
   "jp": "時代樹の苗木を手に入れた",
-  "en": "",
+  "en": "Obtained Era Tree Sapling.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1553,7 +1553,7 @@
    17692
   ],
   "jp": "おお、おいでになりましたな。",
-  "en": "",
+  "en": "Ah, there you are.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1566,7 +1566,7 @@
    17696
   ],
   "jp": "ムドガラさん！\nその人が？",
-  "en": "",
+  "en": "Mudogara-san! Is that the person?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1579,7 +1579,7 @@
    17700
   ],
   "jp": "はい、さようで。",
-  "en": "",
+  "en": "Yes, indeed.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1592,7 +1592,7 @@
    17704
   ],
   "jp": "フェザートライブに呪石作りを教えた呪石職人で\n名を@21チクラ@20と申します。",
-  "en": "",
+  "en": "This is the Malicite crafter who taught the Featherfolk to make Malicite. His name is @21Chikura@20.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1605,7 +1605,7 @@
    17708
   ],
   "jp": "はじめまして。\nぼくたちは・・・",
-  "en": "",
+  "en": "Nice to meet you. We're...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1618,7 +1618,7 @@
    17712
   ],
   "jp": "うぬらのことはムドガラ殿から聞いておる。",
-  "en": "",
+  "en": "Mudogara-dono has already told me of you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1631,7 +1631,7 @@
    17716
   ],
   "jp": "未来からの客人などと信じ難きことではあるが、\nムドガラ殿がかような戯れ言を口にするはずもなし。\n信ずるより他にあるまい。",
-  "en": "",
+  "en": "Guests from the future... Hard it is to credit. Yet Mudogara-dono would never speak such nonsense in jest. I have no choice but to believe it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1644,7 +1644,7 @@
    17720
   ],
   "jp": "ど、どうも・・・",
-  "en": "",
+  "en": "Th-Thank you...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1657,7 +1657,7 @@
    17724
   ],
   "jp": "ムドガラ殿はこの者たちに\nユガの忍術を伝えたのだな？",
-  "en": "",
+  "en": "Mudogara-dono, to these people you have passed on the ninjutsu of the Yuga, have you not?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1670,7 +1670,7 @@
    17728
   ],
   "jp": "ユガの技、ユガの魂が廃れぬよう\n共に手を尽くしてはもらえぬかと\nわしが頼んだ時には断っておきながら・・・",
-  "en": "",
+  "en": "Yet when I asked you to join me in doing all we could to keep the arts and the soul of the Yuga alive, you refused me...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1683,7 +1683,7 @@
    17732
   ],
   "jp": "ほっほっほ、それを言われますと\n申しわけないんですがのう。",
-  "en": "",
+  "en": "Ho ho ho, you have me there. I can only say I'm sorry.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1696,7 +1696,7 @@
    17736
   ],
   "jp": "わしの考えが変わったわけではございません。\nが、この人たちを見ておると欲が出ましてなあ。\nついつい己の術を伝えてしまいました。",
-  "en": "",
+  "en": "It isn't that I've changed my mind, you understand. But seeing these people, I found myself wanting my own arts to live on. And so I gave in and passed them on.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1709,7 +1709,7 @@
    17740
   ],
   "jp": "あの、前から気になってたんですけど・・・\nその、ユガって何なんですか？",
-  "en": "",
+  "en": "Um, I've been wondering about this for a while... What exactly are the Yuga?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1722,7 +1722,7 @@
    17744
   ],
   "jp": "うぬらともアイオニア人とも血筋の違う一族、\nとでも思うておれば良い。",
-  "en": "",
+  "en": "A people whose blood is different from yours, and from the Ionians'. Think of us so, and it will suffice.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1735,7 +1735,7 @@
    17748
   ],
   "jp": "元はと言えば忍術も呪術も\nわしらユガの民の独自の技であったのだ。",
-  "en": "",
+  "en": "In the beginning, ninjutsu and hexcraft both were arts that belonged to us Yuga alone.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1748,7 +1748,7 @@
    17752
   ],
   "jp": "しかしユガの民はもはや数えるほどしか\n生き残っておりません。",
-  "en": "",
+  "en": "But only a handful of us Yuga are still alive.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1761,7 +1761,7 @@
    17756
   ],
   "jp": "おそらく、あと100年もせんうちに\n純血のユガ人は絶えてしまうでしょうな。",
-  "en": "",
+  "en": "I should think that before another 100 years are out, there will be no pure-blooded Yuga left.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1774,7 +1774,7 @@
    17760
   ],
   "jp": "そんな・・・",
-  "en": "",
+  "en": "Oh, no...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1787,7 +1787,7 @@
    17764
   ],
   "jp": "仕方のないことでございますよ。",
-  "en": "",
+  "en": "It can't be helped, you know.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1800,7 +1800,7 @@
    17768
   ],
   "jp": "わしは、ユガの民とともに\nユガの技や文化も消え行くのならば\nそれもまたやむなし、と思うておるのですが・・・",
-  "en": "",
+  "en": "If the arts and the culture of the Yuga are to fade away along with our people, well, that can't be helped either. That's how I see it, but...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1813,7 +1813,7 @@
    17772
   ],
   "jp": "わしは認めぬ！　認めぬぞ！\nこのまま滅んでなるものか！",
-  "en": "",
+  "en": "I will not accept it! Never will I accept it! Are we to perish like this? We are not!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1826,7 +1826,7 @@
    17776
   ],
   "jp": "ユガの血が絶えるのは避けられぬとしても\nユガの魂だけは遺さねばならぬ！",
-  "en": "",
+  "en": "Even if the blood of the Yuga must die out, the soul of the Yuga must live on!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1839,7 +1839,7 @@
    17780
   ],
   "jp": "ゆえにわしはフェザートライブにも\n呪石作りを教えたのだ！",
-  "en": "",
+  "en": "It is for this that I taught even the Featherfolk to make Malicite!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1852,7 +1852,7 @@
    17784
   ],
   "jp": "そうだったんですか・・・",
-  "en": "",
+  "en": "So that's why...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1865,7 +1865,7 @@
    17788
   ],
   "jp": "こうしてうぬらと出会えたこと、\n天の配剤やもしれぬ。",
-  "en": "",
+  "en": "That I should meet you people like this may well be the hand of heaven at work.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1878,7 +1878,7 @@
    17792
   ],
   "jp": "うぬらにわしの術を伝えれば\nユガの魂の一片なりと\n100年後にまで遺すことになるのだからな。",
-  "en": "",
+  "en": "For if I pass my art on to you, then a fragment, at least, of the soul of the Yuga will be left to the world of 100 years hence.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1891,7 +1891,7 @@
    17796
   ],
   "jp": "うぬらの仲間に呪石職人がおるならば\n連れて来るがいい。\nわしの奥義を授けてくれよう！",
-  "en": "",
+  "en": "If there is a Malicite crafter among your comrades, bring that one here. Upon them I will bestow my secret art!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1904,7 +1904,7 @@
    17800
   ],
   "jp": "うぬらの仲間に呪石職人がおるならば\n連れて来るがいい。",
-  "en": "",
+  "en": "If there is a Malicite crafter among your comrades, bring that one here.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1917,7 +1917,7 @@
    17804
   ],
   "jp": "わしの奥義を授けてくれよう！",
-  "en": "",
+  "en": "My secret art I will bestow!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1930,7 +1930,7 @@
    17808
   ],
   "jp": "ありがとうございます！\n少し待っててください。",
-  "en": "",
+  "en": "Thank you very much! Please wait here a moment.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1943,7 +1943,7 @@
    17812
   ],
   "jp": "ウッツェさんを連れてこよう。",
-  "en": "",
+  "en": "Let's go and get Utze-san.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1956,7 +1956,7 @@
    17816
   ],
   "jp": "誰を連れてこようかな？",
-  "en": "",
+  "en": "Who should I bring?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1969,7 +1969,7 @@
    17820
   ],
   "jp": "◆ウッツェ",
-  "en": "",
+  "en": "◆Utze",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -1982,7 +1982,7 @@
    17824
   ],
   "jp": "◆グワイニー",
-  "en": "",
+  "en": "◆Guwaini",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -1995,7 +1995,7 @@
    17828
   ],
   "jp": "呪石職人を連れて来たのか？",
-  "en": "",
+  "en": "Have you brought the Malicite crafter?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2008,7 +2008,7 @@
    17832
   ],
   "jp": "はいはい！\nあっしがそうです！",
-  "en": "",
+  "en": "Yes, yes, yes! That'd be me!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2021,7 +2021,7 @@
    17836
   ],
   "jp": "うぬが？\nそのような軽薄なナリで呪石職人だと？",
-  "en": "",
+  "en": "You? A Malicite crafter, in so frivolous a getup?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2034,7 +2034,7 @@
    17840
   ],
   "jp": "ありゃりゃりゃ！\nこいつは手厳しいですなあ！",
-  "en": "",
+  "en": "Oh my, my, my! You don't pull your punches, do you, sir!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2047,7 +2047,7 @@
    17844
   ],
   "jp": "でもホントですよ！\nこう見えても、古い呪石の本見ながら\n独学で一生懸命勉強したんですからね！",
-  "en": "",
+  "en": "But it's true, sir! I may not look it, but I taught myself, slaving away with my nose in an old book on Malicite!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2060,7 +2060,7 @@
    17848
   ],
   "jp": "むう・・・\nまあ、良かろう。",
-  "en": "",
+  "en": "Mrrrh... Well, so be it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2073,7 +2073,7 @@
    17852
   ],
   "jp": "わしの奥義を理解できるかどうかで\nことの真偽はおのずと知れる。",
-  "en": "",
+  "en": "Whether you can grasp my secret art or not, that alone will tell us the truth of the matter.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2086,7 +2086,7 @@
    17856
   ],
   "jp": "まずは概要を説明するゆえ、\n心して聞くが良い。",
-  "en": "",
+  "en": "First I shall outline the principles. Mark them well.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2099,7 +2099,7 @@
    17860
   ],
   "jp": "はいはい！\nありがとうございまっす！",
-  "en": "",
+  "en": "Yes, yes, yes! Much obliged to you, sir!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2112,7 +2112,7 @@
    17864
   ],
   "jp": "うむ。\nそも、ユガの呪石の真髄とは・・・",
-  "en": "",
+  "en": "Hm. Now then. The true essence of Yuga Malicite is this...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2125,7 +2125,7 @@
    17868
   ],
   "jp": "お、おお？　おおお！",
-  "en": "",
+  "en": "O-Oh? Ohhh! Ohohoho!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2138,7 +2138,7 @@
    17872
   ],
   "jp": "なるほど、これが旦那の奥義ですか！\nすごいシロモノですなあ！",
-  "en": "",
+  "en": "I see, I see! So this is your secret art, is it, sir? Now that's a fine piece of work!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2151,7 +2151,7 @@
    17876
   ],
   "jp": "なんと・・・！\nムドガラ殿が言っていたのは、このことか・・・",
-  "en": "",
+  "en": "What...! So this is what Mudogara-dono spoke of...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2164,7 +2164,7 @@
    17880
   ],
   "jp": "わしの長年に渡る研究の成果が・・・\nほんの断片とはいえ、ユガの魂が・・・\n今の一瞬で伝わったと言うのか・・・!?",
-  "en": "",
+  "en": "The fruit of my long years of study... A mere fragment, yes, but the very soul of Yuga... and you tell me it was passed on in that one instant...!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2177,7 +2177,7 @@
    17884
   ],
   "jp": "むうう・・・納得が行かぬ！",
-  "en": "",
+  "en": "Hrrrm... I cannot accept this!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2190,7 +2190,7 @@
    17888
   ],
   "jp": "納得いかねえったって\nこういうモンなんだからしょうがないでしょ。",
-  "en": "",
+  "en": "Accept it or don't, sir, that's just how the thing works. Nothing to be done about it, is there?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2203,7 +2203,7 @@
    17892
   ],
   "jp": "ま、いいじゃないですか！\nこれで旦那の技はちゃあんと100年後に\n伝わるんですから！",
-  "en": "",
+  "en": "Come, come, where's the harm? This way your skill will reach folks 100 years from now, safe and sound!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2216,7 +2216,7 @@
    17896
   ],
   "jp": "それはそのとおりやもしれんが・・・\nむうう・・・",
-  "en": "",
+  "en": "That may well be so, and yet... Hrrrm...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2229,7 +2229,7 @@
    17900
   ],
   "jp": "『チクラ』の技を受け継いだ",
-  "en": "",
+  "en": "Inherited Chikura's skill!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2242,7 +2242,7 @@
    17904
   ],
   "jp": "はい、私です。",
-  "en": "",
+  "en": "Yes, that would be me.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2255,7 +2255,7 @@
    17908
   ],
   "jp": "むう・・・フェザートライブか。\nうぬらにはすでにわしの技、教えてあるが・・・",
-  "en": "",
+  "en": "Hrm... One of the Featherfolk. I have already taught your people my skills...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2268,7 +2268,7 @@
    17912
   ],
   "jp": "あの、私ではダメなのでしょうか？\nこれは困りました・・・",
-  "en": "",
+  "en": "Um, will I not do? Oh dear, this is a problem...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2281,7 +2281,7 @@
    17916
   ],
   "jp": "いや、まあ良かろう。",
-  "en": "",
+  "en": "Nay, you will do well enough.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2294,7 +2294,7 @@
    17920
   ],
   "jp": "この時代のフェザートライブには\nまだ伝えておらぬ技もある。\nうぬにはそれを授けよう。",
-  "en": "",
+  "en": "There are skills I have yet to pass on to the Featherfolk of this era. Those I shall bestow on you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2307,7 +2307,7 @@
    17924
   ],
   "jp": "そうですか！\nありがとうございます！",
-  "en": "",
+  "en": "Really? Oh, thank you so much!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2320,7 +2320,7 @@
    17928
   ],
   "jp": "うむ、心して聞け。\nそも、ユガの呪石の真髄とは・・・",
-  "en": "",
+  "en": "Hm. Listen, and mark it well. The true essence of Yuga Malicite is this...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2333,7 +2333,7 @@
    17932
   ],
   "jp": "ああ・・・これは・・・！\n新たな呪石の作り方が・・・頭の中に！",
-  "en": "",
+  "en": "Oh... Oh my...! A new way of making Malicite... It's right there in my head!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2346,7 +2346,7 @@
    17936
   ],
   "jp": "ああ、こんな呪石もあったのですか！\n素晴らしい！\nありがとうございます！",
-  "en": "",
+  "en": "Oh, so there was Malicite like this, too! How wonderful! Thank you so much!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2359,7 +2359,7 @@
    17940
   ],
   "jp": "そ、そう言われましても・・・\nこれは困りました・・・",
-  "en": "",
+  "en": "B-But what am I supposed to do about it...? Oh dear, this is a problem...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2372,7 +2372,7 @@
    17944
   ],
   "jp": "しかし・・・すでに伝わったものを\n忘れろというわけにもいかぬ。",
-  "en": "",
+  "en": "And yet... I can hardly bid you forget what has already been passed on.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2385,7 +2385,7 @@
    17948
   ],
   "jp": "これはこれで良しとせねばならぬか・・・\nむうう・・・",
-  "en": "",
+  "en": "I suppose I must be content with this as it is... Hrrrm...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2398,7 +2398,7 @@
    17952
   ],
   "jp": "うぬら、わしの弟子に会ってみる気はないか？",
-  "en": "",
+  "en": "You there. Have you any wish to meet a student of mine?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2411,7 +2411,7 @@
    17956
   ],
   "jp": "弟子って・・・フェザートライブの、ですか？",
-  "en": "",
+  "en": "A student... You mean one of the Featherfolk?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2424,7 +2424,7 @@
    17960
   ],
   "jp": "うむ。\n@21イーリン@20という名よ。",
-  "en": "",
+  "en": "Indeed. @21Irin@20 is the name.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2437,7 +2437,7 @@
    17964
   ],
   "jp": "先日、うぬらにもわしの技を伝えたが、\nイーリンにはまた別の技を教えてある。",
-  "en": "",
+  "en": "The other day I passed my art on to you as well. To Irin, however, I taught a different skill.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2450,7 +2450,7 @@
    17968
   ],
   "jp": "その技、わしがうぬらに教えても良いのだが\nイーリンには呪術師の夫がおるのだ。",
-  "en": "",
+  "en": "I could teach you that skill myself. But Irin, you see, has a husband who is a hexer.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2463,7 +2463,7 @@
    17972
   ],
   "jp": "あの夫婦に会えば、呪石作りの技と同時に\n呪術師の術をも得られるやもしれぬ。\n悪い話ではあるまい。",
-  "en": "",
+  "en": "Meet the pair of them, and along with a skill for crafting Malicite you may gain a hexer's arts as well. Not a bad proposal, I should think.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2476,7 +2476,7 @@
    17976
   ],
   "jp": "どうだ？\nその気があるならばわしが時代樹の苗木を\n預かってもよいが。",
-  "en": "",
+  "en": "Well? If you are so minded, I am willing to take charge of an Era Tree sapling for you.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2489,7 +2489,7 @@
    17980
   ],
   "jp": "◆いいんですか？",
-  "en": "",
+  "en": "◆Are you sure you don't mind?",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -2502,7 +2502,7 @@
    17984
   ],
   "jp": "◆今は都合が…",
-  "en": "",
+  "en": "◆Now's not a good time...",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -2515,7 +2515,7 @@
    17988
   ],
   "jp": "どうだ？\nわしの弟子に会ってみる気にはならぬか？",
-  "en": "",
+  "en": "Well? Have you still no wish to meet my student?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2528,7 +2528,7 @@
    17992
   ],
   "jp": "◆まだ都合が…",
-  "en": "",
+  "en": "◆It's still not a good time...",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -2541,7 +2541,7 @@
    17996
   ],
   "jp": "そうか・・・\nならば致し方ないな。",
-  "en": "",
+  "en": "I see... Then there is nothing for it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2554,7 +2554,7 @@
    18000
   ],
   "jp": "なんだ、苗木がないではないか。",
-  "en": "",
+  "en": "What is this? You have no sapling.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2567,7 +2567,7 @@
    18004
   ],
   "jp": "わしの弟子に会う気があるならば\n時代樹の苗木を持って来るが良い。",
-  "en": "",
+  "en": "If you wish to meet my student, bring me an Era Tree sapling.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2580,7 +2580,7 @@
    18008
   ],
   "jp": "うむ、かまわぬ。",
-  "en": "",
+  "en": "Hm. I do not mind in the least.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2593,7 +2593,7 @@
    18012
   ],
   "jp": "イーリンの夫が習得しておる呪術もまた\n元はユガの呪術師が教えたもの。",
-  "en": "",
+  "en": "The hexcraft that Irin's husband has mastered was likewise first taught by a hexer of Yuga.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2606,7 +2606,7 @@
    18016
   ],
   "jp": "うぬらがその者の術を得れば、\nユガの魂の片鱗を100年後に伝えることになろう。",
-  "en": "",
+  "en": "Should you gain his arts, you will be carrying a sliver of the soul of Yuga 100 years into the future.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2619,7 +2619,7 @@
    18020
   ],
   "jp": "そのためならば\n時代樹の苗木を植えに行く程度のこと、\n何の苦労でもないわ。",
-  "en": "",
+  "en": "For that, going off to plant one Era Tree sapling is no hardship whatsoever.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2632,7 +2632,7 @@
    18024
   ],
   "jp": "わかりました。\nそれじゃ、お言葉に甘えさせてもらいます。",
-  "en": "",
+  "en": "I understand. In that case, we'll gladly take you up on your offer.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2645,7 +2645,7 @@
    18028
   ],
   "jp": "時代樹の苗木を渡した",
-  "en": "",
+  "en": "Handed over Era Tree Sapling.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2658,7 +2658,7 @@
    18032
   ],
   "jp": "確かに。",
-  "en": "",
+  "en": "I have it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2671,7 +2671,7 @@
    18036
   ],
   "jp": "あの夫婦はテラスファルマとの戦いが終わった後、\n物見遊山の旅に出ておってな。\n今は南方街道のあたりに滞在しておるようだ。",
-  "en": "",
+  "en": "When the battle with the Teras Pharma was over, the two of them set out to see the sights. I hear they are now staying somewhere around the Southern Road.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2684,7 +2684,7 @@
    18040
   ],
   "jp": "そこに苗木を植えて来るとしよう。",
-  "en": "",
+  "en": "That is where I shall go and plant the sapling.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2697,7 +2697,7 @@
    18044
   ],
   "jp": "はい。\nよろしくお願いします。",
-  "en": "",
+  "en": "All right. Thank you very much.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2710,7 +2710,7 @@
    18048
   ],
   "jp": "あれ？　ロドリクさん。",
-  "en": "",
+  "en": "Oh? Rodric-san.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2723,7 +2723,7 @@
    18052
   ],
   "jp": "すまん。逃げられた。",
-  "en": "",
+  "en": "Sorry. He got away from me.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2736,7 +2736,7 @@
    18056
   ],
   "jp": "えっ？",
-  "en": "",
+  "en": "What?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2749,7 +2749,7 @@
    18060
   ],
   "jp": "例の弓矢職人だ。",
-  "en": "",
+  "en": "That fletcher I told you about.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2762,7 +2762,7 @@
    18064
   ],
   "jp": "@21ヨウィン@20という名なんだが、\n勝手気ままな変わり者でな。",
-  "en": "",
+  "en": "His name's @21Yowinn@20. He's an oddball who does whatever he pleases.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2775,7 +2775,7 @@
    18068
   ],
   "jp": "おまえたちのことを話したら\n会いたくないと言って立ち去ってしまった。",
-  "en": "",
+  "en": "I told him about you, and he said he didn't want to meet you. Then he up and left.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2788,7 +2788,7 @@
    18072
   ],
   "jp": "会いたくないって・・・どうしてです？",
-  "en": "",
+  "en": "He doesn't want to meet us...? Why not?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2801,7 +2801,7 @@
    18076
   ],
   "jp": "未来の人間に会って、未来のことを\n少しでも知ってしまうのがイヤなんだそうだ。",
-  "en": "",
+  "en": "He says he'd hate to meet people from the future and end up learning even the least little thing about it.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2814,7 +2814,7 @@
    18080
   ],
   "jp": "先のことがわかってしまったら\n生きていくのがつまらなくなると言っていた。",
-  "en": "",
+  "en": "Once you know what's coming, there's no fun left in living. That's what he told me.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2827,7 +2827,7 @@
    18084
   ],
   "jp": "それはわからないでもないですけど・・・\nって、ぼくが言うのも変ですね。",
-  "en": "",
+  "en": "I can sort of see what he means... Though I guess it's strange, coming from me.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2840,7 +2840,7 @@
    18088
   ],
   "jp": "ヨウィンのヤツは西に向かったが、\n遠くへ行くつもりはないと思う。",
-  "en": "",
+  "en": "Yowinn headed west, but I doubt he means to go far.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2853,7 +2853,7 @@
    18092
   ],
   "jp": "マルティリオンかホドス村か、\nそんなところだろう。",
-  "en": "",
+  "en": "Martylion, or Hodos Village. Somewhere like that.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2866,7 +2866,7 @@
    18096
   ],
   "jp": "とは言っても、あの様子ではたとえ見つけても\nおまえたちが会うのは難しそうだぞ。\nすまんな、ムダ足を踏ませて。",
-  "en": "",
+  "en": "Mind you, from the way he was acting, you'll have a hard time getting to meet him even if you find him. Sorry you came all this way for nothing.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2879,7 +2879,7 @@
    18100
   ],
   "jp": "いえ、そういうことなら仕方ないですよ。",
-  "en": "",
+  "en": "Not at all. If that's how he feels, there's not much we can do.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2892,7 +2892,7 @@
    18104
   ],
   "jp": "こちらこそ、苗木を植えてもらって\nありがとうございました。",
-  "en": "",
+  "en": "We should be thanking you for planting the sapling for us.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2905,7 +2905,7 @@
    18108
   ],
   "jp": "フェザートライブに呪石作成術を教えた時は\n気が遠くなるほど苦労させられた。",
-  "en": "",
+  "en": "When I taught the Featherfolk the art of crafting Malicite, it cost me such toil that my head swam.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2918,7 +2918,7 @@
    18112
   ],
   "jp": "あの時も同じことが起きていれば\n話は遥かに簡単だったものを・・・",
-  "en": "",
+  "en": "If only the same thing had happened back then, it would have been a far simpler matter...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2931,7 +2931,7 @@
    18116
   ],
   "jp": "なんだ!?\nこの異様な気配は・・・！",
-  "en": "",
+  "en": "What is this!? This eerie presence...!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2944,7 +2944,7 @@
    18120
   ],
   "jp": "これがゼフォンの言ってた・・・!!",
-  "en": "",
+  "en": "Is this what Zephon was talking about...!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2957,7 +2957,7 @@
    18124
   ],
   "jp": "この異様な気配に挑むか!?",
-  "en": "",
+  "en": "Challenge this eerie presence!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2970,7 +2970,7 @@
    18128
   ],
   "jp": "◆退く",
-  "en": "",
+  "en": "◆Withdraw",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -2983,7 +2983,7 @@
    18132
   ],
   "jp": "◆挑む",
-  "en": "",
+  "en": "◆Challenge",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -2996,7 +2996,7 @@
    18136
   ],
   "jp": "start event!!\nダミー251!!",
-  "en": "",
+  "en": "start event!!\nDummy 251!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3009,7 +3009,7 @@
    18140
   ],
   "jp": "start event!!\nダミー252!!",
-  "en": "",
+  "en": "start event!!\nDummy 252!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3022,7 +3022,7 @@
    18144
   ],
   "jp": "start event!!\nダミー253!!",
-  "en": "",
+  "en": "start event!!\nDummy 253!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3035,7 +3035,7 @@
    18148
   ],
   "jp": "start event!!\nダミー254!!",
-  "en": "",
+  "en": "start event!!\nDummy 254!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3048,7 +3048,7 @@
    18152
   ],
   "jp": "start event!!\nダミー255!!",
-  "en": "",
+  "en": "start event!!\nDummy 255!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3061,7 +3061,7 @@
    18156
   ],
   "jp": "start event!!\nダミー256!!",
-  "en": "",
+  "en": "start event!!\nDummy 256!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3074,7 +3074,7 @@
    18160
   ],
   "jp": "start event!!\nダミー257!!",
-  "en": "",
+  "en": "start event!!\nDummy 257!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3087,7 +3087,7 @@
    18164
   ],
   "jp": "start event!!\nダミー258!!",
-  "en": "",
+  "en": "start event!!\nDummy 258!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3100,7 +3100,7 @@
    18168
   ],
   "jp": "start event!!\nダミー259!!",
-  "en": "",
+  "en": "start event!!\nDummy 259!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",

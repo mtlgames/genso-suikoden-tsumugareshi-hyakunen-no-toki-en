@@ -6,7 +6,7 @@
    2396936
   ],
   "jp": "なし",
-  "en": "",
+  "en": "None",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -19,7 +19,7 @@
    2396940
   ],
   "jp": "100年前",
-  "en": "",
+  "en": "The Past",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -32,7 +32,7 @@
    2396944
   ],
   "jp": "砦",
-  "en": "",
+  "en": "Fortress",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -45,7 +45,7 @@
    2396948
   ],
   "jp": "鍛冶",
-  "en": "",
+  "en": "Smithing",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -58,7 +58,7 @@
    2396952
   ],
   "jp": "生産",
-  "en": "",
+  "en": "Production",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -71,7 +71,7 @@
    2396956
   ],
   "jp": "ワールドマップ",
-  "en": "",
+  "en": "World Map",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -84,7 +84,7 @@
    2396960
   ],
   "jp": "約束の石板",
-  "en": "",
+  "en": "Stone Tablet",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -97,7 +97,7 @@
    2396964
   ],
   "jp": "人物図鑑",
-  "en": "",
+  "en": "Characters",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -110,7 +110,7 @@
    2396968
   ],
   "jp": "魔物図鑑",
-  "en": "",
+  "en": "Bestiary",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -123,7 +123,7 @@
    2396972
   ],
   "jp": "音図鑑",
-  "en": "",
+  "en": "Music Library",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -136,7 +136,7 @@
    2396976
   ],
   "jp": "ムービー鑑賞",
-  "en": "",
+  "en": "Movie Viewer",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -149,7 +149,7 @@
    2396980
   ],
   "jp": "伝承技：",
-  "en": "",
+  "en": "Legacy:",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -162,7 +162,7 @@
    2396984
   ],
   "jp": "生産報告",
-  "en": "",
+  "en": "Craft Report",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -175,7 +175,7 @@
    2396988
   ],
   "jp": "予定なし",
-  "en": "",
+  "en": "No Plans",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -188,7 +188,7 @@
    2396992
   ],
   "jp": "パーティメンバーと",
-  "en": "",
+  "en": "With party members",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -201,7 +201,7 @@
    2396996
   ],
   "jp": "仲の良いみんなと",
-  "en": "",
+  "en": "With close friends",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -214,7 +214,7 @@
    2397000
   ],
   "jp": "普段話さない人たちと",
-  "en": "",
+  "en": "With less familiar faces",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -227,7 +227,7 @@
    2397004
   ],
   "jp": "お気に入りのメンバーと",
-  "en": "",
+  "en": "With favorite members",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -240,7 +240,7 @@
    2397008
   ],
   "jp": "お気に入りの編集",
-  "en": "",
+  "en": "Edit favorites",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -253,7 +253,7 @@
    2397012
   ],
   "jp": "食事開始",
-  "en": "",
+  "en": "Start the meal",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -266,7 +266,7 @@
    2397016
   ],
   "jp": "地の迷宮",
-  "en": "",
+  "en": "Earth Dungeon",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -279,7 +279,7 @@
    2397020
   ],
   "jp": "氷の迷宮",
-  "en": "",
+  "en": "Ice Dungeon",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -292,7 +292,7 @@
    2397024
   ],
   "jp": "炎の迷宮",
-  "en": "",
+  "en": "Fire Dungeon",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -305,7 +305,7 @@
    2397028
   ],
   "jp": "作成依頼",
-  "en": "",
+  "en": "Commission",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -318,7 +318,7 @@
    2397032
   ],
   "jp": "入手可能品",
-  "en": "",
+  "en": "Available Items",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -331,7 +331,7 @@
    2397036
   ],
   "jp": "討伐リスト",
-  "en": "",
+  "en": "Monsters Slain",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -344,7 +344,7 @@
    2397040
   ],
   "jp": "ヘルプ",
-  "en": "",
+  "en": "Help",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -357,7 +357,7 @@
    2397044
   ],
   "jp": "モンスター誘引率",
-  "en": "",
+  "en": "Lure Rate",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -370,7 +370,7 @@
    2397048
   ],
   "jp": "モンスター討伐率",
-  "en": "",
+  "en": "Slay Rate",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -383,7 +383,7 @@
    2397052
   ],
   "jp": "アイテム入手率",
-  "en": "",
+  "en": "Item Rate",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -396,7 +396,7 @@
    2397056
   ],
   "jp": "作成依頼中",
-  "en": "",
+  "en": "Commissioned",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -409,7 +409,7 @@
    2397060
   ],
   "jp": "魔力のある素材",
-  "en": "",
+  "en": "Magical Material",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -422,7 +422,7 @@
    2397064
   ],
   "jp": "硬い素材",
-  "en": "",
+  "en": "Hard Material",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -435,7 +435,7 @@
    2397068
   ],
   "jp": "獣の素材",
-  "en": "",
+  "en": "Beast Material",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -448,7 +448,7 @@
    2397072
   ],
   "jp": "植物の素材",
-  "en": "",
+  "en": "Plant Material",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -461,7 +461,7 @@
    2397076
   ],
   "jp": "危険な素材",
-  "en": "",
+  "en": "Risky Material",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -474,7 +474,7 @@
    2397080
   ],
   "jp": "獣の肉",
-  "en": "",
+  "en": "Beast Meat",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -487,7 +487,7 @@
    2397084
   ],
   "jp": "干からびた肉",
-  "en": "",
+  "en": "Shriveled Meat",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -500,7 +500,7 @@
    2397088
   ],
   "jp": "ぼろい武器",
-  "en": "",
+  "en": "Worn Weapon",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -513,7 +513,7 @@
    2397092
   ],
   "jp": "ふつうの武器",
-  "en": "",
+  "en": "Plain Weapon",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -526,7 +526,7 @@
    2397096
   ],
   "jp": "なかなかの武器",
-  "en": "",
+  "en": "Decent Weapon",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -539,7 +539,7 @@
    2397100
   ],
   "jp": "ふつうの指輪",
-  "en": "",
+  "en": "Plain Ring",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -552,7 +552,7 @@
    2397104
   ],
   "jp": "きれいな指輪",
-  "en": "",
+  "en": "Pretty Ring",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -565,7 +565,7 @@
    2397108
   ],
   "jp": "【討伐数】",
-  "en": "",
+  "en": "[Slain]",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -578,7 +578,7 @@
    2397112
   ],
   "jp": "【解析率】",
-  "en": "",
+  "en": "[Analysis Rate]",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -591,7 +591,7 @@
    2397116
   ],
   "jp": "【入手品】",
-  "en": "",
+  "en": "[Items Earned]",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -604,7 +604,7 @@
    2397120
   ],
   "jp": "【入手金】",
-  "en": "",
+  "en": "[Potch Earned]",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -617,7 +617,7 @@
    2397124
   ],
   "jp": "成果報告",
-  "en": "",
+  "en": "Results Report",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -630,7 +630,7 @@
    2397128
   ],
   "jp": "【%s】に移動しますか？",
-  "en": "",
+  "en": "Go to %s?",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -643,7 +643,7 @@
    2397132
   ],
   "jp": "鍛冶を行いますか？",
-  "en": "",
+  "en": "Upgrade this equipment?",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -656,7 +656,7 @@
    2397136
   ],
   "jp": "細工を行いますか？",
-  "en": "",
+  "en": "Upgrade this ring?",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -669,7 +669,7 @@
    2397140
   ],
   "jp": "【%s】を予約しますか？",
-  "en": "",
+  "en": "Place an order for %s?",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -682,7 +682,7 @@
    2397144
   ],
   "jp": "現在、素材が足りませんが\n【%s】を予約しますか？",
-  "en": "",
+  "en": "You don't have enough materials right now. Place an order for %s anyway?",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -695,7 +695,7 @@
    2397148
   ],
   "jp": "食事を行い、１日を終了します。\nよろしいですか？",
-  "en": "",
+  "en": "You will have a meal and end the day. Is this OK?",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -708,7 +708,7 @@
    2397152
   ],
   "jp": "迷宮の作成を依頼します。\nよろしいですか？",
-  "en": "",
+  "en": "You will commission the dungeon. Is this OK?",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -721,7 +721,7 @@
    2397156
   ],
   "jp": "【%s】に\n移動できなくなりました。　@BB",
-  "en": "",
+  "en": "You can no longer go to %s. @BB",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -734,7 +734,7 @@
    2397160
   ],
   "jp": "【%s】に\n移動できるようになりました。　@BB",
-  "en": "",
+  "en": "You can now go to %s. @BB",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -747,7 +747,7 @@
    2397164
   ],
   "jp": "上限に達しています。　@BB",
-  "en": "",
+  "en": "The limit has been reached. @BB",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -760,7 +760,7 @@
    2397168
   ],
   "jp": "素材が足りません　@BB",
-  "en": "",
+  "en": "You don't have enough materials @BB",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -773,7 +773,7 @@
    2397172
   ],
   "jp": "【%s】には\n鍛冶ができません。　@BB",
-  "en": "",
+  "en": "%s can't be upgraded by a smith. @BB",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -786,7 +786,7 @@
    2397176
   ],
   "jp": "【%s】には\n細工ができません。　@BB",
-  "en": "",
+  "en": "%s can't be upgraded by a ring-smith. @BB",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -799,7 +799,7 @@
    2397180
   ],
   "jp": "すでに選択されています。　@BB",
-  "en": "",
+  "en": "This is already selected. @BB",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -812,7 +812,7 @@
    2397184
   ],
   "jp": "所持金が足りません。　@BB",
-  "en": "",
+  "en": "You don't have enough potch. @BB",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -825,7 +825,7 @@
    2397188
   ],
   "jp": "生産予約していた品が届きました",
-  "en": "",
+  "en": "The goods you ordered have arrived",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -838,7 +838,7 @@
    2397192
   ],
   "jp": "@DEで再生・停止、@BUでお気に入りの追加・削除を行います",
-  "en": "",
+  "en": "Play or stop with @DE, add or remove favorites with @BU",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -851,7 +851,7 @@
    2397196
   ],
   "jp": "曲選択モードに切り替えます",
-  "en": "",
+  "en": "Switch to song selection mode",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -864,7 +864,7 @@
    2397200
   ],
   "jp": "曲を再生します",
-  "en": "",
+  "en": "Play the song",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -877,7 +877,7 @@
    2397204
   ],
   "jp": "曲を一時停止します",
-  "en": "",
+  "en": "Pause the song",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -890,7 +890,7 @@
    2397208
   ],
   "jp": "前の曲を選択します",
-  "en": "",
+  "en": "Select the previous song",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -903,7 +903,7 @@
    2397212
   ],
   "jp": "次の曲を選択します",
-  "en": "",
+  "en": "Select the next song",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -916,7 +916,7 @@
    2397216
   ],
   "jp": "１曲を繰り返し再生します",
-  "en": "",
+  "en": "Repeat one song",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -929,7 +929,7 @@
    2397220
   ],
   "jp": "全曲を繰り返し再生します",
-  "en": "",
+  "en": "Repeat all songs",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -942,7 +942,7 @@
    2397224
   ],
   "jp": "曲をランダム再生します",
-  "en": "",
+  "en": "Play songs in random order",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -955,7 +955,7 @@
    2397228
   ],
   "jp": "音図鑑を終了します",
-  "en": "",
+  "en": "Exit the Music Library",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -968,7 +968,7 @@
    2397232
   ],
   "jp": "鍛冶するアイテムを選択してください",
-  "en": "",
+  "en": "Select the equipment to upgrade",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -981,7 +981,7 @@
    2397236
   ],
   "jp": "細工するアイテムを選択してください",
-  "en": "",
+  "en": "Select the ring to upgrade",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -994,7 +994,7 @@
    2397240
   ],
   "jp": "付加する効果を選択してください",
-  "en": "",
+  "en": "Select an effect to add",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1007,7 +1007,7 @@
    2397244
   ],
   "jp": "付加の持続回数を決めてください",
-  "en": "",
+  "en": "Set the number of uses for the added effect",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1020,7 +1020,7 @@
    2397248
   ],
   "jp": "生産するアイテムを選択してください",
-  "en": "",
+  "en": "Select an item to produce",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1033,7 +1033,7 @@
    2397252
   ],
   "jp": "生産ラインを選択してください",
-  "en": "",
+  "en": "Select a production line",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1046,7 +1046,7 @@
    2397256
   ],
   "jp": "料理を選択してください",
-  "en": "",
+  "en": "Select a dish",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1060,7 +1060,7 @@
    2397264
   ],
   "jp": "食事をするメンバーを選択してください",
-  "en": "",
+  "en": "Select who will join the meal",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1073,7 +1073,7 @@
    2397268
   ],
   "jp": "作成を依頼する迷宮の属性を選択してください",
-  "en": "",
+  "en": "Select the element of the dungeon to commission",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1086,7 +1086,7 @@
    2397272
   ],
   "jp": "追加する資金を指定して、迷宮の作成を依頼します",
-  "en": "",
+  "en": "Set the extra funds and commission the dungeon",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1099,7 +1099,7 @@
    2397276
   ],
   "jp": "入手可能品を表示します",
-  "en": "",
+  "en": "View the available items",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1112,7 +1112,7 @@
    2397280
   ],
   "jp": "討伐した魔物のリストを表示します",
-  "en": "",
+  "en": "View the list of monsters slain",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1125,7 +1125,7 @@
    2397284
   ],
   "jp": "ヘルプを表示します",
-  "en": "",
+  "en": "View help",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1138,7 +1138,7 @@
    2397288
   ],
   "jp": "追加する資金の額を設定してください",
-  "en": "",
+  "en": "Set the amount of extra funds",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1151,7 +1151,7 @@
    2397292
   ],
   "jp": "ダンジョンの成果を表示します",
-  "en": "",
+  "en": "View the results from the dungeon",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1164,7 +1164,7 @@
    2397296
   ],
   "jp": "@BLクリア",
-  "en": "",
+  "en": "@BLClear",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1177,7 +1177,7 @@
    2397300
   ],
   "jp": "@BLお気に入り",
-  "en": "",
+  "en": "@BLFavorites",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1190,7 +1190,7 @@
    2397304
   ],
   "jp": "@BL生産解除",
-  "en": "",
+  "en": "@BLClear Line",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1203,7 +1203,7 @@
    2397308
   ],
   "jp": "@BL通路削除",
-  "en": "",
+  "en": "@BLDelete Path",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1216,7 +1216,7 @@
    2397312
   ],
   "jp": "@BLワナ削除",
-  "en": "",
+  "en": "@BLDelete Trap",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1229,7 +1229,7 @@
    2397316
   ],
   "jp": "@BU情報切替",
-  "en": "",
+  "en": "@BUSwitch Info",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1242,7 +1242,7 @@
    2397320
   ],
   "jp": "@BU稼動一覧",
-  "en": "",
+  "en": "@BUActive List",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1255,7 +1255,7 @@
    2397324
   ],
   "jp": "@BUメニュー",
-  "en": "",
+  "en": "@BUMenu",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1268,7 +1268,7 @@
    2397328
   ],
   "jp": "@BU支払い一覧",
-  "en": "",
+  "en": "@BUPayment List",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1281,7 +1281,7 @@
    2397332
   ],
   "jp": "@BU施設一覧",
-  "en": "",
+  "en": "@BUFacility List",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1294,7 +1294,7 @@
    2397336
   ],
   "jp": "@BU全体表示",
-  "en": "",
+  "en": "@BUFull View",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1307,7 +1307,7 @@
    2397340
   ],
   "jp": "@DE情報",
-  "en": "",
+  "en": "@DEInfo",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1320,7 +1320,7 @@
    2397344
   ],
   "jp": "@DE解除",
-  "en": "",
+  "en": "@DEClear",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1333,7 +1333,7 @@
    2397348
   ],
   "jp": "@DE進める",
-  "en": "",
+  "en": "@DEContinue",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1346,7 +1346,7 @@
    2397352
   ],
   "jp": "@DE再生",
-  "en": "",
+  "en": "@DEPlay",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1359,7 +1359,7 @@
    2397356
   ],
   "jp": "@DE停止",
-  "en": "",
+  "en": "@DEStop",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1372,7 +1372,7 @@
    2397360
   ],
   "jp": "@DE通路配置",
-  "en": "",
+  "en": "@DEPlace Path",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1385,7 +1385,7 @@
    2397364
   ],
   "jp": "@DEワナ配置",
-  "en": "",
+  "en": "@DEPlace Trap",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1398,7 +1398,7 @@
    2397368
   ],
   "jp": "@CA設計終了",
-  "en": "",
+  "en": "@CAFinish Design",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1411,7 +1411,7 @@
    2397372
   ],
   "jp": "@CA一覧",
-  "en": "",
+  "en": "@CAList",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1424,7 +1424,7 @@
    2397376
   ],
   "jp": "@CA帰還",
-  "en": "",
+  "en": "@CAReturn",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1437,7 +1437,7 @@
    2397380
   ],
   "jp": "@LL前へ",
-  "en": "",
+  "en": "@LLPrevious",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1450,7 +1450,7 @@
    2397384
   ],
   "jp": "@RR次へ",
-  "en": "",
+  "en": "@RRNext",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1463,7 +1463,7 @@
    2397388
   ],
   "jp": "@LL@RR切替",
-  "en": "",
+  "en": "@LL@RRSwitch",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1476,7 +1476,7 @@
    2397392
   ],
   "jp": "@LL@RR魔物切替",
-  "en": "",
+  "en": "@LL@RRMonster",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1489,7 +1489,7 @@
    2397396
   ],
   "jp": "@BSメニュー",
-  "en": "",
+  "en": "@BSMenu",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1502,7 +1502,7 @@
    2397400
   ],
   "jp": "@BS停止",
-  "en": "",
+  "en": "@BSStop",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1515,7 +1515,7 @@
    2397404
   ],
   "jp": "@APカメラ",
-  "en": "",
+  "en": "@APCamera",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -1528,7 +1528,7 @@
    2397408
   ],
   "jp": "@AP@+A移動",
-  "en": "",
+  "en": "@AP@+AMove",
   "max": null,
   "box": "help",
   "status": "todo",

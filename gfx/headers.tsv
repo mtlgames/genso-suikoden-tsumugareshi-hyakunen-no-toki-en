@@ -1,0 +1,49 @@
+# Menu headings: weapon and item categories, skill schools, window titles
+@image	5:156a40
+@style	head font=FiraSansCondensed-BoldItalic size=13 fill=#f4f6f7:#c3ccd2:#7c919d edge=#0e2830:1 shadow=#0e283099:1,1 pad=0
+@style	small font=FiraSansExtraCondensed-Bold size=12.5 shear=0.16 fill=#f4f6f7:#c3ccd2:#7c919d edge=#0e2830:1 shadow=#0e283099:1,1 pad=0 min=0.6
+0,0,24,16	剣	Sword	small
+0,16,24,16	槍	Spear	small
+0,32,24,16	弓	Bow	small
+0,48,24,16	刀	Katana	small
+0,64,24,16	杖	Staff	small
+0,80,24,16	本	Book	small
+0,96,24,16	靴	Boots	small
+0,112,24,16	薬	Meds	small
+0,128,24,16	矢	Arrow	small
+24,0,32,16	装備	Equip	small
+24,16,32,16	剣術	Sword	small
+24,32,32,16	拳法	Fist	small
+24,48,32,16	槍術	Spear	small
+24,64,32,16	弓術	Bow	small
+24,80,32,16	忍術	Ninjutsu	small
+24,96,32,16	魔術	Magic	small
+24,112,32,16	呪術	Hexcraft	small
+24,128,32,16	薬術	Medicine	small
+24,144,32,16	音楽	Music	small
+56,0,32,16	旋棍	Tonfa	small
+56,16,32,16	錫杖	Ringed	small
+56,32,32,16	楽器	Music	small
+56,48,32,16	革鎧	Leather	small
+56,64,32,16	布服	Cloth	small
+56,80,32,16	指輪	Ring	small
+56,96,32,16	魔石	Magicite	small
+56,112,32,16	呪石	Malicite	small
+56,128,32,16	素材	Material	small
+56,144,32,16	食材	Food	small
+88,16,64,16	胸当て	Breastplate	head
+88,32,64,16	金属鎧	Metal Armor	head
+88,48,64,16	ドレス	Dress	head
+88,64,64,16	貴重品	Key Item	head
+88,80,64,16	友好度	Friendship	head
+88,96,64,16	習得度	Mastery	head
+88,112,64,16	ブラウス	Blouse	head
+88,128,64,16	ステータス	Status	head
+88,144,64,16	ゲーム環境	Settings	head
+88,160,64,16	連携設定	Unite Setup	head
+88,176,64,16	必要素材	Materials	head
+88,192,64,16	回復キット	Healing Kit	head
+0,160,88,16	パーティ編成	Party Setup	head
+0,176,88,16	サブメンバー	Reserve Members	head
+0,192,88,16	捨てるアイテム	Discard Items	head
+0,208,88,16	所持アイテム	Items Held	head

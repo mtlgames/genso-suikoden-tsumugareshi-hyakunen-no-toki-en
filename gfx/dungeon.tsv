@@ -1,0 +1,74 @@
+# Dungeon Making, meals, small signs
+
+# brown upright labels
+@style	meal font=FiraSansExtraCondensed-Bold size=12 fill=#553f24 pad=0.5 min=0.6
+@style	brown font=FiraSansExtraCondensed-Bold size=12 fill=#654823 pad=0.5 min=0.6
+# gold dungeon names
+@style	gold font=FiraSansCondensed-BoldItalic size=13 fill=#fffcf0:#fdf2bd:#f3e295:#a6844d edge=#48280c:1 pad=0 min=0.6
+# labels on the red bars
+@style	rate font=FiraSansCondensed-Bold size=11 fill=#fffcf6 edge=#6a4618:1 pad=1 min=0.6 clear=lerp
+# bronze button
+@style	exit font=FiraSansCondensed-Bold size=15 fill=#e8bc8a:#b07850:#56341f edge=#1b0c08:1 pad=0 min=0.6 align=center clear=none
+# digit font "day" glyph, three colour copies
+@style	dayb font=FiraSansExtraCondensed-Bold size=15 fill=#664b24 pad=0 min=0.6 align=center
+@style	dayr font=FiraSansExtraCondensed-Bold size=15 fill=#9b0e03 pad=0 min=0.6 align=center
+@style	dayp font=FiraSansExtraCondensed-Bold size=15 fill=#ccaf89 pad=0 min=0.6 align=center
+# place names, white with a dark outline
+@style	place font=FiraSansCondensed-Bold size=12.5 fill=#ffffff edge=#0e222c:1 pad=0.5 min=0.6
+# parchment help text
+@style	help font=FiraSansCondensed-Bold size=13.5 fill=#6b512a pad=1 min=0.6 clear=lerp
+
+@image	1780:31500
+0,120,48,16	食事開始	Start Meal	meal
+88,120,96,16	パーティメンバーと	With Party Members	meal
+0,136,88,16	仲のいいみんなと	With Close Friends	meal
+88,136,96,16	普段話さない人達と	With New Faces	meal
+0,152,112,16	お気に入りのメンバーと	With Favorites	meal
+120,152,88,16	お気に入りの編集	Edit Favorites	meal
+
+@image	1780:70bc0
+168,39,72,16	地の迷宮	Earth Dungeon	gold
+168,55,72,16	氷の迷宮	Ice Dungeon	gold
+168,71,72,17	炎の迷宮	Fire Dungeon	gold
+6,163,50,12	討伐率	Slay Rate	rate
+86,163,50,12	入手率	Item Rate	rate
+0,176,56,16	アイテム名	Item	brown
+72,176,72,16	モンスター名	Monster	brown
+0,192,40,16	入手数	Obtained	brown
+72,192,32,16	討伐	Slain	brown
+0,208,24,16	所持	Held	brown
+72,208,48,16	作成資金	Funds	brown
+0,224,40,16	入手金	Potch	brown
+72,224,48,16	追加効果	Bonus Effect	brown
+
+@image	1780:80080
+180,0,100,16	購入したモンスター	Monsters Bought	brown
+180,16,84,16	落としたアイテム	Items Dropped	brown
+180,32,60,16	入手金合計	Total Potch	brown
+
+# the kanji is cleared with blank grain copied from the pause button beside it, then the word is drawn over it
+@image	1780:84d40
+105,28,15,17	終了		exit	clear=50,28
+120,28,15,17	終了		exit	clear=50,28
+105,76,15,17	終了		exit	clear=50,76
+120,76,15,17	終了		exit	clear=50,76
+103,28,34,17	終了	Exit	exit
+103,76,34,17	終了	Exit	exit
+
+@image	1780:98c0
+144,0,8,16	日	D	dayb
+144,16,8,16	日	D	dayr
+144,32,8,16	日	D	dayp
+
+@image	1815:1780
+72,38,1,8	(end of a kanji)
+0,0,64,16	里への道	Village Road	place
+0,16,96,16	里への道（百）	Village Road (Past)	place
+0,32,72,16	焼けた農地	Burned Fields	place
+
+@image	818:0
+19,32,226,15	アイコンが左から右になるにつれて	The further right the icon,	help
+19,48,226,15	友好関係が良いという意味です。	the closer the friendship.	help
+
+# wooden signboard: an unreadable brush scrawl, not text; left as it is (no rows)
+@image	1805:b500

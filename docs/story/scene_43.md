@@ -1,0 +1,6 @@
+# scene_43 - Apiro Hills (アピロ丘陵, desert edge); present, 100y, 200y
+- s43_0000-0054 (present): Zaveed (Vermilion Axe) ambushes with a stronger Teras Pharma because Zoxiom is dead and their base fell; claims the Hero's mother sided with them. Jagwan and his Scalehordes kill the beast; Zaveed flees. Jagwan asks the party to fetch a woman lost in the desert (Sunil).
+- s43_0055-0196 (100y): Beltha (martial artist) and cousin Sorab (musician with war trauma; she had dragged him into the war). Jansen's music (0120-0127) and Meamei's first tune fail; a Kookaburra piece he has not written yet revives Sorab, who composes again. Meamei gets his score. 0061-0095, 0371-0387: Beltha trains Boldon / Jagwan.
+- s43_0197-0262 (200y): Cleion offers to plant a sapling in Perie Forest, cause of Laquila's guilt. Meamei / Jansen ask for music. 0233-0249: Zephon and Cleion meet, deny knowing each other, and talk exactly alike (hint; keep their English matched).
+- s43_0274-0372 (200y): first meeting with Laquila (survivor's guilt: "someone like me") and Cleion "just passing". 0309-0315: she learns Refiant has a survivor (Lethe) and runs to apologise. 0316 on: recovered. Magicite skill: Gino / Forne version.
+- s43_0373-0392: repeat chatter. s43_0393-0397: optional boss prompt, "the one Zephon spoke of" (retreat / fight). s43_0398-0406: dummies 291-299.

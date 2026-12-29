@@ -6,7 +6,7 @@
    4140
   ],
   "jp": "ここは・・・？",
-  "en": "",
+  "en": "Where... is this?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19,7 +19,7 @@
    4144
   ],
   "jp": "あなたは・・・アストリッド皇妃殿下？",
-  "en": "",
+  "en": "Your Highness... Are you Empress Astrid?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -32,7 +32,7 @@
    4148
   ],
   "jp": "ええ・・・\nあなたは英雄トルワドですね？",
-  "en": "",
+  "en": "I am... And you are the hero Thorwad, are you not?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -45,7 +45,7 @@
    4152
   ],
   "jp": "@PLYER@PLYERはともかく、\nあなたと顔を合わせることは\nできないものと思っていましたが・・・",
-  "en": "",
+  "en": "Meeting @PLYER@PLYER was one thing, but I never thought you and I could meet face to face...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -58,7 +58,7 @@
    4156
   ],
   "jp": "そうだったはずです。",
-  "en": "",
+  "en": "That's how it was supposed to be.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -71,7 +71,7 @@
    4160
   ],
   "jp": "ならば、なぜ・・・？",
-  "en": "",
+  "en": "Then why...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -84,7 +84,7 @@
    4164
   ],
   "jp": "因果の呪縛が解けたからだよ。",
-  "en": "",
+  "en": "Because the chains of cause and effect have come undone.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -97,7 +97,7 @@
    4168
   ],
   "jp": "ゼフォン！",
-  "en": "",
+  "en": "Zephon!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -110,7 +110,7 @@
    4172
   ],
   "jp": "お疲れ様。\nキミたち、本当にがんばってくれたね。",
-  "en": "",
+  "en": "Well done. You've all worked so very hard.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -123,7 +123,7 @@
    4176
   ],
   "jp": "特に@PLYER@PLYER。",
-  "en": "",
+  "en": "Especially you, @PLYER@PLYER.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -136,7 +136,7 @@
    4180
   ],
   "jp": "キミが全ての星をつないでくれたおかげで\n真の時代樹の力は最大に高まった。\nもうテラスファルマは完全に消滅したよ。",
-  "en": "",
+  "en": "You brought all the Stars together, and the True Era Tree's power reached its peak. The Teras Pharma are completely gone now.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -149,7 +149,7 @@
    4184
   ],
   "jp": "え・・・？",
-  "en": "",
+  "en": "What...?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -162,7 +162,7 @@
    4188
   ],
   "jp": "真の時代樹の力が？",
-  "en": "",
+  "en": "The power of the True Era Tree did that?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -175,7 +175,7 @@
    4192
   ],
   "jp": "どういう意味です？",
-  "en": "",
+  "en": "What do you mean?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -188,7 +188,7 @@
    4196
   ],
   "jp": "真の時代樹は、過去から未来に向かって\n無限に分岐する百万世界そのもの。",
-  "en": "",
+  "en": "The True Era Tree is the Infinity itself, branching out without end from the past toward the future.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -201,7 +201,7 @@
    4200
   ],
   "jp": "だから、もう300年の因果に\n縛られる必要はなくなったんだ。",
-  "en": "",
+  "en": "So there's no need for you to be bound by those 300 years of cause and effect anymore.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -214,7 +214,7 @@
    4204
   ],
   "jp": "キミたちは新しい世界で\nそれぞれの未来を拓くといい。",
-  "en": "",
+  "en": "Go and forge your own futures, each in your own new world.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -227,7 +227,7 @@
    4208
   ],
   "jp": "ゼフォン!?",
-  "en": "",
+  "en": "Zephon!?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -240,7 +240,7 @@
    4212
   ],
   "jp": "待ってくれ！",
-  "en": "",
+  "en": "Wait!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -253,7 +253,7 @@
    4216
   ],
   "jp": "まだ聞きたいことが・・・",
-  "en": "",
+  "en": "There is still more I want to ask you...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -266,7 +266,7 @@
    4220
   ],
   "jp": "ありがとう・・・",
-  "en": "",
+  "en": "Thank you...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -279,7 +279,7 @@
    4224
   ],
   "jp": "これでボクも安心して眠れるよ・・・",
-  "en": "",
+  "en": "Now I can finally sleep in peace...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -292,7 +292,7 @@
    4228
   ],
   "jp": "start event!!\nダミー600!!",
-  "en": "",
+  "en": "start event!!\nDummy 600!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -305,7 +305,7 @@
    4232
   ],
   "jp": "start event!!\nダミー601!!",
-  "en": "",
+  "en": "start event!!\nDummy 601!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -318,7 +318,7 @@
    4236
   ],
   "jp": "start event!!\nダミー602!!",
-  "en": "",
+  "en": "start event!!\nDummy 602!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -331,7 +331,7 @@
    4240
   ],
   "jp": "start event!!\nダミー603!!",
-  "en": "",
+  "en": "start event!!\nDummy 603!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -344,7 +344,7 @@
    4244
   ],
   "jp": "start event!!\nダミー604!!",
-  "en": "",
+  "en": "start event!!\nDummy 604!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -357,7 +357,7 @@
    4248
   ],
   "jp": "start event!!\nダミー605!!",
-  "en": "",
+  "en": "start event!!\nDummy 605!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -370,7 +370,7 @@
    4252
   ],
   "jp": "start event!!\nダミー606!!",
-  "en": "",
+  "en": "start event!!\nDummy 606!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -383,7 +383,7 @@
    4256
   ],
   "jp": "start event!!\nダミー607!!",
-  "en": "",
+  "en": "start event!!\nDummy 607!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -396,7 +396,7 @@
    4260
   ],
   "jp": "start event!!\nダミー608!!",
-  "en": "",
+  "en": "start event!!\nDummy 608!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -409,7 +409,7 @@
    4264
   ],
   "jp": "start event!!\nダミー609!!",
-  "en": "",
+  "en": "start event!!\nDummy 609!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
