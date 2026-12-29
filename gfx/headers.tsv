@@ -3,7 +3,6 @@
 @style	head font=FiraSansCondensed-BoldItalic size=13 fill=#f4f6f7:#c3ccd2:#7c919d edge=#0e2830:1 shadow=#0e283099:1,1 pad=0
 @style	small font=FiraSansExtraCondensed-Bold size=12.5 shear=0.16 fill=#f4f6f7:#c3ccd2:#7c919d edge=#0e2830:1 shadow=#0e283099:1,1 pad=0 min=0.6
 @style	thin	font=FiraSansExtraCondensed-Bold size=10.5 shear=0.16 fill=#f4f6f7:#c3ccd2:#7c919d edge=#0e2830:0.8 pad=0 min=0.6
-@style	two	font=FiraSansExtraCondensed-Bold size=8.5 lead=8 shear=0.16 fill=#f4f6f7:#c3ccd2 edge=#0e2830:0.7 pad=0 min=0.6
 0,0,24,16	剣	Sword	small
 0,16,24,16	槍	Spear	small
 0,32,24,16	弓	Bow	small
@@ -24,7 +23,7 @@
 24,128,32,16	薬術	Medicine	small
 24,144,32,16	音楽	Music	small
 56,0,32,16	旋棍	Tonfa	small
-56,16,32,16	錫杖	Ringed|Staff	two
+56,16,32,16	錫杖		small
 56,32,32,16	楽器	Instrument	thin
 56,48,32,16	革鎧	Leather	small
 56,64,32,16	布服	Cloth	small
@@ -45,6 +44,7 @@
 88,160,64,16	連携設定	Unite Setup	head
 88,176,64,16	必要素材	Materials	head
 88,192,64,16	回復キット	Healing Kit	head
+88,208,64,16	錫杖	Ringed Staff	head
 0,160,88,16	パーティ編成	Party Setup	head
 0,176,88,16	サブメンバー	Reserve Members	head
 0,192,88,16	捨てるアイテム	Discard Items	head

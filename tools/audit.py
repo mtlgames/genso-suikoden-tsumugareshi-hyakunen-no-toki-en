@@ -36,13 +36,23 @@ FIXED = (
     *((a - 0x08803F40, a - 0x08803F40 + 4)  # its single-byte patches
       for a in (0x088100DC, 0x08810104, 0x0881011C, 0x08810134, 0x0881013C, 0x08810140, 0x08810148, 0x08810230,
                 0x08810234, 0x08810864, 0x0881187C, 0x08811A10, 0x08811AD4, 0x08811B28, 0x08815DFC)),
-    *((a - 0x08803F40, a - 0x08803F40 + 4) for a in (0x088FA518, 0x088FA528)),  # x and width of the product list
+    *((0x19E920 + 10 * i, 0x19E920 + 10 * i + 4) for i in (928, 953, 957, 958)),  # labels moved by sprites.MOVED
+    *((a - 0x08803F40, a - 0x08803F40 + 4) for a in (0x088FA518, 0x088FA528,  # x and width of the product list
+                                                              0x088EC8A8, 0x088EC8AC)),  # typing speed of the epilogue
+    (0x0893D77C - 0x08803F40, 0x0893D77C - 0x08803F40 + 84),  # the width of a centred string
+    # the calls that centre a string by its length: the call, the shift and the subtractions after it, by word
+    *((a - 0x08803F40 + 4 * k, a - 0x08803F40 + 4 * k + 4) for words, calls in (
+        ((0, 2, 3), (0x0880FBA8, 0x0880FE6C, 0x08840D58, 0x08852A74, 0x08852BC4, 0x08853090)),
+        ((0, 4, 6), (0x0880FF0C,)), ((0, 4, 6, 8), (0x0881E8B8,)), ((0, 2, 3, 5), (0x0881E914, 0x0881E974)),
+        ((0, 2, 3, 4), (0x08829A50, 0x0884074C, 0x088482A4, 0x08848794, 0x08848CA8, 0x0884E47C, 0x0884FAF0, 0x08850998,
+                        0x088520D8)),
+        ((0, 2), (0x0881659C,)), ((0, 2, 9), (0x08816B68,)), ((0, 6), (0x088EDF64,))) for a in calls for k in words),
     (0x1A35A0, 0x1A35C8),  # the enemy-letter helper, in the unused fourth key page
     *((a, a + 4) for a in (0x52CAC, 0x52D28, 0x52E00, 0x53178, 0x5333C, 0x53698)),  # its calls
 )
 # text pools that may hold English, with their ends; the input grids and the line-break table stay
 POOLS = {"database": 0x19D06C, "prompts": 0x232944, "credits": 0x2368F8, "help": 0x249308}
-# sprite records (x, y, w, h, page: u16) of the redrawn textures: only the width may change, and only grow
+# sprite records (x, y, w, h, page: u16) of the redrawn textures: the width may only grow; two cells moved (FIXED)
 SPRITES = ((0x19E920, 720, 741), (0x19E920, 902, 947), (0x19E920, 951, 998), (0x19E920, 1054, 1057),
            (0x234716, 0, 3))
 FONT_SHEET = (0x6A700 + 0x30, 0x6A700 + 0x30 + 320 * 96 // 2)  # entry 5: the 4bpp Latin sheet

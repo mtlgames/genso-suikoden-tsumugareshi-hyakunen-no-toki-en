@@ -75,7 +75,7 @@ def prewrapped(elf, log=None):
 SCRIPT_MAX = 0x40000  # the script buffer; the event pictures are loaded right behind it (docs/re/text.md)
 
 
-def replace_scene(blob, strings, log=None):
+def replace_scene(blob, strings, log=None, room=SCRIPT_MAX):
     log = Log(blob) if log is None else log
     h = list(struct.unpack_from("<11I", blob))
     if not strings:
@@ -92,7 +92,7 @@ def replace_scene(blob, strings, log=None):
         # The debug names of the flags and variables: the loader stores their addresses, nothing reads them.
         log.splice(result, h[8] - grown, h[10] - h[8], bytes(16), "debug names")
         h[9:] = [h[8] + 8, h[8] + 16]
-        if h[10] > SCRIPT_MAX:
+        if h[10] > room:
             raise ValueError(f"script of {h[10]:#x} bytes: the game's buffer holds {SCRIPT_MAX:#x}")
     log.splice(result, h[7], h[8] - grown - h[7], table, "message table")
     log.put(result, 0, struct.pack("<11I", *h), "scene header")
@@ -101,7 +101,7 @@ def replace_scene(blob, strings, log=None):
     return bytes(result)
 
 
-def scenes(banks, edits, logs=None):
+def scenes(banks, edits, logs=None, room=SCRIPT_MAX):
     """(id, unpacked entry) of the font and every scene; logs: a dict that receives each scene's write log."""
     with ROM.open("rb") as disc:
         base = next(lba * archive.SECTOR for path, lba, _, _ in build.iso9660.listing(disc)
@@ -117,7 +117,7 @@ def scenes(banks, edits, logs=None):
                 log = Log(original)
                 if logs is not None:
                     logs[sid] = log
-                yield sid, replace_scene(original, strings, log)
+                yield sid, replace_scene(original, strings, log, room)
 
 
 PHDR = struct.Struct("<8I")  # type, offset, vaddr, paddr, filesz, memsz, flags, align

@@ -22,7 +22,7 @@
 0,120,48,16	食事開始	Start Meal	meal
 88,120,96,16	パーティメンバーと	With Party Members	meal
 0,136,88,16	仲のいいみんなと	With Close Friends	meal
-88,136,96,16	普段話さない人達と	With New Faces	meal
+88,136,96,16	普段話さない人達と	People I Rarely Talk To	meal
 0,152,112,16	お気に入りのメンバーと	With Favorite Members	meal
 120,152,88,16	お気に入りの編集	Edit Favorites	meal
 
@@ -42,7 +42,7 @@
 72,224,48,16	追加効果	Bonus Effect	brown
 
 @image	1780:80080
-180,0,100,16	購入したモンスター	Monsters Bought	brown
+180,0,100,16	進入したモンスター	Monsters Entered	brown
 180,16,84,16	落としたアイテム	Items Dropped	brown
 180,32,60,16	入手金合計	Total Potch	brown
 

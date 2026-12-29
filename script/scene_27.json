@@ -422,7 +422,7 @@
    12088
   ],
   "jp": "ハナっから親のカタキみてえに見るのは\nやめてくれねえか？",
-  "en": "So how about you quit glaring at us like we killed your folks? We only just got here.",
+  "en": "We only just got here. So how about you quit glaring at us like we killed your folks?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -1020,7 +1020,7 @@
    12272
   ],
   "jp": "ま、言うわけはねえか。",
-  "en": "Well, you wouldn't tell me, would you.",
+  "en": "Well, I don't suppose you'd tell me.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

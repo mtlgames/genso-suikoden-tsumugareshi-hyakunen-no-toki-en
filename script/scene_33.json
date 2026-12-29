@@ -1475,7 +1475,7 @@
    33368
   ],
   "jp": "と言うか、\nここさっきも通らなかったか？",
-  "en": "More to the point, didn't we pass through here already?",
+  "en": "Wait, didn't we come through here already?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3308,7 +3308,7 @@
    33932
   ],
   "jp": "まあ、どうしてもと言うなら\nキミたちの仲間の鍛冶師を連れておいで！",
-  "en": "Well, if you absolutely insist, bring me that blacksmith friend of yours!",
+  "en": "Well, if you absolutely insist, bring me a blacksmith friend of yours!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3334,7 +3334,7 @@
    33940
   ],
   "jp": "キミたちの仲間の鍛冶師を連れて来れば\nボクの技術を教えてあげないでもないよ。",
-  "en": "If you bring me that blacksmith friend of yours, I might just be persuaded to teach my techniques.",
+  "en": "Bring me one of your blacksmiths and I might just be persuaded to pass on my techniques.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

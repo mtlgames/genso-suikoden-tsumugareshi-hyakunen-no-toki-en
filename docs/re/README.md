@@ -15,7 +15,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [markers.md](markers.md) | marker insertion, proportional widths, glyph changes, native views | signed ISO, readback, PPSSPP measurements |
 | [text.md](text.md) | encoding, script and EBOOT strings, control codes, wrapper, fonts, name entry | verified (incl. proportional Latin font in-game via `msgview.py`) |
 | [graphics.md](graphics.md) | `.tx` texture format, every graphics-text element, movies | verified decode; map skins not surveyed |
-| [debug.md](debug.md) | mode loop, cold-boot warps, map/town tables, dialogue buffer, save layout & checksum | verified (`tools/debug/verify.py`) |
+| [debug.md](debug.md) | mode loop, cold-boot warps, map/town tables, dialogue buffer, battle units, characters, save layout & checksum, the QA tours, centring | verified (`tools/debug/verify.py`, the tours) |
 
 Tools: `tools/archive.py`, `tools/tex.py`, `tools/debug/warp.py`, `tools/debug/save.py`, `tools/debug/msgview.py`, `tools/debug/verify.py`, `tools/debug/ramdump.py`, `tools/debug/breakread.py`.
 Route to the first in-engine dialogue: `tools/routes/newgame.txt` (to the opening movie), then hold Start per movie.

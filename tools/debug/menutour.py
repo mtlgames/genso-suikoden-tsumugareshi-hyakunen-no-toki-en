@@ -100,10 +100,29 @@ def roster(host):
 
 
 def ending(host):
-    """All 108 joined; the epilogue pages, then the staff roll."""
+    """All 108 joined and the names given; the last epilogue page, then the staff roll."""
     warp.wbytes(host.ws, 0x08A69C44, bytes.fromhex("ffffffffffffffffffffffffff0f0000"))
+    for at, name in ((0, b"Hero"), (0x14, b"Silver Dawn"), (0x28, b"Lakeside Fortress")):
+        warp.wbytes(host.ws, warp.GAMESTATE + at, name.ljust(20, b"\0"))
     host.route("80 -")
     warp.wbytes(host.ws, 0x08A69BD4, b"\x6a")
+
+
+EPILOGUE = 0x08AEBB7C  # its state: +4 phase, +0x14 frames to wait before anything goes on
+
+
+def hold(host):
+    """Nothing on the epilogue or the staff roll moves for the next 255 frames."""
+    warp.wbytes(host.ws, warp.r32(host.ws, EPILOGUE) + 0x14, b"\xff")
+
+
+def written(host):
+    """Until the last page has all its letters; it stays."""
+    for _ in range(100):
+        host.route("10 -")
+        if warp.r32(host.ws, warp.r32(host.ws, EPILOGUE) + 4) & 0xFFFF == 20:
+            return hold(host)
+    raise ValueError("the last epilogue page never ended")
 
 
 ROOM = "6 circle;60 -;6 up;25 -;6 circle;120 -"
@@ -116,11 +135,11 @@ HOSTS = {
     "friends": ("menu_status", ["6 right;60 -"] * 2, ["name"]),
     "places": ("world_map", [], ["place"]),
     "journal": ("menu_adventure", [], ["objective"]),
-    "main": ("menu_main", [], ["label", "job", "star", "number", "total", "year", "save"]),
+    "main": ("menu_main", [], ["label", "job", "star", "number", "total", "year"]),
     "system": ("menu_system", [], ["guide"]),
-    "facilities": ("home_facilities", [], ["facility"]),
+    "facilities": ("home_facilities", ["6 down;40 -;6 circle;150 -;6 cross;60 -;6 cross;200 -;6 triangle;90 -"], ["facility"]),
     "answers": ("home_facilities", ["6 circle;90 -"], ["answer"]),
-    "message": ("clear_data", [], ["prompt"]),
+    "message": ("clear_data", [], ["prompt", "save"]),
     "hunt": ("name_entry", [unlock, "6 down;30 -;" * 4 + ROOM, NEXT_PAGE, NEXT_PAGE], ["mission", "enemy", "record", "heading"]),
     "rulebook": ("menu_rulebook", [], ["chapter", "topic", "article"]),
     "shop": ("shop_item", [], ["shop"]),
@@ -129,16 +148,21 @@ HOSTS = {
     "plates": ("prologue_dlg", [], ["plate"]),
     "log": ("prologue_dlg", [*FIGHT, *["6 circle;40 -"] * 4], ["battle"]),
     "commands": ("prologue_dlg", FIGHT, ["command"]),
-    "ending": ("credits", [ending, "200 -", "200 -"], ["ending"]),
-    "staff": ("credits", [ending, "600 -", "500 -"], ["credits"]),
+    "bar": ("prologue_dlg", [*FIGHT, "6 down;30 -;6 circle;60 -"], ["skill_bar"]),
+    "ending": ("credits", [ending, written], ["ending"]),
+    "staff": ("credits", [ending, written, "255 -", "1000 -", hold], ["credits"]),
 }
-BORROWED = {"job": "label", "star": "label", "number": "label", "total": "label", "year": "label", "save": "label"}
+BORROWED = {"job": "label", "star": "label", "number": "label", "total": "label", "year": "label", "save": "prompt"}
+# a screen laid out for the strings it opened with: the way out and in again after each change
+REOPEN = {"objective": "6 cross;60 -;6 circle;80 -", "facility": "6 circle;150 -;6 cross;200 -;6 triangle;90 -"}
+HELD = ("ending", "credits")  # screens that would go on by themselves
+LASTS = {"battle": 25}  # pictures before the game closes the box; then the way there again
 MAIN, TARGETS, SKILL = (0, 145, 145, 250), (260, 80, 480, 230), (200, 60, 480, 250)
 CROPS = {  # what one picture on a sheet shows of the screen
     "item": (0, 70, 244, 236), "item_info": (250, 150, 470, 236), "button": (230, 250, 480, 272),
-    "skill_info": SKILL, "stat": SKILL, "name": (0, 70, 180, 122), "place": (120, 0, 440, 84), "objective": (0, 20, 250, 120),
-    **{group: MAIN for group in ("label", "job", "star", "number", "total", "year", "save")},
-    "guide": (0, 8, 480, 34), "facility": (0, 20, 160, 145), "prompt": (0, 70, 480, 195), "mission": (0, 74, 270, 100),
+    "skill_info": SKILL, "stat": SKILL, "skill_bar": (0, 0, 480, 40), "name": (0, 70, 180, 122), "place": (120, 0, 440, 84), "objective": (0, 20, 250, 172),
+    **{group: MAIN for group in ("label", "job", "star", "number", "total", "year")},
+    "guide": (0, 22, 480, 48), "facility": (0, 40, 220, 145), "prompt": (0, 70, 480, 195), "mission": (0, 74, 270, 100),
     "enemy": TARGETS, "record": TARGETS, "heading": TARGETS, "chapter": (0, 20, 170, 80), "topic": (0, 20, 480, 80),
     "article": (175, 20, 480, 250), "shop": (0, 130, 230, 175), "track": (0, 20, 400, 148), "bio": (230, 50, 480, 260),
     "legacy": (230, 210, 480, 260), "plate": (0, 160, 240, 200), "battle": (0, 180, 480, 215),
@@ -208,6 +232,8 @@ def tour(name, iso, states, root):
         log += native
         for group in groups:
             slots = [i for i in native if host.rows[i]["group"] == BORROWED.get(group, group)]
+            if group == "credits":
+                slots = slots[2:-2]  # the rows that enter and leave are cut by the edge of the screen
             wanted = [i for i, row in host.rows.items() if row["group"] == group]
             if not slots:
                 problems.append(f"{name}: no {group} string on the screen")
@@ -218,14 +244,25 @@ def tour(name, iso, states, root):
             blank = host.frame().crop(CROPS.get(group, (0, 0, 480, 272)))
             for n in range(0, len(wanted), len(slots)):
                 part = wanted[n:n + len(slots)]
+                if len(shown) % LASTS.get(group, 9999) == 0 and shown:
+                    host.load(scene)
+                    for step in steps:
+                        host.route(step) if isinstance(step, str) else step(host)
+                if group in HELD:
+                    hold(host)
                 # the picture comes some frames after the swap; from a blank screen a late one shows nothing and is
                 # reported, never the strings of the label before
                 host.swap(dict.fromkeys(slots, b" "))
                 host.route("6 -")
                 host.swap(dict(zip(slots, [sample(texts[i], group, longest) for i in part] + [b" "] * len(slots))))
-                host.route("8 -")
+                host.route(REOPEN.get(group, "8 -"))
                 shown.append((part, host.frame()))
-                change = ImageChops.difference(blank, shown[-1][1].crop(CROPS.get(group, (0, 0, 480, 272))))
+                seen = shown[-1][1].crop(CROPS.get(group, (0, 0, 480, 272)))
+                if group == "battle":  # the scene behind it moves: count the letters' white
+                    r, g, b = seen.split()
+                    change = ImageChops.darker(ImageChops.darker(r, g), b).point(lambda v: 255 * (v > 235))
+                else:
+                    change = ImageChops.difference(blank, seen)
                 if sum(change.convert("L").point(lambda v: v > 24).histogram()[1:2]) < 8:
                     problems.append(f"{name}: {group} {part} changes nothing on the screen")
                     continue
@@ -244,7 +281,8 @@ def tour(name, iso, states, root):
 def stamp(name, iso):
     """What a host's pictures depend on."""
     seen = hashlib.sha1(repr((name, str(iso == ROM), HOSTS[name][0], HOSTS[name][2])).encode())
-    for path in ("tools/debug/menutour.py", "tools/debug/menus.py", "tools/latin.py", "tools/insert.py", "tools/layout.py", "tools/names.py", "tools/foes.py"):
+    for path in ("tools/debug/menutour.py", "tools/debug/menus.py",
+                 *(f"tools/{m}.py" for m in ("latin", "insert", "layout", "names", "foes", "popups", "sprites"))):
         seen.update((ROOT / path).read_bytes())
     seen.update(repr([(i, r["en"]) for i, r in rows().items()
                       if r["group"] in (*HOSTS[name][2], "enemy", "command", "item")]).encode())

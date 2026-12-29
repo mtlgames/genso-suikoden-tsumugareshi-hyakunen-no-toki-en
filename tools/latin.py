@@ -20,7 +20,9 @@ COUNT = 130
 CELL, BASELINE = 18, 13.75  # leaves room for the tail of "g"
 SIZE = 16.8  # for the advances: capitals as tall as the original's
 DRAWN = 16  # the engine truncates advance * size / 18, so letters drawn at SIZE would touch
-SPACE, DOT = 5, 6  # DOT keeps the dots of "..." apart
+# DOT keeps the dots of "..." apart. "i" at its own 4 gets 3 px in dialogue and fuses with its neighbours ("Vermilion");
+# at 5 it gets 4 there and still 3 in the menus (size 14).
+SPACE, WIDER = 5, {".": 6, "i": 5}
 ROWS = (26, 52, 78, 104, 130)  # the drawer finds the atlas row from the glyph number
 
 
@@ -37,7 +39,7 @@ def cells():
         char = chars.get(glyph, "@" if glyph == 79 else " ")
         if glyph == 79:  # drawn for any code the table lacks
             char = "@"
-        width = {" ": SPACE, ".": DOT}.get(char) or max(3, round(font.getlength(char)))
+        width = {" ": SPACE, **WIDER}.get(char) or max(3, round(font.getlength(char)))
         if char == " ":
             result[glyph] = (char, 316, row * CELL, width)  # blank right edge, kept clear below
             continue
@@ -74,7 +76,7 @@ def image():
         if char == " ":
             continue
         cell = Image.new("L", (width, CELL), 0)
-        ImageDraw.Draw(cell).text((0, BASELINE), char, 255, font=font, anchor="ls")
+        ImageDraw.Draw(cell).text((0.5 * (char == "i"), BASELINE), char, 255, font=font, anchor="ls")
         sheet.paste(cell, (x, y))
     return sheet
 

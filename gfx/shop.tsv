@@ -107,7 +107,7 @@
 213,27,54,11	未クリア	Not Cleared	btnblue
 149,43,54,11	クリア済	Cleared	btngold
 213,43,54,11	未クリア	Not Cleared	btngold
-0,184,216,32	ハンティング成功！	Hunt Complete!	hunt	dy=-0.8
+0,184,216,32	ハンティング成功！	Hunt Complete!	hunt	dy=-1.5 size=24
 
 @image	5:b26c0
 # background rebuilt from the ALL icon (same plate): its clean top and bottom rows copied, the middle blended between them
@@ -130,11 +130,11 @@
 73,40,22,6	200年前		c200l	clear=1,40
 73,31,22,9	200年前		c200l	clear=vlerp
 26,2,20,19	現代	Now	nowd	clear=none
-50,2,20,19	100年前	100|Ago	c100d	clear=none
-74,2,20,19	200年前	200|Ago	c200d	clear=none
+50,2,20,19	100年前	100y|Ago	c100d	clear=none
+74,2,20,19	200年前	200y|Ago	c200d	clear=none
 26,26,20,19	現代	Now	nowl	clear=none
-50,26,20,19	100年前	100|Ago	c100l	clear=none
-74,26,20,19	200年前	200|Ago	c200l	clear=none
+50,26,20,19	100年前	100y|Ago	c100l	clear=none
+74,26,20,19	200年前	200y|Ago	c200l	clear=none
 
 @image	5:6e400
 104,96,64,16	冒険状況	Adventure Log	log

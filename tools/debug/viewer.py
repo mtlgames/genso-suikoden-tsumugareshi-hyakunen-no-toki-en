@@ -40,7 +40,7 @@ BUFFER = 0x40000  # the loader refuses a larger script
 EVENT_SIZE = 44
 SILENT = 0xFFFF
 NOTICE, SPEECH, PROMPT = 9, 7, 10
-NAMES = {"@PLYER": (0, "Hero"), "@MYGROUP": (0x14, "Liberators"), "@MYHOMENM": (0x28, "Lakeside Fortress")}
+NAMES = {"@PLYER": (0, "Hero"), "@MYGROUP": (0x14, "Silver Dawn"), "@MYHOMENM": (0x28, "Lakeside Fortress")}
 TYPING, READY = 0x0B, {SPEECH: 0x0C, NOTICE: 0x0C, PROMPT: 0x0E}  # steps inside a command
 TEXT_AT = {SPEECH: (40, 204, 440, 264), NOTICE: (40, 85, 440, 190), PROMPT: (40, 204, 440, 264)}
 INK = 20  # bright pixels per letter: 38 and more in a drawn box, 0-3 in a blank one
@@ -106,8 +106,11 @@ def formatted(raw):
 def ink(op, raw, image):
     """Bright pixels in the text area per visible letter; None without letters. A blank or half-typed box is far lower."""
     letters = sum(c.isalnum() for c in re.sub("@(\\+?.|[A-Z]{2}|[0-9]{2})", "", raw.decode("cp932", "replace")))
-    r, g, b = image.crop(TEXT_AT[op]).split()  # the brightest channel: @21 and @23 write whole lines in a colour
-    bright = ImageChops.lighter(ImageChops.lighter(r, g), b).point(lambda v: v > 170).histogram()[1]
+    r, g, b = image.crop(TEXT_AT[op]).split()
+    if op == NOTICE:  # its box is see-through and narrow: only the letters are pure white, not the bright ground beside it
+        bright = 5 * ImageChops.darker(ImageChops.darker(r, g), b).point(lambda v: v > 235).histogram()[1]
+    else:  # the brightest channel: @21 and @23 write whole lines in a colour
+        bright = ImageChops.lighter(ImageChops.lighter(r, g), b).point(lambda v: v > 170).histogram()[1]
     return bright / letters if letters else None
 
 
@@ -176,11 +179,17 @@ class Viewer:
         else:
             raise RuntimeError(f"command {number} {record} stopped at {pc}, step {step:#x}")
         text = self.ws.mem(msgview.DLG_BUF, 332).split(b"\0")[0]
-        for _ in range(6):  # the text is drawn a few frames after the step changes
+        before = -1
+        for wait in range(40 if op == NOTICE else 6):  # the text is drawn some frames after the step changes
             self.step(2)
             image = self.frame()
-            if (drawn := ink(op, text, image)) is None or drawn >= INK:
+            drawn = ink(op, text, image)
+            if drawn is None:  # only marks ("!?", "......"): too little ink to tell, so give it the full time
+                if wait >= 5:
+                    break
+            elif drawn >= INK and (op != NOTICE or drawn == before):  # a notice types its letters out
                 break
+            before = drawn
         if op == PROMPT:  # take the first answer, then go on here whatever it leads to
             self.step(3, ["circle"])
             for _ in range(40):
@@ -246,7 +255,7 @@ def show_block(iso, state, folder, sid, blob, part, stamp):
 def blocks(iso, out, scenes=None):
     """[(folder, scene id, script, records, hash of what the block shows and how)] of an image"""
     how = hashlib.sha1(str(iso == ROM).encode())
-    for path in (Path(__file__), ROOT / "tools/latin.py", ROOT / "tools/insert.py"):  # the font and the drawing
+    for path in (Path(__file__), *(ROOT / "tools" / f"{m}.py" for m in ("latin", "insert", "popups"))):  # font, drawing
         how.update(path.read_bytes())
     rows = json.loads((ROOT / "script/eboot_database.json").read_text(encoding="utf-8"))
     how.update(repr([r["en"] for r in rows if r["box"] == "name" or r["offset"] < rows[300]["offset"]]).encode())

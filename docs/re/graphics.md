@@ -63,5 +63,6 @@ on-screen Japanese in the frames viewed (12 per movie). Subtitles: `movies/subs.
 redrawn texture was then searched for in all 13,031 entries, and all 1,189 unique textures with a side that is no power
 of two (user-interface art, not model skins) were viewed. That also found 5:161e40.
 
-**Not surveyed:** power-of-two textures inside `.MAP` and `.ax` entries (map and model skins) were not viewed;
-a Japanese signboard there would show up in QA.
+**Skins (2026-12-30, phase 8):** all 8,313 unique power-of-two textures of 64x32 and up (map and model skins, any entry)
+were viewed by codex on contact sheets. Only the signboard 1805:b500 above was flagged. 511 of 32x32 were left out as too
+small for writing.

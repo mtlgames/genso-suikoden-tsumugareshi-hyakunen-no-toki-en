@@ -3,7 +3,8 @@
 The executable holds tables of records (x, y, width, height, page: u16) drawn by index: 1,145 of them at ELF
 0x19e920, 143 at 0x234716. A label's record is as wide as its Japanese, so wider English in the same cell is cut off.
 RANGES lists the records of each redrawn texture that serve less than the whole cell (found by matching record origins
-to the label rects of gfx/*.tsv); a record only ever grows, and never past its label's rect.
+to the label rects of gfx/*.tsv); a record only ever grows, and never past its label's rect. MOVED points a record at
+another cell of its texture, where a word has room that its own 28 px cell does not give.
 """
 import struct
 
@@ -15,6 +16,22 @@ MENU, BATTLE, SIZE = 0x19E920, 0x234716, 10
 # texture: (table, first record, last record)
 RANGES = {"5:156a40": (MENU, 902, 947), "5:15b140": (MENU, 951, 998), "5:13d300": (MENU, 720, 741),
           "5:12c6c0": (MENU, 1054, 1057), "8:1a5c40": (BATTLE, 0, 3)}
+# (table, record): (its cell, the new one)
+MOVED = {(MENU, 928): ((56, 16), (88, 208)),  # Ringed Staff
+         (MENU, 953): ((0, 48), (46, 224)),  # Intelligence
+         (MENU, 957): ((0, 64), (46, 240)),  # Swordsman
+         (MENU, 958): ((64, 48), (46, 256))}  # Martial Artist
+
+
+def origin(elf, at):
+    """Where the record at a file offset looks for its label in the English texture."""
+    place = struct.unpack_from("<2H", elf, at)
+    for (table, i), (old, new) in MOVED.items():
+        if at == table + SIZE * i:
+            if place != old:
+                raise ValueError(f"sprite record {i} is not at {old}")
+            return new
+    return place
 
 
 def widened(elf, ref, rows, image):
@@ -23,9 +40,9 @@ def widened(elf, ref, rows, image):
     table, first, last = RANGES[ref]
     result = {}
     for at in range(table + SIZE * first, table + SIZE * (last + 1), SIZE):
-        x, y, w, _, _ = struct.unpack_from("<5H", elf, at)
+        w, = struct.unpack_from("<H", elf, at + 4)
         for (rx, ry, rw, rh), *_ in rows:
-            if (x, y) != (rx, ry):
+            if origin(elf, at) != (rx, ry):
                 continue
             columns = np.flatnonzero(ink[ry:ry + rh, rx:rx + rw].any(0))
             if len(columns) and columns[-1] + 1 > w:
@@ -49,4 +66,6 @@ def patch(elf, labels, log=None):
             done.add(ref)
     if done != RANGES.keys():
         raise ValueError(f"sprite ranges without a texture: {RANGES.keys() - done}")
+    for (table, i), (_, new) in MOVED.items():
+        log.put(result, table + SIZE * i, struct.pack("<2H", *new), f"sprite cell of record {i}")
     return bytes(result)

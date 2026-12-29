@@ -1,6 +1,6 @@
 """Watch the subtitled movies in the built game: one shot at the middle of every cue.
 
-    python -X utf8 tools/debug/movies.py [ID..] [--rom ISO] [--out work/qa/movies] [--jobs 3]
+    python -X utf8 tools/debug/movies.py [ID..] [--rom ISO] [--out work/qa/tour/movies] [--jobs 3]
 
 Cold-boots into each movie (mode 6, movie index = data.dat id - 3051) and writes <out>/<id>/<n>.png per cue and the
 sheet <out>/<id>.png. Each tile is labelled with the cue's number and start time: read its subtitle against movies/subs.tsv.
@@ -68,7 +68,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("ids", nargs="*", type=int, default=list(subtitles.cues()))
     ap.add_argument("--rom", type=Path, default=BUILD)
-    ap.add_argument("--out", type=Path, default=ROOT / "work/qa/movies")
+    ap.add_argument("--out", type=Path, default=ROOT / "work/qa/tour/movies")
     ap.add_argument("--jobs", type=int, default=3)
     args = ap.parse_args()
     with ThreadPoolExecutor(args.jobs) as pool:

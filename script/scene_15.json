@@ -16828,7 +16828,7 @@
    133232
   ],
   "jp": "？\n（誰かいた？）",
-  "en": "? (Was somebody there?)",
+  "en": "Huh? (Was somebody there?)",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -17088,7 +17088,7 @@
    133312
   ],
   "jp": "？\nなに、イリア？",
-  "en": "? What is it, Ilia?",
+  "en": "Hm? What is it, Ilia?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -17361,7 +17361,7 @@
    133396
   ],
   "jp": "（息子の噂も聞いてる。\n　たしか、アイオニアでも１、２を争う\n　実力の持ち主だって）",
-  "en": "(I've heard rumors about the son, too. They say he's one of the top two archers in all of Ionia.)",
+  "en": "(I've heard about him, too. They say he's one of the best archers in all of Ionia. Maybe even the best.)",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -18492,7 +18492,7 @@
    133744
   ],
   "jp": "（・・・それは・・・）",
-  "en": "(...That's... a bit much...)",
+  "en": "(...That's...)",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -18635,7 +18635,7 @@
    133788
   ],
   "jp": "（きれいな人だったな。\n　憧れてたっけ・・・）",
-  "en": "(She was beautiful. I really looked up to her...)",
+  "en": "(She was beautiful. She was my hero...)",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19025,7 +19025,7 @@
    133908
   ],
   "jp": "でも乙女って・・・\n・・・これってわたしも\nまざってていいのかしら・・・",
-  "en": "But, 'maidens'... ...I wonder, is it really all right for me to be included...?",
+  "en": "But... \"maidens\"? I wonder if it's really all right for me to join in...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19623,7 +19623,7 @@
    134092
   ],
   "jp": "イリアは半端な男を捕まえちゃだめよ！\nこの中じゃ、\n一番良い男を捕まえられそうなんだから。",
-  "en": "Ilia, don't you go settling for some half-baked guy! Out of all of us, you've got the best shot at landing a really good one.",
+  "en": "Ilia, don't you go settling for just anybody! Out of all of us, you've got the best shot at landing a really great guy.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

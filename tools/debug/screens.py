@@ -3,8 +3,8 @@
     python -X utf8 tools/debug/screens.py [NAME,..] [--jp] [--rom ISO] [--states DIR] [--out DIR] [--jobs 3]
 
 TOURS: name -> (scene state, steps). A step is a route (`emu.py` syntax) or a function below; one picture is taken after
-each step, and <out>/<name>.png is the sheet of a tour, its pictures at 960 px, numbered. --jp runs the original with
-the states of work/states and writes to work/qa/tour_jp/screens, so every sheet has its twin. A sheet is skipped while
+each step, and <out>/<name>_NN.png are the tour's sheets, two pictures each at 960 px. --jp runs the original with the
+states of work/states and writes to work/qa/tour_jp/screens, so every sheet has its twin. A tour is skipped while
 <out>/<name>.txt holds the hash of its steps and image.
 """
 import argparse
@@ -23,6 +23,7 @@ import warp  # noqa: E402
 from menus import last_words  # noqa: E402
 from menutour import FIGHT, NEXT_PAGE, ROOM, ending, roster  # noqa: E402
 from paths import BUILD, ROM, ROOT  # noqa: E402
+from sprites import BATTLE, MENU  # noqa: E402
 
 CHARS, EACH = warp.GAMESTATE + 0x804, 0x6C  # tools/debug/save_layout.md
 
@@ -98,6 +99,75 @@ def fortress(screen):
     screen.route("320 -;6 triangle;60 -")
 
 
+def heard_out(screen):
+    """Press through Gino's first talk, whose number of messages differs between the versions; flag 54 turns at its end."""
+    byte = warp.SCRIPTOBJ + 0x14 + 54 // 8
+    before = screen.ws.mem(byte, 1)[0] >> 54 % 8 & 1
+    for _ in range(60):
+        screen.route("6 circle;30 -")
+        if screen.ws.mem(byte, 1)[0] >> 54 % 8 & 1 != before:
+            return screen.route("120 -")
+    raise ValueError("the dungeon talk does not end")
+
+
+def quiet(step):
+    """A step that changes no picture."""
+    step.quiet = True
+    return step
+
+
+UNITS, EACH_UNIT = 0x08A6E1D0, 0x198  # a battle's fighters: 9 of the party, then the enemies; HP | 0x8000 at +0x1C and +0x2C
+
+
+def hit_points(screen, first, last, value):
+    for unit in range(first, last + 1):
+        for at in (0x1C, 0x2C):
+            warp.w16(screen.ws, UNITS + unit * EACH_UNIT + at, 0x8000 | value)
+
+
+@quiet
+def weak_enemies(screen):
+    hit_points(screen, 9, 14, 1)
+
+
+@quiet
+def weak_party(screen):
+    hit_points(screen, 0, 5, 1)
+
+
+def party_of(*who):
+    """These characters are the party. The first knows every skill of the class, the second almost knows the next one."""
+    @quiet
+    def step(screen):
+        slots = [struct.pack("<HHI", w, 0x4001, place) for w, place in zip(who, (0x10, 0x09, 0x00, 0x08, 0x01, 0x11))]
+        warp.wbytes(screen.ws, warp.GAMESTATE + 0xF9C, b"".join(slots + [b"\xff\xff" + bytes(6)] * (6 - len(who))))
+        warp.wbytes(screen.ws, CHARS + who[0] * EACH + 0x16, struct.pack("<6H", *[100] * 6))
+        warp.wbytes(screen.ws, CHARS + who[1] * EACH + 0x16, struct.pack("<6H", 100, 98, 50, 0, 0, 0))
+    step.__name__ = f"party_of{who}"
+    return step
+
+
+SPRITES = 0x08803F40  # sprite records (x, y, w, h, page) of the program: sprites.py
+
+
+def shown_as(table, records, *cells):
+    """Draw another label of the same texture: each of these sprite records becomes the record given for it."""
+    def step(screen):
+        for targets, source in zip(records, cells):
+            new = screen.ws.mem(SPRITES + table + 10 * source, 10)
+            for record in targets:
+                warp.wbytes(screen.ws, SPRITES + table + 10 * record, new)
+        screen.route("6 -")
+    step.__name__ = f"shown_as{table, records, cells}"
+    return step
+
+
+# One record for each of the 28 names in the texture of the Unite teams, but the lancers', which two lancers show.
+TEAMS = (1070, 1071, 1072, 1073, 1074, 1075, 1076, 1077, 1078, 1079, 1080, 1082, 1083, 1084, 1087, 1088, 1089, 1094, 1098,
+         1106, 1110, 1115, 1119, 1123, 1124, 1128, 1130)
+LANCERS = tuple(range(1101, 1106))
+
+
 def long_names(screen):
     """Twelve of the widest letter in each name the player types."""
     for at in (0, 0x14, 0x28):
@@ -115,7 +185,16 @@ def facility(number, *steps, list_entry=None):
     return "name_entry", [fortress, ";".join(way), *steps]
 
 
-OK, BACK, DOWN, RIGHT = "6 circle;60 -", "6 cross;60 -", "6 down;30 -", "6 right;60 -"
+def quiet_route(step):
+    """The step without its picture."""
+    @quiet
+    def run(screen):
+        screen.route(step) if isinstance(step, str) else step(screen)
+    run.__name__ = f"quiet {step if isinstance(step, str) else step.__name__}"
+    return run
+
+
+OK, BACK, DOWN, RIGHT ="6 circle;60 -", "6 cross;60 -", "6 down;30 -", "6 right;60 -"
 NEXT_TAB, TRIANGLE, SQUARE = "6 rtrigger;60 -", "6 triangle;60 -", "6 square;60 -"
 YES = "6 up;25 -;6 circle;100 -"  # a prompt opens on No
 TOURS = {
@@ -138,9 +217,9 @@ TOURS = {
     "music": facility(1, DOWN, OK, DOWN, OK, NEXT_TAB),
     "movies": facility(1, DOWN + ";" + DOWN, OK, DOWN, OK),
     "trade": facility(2, "6 circle;300 -", NEXT_PAGE, NEXT_PAGE, NEXT_TAB, NEXT_PAGE, NEXT_PAGE, NEXT_PAGE),
-    "dungeon": facility(3, ";".join(["6 circle;100 -"] * 12), OK, RIGHT, OK, "6 up;30 -;6 circle;200 -", NEXT_PAGE, NEXT_PAGE),
-    "dungeon_lists": facility(3, ";".join(["6 circle;100 -"] * 12 + [DOWN]), OK, NEXT_TAB, BACK + ";" + DOWN, OK,
-                              NEXT_TAB, BACK + ";" + DOWN, OK),
+    "dungeon": facility(3, heard_out, OK, RIGHT, OK, YES, NEXT_PAGE, NEXT_PAGE, NEXT_PAGE, NEXT_PAGE),
+    "dungeon_lists": facility(3, heard_out, DOWN + ";" + OK, NEXT_TAB, BACK + ";" + DOWN + ";" + OK, NEXT_TAB,
+                              BACK + ";" + DOWN + ";" + OK, OK, OK),
     "hunting": facility(4, NEXT_PAGE, NEXT_TAB, OK, "6 start;60 -", "6 cross;60 -", OK, NEXT_PAGE, NEXT_PAGE),
     "kitchen": ("name_entry", [fortress, evening, ";".join([DOWN] * 5) + ";6 circle;120 -", *[RIGHT] * 11, OK, DOWN, DOWN,
                                ";".join([DOWN] * 2) + ";" + OK, OK, BACK + ";" + BACK, OK, OK, YES, NEXT_PAGE, NEXT_PAGE,
@@ -154,6 +233,21 @@ TOURS = {
     "armory": ("shop_weapon", [stock, OK, NEXT_TAB, NEXT_TAB, OK, OK, TRIANGLE, YES, BACK, DOWN, OK, NEXT_TAB, OK, OK, TRIANGLE, YES]),
     "fight": ("prologue_dlg", [*FIGHT, *["6 circle;60 -"] * 8]),
     "win": ("battle_result", ["60 -"]),
+    # both boars fall to one attack each: two bonus lines (records 23 and 38), then the others in their place
+    "victory": ("prologue_dlg", [*map(quiet_route, FIGHT), weak_enemies, "6 circle;60 -;6 circle;160 -", "6 circle;60 -;6 circle;260 -",
+                                 *[shown_as(BATTLE, ((23,), (38,)), k, k + 1) for k in range(24, 43, 2)], NEXT_PAGE]),
+    "defeat": ("prologue_dlg", [*map(quiet_route, FIGHT), weak_party, "6 circle;60 -;6 circle;160 -;6 circle;60 -;6 circle;460 -",
+                                "6 down;30 -", "6 circle;60 -", YES, "100 -", "200 -", "200 -"]),
+    # the hero teaches Tserendrum in the first hunt
+    "teaching": ("name_entry", [fortress, party_of(0, 9), ";".join([DOWN] * 4 + [ROOM]), NEXT_PAGE, OK, "6 cross;100 -",
+                                "6 circle;100 -", OK, OK, "6 cross;60 -", YES, "600 -", "6 circle;60 -", "1200 -",
+                                "6 down;25 -;6 down;25 -", "6 circle;40 -", "6 circle;40 -", "6 circle;200 -", "640 -",
+                                *["6 circle;80 -"] * 9]),
+    "team_names": ("name_entry", [fortress, party_of(3, 11, 0), ";".join([DOWN] * 4 + [ROOM]) + ";" + NEXT_PAGE,
+                                  OK + ";6 cross;100 -;6 circle;100 -;" + OK, OK,
+                                  *[shown_as(MENU, (LANCERS,), k) for k in TEAMS]]),
+    "lessons": ("world_map", [crowd, stock, "6 start;60 -;" + DOWN + ";" + DOWN + ";" + OK, OK, *["6 circle;60 -"] * 5,
+                              *["6 cross;60 -"] * 2, DOWN + ";" + OK, *["6 circle;60 -"] * 5]),
     "credits": ("credits", [ending, "200 -", "300 -", "600 -", "600 -", "600 -"]),
 }
 
@@ -178,18 +272,18 @@ class Screen:
 
 
 def film(name, iso, states, out):
-    """The pictures of one tour; the emulator is started again when it goes away (menutour.patient)."""
+    """Shoot one tour; the emulator is started again when it goes away (menutour.patient)."""
     scene, steps = TOURS[name]
     for left in (2, 1, 0):
-        screen, pictures = Screen(iso, out / "_run" / name, states / f"{scene}.ppst"), []
+        for old in (out / "_run" / name).glob("[0-9][0-9].png"):
+            old.unlink()
+        screen = Screen(iso, out / "_run" / name, states / f"{scene}.ppst")
         try:
             for n, step in enumerate(steps):
                 screen.route(step) if isinstance(step, str) else step(screen)
-                if step in UNSEEN:
-                    continue
-                path = Path(screen.run.shot(f"{n:02}.png") or out / "_run" / name / f"{n:02}.png")
-                pictures.append(Image.open(path).convert("RGB"))
-            return pictures
+                if step not in UNSEEN and not getattr(step, "quiet", False):
+                    screen.run.shot(f"{n:02}.png")
+            return
         except OSError as error:
             time.sleep(1)
             print(f"{name}: emulator lost at frame {screen.cur}, {last_words(out / '_run' / name)}; "
@@ -200,15 +294,18 @@ def film(name, iso, states, out):
             screen.run.close()
 
 
-def sheet(pictures, path, cols=2, zoom=2):
+def sheets(name, out, each=2, zoom=2):
+    """<name>_NN.png: `each` pictures under one another, small enough to be read whole beside the original's twin."""
+    for old in out.glob(f"{name}_[0-9][0-9].png"):
+        old.unlink()
+    shots = sorted((out / "_run" / name).glob("[0-9][0-9].png"))
     w, h, head = 480 * zoom, 272 * zoom, 12
-    page = Image.new("RGB", (cols * (w + 4), -(-len(pictures) // cols) * (h + head)), "purple")
-    draw = ImageDraw.Draw(page)
-    for n, picture in enumerate(pictures):
-        x, y = n % cols * (w + 4), n // cols * (h + head)
-        draw.text((x + 2, y), str(n), "yellow")
-        page.paste(picture.resize((w, h), Image.NEAREST), (x, y + head))
-    page.save(path)
+    for n in range(0, len(shots), each):
+        page = Image.new("RGB", (w, len(shots[n:n + each]) * (h + head)), "purple")
+        for k, shot in enumerate(shots[n:n + each]):
+            ImageDraw.Draw(page).text((2, k * (h + head)), f"{name} step {shot.stem}", "yellow")
+            page.paste(Image.open(shot).convert("RGB").resize((w, h), Image.NEAREST), (0, k * (h + head) + head))
+        page.save(out / f"{name}_{n // each + 1:02}.png")
 
 
 def stamp(name, iso):
@@ -237,13 +334,14 @@ def main():
     with open(iso, "rb") as f:
         HASHES[iso] = hashlib.file_digest(f, "sha1").digest()
     names = args.names.split(",") if args.names else list(TOURS)
-    todo = [n for n in names if not (out / f"{n}.png").exists() or not (out / f"{n}.txt").exists()
+    todo = [n for n in names if not (out / f"{n}_01.png").exists() or not (out / f"{n}.txt").exists()
             or (out / f"{n}.txt").read_text() != stamp(n, iso)]
     failed = 0
     with ThreadPoolExecutor(args.jobs) as pool:
         for name, job in {n: pool.submit(film, n, iso, states, out) for n in todo}.items():
             try:
-                sheet(job.result(), out / f"{name}.png")
+                job.result()
+                sheets(name, out)
                 (out / f"{name}.txt").write_text(stamp(name, iso), encoding="utf-8")
                 print(f"{name}: ok", flush=True)
             except Exception as error:  # the other tours go on; this one is run again next time

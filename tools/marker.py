@@ -22,7 +22,7 @@ IMAGE = ROOT / "build/suikoden_tsumu_marker.iso"
 DATABASE = {
     0: "name", 209: "bio", 332: "ending", 535: "enemy", 667: "bio", 777: "debug",
     905: "star", 1013: "item", 1314: "item_info", 1611: "item", 1613: "job",
-    1630: "skill", 1887: "skill_info", 1981: "stat", 2012: "skill_info",
+    1630: "skill", 1887: "skill_info", 1941: "skill_bar", 1981: "stat", 2012: "skill_bar",
     2068: "objective", 2239: "year", 2242: "place", 2416: "facility", 2469: "place",
     2491: "skill", 2520: "track", 2610: "mission", 2660: "save", 2666: "button",
     2717: "guide", 2784: "prompt", 2819: "answer", 2821: "prompt", 2846: "label",
@@ -95,7 +95,7 @@ def marker(row, i, box, boxes):
         if line.startswith("◆"):
             text = "◆" + text
         if box in ("dialogue", "choice", "notice", "article", "ending", "guide", "bio", "objective",
-                   "item_info", "skill_info", "prompt", "credits", "item", "skill", "name",
+                   "item_info", "skill_info", "skill_bar", "prompt", "credits", "item", "skill", "name",
                    "place", "shop", "label", "facility", "topic", "chapter", "answer",
                    "enemy", "mission", "track", "heading", "record"):
             # Keep the wait icon last. Fill each line with complete words and a narrow tail.
@@ -220,7 +220,7 @@ def main():
     audit, edits = generate(banks)
     export(audit)
     elf = insert.executable(insert.prewrapped(insert.latin_table(extract.ELF.read_bytes())), banks, edits)
-    changes = dict(insert.scenes(banks, edits))
+    changes = dict(insert.scenes(banks, edits, room=0x50000))  # filler text: over the buffer the real text must fit
     if not (args.verify or args.smoke):
         build.build(IMAGE, changes=changes, eboot=insert.signed(elf))
     digest = readback(changes, elf)

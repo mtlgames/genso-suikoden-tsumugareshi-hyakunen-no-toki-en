@@ -44,7 +44,7 @@ speaker plate. Badamhatan is the widest of the 108 spellings (91 and 102 px resp
 | ヨフール | Yofeurs | | | |
 | ヘイドレク | Heidrake | | | |
 | リュセリ | Luseri | | | |
-| クーカブラ | Kookaburra | | 故人 = deceased | |
+| クーカブラ | Kookaburra | | name(故人) in the name list = The Late + name | |
 | ナジン | Najin | | | |
 | タラシオ | Tarascio | | | |
 | ウッツェ | Utze | | | |
@@ -200,6 +200,7 @@ Spellings from the fan wiki of the game (Gensopedia, D2). Kutan people keep the 
 | 叡智の館 | House of Wisdom | | | |
 | 森羅宮 | Yggdrasilian Palace / Palace | | full name first, then "the Palace" | |
 | トルギアの浮城 | Floating Fortress of Torgia / Floating Fortress | | 浮城 = floating fortress | Floating Castle |
+| トルギアの城 | Torgia Castle / castle of Torgia | | 城, not 浮城: the same place before anyone knows that it floats | |
 | 浮城 | floating fortress | | | floating castle |
 | ゾーエの塔 | Tower of Zoe | | | |
 | ティオス砦 | Tios Fortress | | 砦 = fortress | Fort Tios |
@@ -317,7 +318,7 @@ Spellings from the fan wiki of the game (Gensopedia, D2). Kutan people keep the 
   お父様 (Ilia to Aaron) -> Father; ご先祖様 -> ancestor; 兄さん(がた) (Utze) -> young sir / young sirs.
 
 ## Running gags (one English form)
-- モーディさん misheard as モーじいさん: Moudi hears `moldy`. 誰がモーじいさんじゃっ!! -> `Who are you calling moldy!?`
+- モーディさん misheard as モーじいさん: Moudi hears `moldy`. 誰がモーじいさんじゃっ!! -> `Who are you calling moldy!?`; モーじいディーさん (s45) goes one further: `moldy oldie`
   A speaker who really says モーじいさん (Sunil) -> `Old Moldy-san`.
 - Dagzuma's だわよ / のだわ -> one tag, `I tell you`, at the end of a line now and then.
 - Suu Jin's ～たん -> `-tan`, and she calls herself `Suu-tan`.

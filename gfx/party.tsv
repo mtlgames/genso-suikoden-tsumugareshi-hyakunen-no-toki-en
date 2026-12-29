@@ -29,15 +29,18 @@
 # banner versions
 167,33,31,15	師匠	Master	bannerm	clear=lerp
 167,48,31,16	弟子	Student	banners	clear=lerp dy=1
-# learner / teacher badges: clear above and below the badge, blend its body, then the letter
+# learner / teacher badges: clear above and below the badge, blend its body, bring the head of the arrow 2 px nearer (its
+# point touched the first letter of the skill name), then the letter
 108,65,11,3	覚		mark
 108,68,12,8	覚		mark	clear=lerp
 108,76,11,3	覚		mark
-106,64,16,16	覚	L	mark	clear=none
+117,64,10,16	覚		mark	clear=119,64
+106,64,14,16	覚	L	mark	clear=none
 132,65,11,3	伝		mark
 132,68,12,8	伝		mark	clear=lerp
 132,76,11,3	伝		mark
-130,64,16,16	伝	T	mark	clear=none
+141,64,10,16	伝		mark	clear=143,64
+130,64,14,16	伝	T	mark	clear=none
 # stat names on the teal bars
 5,104,69,16	強さ	Strength	stat	clear=lerp
 85,104,68,16	丈夫さ	Toughness	stat	clear=lerp
@@ -83,9 +86,9 @@
 32,16,32,16	威力	Power	white
 0,32,32,16	強さ	Strength	white
 32,32,32,16	回避	Evasion	white
-0,48,32,16	賢さ	Int	white
+0,48,32,16	賢さ		white
 32,48,32,16	耐性	Resist	white
-0,64,32,16	剣士	Blade	white
+0,64,32,16	剣士		white
 32,64,32,16	効果	Effect	white
 0,80,32,16	槍兵	Lancer	white
 32,80,32,16	効力	Potency	white
@@ -96,7 +99,7 @@
 0,128,32,16	消費	Cost	white
 64,16,48,16	丈夫さ	Toughness	white
 64,32,48,16	器用さ	Dexterity	white
-64,48,48,16	拳法家	Fighter	white
+64,48,48,16	拳法家		white
 64,64,48,16	魔術師	Mage	white
 64,80,48,16	呪術師	Hexer	white
 64,96,48,16	薬使い	Medic	white
@@ -124,9 +127,12 @@
 0,176,112,16	カメラ操作左右反転	Invert Camera Left/Right	white
 0,192,112,16	2体同時に倒す	Double Kill	white
 0,208,112,16	習得中の技で倒す	Kill with a Skill in Training	white
-0,224,112,16	空き	Free	white
-0,240,112,16	所持数	Held	white
-0,256,112,16	素材	Material	white
+0,224,44,16	空き	Free	white
+0,240,44,16	所持数	Held	white
+46,224,53,16	賢さ	Intelligence	white	size=11.4
+46,240,56,16	剣士	Swordsman	white
+0,256,44,16	素材	Material	white
+46,256,64,16	拳法家	Martial Artist	white
 0,272,112,16	全体消費	Total Cost	white
 
 @image	5:161e40

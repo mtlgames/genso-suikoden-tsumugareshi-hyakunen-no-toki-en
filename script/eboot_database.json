@@ -578,7 +578,7 @@
    2459252
   ],
   "jp": "クーカブラ(故人)",
-  "en": "Kookaburra",
+  "en": "The Late Kookaburra",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -619,7 +619,7 @@
    2459264
   ],
   "jp": "カウリヤ(故人)",
-  "en": "Kauriya",
+  "en": "The Late Kauriya",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -660,7 +660,7 @@
    2459276
   ],
   "jp": "メズワル(故人)",
-  "en": "Mezwar",
+  "en": "The Late Mezwar",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -729,7 +729,7 @@
    2459296
   ],
   "jp": "ケルシウス(故人)",
-  "en": "Kersius",
+  "en": "The Late Kersius",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -840,7 +840,7 @@
    2459328
   ],
   "jp": "モズロマス(故人)",
-  "en": "Moslomas",
+  "en": "The Late Moslomas",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -1063,7 +1063,7 @@
    2459392
   ],
   "jp": "タラシオ(故人)",
-  "en": "Tarascio",
+  "en": "The Late Tarascio",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -1090,7 +1090,7 @@
    2459400
   ],
   "jp": "オルマール(故人)",
-  "en": "Olmar",
+  "en": "The Late Olmar",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -1187,7 +1187,7 @@
    2459428
   ],
   "jp": "ゴーセ(故人)",
-  "en": "Gose",
+  "en": "The Late Gose",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -1200,7 +1200,7 @@
    2459432
   ],
   "jp": "トリマルキオ(故人)",
-  "en": "Trimalchio",
+  "en": "The Late Trimalchio",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -1269,7 +1269,7 @@
    2459452
   ],
   "jp": "エンヘバト(故人)",
-  "en": "Enhebat",
+  "en": "The Late Enhebat",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -1436,7 +1436,7 @@
    2459500
   ],
   "jp": "ケティル(故人)",
-  "en": "Ketil",
+  "en": "The Late Ketil",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -1449,7 +1449,7 @@
    2459504
   ],
   "jp": "ヨウィン(故人)",
-  "en": "Yowinn",
+  "en": "The Late Yowinn",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -1462,7 +1462,7 @@
    2459508
   ],
   "jp": "ネイサ(故人)",
-  "en": "Neisa",
+  "en": "The Late Neisa",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -2096,7 +2096,7 @@
    2459728
   ],
   "jp": "スケイルホードの剣士",
-  "en": "Scalehorde Swordsman",
+  "en": "Scalehorde Swordswoman",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -21430,7 +21430,7 @@
    2466920
   ],
   "jp": "拳",
-  "en": "Fighter",
+  "en": "Martial Artist",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -24530,7 +24530,7 @@
    2472480
   ],
   "jp": "夢幻の小夜曲",
-  "en": "Bliss Serenade",
+  "en": "Dream Serenade",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31401,7 +31401,7 @@
    2470916
   ],
   "jp": "森羅宮[5B]6]",
-  "en": "Palace[5B]6]",
+  "en": "Palace (6)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31414,7 +31414,7 @@
    2470920
   ],
   "jp": "森羅宮[5B]7]",
-  "en": "Palace[5B]7]",
+  "en": "Palace (7)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31427,7 +31427,7 @@
    2470924
   ],
   "jp": "森羅宮[5B]8]",
-  "en": "Palace[5B]8]",
+  "en": "Palace (8)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31440,7 +31440,7 @@
    2470928
   ],
   "jp": "森羅宮[5B]9]",
-  "en": "Palace[5B]9]",
+  "en": "Palace (9)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31518,7 +31518,7 @@
    2470952
   ],
   "jp": "森羅宮[5B]15]",
-  "en": "Palace[5B]15]",
+  "en": "Palace (15)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31531,7 +31531,7 @@
    2470956
   ],
   "jp": "森羅宮[5B]16]",
-  "en": "Palace[5B]16]",
+  "en": "Palace (16)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31544,7 +31544,7 @@
    2470960
   ],
   "jp": "森羅宮[5B]17]",
-  "en": "Palace[5B]17]",
+  "en": "Palace (17)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31557,7 +31557,7 @@
    2470964
   ],
   "jp": "森羅宮[5B]18]",
-  "en": "Palace[5B]18]",
+  "en": "Palace (18)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31570,7 +31570,7 @@
    2470968
   ],
   "jp": "森羅宮[5B]19]",
-  "en": "Palace[5B]19]",
+  "en": "Palace (19)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31700,7 +31700,7 @@
    2471008
   ],
   "jp": "トルギアの浮城[5B]9]",
-  "en": "Floating Fortress[5B]9]",
+  "en": "Floating Fortress (9)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -31817,7 +31817,7 @@
    2471044
   ],
   "jp": "ゾーエの塔[5B]8]",
-  "en": "Tower of Zoe[5B]8]",
+  "en": "Tower of Zoe (8)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -37230,7 +37230,7 @@
    2473376
   ],
   "jp": "連携設定を確認してください。　@BB",
-  "en": "Please check the Unite setup. @BB",
+  "en": "Please check the Unite Setup. @BB",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -39649,7 +39649,7 @@
    2474240
   ],
   "jp": "戦闘系\n装備武器：錫杖　消費アイテム：呪石\n怨念による負の感情エネルギーの\nつまった呪石を操る事ができ、\nその呪石を使って相手に状態異常を\n引き起こすことが可能です。",
-  "en": "Combat class\nWeapon: Ringed staff\nItem used: Malicite\nUses Malicite, stones charged with the negative energy of lingering grudges, to inflict status ailments on enemies.",
+  "en": "Combat class\nWeapon: Ringed Staff\nItem used: Malicite\nUses Malicite, stones charged with the negative energy of lingering grudges, to inflict status ailments on enemies.",
   "max": null,
   "box": "database",
   "status": "todo",

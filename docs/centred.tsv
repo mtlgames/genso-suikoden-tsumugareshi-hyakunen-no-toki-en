@@ -1,0 +1,8 @@
+# shot under work/qa/tour	x,y,w,h of the box	inkbox.py options	what the game centres there (tools/phase8.py)
+screens/_run/dungeon/01.png	39,172,161,18	--ink 255,255,255 --diff 60	a short name on the plate
+view/16_00/sheet_speech_06.png	1046,254,321,36	--ink 255,255,255 --diff 40 --tol 4	a long name on the plate (doubled pixels)
+screens/_run/dungeon/02.png	24,77,87,13	--ink 115,90,49 --diff 20	menu button: Commission
+screens/_run/dungeon/02.png	24,96,87,13	--ink 115,90,49 --diff 20	menu button: Available Items
+screens/_run/dungeon/02.png	24,115,87,13	--ink 115,90,49 --diff 20	menu button: Monsters Slain
+screens/_run/dungeon/02.png	24,134,87,13	--ink 115,90,49 --diff 20	menu button: Help
+screens/_run/shop/03.png	60,90,361,20	--ink 255,255,255 --diff 60	the question of a yes/no box

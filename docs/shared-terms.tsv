@@ -5,13 +5,12 @@
 矢	Fletcher | Arrow	one-kanji job name and item type
 薬	Medic | Meds	one-kanji job name and item type; "Medicine" does not fit the 24 px art
 習得	Learn | Learned	button and result badge
-伝承	Teach | Legacy	menu command and name-sheet caption; phase 7 checks in the game which one the caption heads
+伝承	Teach | Legacy	menu command, and the caption over the skill a hero hands down on the tablet's character page (seen in the game)
 配置	Place | Positions	button and rulebook topic
 移動操作タイプ	Move Controls | Movement Controls	the settings page draws the art, not the string, and the longer form is too wide for the string
 カメラ操作上下反転	Invert Camera Y | Invert Camera Up/Down	the settings page draws the art, not the string, and the longer form is too wide for the string
 カメラ操作左右反転	Invert Camera X | Invert Camera Left/Right	the settings page draws the art, not the string, and the longer form is too wide for the string
 耐性	Resistance | Resist	the full word does not fit the 24 and 32 px art columns
-賢さ	Intelligence | Int	the full word does not fit the 32 px art column; the status screen has it in full
-100年前	100 Years Ago | 100 Ago	era icon, 20 px wide
+100年前	100 Years Ago | 100y Ago	era icon, 20 px wide
 生産数	Produced | Count	result line and order column
 バトルコマンド	Battle Input | Battle Commands	the settings page draws the art, not the string, and the longer form is too wide for the string

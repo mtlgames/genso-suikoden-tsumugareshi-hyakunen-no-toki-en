@@ -2710,7 +2710,7 @@
    18272
   ],
   "jp": "一族の慎重さを言いわけにして\nズルズルと時を費やしてしまいました。",
-  "en": "I used our clan's caution as an excuse, and let the time drag on and on.",
+  "en": "I used our clan's caution as an excuse and kept putting it off.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2723,7 +2723,7 @@
    18276
   ],
   "jp": "しかし、いかに臆病な私たちでも\nいいように騙され、転がされていたと知っては\n黙ってはいられません！",
-  "en": "But however timid we may be, now that we know we were deceived and toyed with as they pleased, we can't keep quiet about it!",
+  "en": "But however timid we may be, now that we know they've deceived us and toyed with us as they pleased, we can't keep quiet about it!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2840,7 +2840,7 @@
    18312
   ],
   "jp": "おまえはその資格を行動で勝ち得て来た。\nだから@MYGROUP@MYGROUPには人が集まるんだ。",
-  "en": "You've earned that right through what you've done. That is why people gather around @MYGROUP@MYGROUP.",
+  "en": "You've shown them you're worth helping, time and again. That's why people rally to @MYGROUP@MYGROUP.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

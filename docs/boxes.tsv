@@ -7,7 +7,7 @@ mission	px	180	work/qa/marker/hunt/step04.png	14 1 Hunting list x30..210 before 
 enemy	px	130	work/qa/marker/hunt/step04.png	14 1 Hunt target x284..414, count x428.
 record	px	96	work/qa/marker/hunt/step04.png	14 1 Personal best caption x284..380 before time x390.
 battle	px	420	work/qa/marker/fight/step16.png	14 1 Battle log starts x12. Reserve right edge, y229..250.
-command	px	82	work/qa/marker/fight/step12.png	14 1 x354..436 before cost icon at x441.
+command	px	86	work/qa/marker/fight/step12.png	14 1 x354..436 before cost icon at x441 with 10-letter names. The list opens 7 px wider for every letter of its longest name (0x088AC998), so a 13-letter name has 91.
 year	px	100	work/qa/marker/system/step02.png	14 1 Reserve x10..110 in the save location row for era text.
 debug	px	124	work/qa/marker/bio0/step02.png	14 1 Roster x26..150. Debug actor aliases inherit this cell.
 star	px	86	work/qa/marker/bio0/step02.png	14 1 Star column.
@@ -26,6 +26,7 @@ item_info	px	151	work/qa/marker/purchase/step00.png	14 4 Shop x303..454, also in
 inventory	px	185	work/qa/marker/tour/menu_items.png	14 4 Description x270..455 below stats.
 skill	px	94	work/qa/marker/detail/step00.png	14 1 x30 to x124 before star.
 skill_info	px	149	work/qa/marker/detail/step00.png	14 4 x205..354 below target.
+skill_bar	px	360	work/qa/marker/fight/step13.png	14 1 One line in the bar at the top of a battle, centred on x266 beside the clock (it ends at x67; the corner piece starts at x455). The Japanese goes up to 280.
 stat	px	88	work/qa/marker/detail/step00.png	14 1 x274..362 target field, panel edge x367. The longest Japanese ends at x358.
 objective	px	196	work/qa/marker/tour/menu_adventure.png	14 3 x30..226 inside left journal.
 place	px	144	work/qa/marker/tour/world_map.png	14 1 x190..334 in map banner.

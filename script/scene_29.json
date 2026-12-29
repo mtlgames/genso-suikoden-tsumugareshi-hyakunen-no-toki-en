@@ -3360,7 +3360,7 @@
    34132
   ],
   "jp": "わ、わ、ワイバーンがいる山に行くなんて\nそそそそんな恐ろしいっ!!!!",
-  "en": "G-G-Going to a mountain with a wyvern on it? Th-Th-That's too scary!!!!",
+  "en": "G-G-Going to a mountain with a Wyvern on it? Th-Th-That's too scary!!!!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3386,7 +3386,7 @@
    34140
   ],
   "jp": "今さらワイバーンが怖いのか？",
-  "en": "And now you're scared of a wyvern?",
+  "en": "And now you're scared of a Wyvern?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3412,7 +3412,7 @@
    34148
   ],
   "jp": "別かなあ。",
-  "en": "Doesn't it?",
+  "en": "You sure about that?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3542,7 +3542,7 @@
    34188
   ],
   "jp": "そ、それに、ワイバーン退治も\n手伝ってくれるかもしれません。",
-  "en": "A-And he might even help you get rid of the wyvern too.",
+  "en": "A-And he might even help you get rid of the Wyvern too.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -4764,7 +4764,7 @@
    34564
   ],
   "jp": "ぽ、ポロックに会えましたか。\nよ、良かったです・・・",
-  "en": "D-Did you get to meet Pollock? I-I'm so glad...",
+  "en": "S-So you got to meet Pollock. I-I'm so glad...",
   "max": null,
   "box": "dialogue",
   "status": "todo",

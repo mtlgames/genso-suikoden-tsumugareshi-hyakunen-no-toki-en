@@ -58,6 +58,19 @@ def test_the_product_list_grows_to_the_left_and_keeps_its_right_edge():
     assert changed and all(any(a <= i < b for a, b in audit.FIXED) for i in changed)
     x, w = (popups.PATCHES[a] for a in (0x088FA528, 0x088FA518))
     assert (x[0] & 0xFFFF) + (w[0] & 0xFFFF) == (x[1] & 0xFFFF) + (w[1] & 0xFFFF)
+    # the new measure fits in the old one, whose code nothing relocates (the loader would write into it)
+    size = 4 * len(popups.CODE)
+    assert size <= 0x0893D804 - popups.MEASURE
+    table = struct.unpack_from("<8I", elf, struct.unpack_from("<I", elf, 28)[0] + 64)
+    assert table[0] == insert.PSP_REL
+    relocated = {0x08804000 + vaddr for vaddr, _ in struct.iter_unpack("<2I", elf[table[1]:table[1] + table[4]])}
+    assert len(relocated) > 1000 and not relocated & set(range(popups.MEASURE, popups.MEASURE + size, 4))
+    # of the words changed in the callers only the calls are relocated, and they still jump inside the module
+    words = {site + 4 * k for site, (_, shift, less) in popups.CENTRED.items() for k in (shift, *less)}
+    assert not relocated & (words | set(popups.PATCHES)) and set(popups.CENTRED) <= relocated
+    for size, entry in popups.ENTRY.items():
+        branch, load = popups.CODE[(entry - popups.MEASURE) // 4:][:2]
+        assert entry + 4 + 4 * ((branch & 0xFFFF) - 0x10000) == popups.MEASURE and load & 0xFFFF == size
     with pytest.raises(ValueError):
         popups.patch(built)
 

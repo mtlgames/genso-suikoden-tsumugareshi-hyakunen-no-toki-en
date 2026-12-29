@@ -32,3 +32,27 @@ All addresses below are **verified** live in PPSSPPHeadless on the original ISO 
 
 ## Save data (`tools/debug/save.py`, `tools/debug/save_layout.md`)
 - Plain saves (`tools/debug/ppsspp_plain_save.ini`, `EncryptSave = False`) are `0x8020` bytes: mode at `0x0004`, `gameState` at `0x0008..0x2678`, `scriptObj` flags/vars at `0x2678..0x2A84`, 4-word checksum at `0x8008..0x8018`, magic `0x11080400` at `0x8018`. Verified against game-written `tests/saves/base/NPJH50535DATA00/DATA.BIN` and cold-booted via `warp.py regen --make-test-saves`.
+
+## Units, characters and party (verified live: `tools/debug/screens.py` writes them)
+- Battle units: `0x08A6E1D0`, stride `0x198`; nine party slots, then the enemies (unit 9 = `0x08A6F028`). HP is a u16 `| 0x8000` at `+0x1C` and `+0x2C`. The flag `FLG_DB_ENE_HP1` does nothing in the prologue fight.
+- Character record: `0x08A6A494 + id * 0x6C`. `+0x02` weapon, `+0x06` armour, `+0x16` six u16 skill masteries (100 = learned), `+0x3A` bonds, `+0x60` EXP, `+0x64` level.
+- Party slots: `gameState+0xF9C`, six records `<HHI` (id, `0x4001`, place); id `0xFFFF` = empty. Ids 0-15: Hero, Myra, Ilia, Ducas, Boldon, Meamei, Luseri, Regius, Bhutruga, Tserendrum, Moudi, Ermione, Zephon, Guilleriga, Laskaris, Zaveed.
+- Two characters of one class in a Unite, one knowing more skills, become master and student: the battle menu then has Teach, and the result shows "Mastery UP!".
+- Flag 54 toggles when Gino's first labyrinth talk ends. Commissioning a labyrinth writes `gameState+0x24FC` and `+0x2500`; the result page of the next day was not reached (guess: the inn's morning event).
+
+## Showing everything (phase 8)
+| Tool | What it shows | Output |
+|---|---|---|
+| `tools/debug/viewer.py` | every speech, notice and prompt of the 65 scripts, in the game's own boxes | `work/qa/tour/view` |
+| `tools/debug/menutour.py` | every numbered menu string, swapped into a real screen (`menus.py`) | `work/qa/tour/menus` |
+| `tools/debug/screens.py` | 41 played tours of the real screens; `--jp` does the original at the same steps | `work/qa/tour/screens`, `tour_jp` |
+| `tools/debug/labels.py` | every redrawn texture beside its original, as sheets | `work/qa/tour/labels` |
+| `tools/debug/movies.py` | every subtitle cue | `work/qa/movies` |
+| `tools/tourcover.py` | fails on a string no tour has shown; exceptions in `docs/text_unshown.tsv` | |
+
+- The first two skip what is unchanged (a hash of the text, font and centring code); `screens.py` keys on the ISO.
+- PPSSPPHeadless sometimes dies in the prologue battle, on the original too: the tools try again.
+
+## Centring (verified: `tools/popups.py`)
+- `0x0896FF20(-, text, columns, size, &width, &height)` adds up the real letter widths. The program centres text in 34 places without it: 12 through the estimate `0x0893D77C(text, size)`, 22 with strlen times half the size. Both now use the measure.
+- Numbered strings 3444, 3456 and 4049-4055 ("*Note", "< Master", the 師弟 underline) have no reference in the code.
