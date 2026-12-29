@@ -36123,7 +36123,7 @@
    2473028
   ],
   "jp": "@BE文字の切替（ひらがな・カタカナ・英数）\n",
-  "en": "@BESwitch Character Set (Hiragana / Katakana / Alphanumeric)\n",
+  "en": "@BESwitch Character Set (ABC / abc / 123)",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -42333,7 +42333,7 @@
    2475104
   ],
   "jp": "砦",
-  "en": "Fortress",
+  "en": " Fortress",
   "max": null,
   "box": "database",
   "status": "todo",

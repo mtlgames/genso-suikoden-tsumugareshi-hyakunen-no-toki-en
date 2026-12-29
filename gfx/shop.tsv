@@ -151,11 +151,11 @@
 124,120,89,16	データインストール	Install Data	menusel
 
 @image	11:0
-5,4,62,15	ひらがな	Hiragana	key
-77,4,62,15	カタカナ	Katakana	key
-5,28,62,15	英数記号	ABC 123	key
+5,4,62,15	ひらがな	ABC	key
+77,4,62,15	カタカナ	abc	key
+5,28,62,15	英数記号	123	key
 77,28,62,15	決定	OK	key
-5,52,62,15	ひらがな	Hiragana	key
-77,52,62,15	カタカナ	Katakana	key
-5,76,62,15	英数記号	ABC 123	key
+5,52,62,15	ひらがな	ABC	key
+77,52,62,15	カタカナ	abc	key
+5,76,62,15	英数記号	123	key
 77,76,62,15	決定	OK	key

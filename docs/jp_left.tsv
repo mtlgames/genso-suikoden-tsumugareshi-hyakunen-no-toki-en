@@ -1,18 +1,6 @@
 # Japanese-looking runs that stay in the built program (tools/textgate.py). One run per line: file offset in the
 # decrypted ELF, its length, what it is. The bytes must still be the original's, so nothing new can hide behind a line.
 # offset	length	reason
-1A339A	116	name-entry grid, Hiragana tab (voiced and small kana first): kept, the player may type a Japanese name
-1A3414	14	name-entry grid, Hiragana tab, column after the main block
-1A3424	12	name-entry grid, Hiragana tab, voiced column
-1A3436	14	name-entry grid, Hiragana tab, o-row column
-1A3445	120	name-entry grid, Katakana tab: kept for the same reason
-1A34BF	14	name-entry grid, Katakana tab, column after the main block
-1A34CF	12	name-entry grid, Katakana tab, voiced column
-1A34E1	14	name-entry grid, Katakana tab, o-row column
-1A3446	10	the Katakana grid read at a fixed step (the scan's one-character-per-record pass)
-1A3448	10	the Katakana grid read at a fixed step
-1A344C	10	the Katakana grid read at a fixed step
-1A3450	10	the Katakana grid read at a fixed step
 1A1FFF	20	font character table (the glyphs' cp932 codes in order): symbols block, not drawn as a string
 1A206D	38	font character table: the kanji-like codes before the Hiragana block
 1A2094	156	font character table: all Hiragana codes in order

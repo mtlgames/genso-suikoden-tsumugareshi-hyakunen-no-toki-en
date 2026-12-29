@@ -31,6 +31,11 @@ FIXED = (
     (0x1A3214, 0x1A339A),  # Latin advances and atlas positions
     *((a - 0x08803F40, a - 0x08803F40 + 4)  # no-auto-wrap patch
       for a in (0x08816C6C, 0x08816E04, 0x0894F034, 0x0894F20C, 0x0896FFF4)),
+    *((a, a + 170) for a in (0x1A339A, 0x1A3445, 0x1A34F0)),  # the three keyboard pages of the name entry
+    (0x21F320, 0x21F322),  # its space constant
+    *((a - 0x08803F40, a - 0x08803F40 + 4)  # its single-byte patches
+      for a in (0x088100DC, 0x08810104, 0x0881011C, 0x08810134, 0x0881013C, 0x08810140, 0x08810148, 0x08810230,
+                0x08810234, 0x08810864, 0x0881187C, 0x08811A10, 0x08811AD4, 0x08811B28, 0x08815DFC)),
 )
 # text pools that may hold English, with their ends; the input grids and the line-break table stay
 POOLS = {"database": 0x19D06C, "prompts": 0x232944, "credits": 0x2368F8, "help": 0x249308}
@@ -169,7 +174,7 @@ def outside_rects(old, new, offset, rects):
 
 def scene(old, new, rows, english):
     """The message table rebuilt from the script's rows; the header's later section offsets moved by its growth;
-    every other byte the original's."""
+    every other byte the original's. A script past the game's 256 KB buffer has empty debug-name tables instead."""
     h = struct.unpack_from("<11I", old)
     strings = [english[r["id"]] if r["id"] in english else extract.codec().encode(r["jp"]) for r in rows]
     offsets = [0]
@@ -178,17 +183,22 @@ def scene(old, new, rows, english):
     table = struct.pack(f"<{len(offsets) + 1}I", len(strings), *offsets) + b"".join(strings)
     table += bytes(-len(table) % 4)
     delta = len(table) - (h[8] - h[7])
-    header = struct.pack("<11I", *h[:8], *(v + delta for v in h[8:]))
-    if new != header + old[44:h[7]] + table + old[h[8]:]:
+    ends, names = [v + delta for v in h[8:]], old[h[8]:]
+    if len(old) + delta > 256 * 1024:
+        ends, names = [ends[0], ends[0] + 8, ends[0] + 16], bytes(16)
+    header = struct.pack("<11I", *h[:8], *ends)
+    if new != header + old[44:h[7]] + table + names:
         return ["differs from the original outside its message table, or the table is not the script's"]
-    return []
+    return [] if len(new) <= 256 * 1024 else ["larger than the game's script buffer"]
 
 
 def scene_log(old, new, log):
-    """The scene's two writes, the header and the message table, give the built entry from the original."""
+    """The scene's writes (the header, the message table and, where they do not fit, the debug names) give the built
+    entry from the original."""
     h = struct.unpack_from("<11I", old)
     writes = sorted(log or ())
-    if [(offset, len(was)) for offset, was, _, _ in writes] != [(0, 44), (h[7], h[8] - h[7])]:
+    spans = [(offset, len(was)) for offset, was, _, _ in writes]
+    if spans not in ([(0, 44), (h[7], h[8] - h[7])], [(0, 44), (h[7], h[8] - h[7]), (h[8], h[10] - h[8])]):
         return ["write log: not one write of the header and one of the message table"]
     result = bytearray(old)
     for offset, was, data, by in reversed(writes):

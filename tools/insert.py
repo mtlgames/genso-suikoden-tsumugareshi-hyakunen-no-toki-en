@@ -72,6 +72,9 @@ def prewrapped(elf, log=None):
     return bytes(result)
 
 
+SCRIPT_MAX = 0x40000  # the script buffer; the event pictures are loaded right behind it (docs/re/text.md)
+
+
 def replace_scene(blob, strings, log=None):
     log = Log(blob) if log is None else log
     h = list(struct.unpack_from("<11I", blob))
@@ -83,9 +86,15 @@ def replace_scene(blob, strings, log=None):
     table = struct.pack(f"<{len(offsets)+1}I", len(strings), *offsets) + b"".join(strings)
     table += bytes(-len(table) % 4)
     result = bytearray(blob)
-    log.splice(result, h[7], h[8] - h[7], table, "message table")
-    for i in range(8, 11):
-        h[i] += len(result) - len(blob)
+    grown = len(table) - (h[8] - h[7])
+    h[8:] = [end + grown for end in h[8:]]
+    if h[10] > SCRIPT_MAX:
+        # The debug names of the flags and variables: the loader stores their addresses, nothing reads them.
+        log.splice(result, h[8] - grown, h[10] - h[8], bytes(16), "debug names")
+        h[9:] = [h[8] + 8, h[8] + 16]
+        if h[10] > SCRIPT_MAX:
+            raise ValueError(f"script of {h[10]:#x} bytes: the game's buffer holds {SCRIPT_MAX:#x}")
+    log.splice(result, h[7], h[8] - grown - h[7], table, "message table")
     log.put(result, 0, struct.pack("<11I", *h), "scene header")
     if [r for _, _, r in extract.section(result, h[7], h[8])] != strings:
         raise ValueError("bad script relocation")

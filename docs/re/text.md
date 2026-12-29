@@ -97,6 +97,25 @@ installed copy. Follow up with the marker build and the graphics survey.
 So English can very likely be written as plain ASCII with the game's own variable-width font. Missing from its list:
 `\`, `^`, backquote.
 
-## Name entry
-Grids at ELF 0x1A339A (hiragana), 0x1A3445 (katakana), 0x1A34F0 (full-width Latin and digits) and 0x1A359B (ASCII, with lowercase). The opening
-screen offers 6 characters.
+## Script buffer (verified: loader 0x08817478, constants in the code)
+- The scene script is loaded at pool + 0x151000 (`[[0x08AEBB40]]`, 0x08C3E040 in the prologue), 256 KB. The loader
+  returns 0 for a larger file but has already loaded it. The event pictures go to pool + 0x191000, right behind it.
+- The English scene 15 (home base) was 281,996 bytes, so a picture would have overwritten its last lines.
+  `insert.replace_scene` empties the two debug-name tables (h[8], h[9]) of a script that does not fit: the loader stores
+  their addresses at scriptObj+0x410/0x414 and nothing reads them.
+
+## Event interpreter (verified: `tools/debug/viewer.py` drives it)
+- scriptObj+0x418: events, 44 bytes each, first word = its first command. +0x420: commands, 16 bytes each. +0x41C: answer
+  sets, eight message numbers each, ended by -1. +0x40C: messages. u16 +0x8CC event, +0x8CE command counter, u8 +0x8D0
+  step inside a command.
+- Opcode 7 speech (message, speaker, voice), 9 notice (message), 10 prompt (message, answer set).
+- Numbered strings: `0x0896ECE4(object, number)` returns the pointer from the table at ELF 0x2585D0. Nearly every menu
+  asks through it.
+
+## Name entry (verified in the game)
+- Three key pages of 5 x 17 keys at ELF 0x1A339A, 0x1A3445, 0x1A34F0 (originally hiragana, katakana, full-width Latin). A
+  fourth, ASCII page at 0x1A359B has a pointer but no tab. Handler 0x088101DC, drawing 0x08810A44; struct: name at 0,
+  longest name +0x21, kind +0x22 (0 hero, 1 army, 2 headquarters), key +0x28, page +0x2A.
+- `tools/names.py` turns the pages into ABC / abc / 123 with one byte per key and patches the counting. Longest names:
+  hero 12, army 16, headquarters 10 letters. The game adds string e19cc84 (" Fortress") to the headquarters name and copies
+  the result into 20 bytes (gameState+0x28); 16 letters plus the word would have overwritten what follows.

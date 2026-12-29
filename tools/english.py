@@ -14,11 +14,14 @@ import gfx
 import insert
 import latin
 import layout
+import names
 import sprites
 import subtitles
 import tex
 from paths import BUILD, ROOT
 from writes import Log
+
+HOME_SUFFIX = "e19cc84"  # 砦, which the game adds to the headquarters name the player types
 
 
 def edits():
@@ -66,7 +69,8 @@ def program(banks, english, log=None):
     original = extract.ELF.read_bytes()
     log = Log(original) if log is None else log
     elf = insert.prewrapped(insert.latin_table(original, log), log)
-    return insert.executable(latin.patch_elf(elf, log), banks, english, log)
+    elf = insert.executable(latin.patch_elf(elf, log), banks, english, log)
+    return names.patch(elf, english[HOME_SUFFIX], log)
 
 
 def changes(logs=None):
