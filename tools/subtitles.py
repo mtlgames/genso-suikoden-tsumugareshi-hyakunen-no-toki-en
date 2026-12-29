@@ -25,6 +25,7 @@ CACHE = ROOT / "work/movies/cache"
 FONT = ROOT / "fonts/FiraSansCondensed/FiraSansCondensed-Medium.ttf"
 FPS = 30000 / 1001
 SIZE, LINE, WIDTH, BOTTOM, EDGE = 19, 21, 420, 10, 2  # px; BOTTOM is the margin under the last line
+MOVIES = range(3051, 3068)
 CPS_MAX, SHORTEST = 21, 0.8  # reading speed and seconds on screen
 TAIL = 0.5  # a cue may stay this long after its voice to be read
 
@@ -83,8 +84,9 @@ def problems():
     terms = batches.glossary()
     for movie, rows in cues().items():
         for start, _, _, jp, en in rows:
-            row = {"id": f"m{movie}", "jp": jp, "en": en, "speaker": ""}
-            bad += [f"{movie} {start:.2f}: {p}" for p in batches.problems(row, en, terms) if p.startswith("glossary")]
+            for jps, ens, _ in terms:  # batches.problems also measures a text box, which a subtitle has not
+                if any(batches.has_term(jp, j) for j in jps) and not any(e.lower() in en.lower() for e in ens):
+                    bad.append(f"{movie} {start:.2f}: glossary: {jps[0]} -> {ens[0]}")
     return bad
 
 

@@ -51,8 +51,12 @@ English only, leave: 5:ff640 NowLoading, 6:202c0 KONAMI, 7:0 (THE END), 7:1a8c0,
 with contrast stretched and as black and white (2026-12-29), its four or five brush marks imitate writing: none is a kana
 or kanji that can be read, and the third is a solid block. It stays as it is, so it is not in the table.
 
-**Movies** (3051-3067, PSMF): voiced anime scenes with no on-screen Japanese seen in the opening; they need English
-subtitles. Not yet watched one by one.
+**Movies** (3051-3067, MPEG-PS packs without a PSMF header, H.264 480x272 and ATRAC3plus): voiced anime scenes, no
+on-screen Japanese in the frames viewed (12 per movie). Subtitles: `movies/subs.tsv`, burned in by
+`tools/subtitles.py` in the same packs (`tools/pmf.py`); transcripts with `tools/movie_audio.py --whisper`
+(one movie per process: the unfiltered pass can crash). They are ear transcriptions by faster-whisper large-v3.
+
+**Sprite rectangles:** the game draws a label at the width its record lists, not the cell's (`tools/sprites.py`).
 
 **Not surveyed:** textures inside `.MAP` and `.ax` entries (about 6,400 unique, map and model skins) were not viewed;
 a Japanese signboard there would show up in QA.

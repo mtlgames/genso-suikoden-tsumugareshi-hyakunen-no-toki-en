@@ -15,6 +15,7 @@ import insert
 import latin
 import layout
 import sprites
+import subtitles
 import tex
 from paths import BUILD, ROOT
 
@@ -56,7 +57,9 @@ def changes():
     elf = insert.executable(latin.patch_elf(elf), banks, english)
     entries = {i: latin.patch_atlas(blob) if i == 5 else blob for i, blob in insert.scenes(banks, english)}
     labels = drawn_labels()
-    return textures(entries, labels), insert.signed(sprites.patch(elf, labels))
+    entries = textures(entries, labels)
+    entries.update(subtitles.movies())
+    return entries, insert.signed(sprites.patch(elf, labels))
 
 
 def main():

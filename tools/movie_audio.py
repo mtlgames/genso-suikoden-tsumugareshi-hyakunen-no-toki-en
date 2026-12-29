@@ -20,6 +20,8 @@ from paths import ROOT
 
 OUT = ROOT / "work/movies"
 MOVIES = range(3051, 3068)
+NAMES = ("幻想水滸伝。テルベの里、アイオニア、聖皇レネフェリアス陛下、ダムディン将軍、ルガト、イリア、ミュラ、ジーノ、"
+         "テラスファルマ、シュラート、トルギア、一本の時の樹、ワイバーン、魔石、ケセルメルエクト。")
 
 
 def riff(movie):
@@ -70,11 +72,15 @@ def whisper(numbers):
         # samples, not the path: faster-whisper's own reader breaks on newer PyAV
         raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(OUT / f"{number}.wav"), "-ac", "1", "-ar", "16000",
                               "-f", "f32le", "-"], capture_output=True, check=True).stdout
-        segments, _ = model.transcribe(np.frombuffer(raw, np.float32), language="ja", beam_size=5, word_timestamps=True,
-                                       vad_filter=True, condition_on_previous_text=False)
-        rows = [f"{s.words[0].start:.2f}\t{s.words[-1].end:.2f}\t{s.text.strip()}" for s in segments if s.words]
-        (OUT / f"{number}.tsv").write_text("".join(r + "\n" for r in rows), encoding="utf-8", newline="\n")
-        print(number, len(rows), "lines", flush=True)
+        samples = np.frombuffer(raw, np.float32)
+        # two passes: the voice filter drops lines under loud music, the unfiltered pass hallucinates in silence
+        for suffix, vad in (("", True), (".all", False)):
+            segments, _ = model.transcribe(samples, language="ja", beam_size=5, word_timestamps=True,
+                                           vad_filter=vad, condition_on_previous_text=False, initial_prompt=NAMES,
+                                           hallucination_silence_threshold=2)
+            rows = [f"{s.words[0].start:.2f}\t{s.words[-1].end:.2f}\t{s.text.strip()}" for s in segments if s.words]
+            (OUT / f"{number}{suffix}.tsv").write_text("".join(r + "\n" for r in rows), encoding="utf-8", newline="\n")
+            print(number, suffix, len(rows), "lines", flush=True)
 
 
 def main():
