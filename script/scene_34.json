@@ -2099,7 +2099,7 @@
    49016
   ],
   "jp": "◆でも少し待って下さい。",
-  "en": "◆Yes, but please wait a little.",
+  "en": "◆But could you give us a moment?",
   "max": null,
   "box": "choice",
   "status": "todo",
@@ -4972,7 +4972,7 @@
    49900
   ],
   "jp": "ああ、@21ビーアーガ@20のことじゃろう。\n獲物の急所を狙い撃ちするのが得意でなあ。",
-  "en": "Ah, that'll be @21Beaga@20. He had a gift for hitting his prey right in a vital spot.",
+  "en": "Ah, that'll be @21Beaga@20. He had a knack for putting a shot right into his prey's vitals.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

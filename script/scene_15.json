@@ -2697,7 +2697,7 @@
    128884
   ],
   "jp": "歴史に詳しい人を紹介してもらえることになったよ。\n巨獣の骨から少し東にいるらしいんだ。",
-  "en": "They've agreed to introduce us to someone who knows a lot about history. I hear this person is a little way east of the Behemoth's Bones.",
+  "en": "They're going to introduce us to someone who knows a lot about history. I hear he's a little way east of the Behemoth's Bones.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2710,7 +2710,7 @@
    128888
   ],
   "jp": "いや・・・いた、かな。\n100年前の人なんだから。",
-  "en": "Well... \"was,\" I guess. It's somebody from 100 years ago, after all.",
+  "en": "Well... \"was,\" I guess. He's from 100 years ago, after all.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5167,7 +5167,7 @@
    129644
   ],
   "jp": "テラスファルマがいなくなっては\n結界の維持を正当化できない。\nだから過去に遡って補充しようとした・・・",
-  "en": "Without the Teras Pharma, they cannot justify maintaining the barrier. So they tried to go back into the past and restock them...",
+  "en": "Without the Teras Pharma, they cannot justify maintaining the barrier. So they went back into the past to try to replenish their numbers...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -6324,7 +6324,7 @@
    130000
   ],
   "jp": "やっぱり・・・100年前のはもう全部\n森羅宮がバラまいたヤツってことか。",
-  "en": "I knew it... So by 100 years ago, the Palace had turned every last one of them loose.",
+  "en": "I knew it... So by 100 years ago, the only Teras Pharma out there were the ones the Palace had turned loose.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -9171,7 +9171,7 @@
    130876
   ],
   "jp": "なんだろう・・・？\nでも、不思議な感じのする石だね。",
-  "en": "What is this...? There's something mysterious about it, though.",
+  "en": "What could it be...? Whatever it is, there's something mysterious about this stone.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -9288,7 +9288,7 @@
    130912
   ],
   "jp": "私たちが時代を越え、\n技を一瞬で伝授できることに\n関係しているかもしれないということだけです。",
-  "en": "Only that they may have something to do with our ability to cross between eras and to pass on skills in an instant.",
+  "en": "Only that they may have something to do with our ability to pass on skills in an instant, even across eras.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -10978,7 +10978,7 @@
    131432
   ],
   "jp": "お客様！　・・・ではありませんでしたね。\n団長様！",
-  "en": "My dear guest! ...Oh, forgive me. I should say, Commander!",
+  "en": "Welcome, sir! ...Oh, forgive me. Welcome, Commander!",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -13877,7 +13877,7 @@
    132324
   ],
   "jp": "だがその深さの分、友と笑いあった\nかけがえのない\n思い出があるんじゃないかね？",
-  "en": "But for all the depth of that pain, do you not have equally precious memories of laughing with your friends?",
+  "en": "And does that pain not run so deep because your memories of laughing with your friends are so precious to you?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -14761,7 +14761,7 @@
    132596
   ],
   "jp": "ふう、ふう、ふう・・・\nふん・・・でかい口をたたくだけはあるな・・・",
-  "en": "Hah, hah, hah... Hmph... So you can back up that big talk of yours...",
+  "en": "Huff, huff, huff... Hmph... So you can back up that big talk of yours...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -15567,7 +15567,7 @@
    132844
   ],
   "jp": "（今度食事の席で\n　イリアあたりに相談してみるか？）",
-  "en": "(Perhaps I'll talk it over with Ilia next time we share a meal.)",
+  "en": "(Why not ask Ilia next time we share a meal?)",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -19792,7 +19792,7 @@
    134144
   ],
   "jp": "・・・おめえにはかなわねえよ。\nまったく。",
-  "en": "...Damn, kid. I just can't win with you.",
+  "en": "...Damn, kid. How am I supposed to argue with that?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -20468,7 +20468,7 @@
    134352
   ],
   "jp": "ぼくがいまいったことだって\nほとんど母さんの受け売りみたいなものだから。",
-  "en": "And what I said just now is mostly just me repeating my mother.",
+  "en": "Most of what I just said is something I learned from my mother, anyway.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -21287,7 +21287,7 @@
    134604
   ],
   "jp": "禁書の存在が、\n真理の探究を妨げていることは明らかです。",
-  "en": "It is clear that the very existence of forbidden books hinders the pursuit of truth.",
+  "en": "It is clear that the fact that certain books are forbidden hinders the pursuit of truth.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -24459,7 +24459,7 @@
    135580
   ],
   "jp": "（こうして静かに食事ができると、\nついそんなことを考えてしまいます・・・）",
-  "en": "(When I am able to eat in peace like this, I find myself pondering such mysteries...)",
+  "en": "(A quiet meal like this always sets me wondering whether we will ever solve all the mysteries of the world...)",
   "max": null,
   "box": "dialogue",
   "status": "todo",

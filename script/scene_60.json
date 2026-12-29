@@ -2606,7 +2606,7 @@
    42660
   ],
   "jp": "だが、君にはわかるまい。",
-  "en": "But you could never understand.",
+  "en": "But you could never understand...",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2749,7 +2749,7 @@
    42704
   ],
   "jp": "今はあんな姿だけど、すぐに動き出す。\nたぶん今までのテラスファルマより遙かに強いよ。",
-  "en": "It may look still now, but it'll start moving any moment. It's probably far stronger than any Teras Pharma we've seen before.",
+  "en": "It may not be moving yet, but it'll start any moment now. It's probably far stronger than any Teras Pharma we've seen before.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -3425,7 +3425,7 @@
    42912
   ],
   "jp": "殿下！\nこのくらい壊せばよろしいでしょうか？",
-  "en": "Your Highness! Have we smashed it enough for your liking?",
+  "en": "Your Highness! Have we done enough damage?",
   "max": null,
   "box": "dialogue",
   "status": "todo",

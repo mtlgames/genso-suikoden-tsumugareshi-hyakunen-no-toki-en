@@ -3724,7 +3724,7 @@
    38756
   ],
   "jp": "入室拒否。",
-  "en": "Entry declined.",
+  "en": "No desire to enter.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -5466,7 +5466,7 @@
    39292
   ],
   "jp": "ええ、疑ったお詫びもありますし\n構いませんけれど・・・",
-  "en": "Well, I do owe you an apology for doubting you, so I suppose I do not mind, but...",
+  "en": "Well, I suppose I could, by way of apology for doubting you, but...",
   "max": null,
   "box": "dialogue",
   "status": "todo",

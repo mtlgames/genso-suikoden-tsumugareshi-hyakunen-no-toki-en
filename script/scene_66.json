@@ -799,7 +799,7 @@
    17684
   ],
   "jp": "名乗り出なかったら\nこいつら何するかわかったもんじゃないし。",
-  "en": "Who knows what these goons would do if we kept quiet?",
+  "en": "Who knows what these goons would've done if we'd kept quiet?",
   "max": null,
   "box": "dialogue",
   "status": "todo",
@@ -2515,7 +2515,7 @@
    18212
   ],
   "jp": "鋼の枝は真相を知らされず\n命令のままに動いている可能性もありますが。",
-  "en": "Although it is possible that the Steel Branches have not been told the truth, and are simply acting on orders.",
+  "en": "The Steel Branches, however, may have been kept ignorant of the truth and may simply be following orders.",
   "max": null,
   "box": "dialogue",
   "status": "todo",
