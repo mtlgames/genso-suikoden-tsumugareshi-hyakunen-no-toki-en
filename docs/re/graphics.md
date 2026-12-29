@@ -11,7 +11,7 @@ back to back or at offsets inside one entry. GIM files (68) are standard (`$SKIL
 | id:offset | What |
 |---|---|
 | 6:0 | anti-piracy notice (boot) |
-| 7:3ab80, 12:0 | 108 star titles (天魁星 ...), 技, 伝承 |
+| 7:3ab80, 1784:127ca0, 12:0 | 108 star titles (天魁星 ...), 技, 伝承 |
 | 8:1a5c40 | battle result labels (習得中の技で倒す, ノーダメージ, 入手金, ...) |
 | 8:1aa580 | banner 習得度UP! |
 | 8:1ab940 | banner 全滅 |
@@ -26,11 +26,12 @@ back to back or at offsets inside one entry. GIM files (68) are standard (`$SKIL
 | 5:6e400 | 冒険状況, 同行者 |
 | 5:b26c0 | era filter icons 現代, 100年前, 200年前 |
 | 5:cd7c0 | hunting UI: クリア済, 未クリア, ハンティング成功! (ALL, clear, new, start, TIME UP are English) |
-| 5:114a40 | production and smithing UI: 生産中, 生産停止中, 生産予約中, 使用ライン数0-4, 素材が不足しています, column headers, 付加 持続回数, smithing names |
+| 5:114a40, 1780:a8c0 | production and smithing UI: 生産中, 生産停止中, 生産予約中, 使用ライン数0-4, 素材が不足しています, column headers, 付加 持続回数, smithing names |
 | 5:12c6c0 | party UI: 連携, 師弟, 師匠, 弟子, 覚, 伝, stat labels, HP自動回復, 気力回復量 |
 | 5:135400 | team (連携) names, 28 of them (two columns of 14) |
 | 5:13d300 | shop UI: 装備数, buy/sell headers, 鍛冶上限, column headers |
-| 5:14a780 | 習得済, 生産中, 生産予約中, 生産停止中, リーダー |
+| 5:14a780 | 習得済, 生産中, 生産予約中, 生産停止中 |
+| 5:161e40 | リーダー, under the party grid |
 | 5:156a40 | equipment and category headers, パーティ編成, サブメンバー, ... |
 | 5:15b140 | stats, job names, options labels, battle result labels |
 | 5:1c8300 | title menu はじめから, 続きから, ゲームデータ, データ整理, データインストール |
@@ -58,5 +59,9 @@ on-screen Japanese in the frames viewed (12 per movie). Subtitles: `movies/subs.
 
 **Sprite rectangles:** the game draws a label at the width its record lists, not the cell's (`tools/sprites.py`).
 
-**Not surveyed:** textures inside `.MAP` and `.ax` entries (about 6,400 unique, map and model skins) were not viewed;
+**Copies (2026-12-30, phase 8):** 1784:127ca0 and 1780:a8c0 are byte-for-byte copies the first survey missed; every
+redrawn texture was then searched for in all 13,031 entries, and all 1,189 unique textures with a side that is no power
+of two (user-interface art, not model skins) were viewed. That also found 5:161e40.
+
+**Not surveyed:** power-of-two textures inside `.MAP` and `.ax` entries (map and model skins) were not viewed;
 a Japanese signboard there would show up in QA.

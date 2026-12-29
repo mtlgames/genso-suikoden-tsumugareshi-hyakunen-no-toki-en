@@ -1,5 +1,8 @@
 """Texture encoder and the redraws' index (skipped when work/iso is absent)."""
+import hashlib
+import struct
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import pytest
@@ -27,10 +30,38 @@ def test_encode_roundtrip(ref):
 
 def test_survey_rows_are_textures():
     refs = gfx.survey()
-    assert len(refs) == 34
+    assert len(refs) == 37
     assert "6:60840" not in refs  # the logo stays Japanese (docs/decisions.md D14)
     assert "1805:b500" not in refs  # marks that imitate writing (docs/re/graphics.md, Not text)
     assert all(gfx.original(ref).width for ref in refs)
+
+
+def textures(entries):
+    """[(ref, hash of size and pixels)] of the textures in some archive entries."""
+    found = []
+    for entry in entries:
+        blob = archive.unpack(archive.stored(entry))  # not archive.unpacked: that keeps every entry in memory
+        at = blob.find(b"xt.\0" b"00.1")
+        while at >= 0:
+            fmt, = struct.unpack_from("<H", blob, at + 8)
+            w, h = struct.unpack_from("<HH", blob, at + 22)
+            data = at + struct.unpack_from("<I", blob, at + 28)[0]
+            pixels = blob[data:data + w * h // (2 if fmt == 4 else 1)]
+            found.append((f"{entry}:{at:x}", hashlib.sha1(struct.pack("<HH", w, h) + pixels).digest()))
+            at = blob.find(b"xt.\0" b"00.1", at + 8)
+    return found
+
+
+def test_no_copy_of_a_redrawn_texture_stays_japanese():
+    with archive.DATA.open("rb") as f:
+        count = len(archive.table(f))
+    with ProcessPoolExecutor(4) as pool:
+        parts = pool.map(textures, [range(n, min(n + 40, count)) for n in range(0, count, 40)])
+        found = dict(pair for part in parts for pair in part)
+    refs = set(gfx.survey())
+    assert refs <= found.keys()
+    drawn = {found[ref] for ref in refs}
+    assert {ref for ref, digest in found.items() if digest in drawn} == refs
 
 
 def test_a_group_without_rows_is_no_redraw(tmp_path, monkeypatch):

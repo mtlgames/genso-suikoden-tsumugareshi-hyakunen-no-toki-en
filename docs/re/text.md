@@ -119,3 +119,9 @@ So English can very likely be written as plain ASCII with the game's own variabl
 - `tools/names.py` turns the pages into ABC / abc / 123 with one byte per key and patches the counting. Longest names:
   hero 12, army 16, headquarters 10 letters. The game adds string e19cc84 (" Fortress") to the headquarters name and copies
   the result into 20 bytes (gameState+0x28); 16 letters plus the word would have overwritten what follows.
+
+## Strings on screen (verified: `tools/debug/menus.py`)
+- A screen asks for its numbered strings again on every frame, so changing a word of the pointer table in RAM changes the
+  picture at once. Text drawer: 0x0894EA94 (a1 = text). Volatile memory (0x08400000-0x08800000) is unused by the game.
+- Battle log builder 0x08856AB8 (line number, output buffer of 256 bytes). It appends 'A' + number to an enemy's name at six
+  places; `tools/foes.py` puts a space before the letter.

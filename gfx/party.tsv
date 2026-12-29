@@ -12,6 +12,7 @@
 @style	got font=FiraSansCondensed-Bold size=11 fill=#f1f1f0:#c8cad1:#7e97b0 edge=#170a0a:1 pad=0 min=0.6 align=center
 @style	prod font=FiraSansCondensed-Bold size=11 fill=#f7f5f3:#bac5cd:#718aa5 edge=#0f2128:1 pad=0 min=0.6 align=center
 @style	order font=FiraSansCondensed-Bold size=11 fill=#f7f5f3:#f8c687:#d88b1f edge=#0f2128:1 pad=0 min=0.6 align=center
+@style	lead font=FiraSansExtraCondensed-Bold size=11.5 shear=0.18 fill=#fbfcfd:#d3dee4:#a3b8c4 edge=#0b2a34:1 shadow=#0b2a3499:1,1 pad=0 min=0.6 align=center
 @style	stop font=FiraSansCondensed-Bold size=11 fill=#f7f5f3:#f2929d:#b24845 edge=#0f2128:1 pad=0 min=0.6 align=center
 
 @image	5:12c6c0
@@ -127,6 +128,9 @@
 0,240,112,16	所持数	Held	white
 0,256,112,16	素材	Material	white
 0,272,112,16	全体消費	Total Cost	white
+
+@image	5:161e40
+114,129,30,15	リーダー	Leader	lead
 
 @image	5:14a780
 19,106,31,14	習得済	Learned	got	clear=lerp

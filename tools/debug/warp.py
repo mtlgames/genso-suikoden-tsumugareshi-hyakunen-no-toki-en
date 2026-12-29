@@ -182,7 +182,7 @@ def read_scenes(path):
 
 def setup_warp_state(ws, *, god=False, noenc=False, fast=False):
     """Populate clean hero name, mid-game scenario counter, flags, items, weapons, and potch."""
-    wbytes(ws, GAMESTATE, "主人公".encode("cp932") + b"\x00")
+    wbytes(ws, GAMESTATE, b"Hero\0")
     w32(ws, SCRIPTOBJ + 0x104, 100)  # pmSRIO_CNTER
     w32(ws, SCRIPTOBJ + 0x108, 2)    # pmWLD_MAP_STT
     f0 = r32(ws, SCRIPTOBJ + 0x14)

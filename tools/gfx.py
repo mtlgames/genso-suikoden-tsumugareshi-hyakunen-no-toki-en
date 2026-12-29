@@ -10,7 +10,8 @@
 
 gfx/<group>.tsv, tab-separated; `#` starts a comment:
     @image  5:156a40                  the texture (data.dat entry : hex offset) the following rows belong to
-    @style  NAME  font=.. size=..     a lettering style (keys below); known to the rest of the file
+    @image  1784:127ca0  =7:3ab80     a second copy of a texture above, same rows (its original pixels must be the same)
+    @style  NAME font=.. size=..     a lettering style (keys below); known to the rest of the file
     x,y,w,h  JP  EN  STYLE  [clear=..] [align=..] [valign=..]
 A row clears its rect, then draws EN inside it. `|` in EN starts a new line. An empty EN only clears. EN narrower than
 the rect keeps its natural width; wider EN is condensed to fit and fails below min (default 0.72).
@@ -66,7 +67,11 @@ def parse(path):
         try:
             if cells[0].startswith("@image"):
                 words = line.split()
-                images.append((words[1], "palette" in words[2:], []))
+                same = [w[1:] for w in words[2:] if w[0] == "="]
+                rows = next(r for ref, _, r in images if ref == same[0]) if same else []
+                if same and original(words[1]).tobytes() != original(same[0]).tobytes():
+                    raise ValueError("not a copy of that texture")
+                images.append((words[1], "palette" in words[2:], list(rows)))
             elif cells[0].startswith("@style"):
                 _, name, *keys = line.split()
                 styles[name] = dict(k.split("=", 1) for k in keys)
@@ -75,7 +80,7 @@ def parse(path):
                 assert len(rect) == 4, "rect is x,y,w,h"
                 options = dict(k.split("=", 1) for k in " ".join(cells[4:]).split())
                 images[-1][2].append((rect, cells[1], cells[2], styles[cells[3]] if len(cells) > 3 and cells[3] else {}, options))
-        except (AssertionError, ValueError, KeyError, IndexError) as error:
+        except (AssertionError, ValueError, KeyError, IndexError, StopIteration) as error:
             sys.exit(f"{path.name}:{number}: {error!r}: {line!r}")
     return images
 

@@ -117,6 +117,9 @@
 320,408,64,24	地狗星	Chikou Star	starflat	dy=1
 0,432,24,24	技	Skill	starflat	dy=1
 64,432,48,24	伝承	Legacy	starflat	dy=1
+# the same sheet again for the Tablet of Stars
+@image	1784:127ca0	=7:3ab80
+
 @image	12:0
 0,0,64,24	天魁星	Tenkai Star	star	dy=1
 64,0,64,24	天罡星	Tengou Star	star	dy=1

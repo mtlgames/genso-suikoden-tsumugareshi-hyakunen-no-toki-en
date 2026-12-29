@@ -36,6 +36,8 @@ FIXED = (
     *((a - 0x08803F40, a - 0x08803F40 + 4)  # its single-byte patches
       for a in (0x088100DC, 0x08810104, 0x0881011C, 0x08810134, 0x0881013C, 0x08810140, 0x08810148, 0x08810230,
                 0x08810234, 0x08810864, 0x0881187C, 0x08811A10, 0x08811AD4, 0x08811B28, 0x08815DFC)),
+    (0x1A35A0, 0x1A35C8),  # the enemy-letter helper, in the unused fourth key page
+    *((a, a + 4) for a in (0x52CAC, 0x52D28, 0x52E00, 0x53178, 0x5333C, 0x53698)),  # its calls
 )
 # text pools that may hold English, with their ends; the input grids and the line-break table stay
 POOLS = {"database": 0x19D06C, "prompts": 0x232944, "credits": 0x2368F8, "help": 0x249308}

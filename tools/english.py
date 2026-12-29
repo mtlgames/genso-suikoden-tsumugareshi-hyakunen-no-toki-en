@@ -10,6 +10,7 @@ from pathlib import Path
 import archive
 import build
 import extract
+import foes
 import gfx
 import insert
 import latin
@@ -70,7 +71,7 @@ def program(banks, english, log=None):
     log = Log(original) if log is None else log
     elf = insert.prewrapped(insert.latin_table(original, log), log)
     elf = insert.executable(latin.patch_elf(elf, log), banks, english, log)
-    return names.patch(elf, english[HOME_SUFFIX], log)
+    return foes.patch(names.patch(elf, english[HOME_SUFFIX], log), log)
 
 
 def changes(logs=None):

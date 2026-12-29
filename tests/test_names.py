@@ -10,6 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
 import audit  # noqa: E402
 import extract  # noqa: E402
+import foes  # noqa: E402
 import insert  # noqa: E402
 import names  # noqa: E402
 
@@ -34,6 +35,19 @@ def test_only_the_checked_instructions_change():
     for suffix in (b"Fortress", b" Stronghold"):  # joined to the name; 21 bytes with the longest name
         with pytest.raises(ValueError):
             names.patch(elf, suffix)
+
+
+def test_enemy_letters_get_a_space_only_through_the_checked_words():
+    elf = extract.ELF.read_bytes()
+    built = foes.patch(elf)
+    changed = {i for i, (a, b) in enumerate(zip(elf, built)) if a != b}
+    assert changed and all(any(a <= i < b for a, b in audit.FIXED) for i in changed)
+    # no numbered string or other pointer leads into the helper's bytes
+    words = struct.unpack(f"<{len(elf) // 4}I", elf[:len(elf) // 4 * 4])
+    inside = range(foes.HELPER - foes.SEGMENT, foes.FREE_END - foes.SEGMENT)
+    assert not [w for w in words if w in inside]
+    with pytest.raises(ValueError):
+        foes.patch(built)
 
 
 def test_a_script_past_the_game_s_buffer_drops_its_debug_names():

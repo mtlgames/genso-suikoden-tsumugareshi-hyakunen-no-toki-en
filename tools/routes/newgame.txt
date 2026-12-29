@@ -1,4 +1,4 @@
-# new game -> name confirmed (ZZZZZZ-style default presses) -> opening scenes (circle mashed)
+# new game -> name confirmed (the first key once, Start to OK) -> opening scenes (circle mashed)
 1500 -
 30 start
 500 -
@@ -10,16 +10,8 @@
 400 -
 6 circle
 90 -
-6 circle
-90 -
-6 circle
-90 -
-6 circle
-90 -
-6 circle
-90 -
-6 circle
-90 -
+6 start
+30 -
 6 circle
 90 -
 100 -

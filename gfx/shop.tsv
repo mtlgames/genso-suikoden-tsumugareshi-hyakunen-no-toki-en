@@ -98,6 +98,9 @@
 0,392,64,16	体力の研磨	Health Polish	smith
 64,392,48,16	力の研磨	Power Polish	smith
 
+# the same panel again in the kitchen and labyrinth entry
+@image	1780:a8c0	=5:114a40
+
 @image	5:cd7c0
 142,183,6,1	(top of a kanji)
 149,27,54,11	クリア済	Cleared	btnblue
