@@ -36,5 +36,11 @@ def test_script_messages_are_shift_jis():
     assert "湖の遺跡" in p[pool:pool + size].decode("cp932")
 
 
+def test_movies_read_from_the_disc_image_without_the_extracted_archive(monkeypatch, tmp_path):
+    extracted = archive.stored(3052)
+    monkeypatch.setattr(archive, "DATA", tmp_path / "data.dat")
+    assert archive.stored(3052) == extracted
+
+
 def test_texture_size():
     assert tex.decode(entry(6)).size == (480, 272)      # the boot notice is one screen

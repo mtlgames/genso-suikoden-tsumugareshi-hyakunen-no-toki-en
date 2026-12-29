@@ -72,7 +72,12 @@ def unpack(blob):
 
 @cache
 def unpacked(index):
-    """Entry `index` of the original archive, unpacked: from work/iso, else from the disc image."""
+    """Entry `index` of the original archive, unpacked."""
+    return unpack(stored(index))
+
+
+def stored(index):
+    """Entry `index` of the original archive as stored: from work/iso, else from the disc image."""
     path, base = DATA, 0
     if not DATA.exists():
         import build  # imports this module
@@ -81,7 +86,7 @@ def unpacked(index):
         with open(path, "rb") as f:
             base = next(lba * SECTOR for name, lba, _, _ in build.iso9660.listing(f) if name == build.ARCHIVE)
     with open(path, "rb") as f:
-        return unpack(read(f, table(f, base)[index], base))
+        return read(f, table(f, base)[index], base)
 
 
 def pack(plain, original=None):

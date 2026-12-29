@@ -2,25 +2,29 @@
 
     python -X utf8 tools/phase7.py
 
-lint       control codes, encoding, glossary and box widths of every line (tools/batches.py lint)
-graphics   every redrawn texture current (tools/gfx.py --check)
-movies     every subtitle fits and can be read (tools/subtitles.py check)
-polish     docs/polish.md fully ticked and every review finding resolved (tools/review.py check)
-build      the English ISO (build/suikoden_tsumu_en.iso) is built afresh, read back, and compared with the original:
-           only the planned data.dat entries and the executable differ, each planned entry holds what the build put
-           there, every movie keeps its layout, and every executable pointer reaches its string
+check      tools/check.py, what the pre-commit hook runs: tests, script lint, graphics, subtitles against the measured
+           voices, review outcomes, and the final text (box export of every view, leftover-Japanese scans)
+polish     docs/polish.md fully ticked
+build      the English ISO (build/suikoden_tsumu_en.iso) is built afresh
+audit      what differs from the original is held to ranges declared from the original and to the build's write log
+           (tools/audit.py): the ISO's records, extents and padding, data.dat's slots, the program, every entry
+text       the final-text gates again, on the program and message pools read out of the built image
 smoke      that image cold-boots to the title menu (tools/smoke.py)
 """
-import hashlib
 import re
 import subprocess
 import sys
+import tempfile
+from pathlib import Path
 
 import archive
+import audit
 import build
 import english
+import extract
 import pmf
 import subtitles
+import textgate
 from paths import BUILD, ROM, ROOT
 
 PY = [sys.executable, "-X", "utf8"]
@@ -31,68 +35,60 @@ def command(*args):
                           encoding="utf-8", errors="replace")
     print(f"== {' '.join(args)}: {'ok' if not done.returncode else 'FAIL'}", flush=True)
     if done.returncode:
-        print("\n".join((done.stdout + done.stderr).strip().splitlines()[-15:]))
+        print("\n".join((done.stdout + done.stderr).strip().splitlines()[-25:]))
     return done.returncode == 0
 
 
-def files(f):
-    return {path: (lba * archive.SECTOR, size) for path, lba, size, _ in build.iso9660.listing(f)}
+def report(name, problems):
+    print(f"== {name}: {'FAIL' if problems else 'ok'}", flush=True)
+    if problems:
+        print("\n".join(p[:200] for p in problems[:20]))
+    return not problems
 
 
-def digest(f, at, size):
-    f.seek(at)
-    result = hashlib.sha256()
-    while size:
-        block = f.read(min(size, 1 << 20))
-        if not block:
-            raise ValueError("short file")
-        result.update(block)
-        size -= len(block)
-    return result.digest()
+def decrypted(program):
+    import pyeboot
+    with tempfile.TemporaryDirectory() as folder:
+        signed, elf = Path(folder) / "EBOOT.BIN", Path(folder) / "program.elf"
+        signed.write_bytes(program)
+        pyeboot.decrypt(str(signed), str(elf))
+        return elf.read_bytes()
 
 
-def compare(entries, eboot):
-    """Problems of the built image against the original and against what the build meant to write."""
-    bad = []
-    with ROM.open("rb") as old, BUILD.open("rb") as new:
-        a, b = files(old), files(new)
-        if a.keys() != b.keys():
-            return ["the file list differs"]
-        for path in a:
-            if path not in (build.ARCHIVE, build.EBOOT) and digest(old, *a[path]) != digest(new, *b[path]):
-                bad.append(f"{path} changed")
-        new.seek(b[build.EBOOT][0])
-        if new.read(b[build.EBOOT][1]) != eboot:
-            bad.append("the executable is not the one built")
-        table = archive.table(old, a[build.ARCHIVE][0]), archive.table(new, b[build.ARCHIVE][0])
-        if len(table[0]) != len(table[1]):
-            return bad + ["data.dat has another number of entries"]
-        for i, (x, y) in enumerate(zip(*table)):
-            was = archive.read(old, x, a[build.ARCHIVE][0])
-            now = archive.read(new, y, b[build.ARCHIVE][0])
-            if i not in entries:
-                if was != now:
-                    bad.append(f"data.dat entry {i} changed without a reason")
-                continue
-            plain = archive.unpack(now)
-            if plain != entries[i] or plain == archive.unpack(was) and not 14 <= i <= 77:
-                bad.append(f"data.dat entry {i} does not hold its edit")
-            if i in subtitles.MOVIES and (found := pmf.problems(was, now)):
-                bad.append(f"movie {i}: {found}")
-    return bad
+def check_build(entries, logs):
+    """(audit problems, final-text problems) of the built image."""
+    banks = extract.extract()
+    texts = english.edits()
+    problems, program = audit.image(ROM, BUILD, set(entries))
+    if not program:
+        return problems, ["no program to scan"]
+    elf = decrypted(program)
+    problems += audit.executable(extract.ELF.read_bytes(), elf, banks, texts, logs["eboot"])
+    built = {}
+    with BUILD.open("rb") as f:
+        base = next(lba * archive.SECTOR for path, lba, _, _ in build.iso9660.listing(f) if path == build.ARCHIVE)
+        table = archive.table(f, base)
+        for index in sorted(entries):
+            was, now = archive.stored(index), archive.read(f, table[index], base)
+            built[index] = archive.unpack(now)
+            problems += audit.resource(index, archive.unpack(was), built[index], banks, texts, logs.get(index))
+            if built[index] != entries[index]:
+                problems.append(f"data.dat entry {index} is not what the build made")
+            if index in subtitles.MOVIES:
+                problems += [f"movie {index}: {p}" for p in pmf.problems(was, now)]
+    return problems, textgate.problems(texts, banks, built, elf)
 
 
 def main():
-    good = [command("tools/batches.py", "lint"), command("tools/gfx.py", "--check"),
-            command("tools/subtitles.py", "check"), command("tools/review.py", "check")]
+    good = [command("tools/check.py")]
     open_items = re.findall(r"^- \[ \] (\S+)", (ROOT / "docs/polish.md").read_text(encoding="utf-8"), re.M)
-    print(f"== polish: {f'FAIL, open: {open_items[:10]}' if open_items else 'ok'}")
-    good.append(not open_items)
-    entries, eboot = english.changes()
+    good.append(report("polish", [f"open: {i}" for i in open_items]))
+    logs = {}
+    entries, eboot = english.changes(logs)
     build.build(BUILD, changes=entries, eboot=eboot)
-    bad = compare(entries, eboot)
-    print("\n".join(bad[:20]) or f"== build: ok, {len(entries)} data.dat entries and the executable changed")
-    good.append(not bad)
+    problems, text = check_build(entries, logs)
+    good.append(report(f"audit of {len(entries)} data.dat entries, the program and the image", problems))
+    good.append(report("final text in the built image", text))
     good.append(command("tools/smoke.py"))
     return 0 if all(good) else 1
 

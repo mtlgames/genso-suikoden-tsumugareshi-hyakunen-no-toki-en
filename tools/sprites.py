@@ -9,6 +9,8 @@ import struct
 
 import numpy as np
 
+from writes import Log
+
 MENU, BATTLE, SIZE = 0x19E920, 0x234716, 10
 # texture: (table, first record, last record)
 RANGES = {"5:156a40": (MENU, 902, 947), "5:15b140": (MENU, 951, 998), "5:13d300": (MENU, 720, 741),
@@ -32,8 +34,9 @@ def widened(elf, ref, rows, image):
     return result
 
 
-def patch(elf, labels):
+def patch(elf, labels, log=None):
     """labels: [(ref, rows, drawn image)] of every redrawn texture."""
+    log = Log(elf) if log is None else log
     result = bytearray(elf)
     done = set()
     for ref, rows, image in labels:
@@ -42,7 +45,7 @@ def patch(elf, labels):
             if not widths:
                 raise ValueError(f"no sprite record of {ref} needs the English width: the table moved?")
             for at, width in widths.items():
-                struct.pack_into("<H", result, at + 4, width)
+                log.put(result, at + 4, struct.pack("<H", width), f"sprite width {ref}")
             done.add(ref)
     if done != RANGES.keys():
         raise ValueError(f"sprite ranges without a texture: {RANGES.keys() - done}")

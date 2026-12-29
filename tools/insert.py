@@ -7,10 +7,12 @@ import archive
 import build
 import extract
 from paths import ROM
+from writes import Log
 
 
-def latin_table(elf):
+def latin_table(elf, log=None):
     """Replace three redundant space aliases with ASCII punctuation."""
+    log = Log(elf) if log is None else log
     table = list(zip(elf[0x1a3108:0x1a318a], elf[0x1a318b:]))
     for i, code in enumerate((92, 94, 96)):
         if table[26+i] != (32, 116+i):
@@ -18,8 +20,8 @@ def latin_table(elf):
         table[26+i] = (code, 116+i)
     table.sort(key=lambda pair: pair[0])
     data = bytearray(elf)
-    data[0x1a3108:0x1a318a] = bytes(char for char, glyph in table)
-    data[0x1a318b:0x1a320d] = bytes(glyph for char, glyph in table)
+    log.put(data, 0x1a3108, bytes(char for char, glyph in table), "latin codes")
+    log.put(data, 0x1a318b, bytes(glyph for char, glyph in table), "latin glyphs")
     return bytes(data)
 
 
@@ -47,13 +49,14 @@ def latin_atlas(blob):
     return bytes(result)
 
 
-def prewrapped(elf):
+def prewrapped(elf, log=None):
     """Use the native no-auto-wrap path in both measurement and drawing.
 
     Preserve explicit LF resets, glyph advances, variable expansion and paging.
     The script wrapper has two callers. Generic text also has a line-count
     pass and a separate size calculator, both of which must agree with draw.
     """
+    log = Log(elf) if log is None else log
     result = bytearray(elf)
     for addr, old, new in (
         (0x08816C6C, 0x340B0018, 0x340B00FF),  # ori t3,zero,255
@@ -65,7 +68,7 @@ def prewrapped(elf):
         offset = addr - 0x08803F40
         if struct.unpack_from("<I", elf, offset)[0] != old:
             raise ValueError(f"unexpected wrapper at {addr:#x}")
-        struct.pack_into("<I", result, offset, new)
+        log.put(result, offset, struct.pack("<I", new), "wrapper")
     return bytes(result)
 
 
@@ -107,13 +110,14 @@ PT_LOAD, PSP_REL = 1, 0x700000A0
 R_MIPS_32 = 2
 
 
-def add_segment(elf, data, moved):
+def add_segment(elf, data, moved, log=None):
     """Append `data` as a third loaded segment and point the words in `moved` at it.
 
     moved: {file offset of a pointer word: offset in data}. A PSP relocation entry is (vaddr, type | base << 8 |
     target << 16); base and target are program header indexes. The new segment takes index 2 and the relocation
     header moves to 3 (its entries are also found through the section table, which is untouched).
     """
+    log = Log(elf) if log is None else log
     result = bytearray(elf)
     phoff, = struct.unpack_from("<I", elf, 28)
     phnum, = struct.unpack_from("<H", elf, 44)
@@ -132,23 +136,24 @@ def add_segment(elf, data, moved):
     if found.keys() != moved.keys():
         raise ValueError(f"no relocation for pointers {[hex(p) for p in moved.keys() - found.keys()][:5]}")
     for ptr, offset in moved.items():
-        struct.pack_into("<I", result, ptr, offset)
-        struct.pack_into("<I", result, found[ptr] + 4, R_MIPS_32 | 2 << 16)
-    result += bytes(-len(result) % 64)
-    start = len(result)
-    result += data
+        log.put(result, ptr, struct.pack("<I", offset), "moved pointer")
+        log.put(result, found[ptr] + 4, struct.pack("<I", R_MIPS_32 | 2 << 16), "relocation base")
+    pad = bytes(-len(result) % 64)
+    start = len(result) + len(pad)
+    log.put(result, len(result), pad + bytes(data), "added segment")
     base = (vaddr + memsz + 63) & ~63
-    PHDR.pack_into(result, phoff + 64, PT_LOAD, start, base, 0, len(data), len(data), 4, 64)
-    PHDR.pack_into(result, phoff + 96, *rel)
-    struct.pack_into("<H", result, 44, 4)
+    log.put(result, phoff + 64, PHDR.pack(PT_LOAD, start, base, 0, len(data), len(data), 4, 64)
+            + PHDR.pack(*rel), "program headers")
+    log.put(result, 44, struct.pack("<H", 4), "header count")
     return bytes(result)
 
 
-def executable(elf, banks, edits):
+def executable(elf, banks, edits, log=None):
     """Pool only edited slots. Pack longest first into contiguous spans between protected rows.
 
     What does not fit the pools goes into an added segment (add_segment).
     """
+    log = Log(elf) if log is None else log
     result = bytearray(elf)
     spans = []
     targets = []
@@ -166,24 +171,26 @@ def executable(elf, banks, edits):
             else:
                 spans.append([start, stop])
             targets.append(row)
-    for start, stop in spans:
-        result[start:stop] = bytes(stop-start)
-    extra, moved = bytearray(), {}
+    pools = [(start, bytearray(stop-start)) for start, stop in spans]  # each written once, when full
+    extra, moved, pointers = bytearray(), {}, []
     for row in sorted(targets, key=lambda r: -len(edits[r["id"]])):
         raw = edits[row["id"]] + b"\0"
-        for span in spans:
+        for span, (start, pool) in zip(spans, pools):
             pos = span[0]
             if span[1] - pos >= len(raw):
-                result[pos:pos+len(raw)] = raw
+                pool[pos-start:pos-start+len(raw)] = raw
                 span[0] += len(raw)
-                for ptr in row["ptr"]:
-                    struct.pack_into("<I", result, ptr, pos - 0xC0)
+                pointers += [(ptr, pos - 0xC0) for ptr in row["ptr"]]
                 break
         else:
             for ptr in row["ptr"]:
                 moved[ptr] = len(extra)
             extra += raw
-    built = add_segment(result, extra, moved) if extra else bytes(result)
+    for start, pool in pools:
+        log.put(result, start, pool, "text pool")
+    for ptr, value in pointers:
+        log.put(result, ptr, struct.pack("<I", value), "pointer")
+    built = add_segment(result, extra, moved, log) if extra else bytes(result)
     check_pointers(built, banks, edits, moved)
     return built
 

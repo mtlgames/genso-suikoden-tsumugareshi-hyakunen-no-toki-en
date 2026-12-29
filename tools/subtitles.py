@@ -26,8 +26,46 @@ FONT = ROOT / "fonts/FiraSansCondensed/FiraSansCondensed-Medium.ttf"
 FPS = 30000 / 1001
 SIZE, LINE, WIDTH, BOTTOM, EDGE = 19, 21, 420, 10, 2  # px; BOTTOM is the margin under the last line
 MOVIES = range(3051, 3068)
-CPS_MAX, SHORTEST = 21, 0.8  # reading speed and seconds on screen
+CPS_MAX, SHORTEST = 17, 1.0  # reading speed (aim: 15 characters/s) and seconds on screen
 TAIL = 0.5  # a cue may stay this long after its voice to be read
+SPEECH = ROOT / "movies/speech.tsv"  # the voiced stretches, measured apart from the cues
+SPOKEN = range(3052, 3066)  # D17
+SLACK = 0.3  # how far a cue may stand before its first voice or end after its last
+
+
+def speech(path=None):
+    """{movie: [(start, end, kind, heard or reason)]} of movies/speech.tsv."""
+    result = {}
+    for line in (path or SPEECH).read_text(encoding="utf-8").splitlines():
+        if line and not line.startswith("#"):
+            movie, start, end, kind, note = line.split("\t")
+            if kind not in ("line", "skip") or not note:
+                raise ValueError(f"speech.tsv: {line!r}")
+            result.setdefault(int(movie), []).append((float(start), float(end), kind, note))
+    return result
+
+
+def coverage(cue_map, inventory):
+    """The cues against the voices: nothing spoken is missing, and no cue is early, late or over silence."""
+    bad = []
+    for movie in sorted(set(cue_map) | set(inventory)):
+        rows, voices = cue_map.get(movie, []), inventory.get(movie, [])
+        lines_ = [v for v in voices if v[2] == "line"]
+        covered = {n: [] for n in range(len(rows))}
+        for start, end, _, heard in lines_:
+            hit = [n for n, row in enumerate(rows) if row[0] - SLACK <= start and end <= row[1] + SLACK]
+            if hit:
+                covered[hit[0]].append((start, end))
+            else:
+                bad.append(f"{movie} {start:.2f}: no subtitle for the voice {heard}")
+        for n, (start, end, *_) in enumerate(rows):
+            if not covered[n]:
+                bad.append(f"{movie} {start:.2f}: a subtitle with no voice in movies/speech.tsv")
+                continue
+            first, last = covered[n][0][0], max(e for _, e in covered[n])
+            if start < first - SLACK or start > first + SLACK or end > last + SLACK:
+                bad.append(f"{movie} {start:.2f}: cue {start:.2f}-{end:.2f}, voice {first:.2f}-{last:.2f}")
+    return bad
 
 
 def cues():
@@ -61,8 +99,8 @@ def shown(rows):
     """[(first frame, end frame, text)]: each cue stays TAIL longer when the next one leaves room."""
     out = []
     for n, (start, end, _, _, en) in enumerate(rows):
-        limit = rows[n + 1][0] if n + 1 < len(rows) else end + TAIL
-        end = max(end, min(end + TAIL, limit))
+        limit = rows[n + 1][0] if n + 1 < len(rows) else max(end + TAIL, start + SHORTEST)
+        end = max(end, min(max(end + TAIL, start + SHORTEST), limit))
         out.append((round(start * FPS), round(end * FPS), en))
     return out
 
@@ -76,18 +114,24 @@ def problems():
             if len(text) > 2 or max(map(font().getlength, text)) > WIDTH:
                 bad.append(f"{where}: does not fit two lines: {en!r}")
             seconds = (last - first) / FPS
-            if seconds < SHORTEST or len(en) / seconds > CPS_MAX:
+            if seconds < SHORTEST - 1 / FPS or len(en.replace("|", " ")) / seconds > CPS_MAX:
                 bad.append(f"{where}: {len(en)} characters in {seconds:.1f} s: {en!r}")
         for a, b in zip(rows, rows[1:]):
             if b[0] < a[1] - 0.01:
                 bad.append(f"{movie} {b[0]:.2f}: overlaps the cue before")
     terms = batches.glossary()
     for movie, rows in cues().items():
-        for start, _, _, jp, en in rows:
+        for n, (start, _, _, jp, en) in enumerate(rows):
+            # a short reply may leave out a name the cue just before has said
+            before = rows[n - 1][4] if n and start - rows[n - 1][1] < 3 else ""
             for jps, ens, _ in terms:  # batches.problems also measures a text box, which a subtitle has not
-                if any(batches.has_term(jp, j) for j in jps) and not any(e.lower() in en.lower() for e in ens):
+                if any(batches.has_term(jp, j) for j in jps) and not any(
+                        e.lower() in f"{before} {en}".lower() for e in ens):
                     bad.append(f"{movie} {start:.2f}: glossary: {jps[0]} -> {ens[0]}")
-    return bad
+            bad += [f"{movie} {start:.2f}: {found}" for found in batches.honorific_problems(jp, en)]
+    if missing := set(SPOKEN) - set(speech()) - {3061}:  # 3061 has no voice
+        bad.append(f"movies/speech.tsv lacks {sorted(missing)}")
+    return bad + coverage(cues(), speech())
 
 
 @cache
@@ -126,11 +170,6 @@ def paint(frame, text):
         chroma[:] = np.clip(chroma * (1 - small) + 128 * small + 0.5, 0, 255).astype(np.uint8)
 
 
-def original(movie):
-    with open(archive.DATA, "rb") as f:
-        return archive.read(f, archive.table(f)[movie])
-
-
 def painted(movie, spans, a, b):
     frames = pmf.decode(movie, a, b).copy()
     for first, last, en in spans:
@@ -141,8 +180,8 @@ def painted(movie, spans, a, b):
 
 def built(number, say=print):
     """The subtitled movie, the same size as the original."""
-    movie, spans = original(number), shown(cues()[number])
-    key = hashlib.sha256(movie + repr(spans).encode() + Path(__file__).read_bytes() +
+    movie, spans = archive.stored(number), shown(cues()[number])
+    key =hashlib.sha256(movie + repr(spans).encode() + Path(__file__).read_bytes() +
                          Path(pmf.__file__).read_bytes() + FONT.read_bytes()).hexdigest()[:20]
     path = CACHE / f"{number}-{key}.pmf"
     if not path.exists():
@@ -166,7 +205,7 @@ def movies(say=print):
 
 
 def sheet(number, out):
-    movie, spans = original(number), shown(cues()[number])
+    movie, spans = archive.stored(number), shown(cues()[number])
     tiles = []
     for first, last, en in spans:
         middle = (first + last) // 2

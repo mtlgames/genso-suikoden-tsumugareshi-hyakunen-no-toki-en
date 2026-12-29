@@ -1,0 +1,31 @@
+# Japanese-looking runs that stay in the built program (tools/textgate.py). One run per line: file offset in the
+# decrypted ELF, its length, what it is. The bytes must still be the original's, so nothing new can hide behind a line.
+# offset	length	reason
+1A339A	116	name-entry grid, Hiragana tab (voiced and small kana first): kept, the player may type a Japanese name
+1A3414	14	name-entry grid, Hiragana tab, column after the main block
+1A3424	12	name-entry grid, Hiragana tab, voiced column
+1A3436	14	name-entry grid, Hiragana tab, o-row column
+1A3445	120	name-entry grid, Katakana tab: kept for the same reason
+1A34BF	14	name-entry grid, Katakana tab, column after the main block
+1A34CF	12	name-entry grid, Katakana tab, voiced column
+1A34E1	14	name-entry grid, Katakana tab, o-row column
+1A3446	10	the Katakana grid read at a fixed step (the scan's one-character-per-record pass)
+1A3448	10	the Katakana grid read at a fixed step
+1A344C	10	the Katakana grid read at a fixed step
+1A3450	10	the Katakana grid read at a fixed step
+1A1FFF	20	font character table (the glyphs' cp932 codes in order): symbols block, not drawn as a string
+1A206D	38	font character table: the kanji-like codes before the Hiragana block
+1A2094	156	font character table: all Hiragana codes in order
+1A2178	164	font character table: all Katakana codes in order
+1A2228	3798	font character table: every kanji code the font holds, in order
+24DD2A	4	binary table that decodes as two rare kanji (no terminator, no text around it)
+24E504	4	binary table that decodes as two rare kanji
+250626	8	ascending table of 16-bit values (b9 63 b0 64 a6 65 ...), numbers that decode as kana, not text
+17E9A1	4	binary block of hashes (no terminator, no text around it), a pointer reads it as bytes
+17E9C0	6	binary block of hashes
+17EA02	4	binary block of hashes
+17EA62	4	binary block of hashes
+17EA74	4	binary block of hashes
+17EA9F	6	binary block of hashes
+17EAE5	4	binary block of hashes
+17EBD0	4	binary block of hashes

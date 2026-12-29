@@ -18,6 +18,7 @@ import sprites
 import subtitles
 import tex
 from paths import BUILD, ROOT
+from writes import Log
 
 
 def edits():
@@ -38,28 +39,55 @@ def drawn_labels():
         return [(ref, rows, image) for (_, ref, _, rows), image in zip(jobs, images)]
 
 
-def textures(entries, labels):
-    """Put the drawn labels into {id: unpacked entry}."""
+def textures(entries, labels, logs):
+    """Put the drawn labels into {id: unpacked entry}, logging each run of bytes the encoder wrote."""
     for ref, _, image in labels:
         entry, offset = ref.split(":")
         entry, offset = int(entry), int(offset, 16)
         blob = entries.get(entry) or archive.unpacked(entry)
-        entries[entry] = blob[:offset] + tex.encode(blob[offset:], image)
+        written = set()
+        new = tex.encode(blob[offset:], image, written)
+        log = logs.setdefault(entry, Log(archive.unpacked(entry)))
+        result = bytearray(blob)
+        spans = []
+        for at in sorted(written):
+            if spans and spans[-1][1] == at:
+                spans[-1][1] = at + 1
+            else:
+                spans.append([at, at + 1])
+        for a, b in spans:
+            log.put(result, offset + a, new[a:b], f"texture {ref}")
+        entries[entry] = bytes(result)
     return entries
 
 
-def changes():
-    """(archive entries, signed executable)"""
+def program(banks, english, log=None):
+    """The English program before the sprite widths, unsigned."""
+    original = extract.ELF.read_bytes()
+    log = Log(original) if log is None else log
+    elf = insert.prewrapped(insert.latin_table(original, log), log)
+    return insert.executable(latin.patch_elf(elf, log), banks, english, log)
+
+
+def changes(logs=None):
+    """(archive entries, signed executable). logs: a dict that receives the write logs, "eboot" and one per changed
+    resource (tools/audit.py)."""
+    logs = {} if logs is None else logs
     banks = extract.extract()
     extract.verify(banks)
     english = edits()
-    elf = insert.prewrapped(insert.latin_table(extract.ELF.read_bytes()))
-    elf = insert.executable(latin.patch_elf(elf), banks, english)
-    entries = {i: latin.patch_atlas(blob) if i == 5 else blob for i, blob in insert.scenes(banks, english)}
+    logs["eboot"] = Log(extract.ELF.read_bytes())
+    elf = program(banks, english, logs["eboot"])
+    entries = {}
+    for i, blob in insert.scenes(banks, english):
+        if i == 5:
+            logs[5] = Log(archive.unpacked(5))
+            blob = latin.patch_atlas(archive.unpacked(5), logs[5])
+        entries[i] = blob
     labels = drawn_labels()
-    entries = textures(entries, labels)
+    entries = textures(entries, labels, logs)
     entries.update(subtitles.movies())
-    return entries, insert.signed(sprites.patch(elf, labels))
+    return entries, insert.signed(sprites.patch(elf, labels, logs["eboot"]))
 
 
 def main():

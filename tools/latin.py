@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 import extract
 import insert
 from paths import ROOT
+from writes import Log
 
 FONT = ROOT / "fonts/FiraSansCondensed/FiraSansCondensed-Medium.ttf"
 ATLAS = 0x6A700
@@ -55,12 +56,13 @@ def metrics():
     return table
 
 
-def patch_elf(elf):
+def patch_elf(elf, log=None):
     """New advances and atlas positions; expects insert.latin_table's code table."""
+    log = Log(elf) if log is None else log
     result = bytearray(elf)
-    for glyph, (_, x, _, width) in cells().items():
-        result[WIDTHS + glyph] = width
-        struct.pack_into("<H", result, XS + 2 * glyph, x)
+    glyphs = [cells()[g] for g in range(COUNT)]
+    log.put(result, WIDTHS, bytes(width for _, _, _, width in glyphs), "latin advances")
+    log.put(result, XS, struct.pack(f"<{COUNT}H", *(x for _, x, _, _ in glyphs)), "latin positions")
     return bytes(result)
 
 
@@ -77,16 +79,18 @@ def image():
     return sheet
 
 
-def patch_atlas(blob):
+def patch_atlas(blob, log=None):
     """Entry 5 with its swizzled 4bpp Latin sheet redrawn; the palette is a 16-step alpha ramp."""
     if blob[ATLAS:ATLAS + 8] != b"xt.\x0000.1":
         raise ValueError("unexpected font")
+    log = Log(blob) if log is None else log
     result = bytearray(blob)
     pixels = image().load()
-    data = ATLAS + 0x30
+    sheet = bytearray(320 * 96 // 2)
     for y in range(96):
         for x in range(0, 320, 2):
-            pos = data + (y // 8 * 10 + x // 32) * 128 + y % 8 * 16 + x % 32 // 2
+            pos = (y // 8 * 10 + x // 32) * 128 + y % 8 * 16 + x % 32 // 2
             low, high = (min(15, (pixels[x + i, y] + 8) // 17) for i in (0, 1))
-            result[pos] = low | high << 4
+            sheet[pos] = low | high << 4
+    log.put(result, ATLAS + 0x30, sheet, "latin sheet")
     return bytes(result)

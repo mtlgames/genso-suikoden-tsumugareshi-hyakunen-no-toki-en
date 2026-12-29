@@ -62,9 +62,9 @@ def quantize(image, colours):
     return image.quantize(colours, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).convert("RGBA")
 
 
-def encode(p, image):
+def encode(p, image, written=None):
     """The texture bytes `p` (header first, swizzled) showing `image`: pixels that did not change keep their index. The
-    palette is replaced only when the image has a colour outside it."""
+    palette is replaced only when the image has a colour outside it. `written` (a set) receives every offset written."""
     fmt, _, _, width, height, data, clut = header(p)
     if image.size != (width, height):
         raise ValueError(f"{image.size} image for a {width}x{height} texture")
@@ -85,6 +85,8 @@ def encode(p, image):
         y, x = divmod(n, width)
         by = x * bits // 8
         pos = data + (y // 8 * (pitch // 16) + by // 16) * 128 + y % 8 * 16 + by % 16
+        if written is not None:
+            written.add(pos)
         if bits == 8:
             result[pos] = index[b]
         elif x % 2:
@@ -93,6 +95,8 @@ def encode(p, image):
             result[pos] = result[pos] & 0xF0 | index[b]
     if not keep:
         result[clut:clut + 4 * len(colours)] = b"".join(map(bytes, colours))
+        if written is not None:
+            written.update(range(clut, clut + 4 * len(colours)))
     return bytes(result)
 
 

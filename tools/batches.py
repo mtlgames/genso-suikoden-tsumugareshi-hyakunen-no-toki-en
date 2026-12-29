@@ -290,13 +290,17 @@ def problems(entry, en, terms):
         out += [f"glossary Avoid: {a}" for a in avoid if (hit or not any(jps)) and re.search(rf"\b{re.escape(a)}\b", en)]
     # only right after a glossary name: お疲れさん, みなさん, 許さん are no honorifics (52 false hits on guardian);
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
-    for jp_form, en_form in HONORIFICS.items():
-        if any(n + jp_form in jp_plain.replace("殿下", "") for n in people()) and en_form.lower() not in en.lower():
-            out.append(f"honorific {jp_form} needs {en_form}")
+    out += honorific_problems(jp_plain, en)
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
         return out + width_problems(entry, en)
     return out + width_problems(entry, en) + stub(en, jp)
+
+
+def honorific_problems(jp, en):
+    """A glossary name followed by an honorific keeps it in English (D1). Also used for the movie subtitles."""
+    return [f"honorific {jp_form} needs {en_form}" for jp_form, en_form in HONORIFICS.items()
+            if any(n + jp_form in jp.replace("殿下", "") for n in people()) and en_form.lower() not in en.lower()]
 
 
 def free(token):

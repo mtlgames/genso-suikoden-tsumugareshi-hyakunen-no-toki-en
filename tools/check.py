@@ -7,6 +7,13 @@ from paths import ROOT
 
 PY = [sys.executable, "-X", "utf8"]
 JOBS = {t.stem: PY + ["-m", "pytest", "-q", str(t)] for t in sorted(ROOT.glob("tests/test_*.py"))}
+JOBS.update({name: PY + args for name, args in {
+    "lint": ["tools/batches.py", "lint"],
+    "graphics": ["tools/gfx.py", "--check"],
+    "subtitles": ["tools/subtitles.py", "check"],
+    "reviews": ["tools/review.py", "check"],
+    "text": ["tools/textgate.py"],  # box export of every view and the leftover-Japanese scans
+}.items()})
 
 
 def run(item):
