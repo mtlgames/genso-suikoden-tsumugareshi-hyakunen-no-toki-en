@@ -16355,7 +16355,7 @@
    2468120
   ],
   "jp": "凶刃の魔石",
-  "en": "Vicious Blade Magicite",
+  "en": "Fell Blade Magicite",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -16439,7 +16439,7 @@
    2468144
   ],
   "jp": "弱者の呪石",
-  "en": "Weakling's Malicite",
+  "en": "Weakling Malicite",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26460,7 +26460,7 @@
    2468888
   ],
   "jp": "・凶刃",
-  "en": "Vicious Blade",
+  "en": "Fell Blade",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26538,7 +26538,7 @@
    2468912
   ],
   "jp": "・弱者",
-  "en": "Weakling's",
+  "en": "Weakling",
   "max": null,
   "box": "database",
   "status": "todo",

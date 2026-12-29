@@ -26,6 +26,13 @@ AREA = 0x08700000  # volatile memory (0x08400000-0x08800000), which this game ne
 MAP, NEXT, RING, RING_SIZE, TEXTS = AREA + 0x1000, AREA + 0x3000, AREA + 0x4000, 0x4000, AREA + 0x10000
 
 
+def last_words(folder):
+    """The bad access a crashed game's log ends with, and the code that made it; none when the emulator itself went."""
+    log = (folder / "ppsspp.log").read_text(encoding="utf-8", errors="replace").splitlines()
+    at = [n for n, line in enumerate(log) if "SIGSEGV" in line or "Bad memory access" in line]
+    return " | ".join(line[:120] for line in log[at[0]:at[0] + 5]) if at else f"no crash in the log, last: {log[-1][:160]}"
+
+
 def jump(address):
     return 0x08000000 | address >> 2 & 0x03FFFFFF
 

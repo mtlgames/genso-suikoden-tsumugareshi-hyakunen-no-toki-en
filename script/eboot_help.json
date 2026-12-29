@@ -721,7 +721,7 @@
    2397156
   ],
   "jp": "【%s】に\n移動できなくなりました。　@BB",
-  "en": "You can no longer go to %s. @BB",
+  "en": "No longer reachable: %s @BB",
   "max": null,
   "box": "help",
   "status": "todo",
@@ -734,7 +734,7 @@
    2397160
   ],
   "jp": "【%s】に\n移動できるようになりました。　@BB",
-  "en": "You can now go to %s. @BB",
+  "en": "New destination: %s @BB",
   "max": null,
   "box": "help",
   "status": "todo",

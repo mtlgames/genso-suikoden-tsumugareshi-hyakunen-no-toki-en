@@ -13,5 +13,5 @@
 耐性	Resistance | Resist	the full word does not fit the 24 and 32 px art columns
 賢さ	Intelligence | Int	the full word does not fit the 32 px art column; the status screen has it in full
 100年前	100 Years Ago | 100 Ago	era icon, 20 px wide
-生産数	Produced | Quantity	result line and order column
+生産数	Produced | Count	result line and order column
 バトルコマンド	Battle Input | Battle Commands	the settings page draws the art, not the string, and the longer form is too wide for the string

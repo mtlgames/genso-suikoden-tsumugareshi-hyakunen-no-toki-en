@@ -16,6 +16,7 @@ import insert
 import latin
 import layout
 import names
+import popups
 import sprites
 import subtitles
 import tex
@@ -71,7 +72,7 @@ def program(banks, english, log=None):
     log = Log(original) if log is None else log
     elf = insert.prewrapped(insert.latin_table(original, log), log)
     elf = insert.executable(latin.patch_elf(elf, log), banks, english, log)
-    return foes.patch(names.patch(elf, english[HOME_SUFFIX], log), log)
+    return popups.patch(foes.patch(names.patch(elf, english[HOME_SUFFIX], log), log), log)
 
 
 def changes(logs=None):

@@ -22,7 +22,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageChops, ImageDraw
 
 sys.path.append(str(Path(__file__).resolve().parents[1]))
 sys.path.append(str(Path(__file__).resolve().parent))
@@ -106,7 +106,8 @@ def formatted(raw):
 def ink(op, raw, image):
     """Bright pixels in the text area per visible letter; None without letters. A blank or half-typed box is far lower."""
     letters = sum(c.isalnum() for c in re.sub("@(\\+?.|[A-Z]{2}|[0-9]{2})", "", raw.decode("cp932", "replace")))
-    bright = image.crop(TEXT_AT[op]).convert("L").point(lambda v: v > 170).histogram()[1]
+    r, g, b = image.crop(TEXT_AT[op]).split()  # the brightest channel: @21 and @23 write whole lines in a colour
+    bright = ImageChops.lighter(ImageChops.lighter(r, g), b).point(lambda v: v > 170).histogram()[1]
     return bright / letters if letters else None
 
 
@@ -242,6 +243,28 @@ def show_block(iso, state, folder, sid, blob, part, stamp):
     return problems, f"{folder.name}: {len(part)} records, {time.time() - began:.0f} s"
 
 
+def blocks(iso, out, scenes=None):
+    """[(folder, scene id, script, records, hash of what the block shows and how)] of an image"""
+    how = hashlib.sha1(str(iso == ROM).encode())
+    for path in (Path(__file__), ROOT / "tools/latin.py", ROOT / "tools/insert.py"):  # the font and the drawing
+        how.update(path.read_bytes())
+    rows = json.loads((ROOT / "script/eboot_database.json").read_text(encoding="utf-8"))
+    how.update(repr([r["en"] for r in rows if r["box"] == "name" or r["offset"] < rows[300]["offset"]]).encode())
+    result = []
+    for sid, blob in scripts(iso, scenes).items():
+        shown, texts = records(blob), messages(blob)
+        for n in range(0, len(shown), BLOCK):
+            part, stamp = shown[n:n + BLOCK], how.copy()
+            stamp.update(repr([(r, [texts[i] for i in (r[1], *r[3])]) for r in part]).encode())
+            result.append((out / f"{sid}_{n // BLOCK:02}", sid, blob, part, stamp.hexdigest()))
+    return result
+
+
+def current(folder, stamp):
+    done = folder / "done.txt"
+    return done.exists() and done.read_text() == stamp
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("scenes", nargs="*", type=int)
@@ -255,22 +278,8 @@ def main():
         view = Viewer(args.rom, args.out / "_boot")
         view.run.save_state(str(state))
         view.close()
-    how = hashlib.sha1(str(args.rom == ROM).encode())
-    for path in (Path(__file__), ROOT / "tools/latin.py", ROOT / "tools/insert.py"):  # the font and the drawing
-        how.update(path.read_bytes())
-    rows = json.loads((ROOT / "script/eboot_database.json").read_text(encoding="utf-8"))
-    how.update(repr([r["en"] for r in rows if r["box"] == "name" or r["offset"] < rows[300]["offset"]]).encode())
-    jobs = []
-    for sid, blob in scripts(args.rom, args.scenes).items():
-        shown = records(blob)
-        for n in range(0, len(shown), BLOCK):
-            part, folder = shown[n:n + BLOCK], args.out / f"{sid}_{n // BLOCK:02}"
-            texts = messages(blob)
-            stamp = how.copy()
-            stamp.update(repr([(r, [texts[i] for i in (r[1], *r[3])]) for r in part]).encode())
-            done = folder / "done.txt"
-            if not (done.exists() and done.read_text() == stamp.hexdigest()):
-                jobs.append((args.rom, state, folder, sid, blob, part, stamp.hexdigest()))
+    jobs = [(args.rom, state, folder, *rest) for folder, *rest in blocks(args.rom, args.out, args.scenes)
+            if not current(folder, rest[-1])]
     failed = 0
     with ThreadPoolExecutor(args.jobs) as pool:
         for future in [pool.submit(show_block, *job) for job in jobs]:

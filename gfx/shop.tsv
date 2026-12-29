@@ -67,7 +67,7 @@
 132,114,80,12	使用ライン数０	Lines in Use: 0	tagred
 0,128,40,16	生産品	Product	brown
 40,128,24,16	所持	Held	brown
-72,128,40,16	生産数	Quantity	brown
+72,128,40,16	生産数	Count	brown
 112,128,48,16	全体消費	Total Cost	brown
 160,128,48,16	必要素材	Materials	brown
 0,144,24,16	威力	Power	brown

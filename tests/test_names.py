@@ -13,6 +13,7 @@ import extract  # noqa: E402
 import foes  # noqa: E402
 import insert  # noqa: E402
 import names  # noqa: E402
+import popups  # noqa: E402
 
 
 def test_keyboard_pages():
@@ -48,6 +49,17 @@ def test_enemy_letters_get_a_space_only_through_the_checked_words():
     assert not [w for w in words if w in inside]
     with pytest.raises(ValueError):
         foes.patch(built)
+
+
+def test_the_product_list_grows_to_the_left_and_keeps_its_right_edge():
+    elf = extract.ELF.read_bytes()
+    built = popups.patch(elf)
+    changed = {i for i, (a, b) in enumerate(zip(elf, built)) if a != b}
+    assert changed and all(any(a <= i < b for a, b in audit.FIXED) for i in changed)
+    x, w = (popups.PATCHES[a] for a in (0x088FA528, 0x088FA518))
+    assert (x[0] & 0xFFFF) + (w[0] & 0xFFFF) == (x[1] & 0xFFFF) + (w[1] & 0xFFFF)
+    with pytest.raises(ValueError):
+        popups.patch(built)
 
 
 def test_a_script_past_the_game_s_buffer_drops_its_debug_names():
