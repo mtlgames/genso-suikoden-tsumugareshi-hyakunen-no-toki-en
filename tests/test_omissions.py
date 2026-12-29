@@ -64,3 +64,18 @@ def test_a_dropped_turn_of_a_shared_cue_fails():
     start, end, _, jp, _ = rows[n]
     cues[MOVIE] = rows[:n] + [(start, end, "Rochelle?", jp, "Aaron-sama, look!")] + rows[n + 1:]
     assert any("name lines" in p for p in subtitles.coverage(cues, voices))
+
+
+def test_an_emptied_turn_that_keeps_its_place_fails():
+    voices = subtitles.speech()
+    for movie, rows in subtitles.cues().items():
+        for n, (start, end, who, jp, en) in enumerate(rows):
+            shared = en.startswith("- ") and "|- " in en
+            jps, ens = (jp.split("／"), en.split("|")) if shared else ([jp], [en])
+            for turn in range(len(ens)):
+                no_jp = "／".join("" if i == turn else t for i, t in enumerate(jps))
+                no_en = "|".join(("- " if shared else "") if i == turn else t for i, t in enumerate(ens))
+                for text, reason in (((no_jp, en), "is not the voice"), ((jp, no_en), "no English for the turn")):
+                    broken = rows[:n] + [(start, end, who, *text)] + rows[n + 1:]
+                    found = subtitles.coverage({movie: broken}, {movie: voices[movie]})
+                    assert len(found) == 1 and reason in found[0], (movie, start, text, found)

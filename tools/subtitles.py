@@ -50,13 +50,18 @@ def speech(path=None):
     return result
 
 
+def letters(text):
+    """The text without spaces, dashes and punctuation."""
+    return "".join(c for c in text if c.isalnum())
+
+
 def coverage(cue_map, inventory):
-    """The cues against the voices: every turn has its cue, or its own line in a shared one, and no cue is early, late
-    or over silence."""
+    """The cues against the voices: every turn has its cue, or its own line in a shared one, with its words in Japanese
+    (as movies/speech.tsv has them) and in English, and no cue is early, late or over silence."""
     bad = []
     for movie in sorted(set(cue_map) | set(inventory)):
         rows, voices = cue_map.get(movie, []), inventory.get(movie, [])
-        turns = {n: [] for n in range(len(rows))}  # [(start, end, speaker, line)]
+        turns = {n: [] for n in range(len(rows))}  # [(start, end, speaker, line, heard)]
         for start, end, kind, heard, speaker, target in voices:
             if kind != "line":
                 continue
@@ -65,8 +70,8 @@ def coverage(cue_map, inventory):
             if not hit or not (rows[hit[0]][0] - SLACK <= start and end <= rows[hit[0]][1] + SLACK):
                 bad.append(f"{movie} {start:.2f}: no subtitle for the voice {heard}")
                 continue
-            turns[hit[0]].append((start, end, speaker, int(part) if part else 0))
-        for n, (start, end, who, _, en) in enumerate(rows):
+            turns[hit[0]].append((start, end, speaker, int(part) if part else 0, heard))
+        for n, (start, end, who, jp, en) in enumerate(rows):
             where = f"{movie} {start:.2f}"
             if not turns[n]:
                 bad.append(f"{where}: a subtitle with no voice in movies/speech.tsv")
@@ -84,6 +89,16 @@ def coverage(cue_map, inventory):
             speakers = [{t[2] for t in turns[n] if t[3] == line} for line in sorted(wanted)]
             if any(len(s) != 1 for s in speakers) or "/".join(s.pop() for s in speakers) != who:
                 bad.append(f"{where}: speaker {who!r} is not what movies/speech.tsv gives for these turns")
+            japanese = jp.split("／") if shared else [jp]
+            if len(japanese) != len(parts if shared else [en]):
+                bad.append(f"{where}: {len(japanese)} Japanese turns for {len(parts)} English ones: {jp!r}, {en!r}")
+                continue
+            for line, said, english in zip(sorted(wanted), japanese, parts if shared else [en]):
+                heard = "".join(t[4] for t in sorted(turns[n]) if t[3] == line)
+                if not letters(said) or letters(said) != letters(heard):
+                    bad.append(f"{where}: the Japanese {said!r} is not the voice {heard!r} of movies/speech.tsv")
+                if not letters(english):
+                    bad.append(f"{where}: no English for the turn {heard!r}: {en!r}")
     return bad
 
 

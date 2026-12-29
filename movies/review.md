@@ -36,4 +36,13 @@ the cues to that. Rechecked against the frames, the Demucs voice stem and pitch:
   voice, marked `Rochelle?`.
 - Japanese fields respelled to the script's 頭領, 政, 森羅宮, 光葉騎士団 and トルギア; `heard.tsv` keeps the raw output.
 
-In game: `tools/debug/movies.py` shot all 125 cues in PPSSPP on the built image, and the sheets show each cue's text.
+## Phase 7 third review (2026-12-30): emptied turns
+
+- The check compares each turn's Japanese with `speech.tsv` word for word and wants English for it, so a turn emptied
+  behind its dash or its `／` fails.
+- 3057 49.45: the cry before the Hero's すごい has no words, so it is a `skip` (D18). "Wow!" is gone and "That's
+  amazing..." starts with his voice at 50.60.
+- Seven Japanese fields now read as `heard.tsv` has them, and two stutters no transcript pass heard are gone
+  (3055 28.49 "Even here...", 3056 56.86 "Yes...").
+
+In game, before the third review: `tools/debug/movies.py` shot all 125 cues in PPSSPP on the built image, and the sheets show each cue's text.

@@ -1,7 +1,7 @@
 # movie	start	end	speaker (?: proposed from face, voice and scene)	Japanese (as transcribed)	English
 3052	20.66	22.94	Thorwad	みんな ひるむな こいつが最後だ	Don't falter! This is the last one!
 3052	41.46	42.32	old man?	まだまだ	Not yet!
-3052	67.36	70.14	woman	やったー！やりましたね！	We did it! We actually did it!
+3052	67.36	70.14	woman	やった！やりましたね！	We did it! We actually did it!
 3052	70.30	71.28	old man	ああ、見事じゃった！	Aye, splendid!
 3052	71.70	73.98	man	さすがはトルワド、我らの長	That's Thorwad for you. Our leader!
 3052	74.86	76.20	Rolf	勝ったね、トルワド	We won, Thorwad.
@@ -12,7 +12,7 @@
 3053	6.65	9.20	mother	ええ。あと10年で100年目よ。	Yes. In ten years it'll be a hundred.
 3053	10.20	12.04	boy	怪物、本当に来るの？	Will the monsters really come?
 3053	12.51	16.58	mother	さあ、どうかしらね。本当かどうかはわからないわ。	Who can say? I don't know if it's really true.
-3053	17.61	21.80	mother	でも、もし本当だったときに何もできないのは嫌だから。	But if it is, I don't want to be helpless.
+3053	17.61	21.80	mother	でも、もし本当だった時に何もできないのは嫌だから。	But if it is, I don't want to be helpless.
 3053	22.74	26.05	mother	あなたや大切な人たちと一緒に生き延びたいから。	I want to survive, with you and everyone I love.
 3053	27.08	30.67	mother	だから私はご先祖様と同じ剣を習ったの。	So I learned to wield a sword as our ancestor did.
 3053	31.54	32.94	boy	じゃあ僕もやる！	Then I'll do it too!
@@ -29,12 +29,12 @@
 3055	20.94	22.86	Hero?	ジーノ！大丈夫？	Gino! Are you all right!?
 3055	23.59	25.46	Myra	ジーノ、ジーノ！？	Gino... Gino!?
 3055	26.04	27.12	Myra	お前どうしたんだよ。	What happened to you?
-3055	28.49	29.53	Gino	こ、ここにも	E-Even here...
-3055	30.45	33.42	Gino	あの化け物が出たってよ。	those monsters... showed up.
+3055	28.49	29.53	Gino	ここにも	Even here...
+3055	30.45	33.42	Gino	あの化け物が来やがってよ。	those monsters... showed up.
 3055	34.20	35.82	Myra?	そんな…	No...
 3055	36.40	41.33	Gino	いいとこ見せようって思ったんだけど このざまさ	Thought I'd show off a little... and look at me.
 3055	41.92	46.10	Gino	こんなことなら武道続けてりゃよかった	Should've... kept up my training...
-3055	46.60	48.84	Myra	もういい、しゃべるな！	Enough, Gino! Don't talk!
+3055	46.60	48.84	Myra	もういい、ジーノ、しゃべるな！	Enough, Gino! Don't talk!
 3055	50.03	55.55	Gino	け、けど お前は俺なんかよりずっとすげえから	B-But you... you're way better than me.
 3055	55.97	60.56	Gino	俺はお前たちと一緒に戦えるようにはなれねえから	I could never fight alongside you guys...
 3055	60.95	66.90	Gino	だから俺の魔石で戦ってくれるならそれでいいかなって	So if you fight with my Magicite... that's good enough for me.
@@ -46,7 +46,7 @@
 3055	83.78	85.30	Gino	困った姉貴だな	What a handful, Sis...
 3055	86.62	88.58	Gino/Hero	なあ／なんだい、ジーノ	- Hey...|- What is it, Gino?
 3055	89.25	92.68	Gino	姉貴のことを…頼む…	Look after... my sis...
-3055	94.29	96.90	Hero	な、なに言ってんだよ！ジーノ！	Wh-What are you saying!? Gino!
+3055	94.29	96.90	Hero	な、何言ってんだよ！ジーノ！	Wh-What are you saying!? Gino!
 3055	97.40	102.60	Myra	そうだ！弟のくせに！弟のくせに…ジーノ？	That's right! You're just my little brother... Gino?
 3055	103.20	103.92	Myra	ジーノ！	Gino!
 3055	104.21	108.00	Myra	返事しろよ、おい！姉を無視していいと思ってるのか！	Answer me! You think you can ignore your own sister!?
@@ -65,7 +65,7 @@
 3056	45.29	47.12	Renefarious	ではこちらも紹介しておこう	Let me introduce my side, too.
 3056	48.82	53.09	Renefarious	あちらが我がアイオニアの全軍を率いるダムディン将軍だ	That is General Damdin, who leads all of Ionia's armies.
 3056	54.14	56.00	Damdin	スケイルホードは珍しいかな？	Is a Scalehorde such a rare sight?
-3056	56.86	61.74	Ilia/Damdin	は、はい／我が一族の大半は西の砂漠に居を構えておる	- Y-Yes...|- Most of my people live in the western desert.
+3056	56.86	61.74	Ilia/Damdin	はい／我が一族の大半は西の砂漠に居を構えておる	- Yes...|- Most of my people live in the western desert.
 3056	62.77	65.39	Damdin	東の民である貴殿らが知らぬも道理よ	Small wonder that you easterners don't know us.
 3056	66.84	68.15	Renefarious	こちらはルガト・ルガム	And this is Lugat Lugam.
 3056	68.89	71.78	Renefarious	私に代わって政を取り仕切ってくれている	He runs the affairs of state for me.
@@ -81,7 +81,7 @@
 3056	107.68	110.01	Renefarious	こちらがお願いする立場なのだからね	We are the ones asking, after all.
 3057	24.86	26.36	Hero?/Ducas?	しまった！／クソッ！	- Oh, no!|- Damn it!
 3057	39.11	40.68	Myra/Hero	あれは？／マキアさん！	- What's that?|- Machia-san!
-3057	49.45	51.70	Myra?/Hero	（歓声）／すごい	- Wow!|- That's amazing...
+3057	50.60	51.70	Hero	すごい	That's amazing...
 3057	51.80	52.78	Aaron	まだまだ	I'm not done yet.
 3057	56.40	58.30	Aaron/Rochelle?	何？／アーロン様、あれを	- What?|- Aaron-sama, look!
 3057	65.62	66.86	Hero	城が動いてる	The castle is moving!
