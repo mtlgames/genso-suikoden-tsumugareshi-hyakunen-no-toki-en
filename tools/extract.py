@@ -9,8 +9,10 @@ import json
 import re
 import struct
 import sys
+import tempfile
 from collections import defaultdict
 from functools import cache
+from pathlib import Path
 
 import archive
 import check_rom
@@ -148,8 +150,30 @@ def bank(elf, refs, pool, lang):
     return rows
 
 
+def ensure_elf():
+    """Decrypt the original program to ELF when it is missing (fresh clone, or after clean.py)."""
+    if ELF.is_file():
+        return
+    import pyeboot
+    check_rom.check()
+    with ROM.open("rb") as disc:
+        lba, size = next((lba, n) for path, lba, n, _ in iso9660.listing(disc)
+                         if path == "/PSP_GAME/SYSDIR/EBOOT.BIN")
+        disc.seek(lba * archive.SECTOR)
+        signed = disc.read(size)
+    ELF.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=ELF.parent) as folder:
+        source, plain = Path(folder) / "EBOOT.BIN", Path(folder) / "EBOOT.ELF"
+        source.write_bytes(signed)
+        pyeboot.decrypt(str(source), str(plain))
+        if hashlib.sha256(plain.read_bytes()).hexdigest() != ELF_SHA256:
+            raise ValueError("the decrypted EBOOT.BIN is not the original NPJH50535 ELF")
+        plain.replace(ELF)
+
+
 def extract(lang="en", *, scan=False):
     check_rom.check()
+    ensure_elf()
     elf = ELF.read_bytes()
     if hashlib.sha256(elf).hexdigest() != ELF_SHA256:
         raise ValueError(f"{ELF}: expected the original NPJH50535 ELF (docs/re/archive.md)")

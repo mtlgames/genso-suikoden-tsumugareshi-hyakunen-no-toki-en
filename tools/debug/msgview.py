@@ -93,11 +93,12 @@ def boot_to_dialogue(run):
 
 def load_script_messages(script_id, data_dat=None):
     """Return list of cp932 strings from data.dat script entry h[7]."""
-    path = Path(data_dat) if data_dat else archive.DATA
-    with open(path, "rb") as f:
-        ents = archive.table(f)
-        plain = archive.unpack(archive.read(f, ents[script_id]))
-    h = struct.unpack_from("<11I", plain, 0)
+    if data_dat:
+        with open(data_dat, "rb") as f:
+            plain = archive.unpack(archive.read(f, archive.table(f)[script_id]))
+    else:
+        plain = archive.unpacked(script_id)
+    h =struct.unpack_from("<11I", plain, 0)
     off = h[7]
     cnt, = struct.unpack_from("<I", plain, off)
     if cnt == 0:

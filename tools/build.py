@@ -108,6 +108,8 @@ def main():
         build(identity=True)
     else:
         import english  # imports this module
+        import extract
+        extract.ensure_elf()
         archive_changes, eboot = english.changes()
         build(changes=archive_changes, eboot=eboot)
     if args.smoke:

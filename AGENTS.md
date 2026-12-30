@@ -14,7 +14,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Warp:     `python -X utf8 tools/debug/warp.py regen tools/debug/scenes.tsv --out work/states --jobs 3 --resume --make-test-saves` (cold-boot states + proof shots + edited-save checks); single scene: `warp.py run SCENE --out DIR [--god --noenc --fast]`; save editor: `tools/debug/save.py`; string viewer: `tools/debug/msgview.py`; all-in-one check: `tools/debug/verify.py`; never ask the user to play to a scene
 - Release:  `python -X utf8 tools/release.py` (phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes). Never copy skill scripts into `tools/`: the skill updates and phase 0's check fails on a stale copy
-- Fresh clone: `git config core.hooksPath tools/hooks`
+- Fresh clone or after a clean: `git config core.hooksPath tools/hooks`; `python -X utf8 tools/skill.py iso9660.py x ROM work/iso` (the archive and texture tests skip without it)
 
 ## Paths
 - Original ISO: `rom/Genso Suikoden - Tsumugareshi Hyakunen no Toki.iso` (NPJH50535; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`; paths in `tools/paths.py`).
