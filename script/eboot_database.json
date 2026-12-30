@@ -3877,7 +3877,7 @@
    2460452
   ],
   "jp": "オロスク村在住。ノデリの\n師匠の師匠の・・・鍛冶師。\n腕は良いが\n性格は良くも悪くも天才肌。\nトルワドらの剣を強化しており\nトルワドが英雄と呼ばれているのは自分の剣のおかげだと\n言ってはばからない。",
-  "en": "A blacksmith living in Orosk Village. Noderry's master's master's... Well, he's a skilled smith with all the quirks of a genius, for better or worse. He enhanced the swords of Thorwad and his companions, and tells anyone who'll listen that Thorwad owes his reputation as a hero to his sword.",
+  "en": "A blacksmith living in Orosk Village. Noderry's master's master's... Well, he's a skilled smith with all the quirks of a genius, for better or worse. He enhanced the swords of Thorwad and his companions, and tells anyone who'll listen that it's his smithing that made Thorwad a hero.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -17552,7 +17552,7 @@
    2465708
   ],
   "jp": "傭兵や聖皇軍の装備が\n闇市に流れたユーズド品。\nたまに掘り出し物もあるが、\n切れ味は総じて低め。",
-  "en": "Used gear from mercenaries and the Holy Imperial Army. A few gems turn up, but most blades are dull.",
+  "en": "Mercenary and Holy Imperial Army gear sold on the black market. A few gems turn up, but most blades are dull.",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -17578,7 +17578,7 @@
    2465716
   ],
   "jp": "狼の牙という名に劣らない、\n切っ先から根本まで\n粗く鍛えられた鉈。\n分厚い皮を容易に切り裂く。",
-  "en": "Roughly forged from tip to base, this machete tears through thick hide as easily as a wolf's fang.",
+  "en": "A roughly forged machete worthy of the name Wolf Fang. It tears through thick hide with ease.",
   "max": null,
   "box": "database",
   "status": "todo",

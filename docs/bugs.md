@@ -2,6 +2,14 @@
 
 Tick `- [x] (fixed in <build>)` once re-checked from the cited state.
 
+## 2026-12-30 text fixes after v1.0 - no build yet
+Corrected in `script/`, fit their boxes by `batches.py fit` (D28). Tick each once seen on screen in the next release's build.
+
+- [ ] `e235f18` - credits - アニメ効果音制作 named the wrong job, "Anime Sound Production" | "Anime Sound FX Production": 147 of 148 px, so check its edges. "Anime Sound Effects Production" is 167 px.
+- [ ] `e1829d0` - Orosk blacksmith's biography, last clause - "his sword" read as Thorwad's | "it's his smithing that made Thorwad a hero": 9 of 9 lines, widest 184 of 185 px.
+- [ ] `e18fd9c` - Wolf Fang description - lost the item's name | "A roughly forged machete worthy of the name Wolf Fang.": 4 of 4 lines, widest 133 of 151 px.
+- [ ] `e18fcdc` - used mercenary and army gear description - left out the black market | "gear sold on the black market": 4 of 4 lines, widest 147 of 151 px.
+
 ## 2026-12-30 playtest - suikoden_tsumu_en.iso sha1 03e2cb4d93f7
 Evidence: `work/playtest/pt_prologue/NNNN.png|.sheetK.png|.<state>`, presses in `log.tsv`.
 
