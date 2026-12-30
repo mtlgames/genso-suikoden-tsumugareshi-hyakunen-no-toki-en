@@ -47,3 +47,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - `scripts/qa_gate.py`: a verdict file must be younger than the change `init` recorded. A tool that writes verdicts only when their text differs has to compare the file's time with the manifest's 4th column too.
 - `references/emulator-qa.md` §Visual QA: a reviewer can misread punctuation the same way twice. Send that sheet alone (`--batch 1`) and tell it to zoom in before reporting a mark.
 - `references/emulator-qa.md` §Tours: crop the whole row a string shares, or the crop's own edge is reported as clipping.
+- `assets/release.py`: on Windows with 1.27 GiB ISOs (`-B 1367769088`), `xdelta3-3.1.0-x86_64.exe` exited 1 silently when given backslash paths (`C:\...` or `rom\...`) and succeeded reliably when given forward-slash relative paths (`rom/...`, `build/...`, `release/...`).
+- `references/translation.md` §Checks: database strings with a leading `・` concatenated onto skill names at runtime (`strcat`) lost their separator in English (`Magic BoltFlame`, `Magic BoltIce`); keep a separator (`: `) when translating leading-`・` suffixes.

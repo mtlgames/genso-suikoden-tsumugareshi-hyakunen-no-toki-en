@@ -19,7 +19,7 @@ ORIGINAL = "rom/Genso Suikoden - Tsumugareshi Hyakunen no Toki.iso"
 BUILT = "build/suikoden_tsumu_en.iso"
 ZIP_README = "docs/release/README.md"
 XDELTA = "xdelta3"
-MAX_CARRY_MB = 64  # docs/decisions.md D25: ~49.8 MB GOP-only subtitled video (13 voiced movies) + ~5 MB text/fonts/art/EBOOT
+MAX_CARRY_MB = 50  # docs/decisions.md D25: 45.0 MB carried (42.1 MB data.dat GOP-only subtitled movies/text/art + 2.9 MB signed EBOOT)
 STEPS = {
     "build": PY + ["tools/build.py"],
     "tests": PY + ["tools/check.py"],
@@ -146,8 +146,9 @@ def make_patch(scripts, orig, built, out):
         # patchaudit.py refuses it. -C (coarser index) halves the memory of a disc: 2.6 GB instead of 5.6 GB for 547 MB.
         # -A=: no header, which otherwise names both files with their full local path, user name included
         size = max(orig.stat().st_size, 1 << 20)
-        cmd = [xdelta(), "-f", "-e", "-9", "-A=", "-B", str(size), "-W", str(min(size, 1 << 26)), "-I", "0",
-               *(["-C", "16,8,4,128,16,64,128"] if size > 400 << 20 else []), "-s", str(orig), str(built), str(out)]
+        rel = lambda p: p.relative_to(ROOT).as_posix() if p.is_relative_to(ROOT) else p.as_posix()
+        cmd = [rel(Path(xdelta())), "-f", "-e", "-9", "-A=", "-B", str(size), "-W", str(min(size, 1 << 26)), "-I", "0",
+               *(["-C", "16,8,4,128,16,64,128"] if size > 400 << 20 else []), "-s", rel(orig), rel(built), rel(out)]
     return subprocess.run(cmd, cwd=ROOT).returncode and "patch tool failed"
 
 
