@@ -25,8 +25,8 @@
 # adventure log headings
 @style	log font=FiraSansCondensed-BoldItalic size=12.5 fill=#9d652e pad=2 min=0.6
 # title menu
-@style	menu font=FiraSansCondensed-Bold size=12.5 fill=#ffffff pad=2 min=0.6
-@style	menusel font=FiraSansCondensed-Bold size=12.5 fill=#167479 pad=2 min=0.6
+@style	menu font=FiraSansCondensed-Bold size=12.5 fill=#ffffff pad=2 min=0.6 align=center
+@style	menusel font=FiraSansCondensed-Bold size=12.5 fill=#167479 pad=2 min=0.6 align=center
 # name entry buttons
 @style	key font=FiraSansCondensed-BoldItalic size=12.5 fill=#f4f6f7:#c3ccd2:#7c919d edge=#0e2830:1 shadow=#0e283099:1,1 pad=0 min=0.6 align=center clear=lerp
 

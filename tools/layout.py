@@ -41,6 +41,8 @@ def meta():
             groups = SHARED.get(group, (group,))
             if group == "name" and i >= STARS:
                 groups = ("plate",)
+            if row["box"] == "database" and 1986 <= i <= 2011:
+                groups = ("skill_bar",)
             rows = min(boxes()[g][2] for g in groups)
             if group not in FULL:
                 rows = min(rows, row["jp"].count("\n") + 1)

@@ -26317,7 +26317,7 @@
    2468844
   ],
   "jp": "・体力回復薬",
-  "en": "Healing Medicine",
+  "en": ": Healing Medicine",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26330,7 +26330,7 @@
    2468848
   ],
   "jp": "・解毒剤",
-  "en": "Antidote",
+  "en": ": Antidote",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26343,7 +26343,7 @@
    2468852
   ],
   "jp": "・復活の薬",
-  "en": "Revival Medicine",
+  "en": ": Revival Medicine",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26356,7 +26356,7 @@
    2468856
   ],
   "jp": "・気付け薬",
-  "en": "Smelling Salts",
+  "en": ": Smelling Salts",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26369,7 +26369,7 @@
    2468860
   ],
   "jp": "・気力充実薬",
-  "en": "Spirit Tonic",
+  "en": ": Spirit Tonic",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26382,7 +26382,7 @@
    2468864
   ],
   "jp": "・万能薬",
-  "en": "Panacea",
+  "en": ": Panacea",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26395,7 +26395,7 @@
    2468868
   ],
   "jp": "・火炎",
-  "en": "Flame",
+  "en": ": Flame",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26408,7 +26408,7 @@
    2468872
   ],
   "jp": "・氷雪",
-  "en": "Ice",
+  "en": ": Ice",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26421,7 +26421,7 @@
    2468876
   ],
   "jp": "・烈風",
-  "en": "Gale",
+  "en": ": Gale",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26434,7 +26434,7 @@
    2468880
   ],
   "jp": "・光明",
-  "en": "Light",
+  "en": ": Light",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26447,7 +26447,7 @@
    2468884
   ],
   "jp": "・命終",
-  "en": "Death",
+  "en": ": Death",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26460,7 +26460,7 @@
    2468888
   ],
   "jp": "・凶刃",
-  "en": "Fell Blade",
+  "en": ": Fell Blade",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26473,7 +26473,7 @@
    2468892
   ],
   "jp": "・蛇蝎",
-  "en": "Serpent",
+  "en": ": Serpent",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26486,7 +26486,7 @@
    2468896
   ],
   "jp": "・鈍重",
-  "en": "Sluggish",
+  "en": ": Sluggish",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26499,7 +26499,7 @@
    2468900
   ],
   "jp": "・辛酸",
-  "en": "Hardship",
+  "en": ": Hardship",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26512,7 +26512,7 @@
    2468904
   ],
   "jp": "・膠着",
-  "en": "Standstill",
+  "en": ": Standstill",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26525,7 +26525,7 @@
    2468908
   ],
   "jp": "・愚者",
-  "en": "Fool's",
+  "en": ": Fool's",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26538,7 +26538,7 @@
    2468912
   ],
   "jp": "・弱者",
-  "en": "Weakling",
+  "en": ": Weakling",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26551,7 +26551,7 @@
    2468916
   ],
   "jp": "・鉄",
-  "en": "Iron",
+  "en": ": Iron",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26564,7 +26564,7 @@
    2468920
   ],
   "jp": "・炎",
-  "en": "Fire",
+  "en": ": Fire",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26577,7 +26577,7 @@
    2468924
   ],
   "jp": "・氷",
-  "en": "Ice",
+  "en": ": Ice",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26590,7 +26590,7 @@
    2468928
   ],
   "jp": "・毒",
-  "en": "Poison",
+  "en": ": Poison",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26603,7 +26603,7 @@
    2468932
   ],
   "jp": "・致命",
-  "en": "Fatal",
+  "en": ": Fatal",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26616,7 +26616,7 @@
    2468936
   ],
   "jp": "・光",
-  "en": "Light",
+  "en": ": Light",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26629,7 +26629,7 @@
    2468940
   ],
   "jp": "・木",
-  "en": "Wooden",
+  "en": ": Wooden",
   "max": null,
   "box": "database",
   "status": "todo",
@@ -26642,7 +26642,7 @@
    2468944
   ],
   "jp": "・模造",
-  "en": "Replica",
+  "en": ": Replica",
   "max": null,
   "box": "database",
   "status": "todo",

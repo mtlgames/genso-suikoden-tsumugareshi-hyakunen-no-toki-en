@@ -422,3 +422,24 @@ def image(old_path, new_path, changed):
                 break
         program = bytes(new[built_lba * SECTOR:built_lba * SECTOR + built])
     return problems, program
+
+
+def check_debug_off():
+    """Verify the built ISO contains only declared production edits and no debug tool hooks."""
+    import english, phase7
+    from paths import BUILD, ROM
+    banks = extract.extract()
+    texts = english.edits()
+    problems, program = image(ROM, BUILD, required(banks))
+    if program:
+        elf = phase7.decrypted(program)
+        orig = extract.ELF.read_bytes()
+        problems += held(orig, elf, program_ranges(orig, len(elf), banks, texts))
+    return problems
+
+
+if __name__ == "__main__":
+    import sys
+    bad = check_debug_off()
+    print("\n".join(bad[:30]) or "debug_off ok: built ISO matches declared production ranges only")
+    sys.exit(int(bool(bad)))
